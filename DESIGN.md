@@ -7,7 +7,7 @@ Modern Enterprise Manufacturer: full-width product-led bands, white and cool-gra
 Space Grotesk for headings; DM Sans for body; Noto Sans Arabic for RTL content. Fonts are served locally. Headings use balanced wrapping with zero letter spacing. Reading content stays around 75 characters per line.
 
 ## Tokens and components
-Global CSS owns semantic color, shadow, radius and hero-overlay roles. The white background, cool muted surface, brand primary and inquiry accent correspond to the approved palette. Hero surfaces use a neutral charcoal overlay, reversed for RTL. Cards use 8px corners, thin neutral borders and restrained hover depth. Button variants separate inquiry actions, secondary outlines and quiet navigation.
+Global CSS owns semantic color, shadow, radius and hero-overlay roles. The white background, cool muted surface, brand primary and inquiry accent correspond to the approved palette. Public page banners use full-brightness equipment imagery, a localized white reading fade and dark text; mobile imagery leads into a white reading surface, and RTL reverses only the desktop fade. Banner role overrides are scoped so footer and dark CTA bands remain unchanged. Cards use 8px corners, thin neutral borders and restrained hover depth. Button variants separate inquiry actions, secondary outlines and quiet navigation.
 
 ## Motion and layout
 Keep the existing sliding navigation highlight, dropdown and accordion interactions. No looping hero bokeh, shimmer, zoom or pulsing CTA. Respect reduced motion. Blog images and product renders retain stable aspect ratios. Admin tabs remain visible and scroll horizontally when necessary without changing permissions.

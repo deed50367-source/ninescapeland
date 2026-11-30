@@ -35,7 +35,7 @@ export const PageHero = ({
 
   return (
     <MotionConfig reducedMotion="user">
-    <section className="relative py-16 md:py-24 bg-hero overflow-hidden">
+    <section className="page-hero relative py-16 md:py-24 bg-hero overflow-hidden">
       {/* Background */}
       {bgImage ? (
         <div className="absolute inset-0">

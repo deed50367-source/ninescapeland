@@ -137,7 +137,8 @@ html, body {
     --gradient-hero: linear-gradient(0deg, hsl(var(--hero-surface)), hsl(var(--hero-surface)));
     --hero-surface: 225 18% 13%;
     --hero-foreground: 0 0% 100%;
-    --gradient-hero-overlay: linear-gradient(90deg, hsl(var(--hero-surface) / .94) 0%, hsl(var(--hero-surface) / .79) 40%, hsl(var(--hero-surface) / .2) 100%);
+    --gradient-hero-overlay: linear-gradient(90deg, hsl(var(--background) / .98) 0%, hsl(var(--background) / .94) 32%, hsl(var(--background) / .88) 45%, hsl(var(--background) / .68) 55%, hsl(var(--background) / .18) 68%, transparent 80%);
+    --page-hero-overlay-mobile: linear-gradient(180deg, transparent 0%, transparent 150px, hsl(var(--background) / .5) 200px, hsl(var(--background)) 260px);
     --home-hero-overlay: linear-gradient(90deg, hsl(var(--background) / .96) 0%, hsl(var(--background) / .9) 26%, hsl(var(--background) / .78) 40%, hsl(var(--background) / .48) 52%, hsl(var(--background) / .12) 64%, transparent 74%);
     --home-hero-overlay-mobile: linear-gradient(180deg, transparent 0%, transparent 140px, hsl(var(--background) / .55) 190px, hsl(var(--background)) 240px);
     --motion-interaction: 220ms;
@@ -777,6 +778,23 @@ html, body {
 
 /* Manufacturer visual language shared by public and administrative surfaces. */
 .hero-overlay { background: var(--gradient-hero-overlay); }
+/* Remap hero roles only within page banners, never the footer or dark CTA bands. */
+:is(.page-hero, section:has(.hero-overlay)) {
+  --hero-surface: var(--background);
+  --hero-foreground: var(--foreground);
+  background-color: hsl(var(--background));
+}
+:is(.page-hero, section:has(.hero-overlay)) > :is(.container-wide, .container) {
+  width: 100%;
+  max-width: none;
+  padding-inline: clamp(24px, 6vw, 112px);
+}
+:is(.page-hero, section:has(.hero-overlay)) > :is(.container-wide, .container) > :is(h1, p, nav, div:not(.flex)) {
+  max-width: min(46rem, 56%);
+}
+:is(.page-hero, section:has(.hero-overlay)) img { object-position: 75% center; }
+:is(.page-hero, section:has(.hero-overlay)) :is(p, nav) { color: hsl(var(--foreground)); }
+:is(.page-hero, section:has(.hero-overlay)) p.text-accent { color: hsl(var(--accent)); }
 .home-hero-overlay { background: var(--home-hero-overlay); }
 [dir="rtl"] .home-hero-overlay { transform: scaleX(-1); }
 .home-hero > .container-wide { width: 100%; max-width: none; padding-inline: clamp(24px, 6vw, 112px); }
@@ -801,6 +819,12 @@ html, body {
   .home-motion main :is(article.group, a.group.bg-card) { transition: translate var(--motion-interaction), box-shadow var(--motion-interaction); }
 }
 @media (max-width: 767px) {
+  section:has(.hero-overlay) { padding-top: 280px; padding-bottom: 48px; }
+  section:has(.hero-overlay) > .absolute { height: 260px; }
+  section:has(.hero-overlay) .hero-overlay { height: 260px; background: var(--page-hero-overlay-mobile); }
+  [dir="rtl"] section:has(.hero-overlay) .hero-overlay { transform: none; }
+  :is(.page-hero, section:has(.hero-overlay)) > :is(.container-wide, .container) > :is(h1, p, nav, div:not(.flex)) { max-width: 100%; }
+  :is(.page-hero, section:has(.hero-overlay)) img { object-position: center; }
   .home-hero-overlay { background: var(--home-hero-overlay-mobile); }
   [dir="rtl"] .home-hero-overlay { transform: none; }
   .home-hero { padding-top: 200px; }

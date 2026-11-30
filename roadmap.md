@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] November 30 page banners: shared product, topic and informational banners now use scoped dark text/white reading fades with full-brightness imagery and mobile image-first layout; footer/dark CTA roles unchanged. Six routes at 1966px/390px including RTL passed original copy/SEO equality, loaded-image/overflow checks with no runtime errors; 1280px/390px compare navigation passed. Six tests/327 assertions passed, build OK. Production deployment remains unverified.
+
 - [x] November 26 homepage video: replaced the generated clip with the uploaded Ningbo walkthrough at 02:18–02:28 (10 seconds, silent, 1.72MB CDN asset). Desktop 1966px/mobile 390px playback, pause/replay/end/offscreen pause and reduced-motion image fallback passed; homepage text/title/description/canonical/schema unchanged, two SEO tests passed and build OK. Production deployment remains unverified.
 
 - [x] November 23 production repair: impossible title-marker check reproduced in browser and 279 failed GitHub captures/zero saves; readiness repaired without relaxing canonical/locale gates, first failed batch stops generation. Initial 786-route scan passed 774 and found 12 exhibition identity omissions; shared SEOHead repair and 30 normalized recaptures confirm all 786 readiness paths. Five CDN files staged successfully; 11 JS tests/49 assertions and four Python acceptance tests passed.
