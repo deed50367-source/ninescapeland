@@ -800,6 +800,7 @@ html, body {
 .home-hero > .container-wide { width: 100%; max-width: none; padding-inline: clamp(24px, 6vw, 112px); }
 .home-hero-copy { width: min(46rem, 50%); max-width: none; }
 .home-hero-image { object-position: 75% center; }
+.home-hero-video-frame { position: absolute; z-index: 20; inset-inline-end: clamp(24px, 5vw, 96px); top: 50%; transform: translateY(-50%); width: min(40vw, 820px); aspect-ratio: 960 / 544; overflow: hidden; border-radius: 16px; border: 4px solid hsl(var(--background)); box-shadow: 0 24px 60px -20px hsl(var(--foreground) / .35); background: hsl(var(--muted)); }
 .home-hero-entry { animation: home-entry var(--motion-entry) var(--motion-ease) both; }
 .home-hero h1.home-hero-entry { animation-delay: 60ms; }
 .home-hero p.home-hero-entry { animation-delay: 100ms; }
@@ -830,6 +831,7 @@ html, body {
   .home-hero { padding-top: 200px; }
   .home-hero > .absolute { height: 260px; }
   .home-hero-image { object-position: center; }
+  .home-hero-video-frame { top: 16px; transform: none; inset-inline: 16px; width: auto; height: 190px; aspect-ratio: auto; border-width: 3px; }
   .home-hero-copy { width: 100%; }
   .home-hero .container-wide { padding-top: 24px; }
   .home-hero-entry { animation-duration: 350ms; }

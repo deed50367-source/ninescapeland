@@ -49,9 +49,9 @@ export const HeroSection = () => {
           />
         </motion.div>
         
-        <HeroEquipmentVideo />
         <div className="absolute inset-0 home-hero-overlay pointer-events-none" />
       </div>
+      <HeroEquipmentVideo />
 
 
       {/* Content */}

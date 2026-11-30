@@ -55,11 +55,11 @@ export function HeroEquipmentVideo() {
   }, [enabled]);
 
   if (!enabled || failed) return null;
-  return <>
+  return <div className="home-hero-video-frame">
     <video
       ref={video}
       src={equipmentVideo.url}
-      className={`home-hero-image absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${ready ? "opacity-100" : "opacity-0"}`}
+      className={`h-full w-full object-cover transition-opacity duration-300 ${ready ? "opacity-100" : "opacity-0"}`}
       muted playsInline autoPlay preload="metadata" aria-hidden="true" tabIndex={-1}
       onLoadedData={() => setReady(true)}
       onPlay={() => setPlaying(true)}
@@ -69,7 +69,7 @@ export function HeroEquipmentVideo() {
     />
     <Button
       variant="secondary" size="icon"
-      className="absolute end-4 top-4 z-20 h-11 w-11 border border-border shadow-soft"
+      className="absolute end-3 top-3 z-20 h-11 w-11 border border-border shadow-soft"
       aria-label={playing ? text.pause : text.play}
       title={playing ? text.pause : text.play}
       onClick={() => {
@@ -85,5 +85,5 @@ export function HeroEquipmentVideo() {
     >
       {playing ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
     </Button>
-  </>;
+  </div>;
 }
