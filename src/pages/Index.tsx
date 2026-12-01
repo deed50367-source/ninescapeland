@@ -19,6 +19,8 @@ import { TrustHubLinks } from "@/components/TrustHubLinks";
 import { EEATSignature } from "@/components/EEATSignature";
 import { GeoAnswerBlock } from "@/components/GeoAnswerBlock";
 import { HomeMotion } from "@/components/HomeMotion";
+import { reviewedProcurementAnswer } from "@/config/reviewedProcurementFAQ";
+import { useLocalizedPath } from "@/hooks/useLocalizedPath";
 
 // Lazy load below-fold sections to speed up initial render
 const FeaturesGridSection = lazy(() => import("@/components/FeaturesGridSection").then(m => ({ default: m.FeaturesGridSection })));
@@ -44,10 +46,11 @@ const PROCESS_KEYS = ["consultation", "design", "manufacturing", "shipping", "in
 
 const Index = () => {
   const { t } = useTranslation();
+  const { currentLang } = useLocalizedPath();
 
   const faqItems = FAQ_KEYS.map((key) => ({
     question: t(`faq.items.${key}.question`),
-    answer: t(`faq.items.${key}.answer`),
+    answer: reviewedProcurementAnswer(key, currentLang, t(`faq.items.${key}.answer`)),
   })).filter((i) => i.question && i.answer && !i.question.startsWith("faq."));
 
   const howToSteps = PROCESS_KEYS.map((key) => ({

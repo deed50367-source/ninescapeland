@@ -7,44 +7,17 @@ import {
   AccordionTrigger,
 } from "./ui/accordion";
 import { FAQSchema } from "./StructuredData";
+import { PROCUREMENT_FAQ_KEYS, reviewedProcurementAnswer } from "@/config/reviewedProcurementFAQ";
+import { useLocalizedPath } from "@/hooks/useLocalizedPath";
 
 export const FAQSection = () => {
   const { t } = useTranslation();
+  const { currentLang } = useLocalizedPath();
 
-  const faqs = [
-    {
-      question: t("faq.items.leadTime.question"),
-      answer: t("faq.items.leadTime.answer"),
-    },
-    {
-      question: t("faq.items.customDesign.question"),
-      answer: t("faq.items.customDesign.answer"),
-    },
-    {
-      question: t("faq.items.safety.question"),
-      answer: t("faq.items.safety.answer"),
-    },
-    {
-      question: t("faq.items.warranty.question"),
-      answer: t("faq.items.warranty.answer"),
-    },
-    {
-      question: t("faq.items.installation.question"),
-      answer: t("faq.items.installation.answer"),
-    },
-    {
-      question: t("faq.items.budget.question"),
-      answer: t("faq.items.budget.answer"),
-    },
-    {
-      question: t("faq.items.shipping.question"),
-      answer: t("faq.items.shipping.answer"),
-    },
-    {
-      question: t("faq.items.materials.question"),
-      answer: t("faq.items.materials.answer"),
-    },
-  ];
+  const faqs = PROCUREMENT_FAQ_KEYS.map(key => ({
+    question: t(`faq.items.${key}.question`),
+    answer: reviewedProcurementAnswer(key, currentLang, t(`faq.items.${key}.answer`)),
+  }));
 
   return (
     <section id="faq" className="section-padding bg-muted">

@@ -5,7 +5,7 @@
   <!-- HOMEPAGE -->
   <url>
     <loc>https://indoorplaygroundsolution.com/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://indoorplaygroundsolution.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://indoorplaygroundsolution.com/es/"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://indoorplaygroundsolution.com/pt/"/>
@@ -18,31 +18,31 @@
   </url>
   <url>
     <loc>https://indoorplaygroundsolution.com/es/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://indoorplaygroundsolution.com/pt/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://indoorplaygroundsolution.com/de/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://indoorplaygroundsolution.com/fr/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://indoorplaygroundsolution.com/ar/</loc>
-    <lastmod>2026-11-03</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -441,6 +441,7 @@
   <!-- FAQ -->
   <url>
     <loc>https://indoorplaygroundsolution.com/faq</loc>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://indoorplaygroundsolution.com/faq"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://indoorplaygroundsolution.com/es/faq"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://indoorplaygroundsolution.com/pt/faq"/>
@@ -1805,6 +1806,7 @@
 
   <url>
     <loc>https://indoorplaygroundsolution.com/safety-certifications</loc>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://indoorplaygroundsolution.com/safety-certifications"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://indoorplaygroundsolution.com/es/safety-certifications"/>
     <xhtml:link rel="alternate" hreflang="pt" href="https://indoorplaygroundsolution.com/pt/safety-certifications"/>
@@ -2387,8 +2389,13 @@
   <url>
     <loc>https://indoorplaygroundsolution.com/indoor-playground-equipment-indonesia</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://indoorplaygroundsolution.com/indoor-playground-equipment-indonesia"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://indoorplaygroundsolution.com/es/indoor-playground-equipment-indonesia"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://indoorplaygroundsolution.com/pt/indoor-playground-equipment-indonesia"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://indoorplaygroundsolution.com/de/indoor-playground-equipment-indonesia"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://indoorplaygroundsolution.com/fr/indoor-playground-equipment-indonesia"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://indoorplaygroundsolution.com/ar/indoor-playground-equipment-indonesia"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://indoorplaygroundsolution.com/indoor-playground-equipment-indonesia"/>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

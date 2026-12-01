@@ -79,6 +79,7 @@ export type StableSolutionPageProps = {
   publishedAt?: string;
   labels?: { whatsapp: string; metrics: string; framework: string; equipment: string; audience: string; related: string; faq: string };
   inquiryCopy?: Record<string, string>;
+  inquiryAnchor?: string;
 };
 
 
@@ -122,6 +123,7 @@ export const StableSolutionPage = ({
   publishedAt,
   labels,
   inquiryCopy,
+  inquiryAnchor,
 
 
 }: StableSolutionPageProps) => {
@@ -358,7 +360,9 @@ export const StableSolutionPage = ({
         {sources && sources.length > 0 && <SourcesReferences sources={sources} intro={sourceIntro} asOf={sourceAsOf} />}
 
         <WeeklyPlanningLinks slug={slug} />
-        <ProductInquiryForm productName={title} productSlug={slug} copy={inquiryCopy} />
+        <div id={inquiryAnchor} className="scroll-mt-20">
+          <ProductInquiryForm productName={title} productSlug={slug} copy={inquiryCopy} />
+        </div>
 
 
       </main>

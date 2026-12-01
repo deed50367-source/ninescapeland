@@ -1,6 +1,9 @@
 import { useTranslation } from "react-i18next";
 import { SpecComparisonTable } from "@/components/SpecComparisonTable";
 import { SourcesReferences } from "@/components/SourcesReferences";
+import { safetySources, safetySourceIntro, SAFETY_SOURCE_DATE } from "@/config/safetyEvidence";
+import { getSafetyPage } from "@/config/safetyPageContent";
+import { useLocalizedPath } from "@/hooks/useLocalizedPath";
 
 /**
  * GEO (answer-engine) extraction block.
@@ -9,7 +12,7 @@ import { SourcesReferences } from "@/components/SourcesReferences";
  * crawlers fetch always contains:
  *  - question-style H2 headings with short, self-contained answers
  *  - a real semantic <table> comparison
- *  - an outbound citation list to primary standards / regulators (.gov, wiki)
+ *  - a scoped outbound citation list to primary standards and testing providers
  *
  * All copy is localized, so /es/, /de/, /fr/, /pt/, /ar/ pass the same checks.
  */
@@ -17,40 +20,14 @@ import { SourcesReferences } from "@/components/SourcesReferences";
 const QUESTION_KEYS = ["cost", "leadTime", "standards", "space"] as const;
 const ROW_KEYS = ["softPlay", "playground", "trampoline", "ninja"] as const;
 
-const SOURCES = [
-  {
-    label: "Public Playground Safety Handbook (CPSC 325)",
-    publisher: "U.S. Consumer Product Safety Commission",
-    url: "https://www.cpsc.gov/s3fs-public/325.pdf",
-  },
-  {
-    label: "ASTM F1487-21 — Playground Equipment for Public Use",
-    publisher: "ASTM International",
-    url: "https://www.astm.org/f1487-21.html",
-  },
-  {
-    label: "ASTM F2970-15 — Trampoline Courts",
-    publisher: "ASTM International",
-    url: "https://www.astm.org/f2970-15.html",
-  },
-  {
-    label: "EN 1176 — Playground Equipment and Surfacing",
-    publisher: "European Committee for Standardization (CEN)",
-    url: "https://standards.cencenelec.eu/dyn/www/f?p=205:110:0::::FSP_PROJECT:22773",
-  },
-  {
-    label: "Playground (encyclopedia entry)",
-    publisher: "Wikipedia",
-    url: "https://en.wikipedia.org/wiki/Playground",
-  },
-];
-
 export const GeoAnswerBlock = () => {
   const { t } = useTranslation();
+  const { currentLang } = useLocalizedPath();
+  const safety = getSafetyPage(currentLang);
 
   const questions = QUESTION_KEYS.map((key) => ({
     q: t(`geo.questions.${key}.q`),
-    a: t(`geo.questions.${key}.a`),
+    a: key === "standards" ? safety.framework[0]?.desc ?? "" : t(`geo.questions.${key}.a`),
   })).filter((i) => i.q && !i.q.startsWith("geo."));
 
   const columns = [
@@ -100,8 +77,9 @@ export const GeoAnswerBlock = () => {
 
       <SourcesReferences
         heading={t("geo.sources.heading", "Sources & References")}
-        intro={t("geo.sources.intro", "Safety and compliance statements on this page reference the following primary standards and regulatory publications.")}
-        sources={SOURCES}
+        intro={safetySourceIntro(currentLang)}
+        sources={safetySources()}
+        asOf={SAFETY_SOURCE_DATE}
       />
     </>
   );

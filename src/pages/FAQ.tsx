@@ -10,22 +10,17 @@ import { FAQSchema, BreadcrumbSchema } from "@/components/StructuredData";
 import { useLocalizedPath } from "@/hooks/useLocalizedPath";
 import { LazySection } from "@/components/LazySection";
 import { GeoAnswerBlock } from "@/components/GeoAnswerBlock";
+import { PROCUREMENT_FAQ_KEYS, reviewedProcurementAnswer } from "@/config/reviewedProcurementFAQ";
 
 const FAQ = () => {
   const { t } = useTranslation();
-  const { localizedPath } = useLocalizedPath();
+  const { localizedPath, currentLang } = useLocalizedPath();
 
   // FAQ items for structured data
-  const faqItems = [
-    { question: t("faq.items.leadTime.question"), answer: t("faq.items.leadTime.answer") },
-    { question: t("faq.items.customDesign.question"), answer: t("faq.items.customDesign.answer") },
-    { question: t("faq.items.safety.question"), answer: t("faq.items.safety.answer") },
-    { question: t("faq.items.warranty.question"), answer: t("faq.items.warranty.answer") },
-    { question: t("faq.items.installation.question"), answer: t("faq.items.installation.answer") },
-    { question: t("faq.items.budget.question"), answer: t("faq.items.budget.answer") },
-    { question: t("faq.items.shipping.question"), answer: t("faq.items.shipping.answer") },
-    { question: t("faq.items.materials.question"), answer: t("faq.items.materials.answer") },
-  ];
+  const faqItems = PROCUREMENT_FAQ_KEYS.map(key => ({
+    question: t(`faq.items.${key}.question`),
+    answer: reviewedProcurementAnswer(key, currentLang, t(`faq.items.${key}.answer`)),
+  }));
 
   const breadcrumbItems = [
     { name: t("nav.home", "Home"), url: "https://indoorplaygroundsolution.com" },
