@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] December 1: validate four uploaded competitor/GEO reports against current pages and independent keyword evidence; exclude duplicate intents and unsupported claims.
+- [x] December 1: implement confirmed website corrections and verify affected public flows; six blog locales, real Spanish-to-German article navigation and mobile Arabic passed; 26 tests/1436 assertions passed. Deliver a standalone Chinese repair plan with five new topic-page candidates and five blog keyword groups; new content production and deployment are not claimed.
+- [x] December 1 supply confirmation: user confirmed role-play towns; final independent report replaces the unconfirmed clinical waiting-room topic with a 2000 sqm equipment-configuration scenario and its blog cluster with drawing-revision control. Exact revision-control keyword has no Semrush data; evidence limits and deferred content/deployment are explicit.
+
 - [x] November 30 page banners: shared product, topic and informational banners now use scoped dark text/white reading fades with full-brightness imagery and mobile image-first layout; footer/dark CTA roles unchanged. Six routes at 1966px/390px including RTL passed original copy/SEO equality, loaded-image/overflow checks with no runtime errors; 1280px/390px compare navigation passed. Six tests/327 assertions passed, build OK. Production deployment remains unverified.
 
 - [x] November 26 homepage video: replaced the generated clip with the uploaded Ningbo walkthrough at 02:18–02:28 (10 seconds, silent, 1.72MB CDN asset). Desktop 1966px/mobile 390px playback, pause/replay/end/offscreen pause and reduced-motion image fallback passed; homepage text/title/description/canonical/schema unchanged, two SEO tests passed and build OK. Production deployment remains unverified.

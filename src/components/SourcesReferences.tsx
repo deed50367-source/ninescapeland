@@ -10,6 +10,15 @@ const sourceDateLabels: Record<string, string> = {
   ar: "بيانات المصادر حتى",
 };
 
+const sourceLabels: Record<string, { heading: string; intro: string }> = {
+  en: { heading: "Sources & References", intro: "Safety and compliance claims on this page reference the following primary standards and regulatory publications." },
+  es: { heading: "Fuentes y referencias", intro: "Las afirmaciones sobre seguridad y cumplimiento de esta página se basan en las siguientes normas y publicaciones oficiales." },
+  pt: { heading: "Fontes e referências", intro: "As afirmações sobre segurança e conformidade desta página baseiam-se nas seguintes normas e publicações oficiais." },
+  de: { heading: "Quellen und Referenzen", intro: "Die Aussagen zu Sicherheit und Konformität auf dieser Seite beziehen sich auf die folgenden Normen und behördlichen Veröffentlichungen." },
+  fr: { heading: "Sources et références", intro: "Les affirmations relatives à la sécurité et à la conformité sur cette page s’appuient sur les normes et publications officielles suivantes." },
+  ar: { heading: "المصادر والمراجع", intro: "تستند المعلومات المتعلقة بالسلامة والامتثال في هذه الصفحة إلى المعايير والمنشورات الرسمية التالية." },
+};
+
 export interface SourceItem {
   /** Standard / publication name, e.g. "ASTM F1487-21" */
   label: string;
@@ -37,13 +46,14 @@ interface SourcesReferencesProps {
  * regulator page — never a paraphrase or an affiliate link.
  */
 export const SourcesReferences = ({
-  heading = "Sources & References",
-  intro = "Safety and compliance claims on this page reference the following primary standards and regulatory publications.",
+  heading,
+  intro,
   sources,
   asOf = "September 2026",
 }: SourcesReferencesProps) => {
   const { i18n } = useTranslation();
   const language = i18n.resolvedLanguage?.split("-")[0] || "en";
+  const labels = sourceLabels[language] ?? sourceLabels.en;
   const dateMatch = asOf.match(/^([A-Za-z]+) (\d{4})$/);
   const parsedDate = dateMatch ? new Date(`${dateMatch[1]} 1, ${dateMatch[2]} 12:00:00 UTC`) : null;
   const localizedDate = parsedDate && Number.isFinite(parsedDate.getTime())
@@ -55,9 +65,9 @@ export const SourcesReferences = ({
     <section className="py-12 md:py-16 bg-muted/30 border-t border-border" aria-labelledby="sources-heading">
       <div className="container mx-auto px-4 max-w-4xl">
         <h2 id="sources-heading" className="text-2xl md:text-3xl font-bold mb-3">
-          {heading}
+          {heading ?? labels.heading}
         </h2>
-        <p className="text-muted-foreground mb-2">{intro}</p>
+        <p className="text-muted-foreground mb-2">{intro ?? labels.intro}</p>
         {/* Answer engines check that cited figures carry an explicit cut-off date */}
         <p className="text-sm text-muted-foreground mb-6">
           {sourceDateLabels[language] || sourceDateLabels.en} {localizedDate}

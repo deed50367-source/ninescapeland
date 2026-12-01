@@ -1,5 +1,7 @@
 import { useTranslation } from "react-i18next";
-import { useNavigate, useLocation, useParams } from "react-router-dom";
+import { useNavigate, useLocation } from "react-router-dom";
+import { useLocalizedPath } from "@/hooks/useLocalizedPath";
+import { localizedRoutePath } from "@/lib/localePaths";
 import { Globe } from "lucide-react";
 import { languages } from "@/i18n/config";
 import {
@@ -14,10 +16,7 @@ export const LanguageSwitcher = () => {
   const { i18n } = useTranslation();
   const navigate = useNavigate();
   const location = useLocation();
-  const { lang } = useParams<{ lang: string }>();
-  
-  // If no lang param, we're on English (default)
-  const currentLangCode = lang || "en";
+  const { currentLang: currentLangCode } = useLocalizedPath();
   const currentLang = languages.find((l) => l.code === currentLangCode) || languages[0];
 
   const changeLanguage = (code: string) => {
@@ -26,27 +25,7 @@ export const LanguageSwitcher = () => {
     document.documentElement.dir = langConfig?.rtl ? "rtl" : "ltr";
     document.documentElement.lang = code;
     
-    // Get path without current language prefix
-    const currentPath = location.pathname;
-    let pathWithoutLang: string;
-    
-    if (lang) {
-      // Currently on a non-English route with prefix
-      pathWithoutLang = currentPath.replace(/^\/[a-z]{2}(\/|$)/, "/");
-    } else {
-      // Currently on English route (no prefix)
-      pathWithoutLang = currentPath;
-    }
-    
-    // Build new path
-    let newPath: string;
-    if (code === "en") {
-      // English uses root path (no prefix)
-      newPath = pathWithoutLang === "/" ? "/" : pathWithoutLang;
-    } else {
-      // Other languages use prefix
-      newPath = `/${code}${pathWithoutLang === "/" ? "" : pathWithoutLang}`;
-    }
+    const newPath = localizedRoutePath(location.pathname, code);
     
     navigate(newPath + location.search + location.hash);
   };

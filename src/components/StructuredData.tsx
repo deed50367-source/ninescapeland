@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { buildBlogCollectionSchema, type BlogCollectionItem } from "@/lib/blogCollectionSchema";
 
 const SITE_URL = "https://indoorplaygroundsolution.com";
 const LOGO_URL = `${SITE_URL}/favicon.png`;
@@ -301,11 +302,12 @@ export const ItemListSchema = ({ name, description, items, itemListType = "ListI
 };
 
 // CollectionPage Schema
-export interface CollectionPageSchemaProps { name: string; description: string; url: string; image?: string; numberOfItems?: number; }
+export interface CollectionPageSchemaProps { name: string; description: string; url: string; image?: string; numberOfItems?: number; inLanguage?: string; }
 
-export const CollectionPageSchema = ({ name, description, url, image, numberOfItems }: CollectionPageSchemaProps) => {
+export const CollectionPageSchema = ({ name, description, url, image, numberOfItems, inLanguage }: CollectionPageSchemaProps) => {
   const schema: Record<string, unknown> = {
     "@context": "https://schema.org", "@type": "CollectionPage", name, description, url,
+    inLanguage,
     mainEntity: { "@type": "ItemList", numberOfItems },
     publisher: { "@type": "Organization", name: "NinescapeLand", url: SITE_URL }
   };
@@ -329,19 +331,11 @@ export const OfferCatalogSchema = ({ name, description, items }: OfferCatalogSch
 };
 
 // Blog Schema
-export interface BlogItem { position: number; title: string; url: string; image?: string; datePublished?: string; description?: string; }
-export interface BlogSchemaProps { name: string; description: string; url: string; blogPosts: BlogItem[]; }
+export type BlogItem = BlogCollectionItem;
+export interface BlogSchemaProps { name: string; description: string; url: string; blogPosts: BlogItem[]; inLanguage?: string; }
 
-export const BlogSchema = ({ name, description, url, blogPosts }: BlogSchemaProps) => {
-  const schema = {
-    "@context": "https://schema.org", "@type": "Blog", name, description, url,
-    publisher: { "@type": "Organization", name: "NinescapeLand", url: SITE_URL, logo: { "@type": "ImageObject", url: LOGO_URL } },
-    blogPost: blogPosts.map((post) => ({
-      "@type": "BlogPosting", position: post.position, headline: post.title, url: post.url,
-      image: post.image, datePublished: post.datePublished, description: post.description,
-      author: { "@type": "Organization", name: "NinescapeLand Team" }
-    }))
-  };
+export const BlogSchema = (props: BlogSchemaProps) => {
+  const schema = buildBlogCollectionSchema(props);
   return <Helmet><script type="application/ld+json">{JSON.stringify(schema)}</script></Helmet>;
 };
 
