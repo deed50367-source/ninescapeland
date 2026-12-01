@@ -1,5 +1,7 @@
 # Roadmap
 
+- [ ] December 1 repair round 3: audit existing mall/replacement-parts blogs and regional ROI pages; correct verified unsupported claims and multilingual content, preserve existing routes and dates, and verify affected pages before completion. No new topics, blogs or production deployment.
+
 - [x] December 1 repair round 2: corrected homepage/FAQ certification claims and primary-source scope; repaired existing safety and Indonesia pages in six languages, separating standards/testing providers/project evidence and removing unsupported local-office/default customs/return promises. Metadata, original dates, sources, comparison tables, Spanish inquiry/related navigation and EN/AR mobile verified; first-round FEC regression passed, zero runtime errors, 19 tests/132 assertions passed and build OK. No new topics, blogs or production deployment.
 
 - [x] December 1 repair round 1: FEC business-plan unsupported footprint/height/dwell-time/profit promises removed; six-language body and scoped inquiry copy, sourced decision table and citation scope completed. Original publication August 20 preserved, modification/sitemap December 1; six locale head/schema/table checks, Spanish inquiry/related navigation and EN/AR mobile passed, zero runtime errors; nine tests/75 assertions passed. No new topics/blogs or production deployment performed.
