@@ -74,6 +74,11 @@ export type StableSolutionPageProps = {
   };
   /** Optional outbound citations to primary standards / regulators. */
   sources?: SourceItem[];
+  sourceIntro?: string;
+  sourceAsOf?: string;
+  publishedAt?: string;
+  labels?: { whatsapp: string; metrics: string; framework: string; equipment: string; audience: string; related: string; faq: string };
+  inquiryCopy?: Record<string, string>;
 };
 
 
@@ -112,6 +117,11 @@ export const StableSolutionPage = ({
   gallery,
   specTable,
   sources,
+  sourceIntro,
+  sourceAsOf,
+  publishedAt,
+  labels,
+  inquiryCopy,
 
 
 }: StableSolutionPageProps) => {
@@ -155,7 +165,7 @@ export const StableSolutionPage = ({
     image: shareImage,
     mainEntityOfPage: canonicalUrl,
     inLanguage: language,
-    datePublished: contentDate,
+    datePublished: publishedAt ?? contentDate,
     dateModified: contentDate,
     author: { "@type": "Organization", name: siteName, url: baseUrl },
     publisher: {
@@ -164,6 +174,7 @@ export const StableSolutionPage = ({
       logo: { "@type": "ImageObject", url: `${baseUrl}/logo.png` },
     },
     keywords: keywordList.join(", ") || undefined,
+    citation: sources?.map(source => source.url),
   };
 
   return (
@@ -199,7 +210,7 @@ export const StableSolutionPage = ({
                     {primaryCta}
                   </a></Button>
                   <Button variant="heroOutline" size="lg" asChild><a href={whatsappUrl}>
-                    Chat on WhatsApp
+                    {labels?.whatsapp ?? "Chat on WhatsApp"}
                   </a></Button>
                   <Button variant="heroOutline" size="lg" asChild><a href="#framework">
                     {secondaryCta}
@@ -212,7 +223,7 @@ export const StableSolutionPage = ({
 
         </section>
 
-        <section className="border-b border-border bg-muted/40 py-8" aria-label="Project metrics">
+        <section className="border-b border-border bg-muted/40 py-8" aria-label={labels?.metrics ?? "Project metrics"}>
           <div className="mx-auto grid max-w-7xl grid-cols-2 gap-4 px-4 md:grid-cols-4 md:px-6">
             {metrics.map((metric) => (
               <div key={metric.label} className="rounded-md border border-border bg-background p-5">
@@ -226,7 +237,7 @@ export const StableSolutionPage = ({
         <section id="framework" className="scroll-mt-20 py-14 md:py-20">
           <div className="mx-auto max-w-7xl px-4 md:px-6">
             <div className="max-w-3xl">
-              <p className="text-sm font-semibold uppercase tracking-wide text-primary">Design Framework</p>
+              <p className="text-sm font-semibold uppercase tracking-wide text-primary">{labels?.framework ?? "Design Framework"}</p>
               <h2 className="mt-3 font-heading text-2xl font-bold md:text-4xl">{frameworkTitle}</h2>
               <p className="mt-4 leading-7 text-muted-foreground">{frameworkIntro}</p>
             </div>
@@ -244,7 +255,7 @@ export const StableSolutionPage = ({
         <section className="bg-muted/35 py-14 md:py-20">
           <div className="mx-auto max-w-7xl px-4 md:px-6">
             <div className="max-w-3xl">
-              <p className="text-sm font-semibold uppercase tracking-wide text-primary">Equipment Mix</p>
+              <p className="text-sm font-semibold uppercase tracking-wide text-primary">{labels?.equipment ?? "Equipment Mix"}</p>
               <h2 className="mt-3 font-heading text-2xl font-bold md:text-4xl">{equipmentTitle}</h2>
               <p className="mt-4 leading-7 text-muted-foreground">{equipmentIntro}</p>
             </div>
@@ -301,7 +312,7 @@ export const StableSolutionPage = ({
         <section className="py-14 md:py-20">
           <div className="mx-auto max-w-7xl px-4 md:px-6">
             <div className="max-w-3xl">
-              <p className="text-sm font-semibold uppercase tracking-wide text-primary">Best-Fit Buyers</p>
+              <p className="text-sm font-semibold uppercase tracking-wide text-primary">{labels?.audience ?? "Best-Fit Buyers"}</p>
               <h2 className="mt-3 font-heading text-2xl font-bold md:text-4xl">{audienceTitle}</h2>
               <p className="mt-4 leading-7 text-muted-foreground">{audienceIntro}</p>
             </div>
@@ -318,7 +329,7 @@ export const StableSolutionPage = ({
 
         <section className="border-y border-border bg-muted/35 py-10">
           <div className="mx-auto max-w-7xl px-4 md:px-6">
-            <h2 className="font-heading text-xl font-bold">Related solutions</h2>
+            <h2 className="font-heading text-xl font-bold">{labels?.related ?? "Related solutions"}</h2>
             <div className="mt-5 flex flex-wrap gap-3">
               {related.map((link) => (
                 <a key={link.href} className="rounded-md border border-border bg-background px-4 py-2 text-sm font-medium hover:border-primary hover:text-primary" href={link.href.startsWith("/") && !/^\/(ar|de|es|pt|fr)(?:\/|$)/.test(link.href) ? `${prefix}${link.href}` : link.href}>
@@ -332,7 +343,7 @@ export const StableSolutionPage = ({
         <section className="py-14 md:py-20">
           <div className="mx-auto max-w-4xl px-4 md:px-6">
             <p className="text-sm font-semibold uppercase tracking-wide text-primary">FAQ</p>
-            <h2 className="mt-3 font-heading text-2xl font-bold md:text-4xl">Procurement Questions</h2>
+            <h2 className="mt-3 font-heading text-2xl font-bold md:text-4xl">{labels?.faq ?? "Procurement Questions"}</h2>
             <div className="mt-8 space-y-4">
               {faq.map((item) => (
                 <article key={item.title} className="rounded-md border border-border bg-background p-5">
@@ -344,10 +355,10 @@ export const StableSolutionPage = ({
           </div>
         </section>
 
-        {sources && sources.length > 0 && <SourcesReferences sources={sources} />}
+        {sources && sources.length > 0 && <SourcesReferences sources={sources} intro={sourceIntro} asOf={sourceAsOf} />}
 
         <WeeklyPlanningLinks slug={slug} />
-        <ProductInquiryForm productName={title} productSlug={slug} />
+        <ProductInquiryForm productName={title} productSlug={slug} copy={inquiryCopy} />
 
 
       </main>

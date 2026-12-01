@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] December 1 repair round 1: FEC business-plan unsupported footprint/height/dwell-time/profit promises removed; six-language body and scoped inquiry copy, sourced decision table and citation scope completed. Original publication August 20 preserved, modification/sitemap December 1; six locale head/schema/table checks, Spanish inquiry/related navigation and EN/AR mobile passed, zero runtime errors; nine tests/75 assertions passed. No new topics/blogs or production deployment performed.
+
 - [x] December 1: validate four uploaded competitor/GEO reports against current pages and independent keyword evidence; exclude duplicate intents and unsupported claims.
 - [x] December 1: implement confirmed website corrections and verify affected public flows; six blog locales, real Spanish-to-German article navigation and mobile Arabic passed; 26 tests/1436 assertions passed. Deliver a standalone Chinese repair plan with five new topic-page candidates and five blog keyword groups; new content production and deployment are not claimed.
 - [x] December 1 supply confirmation: user confirmed role-play towns; final independent report replaces the unconfirmed clinical waiting-room topic with a 2000 sqm equipment-configuration scenario and its blog cluster with drawing-revision control. Exact revision-control keyword has no Semrush data; evidence limits and deferred content/deployment are explicit.

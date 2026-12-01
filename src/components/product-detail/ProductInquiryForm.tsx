@@ -23,10 +23,12 @@ const formSchema = z.object({
 interface Props {
   productName: string;
   productSlug: string;
+  copy?: Record<string, string>;
 }
 
-export const ProductInquiryForm = ({ productName, productSlug }: Props) => {
-  const { t } = useTranslation();
+export const ProductInquiryForm = ({ productName, productSlug, copy }: Props) => {
+  const { t: translate } = useTranslation();
+  const t = (key: string, fallback: string) => copy?.[key] ?? translate(key, fallback);
   const { toast } = useToast();
   const { openWhatsApp } = useWhatsAppTracking();
   const { isLimited, timeUntilReset, recordAttempt } = useRateLimit({ maxAttempts: 3, windowMs: 60000, cooldownMs: 300000 });
@@ -222,7 +224,7 @@ export const ProductInquiryForm = ({ productName, productSlug }: Props) => {
                 </div>
                 <div className="flex items-start gap-3 text-sm">
                   <MapPin className="w-4 h-4 text-primary mt-0.5 shrink-0" />
-                  <span className="text-muted-foreground">Wenzhou, Zhejiang, China</span>
+                  <span className="text-muted-foreground">{t("inquiry.location", "Wenzhou, Zhejiang, China")}</span>
                 </div>
               </div>
 
