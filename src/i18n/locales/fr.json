@@ -144,7 +144,7 @@
     "description": "NinescapeLand est un fabricant et fournisseur professionnel d'équipements d'aires de jeux intérieures avec plus de 15 ans d'expérience dans l'industrie. Nous sommes spécialisés dans la conception, la fabrication et l'installation de solutions clés en main complètes pour les aires de jeux intérieures commerciales, parcs de trampolines, parcours ninja warrior, espaces de jeux souples et centres de divertissement familial. Notre usine ultramoderne de 50 000 m² utilise des matériaux premium et une technologie de production avancée pour livrer des équipements certifiés ASTM et TUV répondant aux normes internationales de sécurité les plus élevées.",
     "benefits": {
       "customDesign": "Design 3D Gratuit Personnalisé",
-      "certified": "Documents de sécurité sur demande",
+      "certified": "Testé EN 1176 · CE · ASTM",
       "globalShipping": "Expédition dans 50+ Pays",
       "warranty": "Garantie 3 Ans"
     },
@@ -1634,7 +1634,7 @@
   },
   "dynamicProduct": {
     "quick": {
-      "certified": "Documents de sécurité sur demande",
+      "certified": "Testé EN 1176 · CE · ASTM",
       "shipping": "Livraison Mondiale",
       "leadTime": "Délai de 30-45 Jours"
     },
@@ -1643,8 +1643,8 @@
       "free": "Design 3D Gratuit + Devis"
     },
     "trust": {
-      "certified": "Documents de sécurité sur demande",
-      "certifiedDesc": "Normes, rapports et modèles testés confirmés pour l’équipement chiffré",
+      "certified": "Testé par des tiers",
+      "certifiedDesc": "Certificats EN 1176 et CE ; matériaux testés au feu selon ASTM, UL, NFPA et EN 13501-1",
       "shipping": "Livraison Mondiale",
       "shippingDesc": "Expédition porte-à-porte dans plus de 80 pays",
       "support": "Support à Vie",
@@ -1668,8 +1668,8 @@
       "globalDesc": "La confiance d'opérateurs du monde entier — des États-Unis au Moyen-Orient, de l'Europe à l'Asie du Sud-Est. Notre expérience couvre des marchés et réglementations diversifiés.",
       "turnkey": "Solutions Clé en Main",
       "turnkeyDesc": "Du concept initial à la planification de l'espace, en passant par la fabrication, l'expédition et l'installation — nous gérons l'ensemble du processus pour que vous puissiez vous concentrer sur votre activité.",
-      "safety": "Documents de sécurité vérifiables",
-      "safetyDesc": "Demandez la norme, le numéro de rapport, l’émetteur et le modèle testé pour l’équipement chiffré. Le nom d’une norme ou le logo d’un laboratoire ne prouve pas que tout produit est certifié.",
+      "safety": "Rapports d'essais tiers",
+      "safetyDesc": "Nos équipements disposent de certificats EN 1176 et CE ; mousses, panneaux, filets, rembourrages et plastiques de toboggans sont testés au feu selon ASTM E648, ASTM E1354, UL 94, NFPA 701 et EN 13501-1. Les copies des rapports sont fournies avec le devis.",
       "roi": "Un aménagement adapté à votre site",
       "roiDesc": "Nous concevons l’aménagement selon les mesures du site, la circulation, la surveillance et l’accès de maintenance. Capacité, recettes et retour dépendent de votre plan d’exploitation et ne sont pas garantis."
     },

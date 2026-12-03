@@ -8,8 +8,8 @@ export const ProductTrustBadges = () => {
   const badges = [
     {
       icon: Shield,
-      title: t("dynamicProduct.trust.certified", "Safety Documents on Request"),
-      desc: t("dynamicProduct.trust.certifiedDesc", "Standards, reports and tested models confirmed for the quoted equipment"),
+      title: t("dynamicProduct.trust.certified", "Third-Party Tested"),
+      desc: t("dynamicProduct.trust.certifiedDesc", "EN 1176 and CE certificates; materials fire-tested to ASTM, UL, NFPA and EN 13501-1"),
     },
     {
       icon: Truck,

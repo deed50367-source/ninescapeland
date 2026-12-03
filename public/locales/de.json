@@ -138,7 +138,7 @@
     "description": "NinescapeLand ist ein professioneller Indoor-Spielplatz-Hersteller und -Lieferant mit über 15 Jahren Branchenerfahrung. Wir sind spezialisiert auf Design, Fertigung und Installation von schlüsselfertigen Lösungen für kommerzielle Indoor-Spielplätze, Trampolinparks, Ninja-Warrior-Parcours, Soft-Play-Bereiche und Familienunterhaltungszentren. Unsere hochmoderne 50.000 qm große Fabrik verwendet Premium-Materialien und fortschrittliche Produktionstechnologie für ASTM- und TUV-zertifizierte Geräte. Von der ersten Konzeption und kostenlosen 3D-Designberatung bis zur professionellen Fertigung, weltweitem Versand und Installationsunterstützung kümmern wir uns um jeden Aspekt Ihres Projekts. Mit erfolgreichen Installationen in über 50 Ländern haben wir Tausenden von Unternehmern geholfen, profitable und sichere Spielumgebungen zu schaffen.",
     "benefits": {
       "customDesign": "Kostenloses 3D-Design",
-      "certified": "Sicherheitsunterlagen auf Anfrage",
+      "certified": "EN 1176 · CE · ASTM geprüft",
       "globalShipping": "Versand in 50+ Länder",
       "warranty": "3 Jahre Garantie"
     },
@@ -2831,7 +2831,7 @@
   },
   "dynamicProduct": {
     "quick": {
-      "certified": "Sicherheitsunterlagen auf Anfrage",
+      "certified": "EN 1176 · CE · ASTM geprüft",
       "shipping": "Weltweiter Versand",
       "leadTime": "30-45 Tage Lieferzeit"
     },
@@ -2840,8 +2840,8 @@
       "free": "Kostenloses 3D-Design + Angebot"
     },
     "trust": {
-      "certified": "Sicherheitsunterlagen auf Anfrage",
-      "certifiedDesc": "Normen, Berichte und geprüfte Modelle für die angebotene Ausstattung bestätigt",
+      "certified": "Unabhängig geprüft",
+      "certifiedDesc": "EN-1176- und CE-Zertifikate; Materialien brandgeprüft nach ASTM, UL, NFPA und EN 13501-1",
       "shipping": "Weltweite Lieferung",
       "shippingDesc": "Tür-zu-Tür-Versand in über 80 Länder",
       "support": "Lebenslanger Support",
@@ -2865,8 +2865,8 @@
       "globalDesc": "Vertraut von Betreibern weltweit — von den USA bis zum Nahen Osten, von Europa bis Südostasien.",
       "turnkey": "Schlüsselfertige Lösungen",
       "turnkeyDesc": "Vom Konzept über Fertigung bis zur Installation — wir übernehmen den gesamten Prozess.",
-      "safety": "Prüfbare Sicherheitsunterlagen",
-      "safetyDesc": "Fordern Sie Norm, Berichtsnummer, Aussteller und geprüftes Modell für die angebotene Ausstattung an. Ein Normname oder Prüfstellenlogo belegt nicht, dass jedes Produkt zertifiziert ist.",
+      "safety": "Prüfberichte unabhängiger Labore",
+      "safetyDesc": "Unsere Ausstattung besitzt EN-1176- und CE-Zertifikate; Schaumstoffe, Platten, Netze, Polster und Rutschenkunststoffe sind nach ASTM E648, ASTM E1354, UL 94, NFPA 701 und EN 13501-1 brandgeprüft. Berichtskopien erhalten Sie mit dem Angebot.",
       "roi": "Layout passend zu Ihrem Standort",
       "roiDesc": "Wir planen das Layout nach gemessener Fläche, Besucherwegen, Aufsicht und Wartungszugang. Kapazität, Umsatz und Amortisation hängen von Ihrem Betriebskonzept ab und werden nicht zugesagt."
     },

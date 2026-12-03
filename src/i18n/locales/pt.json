@@ -144,7 +144,7 @@
     "description": "NinescapeLand é um fabricante e fornecedor profissional de equipamentos de playground com mais de 15 anos de experiência no setor. Somos especializados em projetar, fabricar e instalar soluções completas para playgrounds comerciais indoor, parques de trampolins, cursos ninja warrior, áreas de brinquedo macio e centros de entretenimento familiar. Nossa fábrica de última geração de 50.000 m² utiliza materiais premium e tecnologia de produção avançada para entregar equipamentos certificados ASTM e TUV que atendem aos mais altos padrões internacionais de segurança. Da consulta inicial e design 3D gratuito à fabricação profissional, envio global e suporte de instalação, cuidamos de cada aspecto do seu projeto. Com instalações bem-sucedidas em mais de 50 países, ajudamos milhares de empreendedores a criar ambientes de diversão rentáveis e seguros.",
     "benefits": {
       "customDesign": "Design 3D Gratuito",
-      "certified": "Documentos de segurança sob solicitação",
+      "certified": "Testado EN 1176 · CE · ASTM",
       "globalShipping": "Envio para 50+ Países",
       "warranty": "Garantia de 3 Anos"
     },
@@ -2618,7 +2618,7 @@
   },
   "dynamicProduct": {
     "quick": {
-      "certified": "Documentos de segurança sob consulta",
+      "certified": "Testado EN 1176 · CE · ASTM",
       "shipping": "Envio Mundial",
       "leadTime": "Prazo de 30-45 Dias"
     },
@@ -2627,8 +2627,8 @@
       "free": "Design 3D Grátis + Orçamento"
     },
     "trust": {
-      "certified": "Documentos de segurança sob consulta",
-      "certifiedDesc": "Normas, relatórios e modelos ensaiados confirmados para o equipamento orçado",
+      "certified": "Testado por terceiros",
+      "certifiedDesc": "Certificados EN 1176 e CE; materiais testados ao fogo conforme ASTM, UL, NFPA e EN 13501-1",
       "shipping": "Entrega Mundial",
       "shippingDesc": "Envio porta a porta para mais de 80 países",
       "support": "Suporte Vitalício",
@@ -2652,8 +2652,8 @@
       "globalDesc": "Confiança de operadores em todo o mundo — dos EUA ao Oriente Médio, da Europa ao Sudeste Asiático. Nossa experiência abrange mercados e regulamentações diversas.",
       "turnkey": "Soluções Chave na Mão",
       "turnkeyDesc": "Do conceito inicial ao planejamento do espaço, fabricação de equipamentos, envio e instalação — cuidamos de todo o processo para que você possa focar no seu negócio.",
-      "safety": "Documentos de segurança verificáveis",
-      "safetyDesc": "Peça a norma, o número do relatório, o emissor e o modelo ensaiado do equipamento orçado. O nome de uma norma ou o logo de um laboratório não comprova que todo produto é certificado.",
+      "safety": "Relatórios de ensaio de terceiros",
+      "safetyDesc": "Nossos equipamentos possuem certificados EN 1176 e CE; espumas, painéis, redes, acolchoados e plásticos de escorregadores são testados ao fogo conforme ASTM E648, ASTM E1354, UL 94, NFPA 701 e EN 13501-1. Cópias dos relatórios acompanham a cotação.",
       "roi": "Layout planejado para o seu espaço",
       "roiDesc": "Planejamos o layout conforme as medidas do espaço, a circulação, a supervisão e o acesso de manutenção. Capacidade, receita e retorno dependem do seu plano operacional e não são garantidos."
     },

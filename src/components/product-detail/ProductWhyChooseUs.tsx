@@ -29,8 +29,8 @@ export const ProductWhyChooseUs = () => {
     },
     {
       icon: ShieldCheck,
-      title: t("dynamicProduct.why.safety", "Verifiable Safety Documents"),
-      desc: t("dynamicProduct.why.safetyDesc", "Ask for the standard, report number, issuer and tested model that apply to the quoted equipment. A standard's name or testing-body logo is not proof that every product is certified."),
+      title: t("dynamicProduct.why.safety", "Third-Party Test Reports"),
+      desc: t("dynamicProduct.why.safetyDesc", "Our equipment holds EN 1176 and CE certificates, and foam, boards, nets, padding and slide plastics are fire-tested to ASTM E648, ASTM E1354, UL 94, NFPA 701 and EN 13501-1. Report copies are provided with your quotation."),
     },
     {
       icon: TrendingUp,

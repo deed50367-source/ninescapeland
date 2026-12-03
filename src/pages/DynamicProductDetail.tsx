@@ -456,7 +456,7 @@ const DynamicProductDetail = () => {
               <div className="flex flex-wrap gap-3 text-sm">
                 <span className="flex items-center gap-1.5 text-muted-foreground">
                   <Shield className="w-4 h-4 text-primary" />
-                  {t("dynamicProduct.quick.certified", "Safety Documents on Request")}
+                  {t("dynamicProduct.quick.certified", "EN 1176 · CE · ASTM Tested")}
                 </span>
                 <span className="flex items-center gap-1.5 text-muted-foreground">
                   <Truck className="w-4 h-4 text-primary" />

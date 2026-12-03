@@ -144,7 +144,7 @@
     "description": "NinescapeLand is a leading wholesale indoor playground equipment manufacturer and global supplier with 15+ years of B2B expertise. We design, manufacture, and install complete turnkey solutions for commercial indoor playgrounds, trampoline parks, ninja warrior courses, soft play areas, and family entertainment centers (FECs). Our 50,000 sqm factory delivers ASTM & TUV certified equipment at competitive factory-direct wholesale pricing. From free 3D design consultation to professional manufacturing, global shipping, and on-site installation support — we handle your entire project. With 2,000+ successful installations across 50+ countries including the USA, UK, Australia, UAE, and Germany, we're the trusted commercial playground equipment manufacturer for entrepreneurs and businesses worldwide.",
     "benefits": {
       "customDesign": "Free Custom 3D Design",
-      "certified": "Safety Documents on Request",
+      "certified": "EN 1176 · CE · ASTM Tested",
       "globalShipping": "50+ Countries Shipped",
       "warranty": "3-Year Warranty"
     },
@@ -2927,7 +2927,7 @@
   },
   "dynamicProduct": {
     "quick": {
-      "certified": "Safety Documents on Request",
+      "certified": "EN 1176 · CE · ASTM Tested",
       "shipping": "Worldwide Shipping",
       "leadTime": "30-45 Day Lead Time"
     },
@@ -2936,8 +2936,8 @@
       "free": "Free 3D Design + Quote"
     },
     "trust": {
-      "certified": "Safety Documents on Request",
-      "certifiedDesc": "Standards, reports and tested models confirmed for the quoted equipment",
+      "certified": "Third-Party Tested",
+      "certifiedDesc": "EN 1176 and CE certificates; materials fire-tested to ASTM, UL, NFPA and EN 13501-1",
       "shipping": "Worldwide Delivery",
       "shippingDesc": "Door-to-door shipping to 80+ countries",
       "support": "Lifetime Support",
@@ -2961,8 +2961,8 @@
       "globalDesc": "Trusted by operators worldwide from the USA to the Middle East, Europe to Southeast Asia. Our experience spans diverse markets and regulations.",
       "turnkey": "Turnkey Solutions",
       "turnkeyDesc": "From initial concept and venue planning to equipment manufacturing, shipping, and installation — we handle the entire process so you can focus on your business.",
-      "safety": "Verifiable Safety Documents",
-      "safetyDesc": "Ask for the standard, report number, issuer and tested model that apply to the quoted equipment. A standard's name or testing-body logo is not proof that every product is certified.",
+      "safety": "Third-Party Test Reports",
+      "safetyDesc": "Our equipment holds EN 1176 and CE certificates, and foam, boards, nets, padding and slide plastics are fire-tested to ASTM E648, ASTM E1354, UL 94, NFPA 701 and EN 13501-1. Report copies are provided with your quotation.",
       "roi": "Plan the Layout Around Your Site",
       "roiDesc": "We plan the layout around your measured site, visitor flow, supervision and maintenance access. Capacity, revenue and payback depend on your own operating plan and are not promised."
     },

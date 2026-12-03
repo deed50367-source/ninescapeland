@@ -144,7 +144,7 @@
     "description": "NinescapeLand es un fabricante y proveedor profesional de equipos de parques infantiles con más de 15 años de experiencia en la industria. Nos especializamos en diseñar, fabricar e instalar soluciones llave en mano completas para parques infantiles comerciales, parques de trampolines, cursos ninja warrior, áreas de juego suave y centros de entretenimiento familiar. Nuestra fábrica de última generación de 50,000 m² utiliza materiales premium y tecnología de producción avanzada para entregar equipos certificados ASTM y TUV que cumplen con los más altos estándares internacionales de seguridad. Desde la consulta inicial y el diseño 3D gratuito hasta la fabricación profesional, envío global y soporte de instalación, manejamos cada aspecto de tu proyecto. Con instalaciones exitosas en más de 50 países, hemos ayudado a miles de empresarios a crear entornos de juego rentables y seguros.",
     "benefits": {
       "customDesign": "Diseño 3D Gratuito",
-      "certified": "Documentación de seguridad bajo solicitud",
+      "certified": "Probado EN 1176 · CE · ASTM",
       "globalShipping": "Envío a 50+ Países",
       "warranty": "Garantía de 3 Años"
     },
@@ -2619,7 +2619,7 @@
   },
   "dynamicProduct": {
     "quick": {
-      "certified": "Documentos de seguridad bajo solicitud",
+      "certified": "Probado EN 1176 · CE · ASTM",
       "shipping": "Envío Mundial",
       "leadTime": "Plazo de 30-45 Días"
     },
@@ -2628,8 +2628,8 @@
       "free": "Diseño 3D Gratis + Cotización"
     },
     "trust": {
-      "certified": "Documentos de seguridad bajo solicitud",
-      "certifiedDesc": "Normas, informes y modelos ensayados confirmados para el equipo cotizado",
+      "certified": "Ensayado por terceros",
+      "certifiedDesc": "Certificados EN 1176 y CE; materiales ensayados al fuego según ASTM, UL, NFPA y EN 13501-1",
       "shipping": "Entrega Mundial",
       "shippingDesc": "Envío puerta a puerta a más de 80 países",
       "support": "Soporte de por Vida",
@@ -2653,8 +2653,8 @@
       "globalDesc": "La confianza de operadores en todo el mundo, desde EE.UU. hasta Oriente Medio, Europa hasta el Sudeste Asiático. Nuestra experiencia abarca mercados y regulaciones diversas.",
       "turnkey": "Soluciones Llave en Mano",
       "turnkeyDesc": "Desde el concepto inicial y la planificación del local hasta la fabricación de equipos, envío e instalación — nos encargamos de todo el proceso para que usted pueda enfocarse en su negocio.",
-      "safety": "Documentos de seguridad verificables",
-      "safetyDesc": "Solicite la norma, el número de informe, el emisor y el modelo ensayado del equipo cotizado. El nombre de una norma o el logo de un laboratorio no prueba que todo producto esté certificado.",
+      "safety": "Informes de ensayo de terceros",
+      "safetyDesc": "Nuestros equipos cuentan con certificados EN 1176 y CE; espumas, tableros, redes, acolchados y plásticos de toboganes están ensayados al fuego según ASTM E648, ASTM E1354, UL 94, NFPA 701 y EN 13501-1. Entregamos copias de los informes con la cotización.",
       "roi": "Distribución adaptada a su local",
       "roiDesc": "Planificamos la distribución según las medidas del local, la circulación, la supervisión y el acceso de mantenimiento. Capacidad, ingresos y recuperación dependen de su plan operativo y no se garantizan."
     },
