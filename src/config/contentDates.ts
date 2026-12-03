@@ -12,6 +12,11 @@ export const SITE_CONTENT_UPDATED_AT = "2026-08-21";
 
 /** Path (no language prefix, no trailing slash) → ISO date of last content revision. */
 export const CONTENT_DATES: Record<string, string> = {
+  "/commercial-indoor-jungle-gym-equipment": "2026-12-03",
+  "/pirate-ship-themed-indoor-playground-equipment": "2026-12-03",
+  "/space-themed-indoor-playground-equipment": "2026-12-03",
+  "/commercial-role-play-town-equipment": "2026-12-03",
+  "/2000-sqm-indoor-playground-equipment-configuration": "2026-12-03",
   "/commercial-indoor-playground-slide-selection": "2026-11-03",
   "/commercial-indoor-playground-netting": "2026-11-03",
   "/indoor-playground-equipment-import-shipping-terms": "2026-11-03",

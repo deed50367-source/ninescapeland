@@ -1,0 +1,796 @@
+{
+ "commercial-indoor-jungle-gym-equipment": {
+  "slug": "commercial-indoor-jungle-gym-equipment",
+  "title": "Equipamentos de jungle gym comercial indoor",
+  "metaTitle": "Equipamentos de jungle gym comercial indoor",
+  "metaDescription": "Compare configurações de jungle gym comercial indoor por altura livre, níveis, conexões, acessos e documentos antes de pedir um orçamento.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Recreação comercial · Seleção de equipamentos",
+  "intro": "Um jungle gym comercial indoor é uma estrutura de recreação fechada de vários níveis feita para uso público contínuo, não um trepa-trepa doméstico maior. Sua configuração depende da altura livre do espaço, dos obstáculos, das idades previstas e do acesso para manutenção.",
+  "answerQuestion": "O que o comprador deve verificar antes de escolher um jungle gym comercial indoor para um espaço com pé-direito baixo?",
+  "answer": "Comece pela altura livre medida sob vigas, dutos e luminárias; depois defina o número de níveis, as conexões de escorregadores e tubos e as rotas de acesso para adultos. Peça um desenho da configuração completa e os documentos aplicáveis aos componentes orçados, em vez de uma altura ou capacidade tirada de outro projeto.",
+  "frameworkTitle": "Planeje a estrutura de acordo com o local",
+  "framework": [
+   {
+    "title": "Meça a altura livre real",
+    "desc": "Registre o ponto mais baixo sob vigas, sprinklers, dutos e iluminação, além da posição dos pilares. O nível superior e a rede de teto são definidos a partir dessa medida."
+   },
+   {
+    "title": "Escolha níveis e percursos de brincadeira",
+    "desc": "Defina layout de um ou vários níveis e como escalada, túneis e escorregadores se conectam para que as crianças circulem em um só sentido, sem gargalos."
+   },
+   {
+    "title": "Mantenha o acesso de adultos livre",
+    "desc": "Marque rotas para a equipe chegar a cada nível para supervisionar, ajudar e limpar. O acesso não deve depender da remoção de painéis."
+   },
+   {
+    "title": "Defina o que o orçamento cobre",
+    "desc": "Liste estrutura, plataformas, acolchoamento, redes, escorregadores, tubos, piso e instalação em itens separados para comparar propostas."
+   }
+  ],
+  "equipmentTitle": "Principais componentes a especificar",
+  "equipment": [
+   {
+    "title": "Estrutura e plataformas",
+    "desc": "Acabamento da estrutura de aço, tamanho das plataformas e revestimento, com desenho mostrando os pontos de fixação no piso."
+   },
+   {
+    "title": "Redes e acolchoamento",
+    "desc": "Tipo de malha, áreas fechadas e cobertura de proteção em pilares e bordas; peça informações de material por componente."
+   },
+   {
+    "title": "Escorregadores e tubos",
+    "desc": "Tipo de escorregador, área de saída e conexões de tubos entre níveis, ajustados ao teto e à área."
+   },
+   {
+    "title": "Área baixa para os pequenos",
+    "desc": "Uma área baixa separada para crianças menores, com entrada própria, para que não passem pelos níveis superiores."
+   }
+  ],
+  "columns": [
+   "Tema",
+   "Estrutura comercial",
+   "Trepa-trepa doméstico",
+   "O que solicitar"
+  ],
+  "rows": [
+   [
+    "Uso previsto",
+    "Uso público contínuo, espaço supervisionado",
+    "Uso privado e ocasional",
+    "Idades e ambiente de uso declarados"
+   ],
+   [
+    "Desenhos",
+    "Layout e elevação específicos do local",
+    "Tamanho fixo de catálogo",
+    "Planta e elevação com altura livre medida"
+   ],
+   [
+    "Materiais",
+    "Especificados por componente",
+    "Genéricos",
+    "Informações de material da estrutura, acolchoamento e redes"
+   ],
+   [
+    "Instalação e serviço",
+    "Escopo de instalação, peças de reposição e orientação de inspeção",
+    "Montagem pelo usuário",
+    "Método de instalação, lista de peças, manual de manutenção"
+   ]
+  ],
+  "tableTitle": "Estrutura comercial vs doméstica — comparação para compradores",
+  "tableNote": "Orientação de planejamento; não é uma declaração universal de capacidade, preço, retorno ou conformidade. Confirme desenhos, documentos e exigências locais do projeto antes de comprar.",
+  "faq": [
+   {
+    "title": "Existe uma altura mínima de teto?",
+    "desc": "Não há um número único. O número de níveis e a rede de teto são projetados a partir da sua altura livre medida e dos obstáculos."
+   },
+   {
+    "title": "Uma estrutura existente pode ser ampliada depois?",
+    "desc": "Muitas vezes sim, se os desenhos originais e o sistema de componentes forem conhecidos. Guarde o layout e a lista de componentes para que as ampliações sejam compatíveis."
+   },
+   {
+    "title": "Quais documentos devem acompanhar o orçamento?",
+    "desc": "Desenhos de layout e elevação, lista de componentes, informações de materiais e os documentos de ensaio referentes aos componentes orçados. A equipe comercial os fornece durante o acompanhamento do projeto."
+   },
+   {
+    "title": "Quanto tempo leva o projeto?",
+    "desc": "Depende de quão completas são as informações do local. Envie desenhos medidos e fotos para iniciar a conversa sobre o conceito 3D."
+   }
+  ],
+  "imageAlt": "Jungle gym comercial indoor com escorregador de tubo, redes e níveis de escalada — render conceitual 3D ilustrativo",
+  "captions": [
+   "Conceito de estrutura fechada de vários níveis; apenas configuração.",
+   "Referência de conexão de escorregadores e tubos.",
+   "Referência de redes e acolchoamento."
+  ],
+  "ui": {
+   "home": "Início",
+   "products": "Produtos",
+   "design": "Solicitar uma conversa sobre projeto 3D",
+   "whatsapp": "Conversar no WhatsApp",
+   "compare": "Comparar opções",
+   "gallery": "Referências de projeto",
+   "relatedTitle": "Guias de planejamento relacionados",
+   "faqTitle": "Perguntas de compradores",
+   "sourcesTitle": "Fontes e escopo",
+   "sourcesIntro": "As fontes indicadas explicam seu próprio escopo técnico ou jurisdicional. Não são certificados de produto. As recomendações de compra desta página são orientação de planejamento; solicite uma análise específica do projeto.",
+   "updated": "Atualizado em 3 de dezembro de 2026",
+   "author": "NinescapeLand · Planejamento de recreação comercial",
+   "imageNote": "As imagens são renders conceituais 3D ilustrativos de configurações possíveis, não projetos concluídos de clientes nem comprovação de conformidade.",
+   "inquiryIntro": "Envie os desenhos do local, o pé-direito, o país e o público previsto para uma conversa específica sobre o projeto."
+  },
+  "parents": [
+   {
+    "slug": "products/indoor-playground",
+    "label": "Equipamentos de playground indoor"
+   },
+   {
+    "slug": "commercial-indoor-playground-tunnels-and-tubes",
+    "label": "Túneis e tubos de recreação comerciais"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Especificação de segurança para equipamentos de recreação macia fechados",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Define o escopo dos equipamentos de recreação macia fechados; confirme qual edição e quais documentos se aplicam ao seu projeto."
+   },
+   {
+    "label": "Manual de segurança de playgrounds públicos",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Orientação dos EUA para playgrounds públicos; útil para o vocabulário de riscos, não é certificado de nenhum produto."
+   },
+   {
+    "label": "Guia das normas de acessibilidade ADA — Áreas de recreação",
+    "publisher": "U.S. Access Board",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "Orientação de acessibilidade dos EUA para áreas de recreação; outros países aplicam suas próprias regras."
+   }
+  ],
+  "checklistTitle": "Informações a enviar antes do orçamento",
+  "checklist": [
+   "Planta com pilares, portas e altura livre medida.",
+   "Faixas etárias previstas e padrão de uso esperado.",
+   "Níveis, escorregadores e elementos temáticos preferidos.",
+   "País e qualquer análise local que o espaço precise passar."
+  ]
+ },
+ "pirate-ship-themed-indoor-playground-equipment": {
+  "slug": "pirate-ship-themed-indoor-playground-equipment",
+  "title": "Equipamentos de playground indoor com navio pirata",
+  "metaTitle": "Playground indoor com navio pirata",
+  "metaDescription": "Planeje um playground indoor com navio pirata: casco jogável, redes de abordagem, escorregadores e decoração, com visibilidade, acesso e escopo de orçamento.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Recreação temática · Configuração de equipamentos",
+  "intro": "Um playground com navio pirata funciona quando o navio faz parte do percurso — redes de abordagem, conveses, pontes e escorregadores — e não apenas um cenário pintado. O projeto separa a estrutura jogável da decoração para que cada parte seja especificada, orçada e mantida.",
+  "answerQuestion": "Como um playground indoor com tema pirata pode preservar a visibilidade da equipe e o acesso para manutenção?",
+  "answer": "Mantenha o casco aberto o suficiente para a equipe ver os conveses do chão, use painéis decorativos fechados só onde não bloqueiem a visão e planeje portas ou rotas de acesso a cada convés. Especifique separadamente as partes jogáveis e decorativas para que a decoração nunca esconda uma estrutura que precisa de inspeção.",
+  "frameworkTitle": "Transforme o tema em percurso de brincadeira",
+  "framework": [
+   {
+    "title": "Comece pelo percurso",
+    "desc": "Defina primeiro abordagem, conveses, pontes e saídas de escorregador; depois dê forma ao casco em torno desse percurso."
+   },
+   {
+    "title": "Separe brincadeira e decoração",
+    "desc": "Indique quais partes as crianças escalam e quais são painéis, mastros ou acessórios apenas visuais."
+   },
+   {
+    "title": "Proteja a visibilidade",
+    "desc": "Use redes e guarda-corpos abertos nos conveses; reserve painéis fechados do casco para áreas que a equipe ainda consiga ver."
+   },
+   {
+    "title": "Use um tema original",
+    "desc": "Use um tema pirata genérico ou um cujos direitos você tenha; não copie personagens de filmes ou marcas."
+   }
+  ],
+  "equipmentTitle": "Elementos do navio a especificar",
+  "equipment": [
+   {
+    "title": "Casco e conveses jogáveis",
+    "desc": "Níveis de convés, fechamento, acolchoamento e conexão com escorregadores e pontes."
+   },
+   {
+    "title": "Abordagem e escalada",
+    "desc": "Redes de abordagem, rampas ou escaladores com suas áreas de entrada e saída."
+   },
+   {
+    "title": "Pontes e escorregadores",
+    "desc": "Pontes de corda ou painel e tipos de escorregador, posicionados para evitar cruzamento de fluxos."
+   },
+   {
+    "title": "Área baixa para crianças pequenas",
+    "desc": "Uma área rasa de \"praia\" ou proa com elementos baixos e entrada separada."
+   }
+  ],
+  "columns": [
+   "Elemento",
+   "Estrutura jogável",
+   "Apenas decoração",
+   "Orçamento e manutenção"
+  ],
+  "rows": [
+   [
+    "Casco",
+    "Conveses, fechamento e acolchoamento",
+    "Painéis externos moldados",
+    "Listar separadamente; inspecionar fixações de ambos"
+   ],
+   [
+    "Mastro e velas",
+    "Escalável só se projetado como estrutura",
+    "Mastro ou tecido visual",
+    "Confirmar o que é estrutural"
+   ],
+   [
+    "Pontes",
+    "Pontes de corda/painel entre conveses",
+    "Guarda-corpos com aparência de cordame",
+    "Pontos de inspeção nos desenhos"
+   ],
+   [
+    "Acessórios",
+    "Timão ou luneta interativa fixa",
+    "Barris, bandeiras, placas",
+    "Método de fixação e material de cada um"
+   ]
+  ],
+  "tableTitle": "Estrutura jogável vs decoração — escopo do navio pirata",
+  "tableNote": "Orientação de planejamento; não é uma declaração universal de capacidade, preço, retorno ou conformidade. Confirme desenhos, documentos e exigências locais do projeto antes de comprar.",
+  "faq": [
+   {
+    "title": "Um navio pirata serve para espaços pequenos?",
+    "desc": "Pode ser reduzido a um navio de um convés com escorregador; o desenho deve mostrar como ele cabe na sua área e no teto."
+   },
+   {
+    "title": "Podemos usar um pirata famoso de filme?",
+    "desc": "Somente com licença do titular dos direitos. Projetamos temas piratas originais e genéricos."
+   },
+   {
+    "title": "Os painéis decorativos fazem parte dos documentos de segurança?",
+    "desc": "Peça também informações de material dos painéis decorativos, pois eles são instalados na área de recreação."
+   },
+   {
+    "title": "O tema pode ser trocado depois?",
+    "desc": "Painéis decorativos são substituídos com mais facilidade que a estrutura; preveja isso no orçamento."
+   }
+  ],
+  "imageAlt": "Playground indoor com navio pirata, redes de abordagem e escorregador — render conceitual 3D ilustrativo",
+  "captions": [
+   "Conceito original de navio pirata; não é um projeto concluído.",
+   "Referência do percurso de convés, rede e escorregador.",
+   "Referência de área baixa."
+  ],
+  "ui": {
+   "home": "Início",
+   "products": "Produtos",
+   "design": "Solicitar uma conversa sobre projeto 3D",
+   "whatsapp": "Conversar no WhatsApp",
+   "compare": "Comparar opções",
+   "gallery": "Referências de projeto",
+   "relatedTitle": "Guias de planejamento relacionados",
+   "faqTitle": "Perguntas de compradores",
+   "sourcesTitle": "Fontes e escopo",
+   "sourcesIntro": "As fontes indicadas explicam seu próprio escopo técnico ou jurisdicional. Não são certificados de produto. As recomendações de compra desta página são orientação de planejamento; solicite uma análise específica do projeto.",
+   "updated": "Atualizado em 3 de dezembro de 2026",
+   "author": "NinescapeLand · Planejamento de recreação comercial",
+   "imageNote": "As imagens são renders conceituais 3D ilustrativos de configurações possíveis, não projetos concluídos de clientes nem comprovação de conformidade.",
+   "inquiryIntro": "Envie os desenhos do local, o pé-direito, o país e o público previsto para uma conversa específica sobre o projeto."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Design de playground indoor temático"
+   },
+   {
+    "slug": "products/indoor-playground",
+    "label": "Equipamentos de playground indoor"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Especificação de segurança para equipamentos de recreação macia fechados",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Define o escopo dos equipamentos de recreação macia fechados; confirme qual edição e quais documentos se aplicam ao seu projeto."
+   },
+   {
+    "label": "Manual de segurança de playgrounds públicos",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Orientação dos EUA para playgrounds públicos; útil para o vocabulário de riscos, não é certificado de nenhum produto."
+   },
+   {
+    "label": "Propriedade intelectual e licenciamento de personagens",
+    "publisher": "World Intellectual Property Organization",
+    "url": "https://www.wipo.int/copyright/en/",
+    "note": "Informações gerais sobre direitos autorais; licenciamento de um tema específico exige orientação profissional."
+   }
+  ],
+  "checklistTitle": "Informações a enviar antes do projeto",
+  "checklist": [
+   "Planta e altura livre medida.",
+   "Quais idades o navio deve atender.",
+   "Referências de estilo que você possui ou pode usar.",
+   "Materiais decorativos exigidos pela análise local."
+  ]
+ },
+ "space-themed-indoor-playground-equipment": {
+  "slug": "space-themed-indoor-playground-equipment",
+  "title": "Equipamentos de playground indoor com tema espacial",
+  "metaTitle": "Playground indoor com tema espacial",
+  "metaDescription": "Planeje um playground indoor espacial: entradas em foguete, módulos de estação, escorregadores e iluminação, separando o equipamento jogável dos sistemas elétricos.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Recreação temática · Configuração de equipamentos",
+  "intro": "Um tema espacial vira equipamento de recreação quando torres-foguete, módulos de estação e escorregadores de lançamento formam o percurso das crianças. Iluminação, projeção e som são sistemas elétricos separados, com instaladores e manutenção próprios, e não devem escurecer a área de recreação.",
+  "answerQuestion": "Quais partes de um playground com tema espacial são equipamento jogável e quais são decoração ou sistemas elétricos?",
+  "answer": "Equipamento jogável é aquilo em que as crianças escalam, engatinham e escorregam: torres-foguete, módulos de estação, tubos e escorregadores. A decoração inclui planetas, painéis e gráficos. Iluminação, projeção e som são sistemas elétricos que precisam de especificação, instalador e responsável de manutenção próprios. Mantenha o espaço claro o bastante para a supervisão.",
+  "frameworkTitle": "Planeje três camadas separadas",
+  "framework": [
+   {
+    "title": "Estrutura",
+    "desc": "Entrada em foguete, plataformas de estação, tubos e escorregadores como uma única estrutura fechada."
+   },
+   {
+    "title": "Decoração",
+    "desc": "Planetas, painéis e gráficos fixados na estrutura ou nas paredes, especificados por material."
+   },
+   {
+    "title": "Elétrico e interativo",
+    "desc": "Iluminação, projeção ou jogos interativos especificados com responsabilidades de energia, instalação e serviço."
+   },
+   {
+    "title": "Luminosidade e supervisão",
+    "desc": "Não dependa de salas escuras ou efeitos de luz piscante fortes; a equipe precisa ver a área de recreação com clareza."
+   }
+  ],
+  "equipmentTitle": "Elementos espaciais a especificar",
+  "equipment": [
+   {
+    "title": "Torre de entrada em foguete",
+    "desc": "Um ponto de entrada reconhecível que leva ao percurso de escalada."
+   },
+   {
+    "title": "Módulos de estação",
+    "desc": "Plataformas e túneis interligados com estilo de estação espacial."
+   },
+   {
+    "title": "Escorregadores de lançamento",
+    "desc": "Escorregadores posicionados para que as saídas não interfiram nas entradas."
+   },
+   {
+    "title": "Zona dos planetas para pequenos",
+    "desc": "Formas macias baixas em uma área separada."
+   }
+  ],
+  "columns": [
+   "Nível",
+   "O que inclui",
+   "Quem instala",
+   "O que solicitar"
+  ],
+  "rows": [
+   [
+    "Decoração macia",
+    "Gráficos, formas macias de planetas",
+    "Fornecedor do equipamento",
+    "Informações de material e método de fixação"
+   ],
+   [
+    "Tematização estrutural",
+    "Torre-foguete, painéis de estação na estrutura",
+    "Fornecedor do equipamento",
+    "Desenhos que diferenciem estrutura e painéis"
+   ],
+   [
+    "Elétrico / interativo",
+    "Luzes, projeção, jogos interativos",
+    "Fornecedor ou eletricista local",
+    "Necessidades elétricas, escopo de instalação, responsável pelo serviço"
+   ],
+   [
+    "Iluminação do espaço",
+    "Nível geral de iluminação",
+    "Construtora",
+    "Plano de iluminação que mantenha visíveis as áreas de recreação"
+   ]
+  ],
+  "tableTitle": "Níveis de configuração do tema espacial",
+  "tableNote": "Orientação de planejamento; não é uma declaração universal de capacidade, preço, retorno ou conformidade. Confirme desenhos, documentos e exigências locais do projeto antes de comprar.",
+  "faq": [
+   {
+    "title": "Precisamos de projeção interativa?",
+    "desc": "Não. Um tema espacial funciona só com estrutura e decoração; sistemas interativos são uma camada opcional."
+   },
+   {
+    "title": "Quem faz a manutenção das luzes na estrutura?",
+    "desc": "Defina isso no orçamento: peças do fornecedor, instalação por eletricista local e o responsável de serviço do espaço."
+   },
+   {
+    "title": "A sala pode ficar escura para dar efeito?",
+    "desc": "Mantenha a área de recreação bem iluminada para a supervisão; use cor em vez de escuridão."
+   },
+   {
+    "title": "O projeto espacial de um concorrente prova que há demanda?",
+    "desc": "Não. Baseie as decisões no seu próprio local e na pesquisa do seu público."
+   }
+  ],
+  "imageAlt": "Playground indoor com tema espacial, torre-foguete e escorregadores — render conceitual 3D ilustrativo",
+  "captions": [
+   "Conceito de tema espacial; não é um projeto concluído.",
+   "Referência de foguete e módulos de estação.",
+   "Referência da zona dos planetas."
+  ],
+  "ui": {
+   "home": "Início",
+   "products": "Produtos",
+   "design": "Solicitar uma conversa sobre projeto 3D",
+   "whatsapp": "Conversar no WhatsApp",
+   "compare": "Comparar opções",
+   "gallery": "Referências de projeto",
+   "relatedTitle": "Guias de planejamento relacionados",
+   "faqTitle": "Perguntas de compradores",
+   "sourcesTitle": "Fontes e escopo",
+   "sourcesIntro": "As fontes indicadas explicam seu próprio escopo técnico ou jurisdicional. Não são certificados de produto. As recomendações de compra desta página são orientação de planejamento; solicite uma análise específica do projeto.",
+   "updated": "Atualizado em 3 de dezembro de 2026",
+   "author": "NinescapeLand · Planejamento de recreação comercial",
+   "imageNote": "As imagens são renders conceituais 3D ilustrativos de configurações possíveis, não projetos concluídos de clientes nem comprovação de conformidade.",
+   "inquiryIntro": "Envie os desenhos do local, o pé-direito, o país e o público previsto para uma conversa específica sobre o projeto."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Design de playground indoor temático"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Equipamentos de soft play"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Especificação de segurança para equipamentos de recreação macia fechados",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Define o escopo dos equipamentos de recreação macia fechados; confirme qual edição e quais documentos se aplicam ao seu projeto."
+   },
+   {
+    "label": "Manual de segurança de playgrounds públicos",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Orientação dos EUA para playgrounds públicos; útil para o vocabulário de riscos, não é certificado de nenhum produto."
+   },
+   {
+    "label": "NFPA 101 Código de Segurança da Vida",
+    "publisher": "National Fire Protection Association",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "note": "Exemplo de código de segurança em edificações; as autoridades locais de incêndio e obras decidem o que se aplica."
+   }
+  ],
+  "checklistTitle": "Informações a enviar antes do projeto",
+  "checklist": [
+   "Planta e altura livre medida.",
+   "Se você deseja sistemas interativos ou de iluminação.",
+   "Requisitos locais de instalação elétrica.",
+   "Faixas etárias de público."
+  ]
+ },
+ "commercial-role-play-town-equipment": {
+  "slug": "commercial-role-play-town-equipment",
+  "title": "Equipamentos comerciais de cidade de faz de conta",
+  "metaTitle": "Equipamentos comerciais de cidade de faz de conta",
+  "metaDescription": "Planeje uma cidade comercial de faz de conta: estações tipo loja, rua, balcões, acessórios e armazenamento, com visibilidade e registro de reposição.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Faz de conta · Configuração de equipamentos",
+  "intro": "Uma cidade de faz de conta é um conjunto de estações em escala infantil — loja, cozinha, corpo de bombeiros e similares — dispostas ao longo de uma pequena rua. Em um espaço comercial, o trabalho é escolher as estações, mantê-las visíveis e gerenciar os acessórios que somem ou se desgastam.",
+  "answerQuestion": "O que deve constar na lista de equipamentos de uma cidade comercial de faz de conta?",
+  "answer": "Liste cada estação com tamanho, balcões e elementos fixos, os acessórios soltos fornecidos, o armazenamento desses acessórios e o registro de reposição. Inclua o layout da rua mostrando a visibilidade a partir do ponto de supervisão. Confirme os tipos de estação e os acessórios com a linha real de produtos do fornecedor antes de comprar.",
+  "frameworkTitle": "Monte a lista da cidade",
+  "framework": [
+   {
+    "title": "Escolha as estações",
+    "desc": "Selecione estações adequadas ao seu público e à área; confirme que cada uma está na linha do fornecedor."
+   },
+   {
+    "title": "Desenhe a rua",
+    "desc": "Disponha fachadas abertas ao longo de um corredor para que a equipe veja o interior de cada estação."
+   },
+   {
+    "title": "Separe itens fixos e soltos",
+    "desc": "Balcões e móveis são fixos; acessórios de brincar são itens soltos com lista própria."
+   },
+   {
+    "title": "Planeje armazenamento e reposição",
+    "desc": "Dê a cada estação um armazenamento e um registro de contagem e reposição de acessórios."
+   }
+  ],
+  "equipmentTitle": "Tipos de estação a considerar",
+  "equipment": [
+   {
+    "title": "Loja",
+    "desc": "Balcão, prateleiras e produtos de brinquedo."
+   },
+   {
+    "title": "Cozinha",
+    "desc": "Móveis de cozinha em escala infantil e comidinhas de brinquedo."
+   },
+   {
+    "title": "Corpo de bombeiros",
+    "desc": "Fachada temática e armazenamento de fantasias."
+   },
+   {
+    "title": "Oficina ou garagem",
+    "desc": "Painel de ferramentas fixo e veículos de brinquedo."
+   }
+  ],
+  "columns": [
+   "Opção",
+   "Informações necessárias",
+   "Visibilidade",
+   "Acessórios e manutenção"
+  ],
+  "rows": [
+   [
+    "Estação única",
+    "Espaço de parede, faixa etária",
+    "Simples",
+    "Uma lista de acessórios e um móvel de armazenamento"
+   ],
+   [
+    "Rua pequena (3–4 estações)",
+    "Área, largura do corredor",
+    "Fachadas abertas ao longo de um percurso",
+    "Lista de acessórios por estação"
+   ],
+   [
+    "Cidade completa",
+    "Desenho de layout, tema",
+    "Plano de pontos de supervisão",
+    "Registros por estação e cronograma de reposição"
+   ],
+   [
+    "Combinada com soft play",
+    "Limites de zona",
+    "Separação clara da brincadeira ativa",
+    "Limpeza e verificações separadas"
+   ]
+  ],
+  "tableTitle": "Estação única vs cidade com várias estações",
+  "tableNote": "Orientação de planejamento; não é uma declaração universal de capacidade, preço, retorno ou conformidade. Confirme desenhos, documentos e exigências locais do projeto antes de comprar.",
+  "faq": [
+   {
+    "title": "Vocês fornecem todos os tipos de estação?",
+    "desc": "Cidades de faz de conta podem ser projetadas e fornecidas; confirme cada estação e acessório com as informações de produto antes de comprar."
+   },
+   {
+    "title": "Como lidar com acessórios perdidos?",
+    "desc": "Mantenha uma contagem por estação e peça reposições a partir da lista de acessórios."
+   },
+   {
+    "title": "O faz de conta garante resultados de aprendizagem?",
+    "desc": "Não. Descrevemos equipamentos e layout, não resultados educacionais ou de receita."
+   },
+   {
+    "title": "Uma cidade pode se juntar a uma área de soft play existente?",
+    "desc": "Sim, com um limite claro para que a brincadeira ativa não atravesse as estações."
+   }
+  ],
+  "imageAlt": "Cidade comercial de faz de conta com loja, cozinha e corpo de bombeiros — render conceitual 3D ilustrativo",
+  "captions": [
+   "Conceito de cidade de faz de conta; estações a confirmar por projeto.",
+   "Referência de rua e fachadas.",
+   "Referência de armazenamento."
+  ],
+  "ui": {
+   "home": "Início",
+   "products": "Produtos",
+   "design": "Solicitar uma conversa sobre projeto 3D",
+   "whatsapp": "Conversar no WhatsApp",
+   "compare": "Comparar opções",
+   "gallery": "Referências de projeto",
+   "relatedTitle": "Guias de planejamento relacionados",
+   "faqTitle": "Perguntas de compradores",
+   "sourcesTitle": "Fontes e escopo",
+   "sourcesIntro": "As fontes indicadas explicam seu próprio escopo técnico ou jurisdicional. Não são certificados de produto. As recomendações de compra desta página são orientação de planejamento; solicite uma análise específica do projeto.",
+   "updated": "Atualizado em 3 de dezembro de 2026",
+   "author": "NinescapeLand · Planejamento de recreação comercial",
+   "imageNote": "As imagens são renders conceituais 3D ilustrativos de configurações possíveis, não projetos concluídos de clientes nem comprovação de conformidade.",
+   "inquiryIntro": "Envie os desenhos do local, o pé-direito, o país e o público previsto para uma conversa específica sobre o projeto."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Design de playground indoor temático"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Equipamentos de soft play"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Manual de segurança de playgrounds públicos",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Orientação dos EUA para playgrounds públicos; útil para o vocabulário de riscos, não é certificado de nenhum produto."
+   },
+   {
+    "label": "Guia das normas de acessibilidade ADA — Áreas de recreação",
+    "publisher": "U.S. Access Board",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "Orientação de acessibilidade dos EUA para áreas de recreação; outros países aplicam suas próprias regras."
+   }
+  ],
+  "checklistTitle": "Informações a enviar antes do orçamento",
+  "checklist": [
+   "Área e posição dentro do espaço.",
+   "Estações preferidas.",
+   "Idades do público.",
+   "Plano de armazenamento e equipe."
+  ]
+ },
+ "2000-sqm-indoor-playground-equipment-configuration": {
+  "slug": "2000-sqm-indoor-playground-equipment-configuration",
+  "title": "Configuração de equipamentos para playground indoor de 2000 m²",
+  "metaTitle": "Projeto de playground indoor de 2000 m²",
+  "metaDescription": "Compare configurações de equipamentos para um playground indoor multizona de 2000 m²: zonas, dados do local, listas de equipamentos e escopo de instalação.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Grandes espaços · Configuração de equipamentos",
+  "intro": "Para um espaço de cerca de 2.000 m², a comparação útil é entre combinações de equipamentos — por exemplo, uma estrutura principal de soft play com zonas de faz de conta e de pequenos, ou uma estrutura principal com trampolins e um circuito de desafio. 2.000 m² é o cenário desta página, não um tamanho mínimo.",
+  "answerQuestion": "Que dados de equipamentos o comprador deve fornecer antes de comparar dois conceitos multizona para um espaço de 2.000 m²?",
+  "answer": "Forneça a planta medida com pilares e alturas livres, entradas e saídas de emergência, as idades que deseja atender e as zonas em consideração. Com isso, dois conceitos podem ser desenhados com suas listas de equipamentos e conexões entre zonas, para comparar layouts reais em vez de porcentagens.",
+  "frameworkTitle": "Compare conceitos com os mesmos dados",
+  "framework": [
+   {
+    "title": "Meça o edifício",
+    "desc": "Pilares, altura livre por vão, portas e saídas definem onde os equipamentos altos podem ficar."
+   },
+   {
+    "title": "Escolha as zonas candidatas",
+    "desc": "Escolha entre equipamentos existentes: estrutura de soft play, trampolins, circuito ninja, área de pequenos, cidade de faz de conta."
+   },
+   {
+    "title": "Desenhe dois conceitos",
+    "desc": "Desenhe cada combinação na mesma escala, com sua lista de equipamentos."
+   },
+   {
+    "title": "Compare as interfaces",
+    "desc": "Verifique corredores, limites de zona, pontos de supervisão e sequência de instalação."
+   }
+  ],
+  "equipmentTitle": "Zonas candidatas",
+  "equipment": [
+   {
+    "title": "Estrutura principal de soft play",
+    "desc": "Estrutura de vários níveis no vão mais alto."
+   },
+   {
+    "title": "Zona de trampolins",
+    "desc": "Quadras de trampolim com entrada e supervisão próprias."
+   },
+   {
+    "title": "Circuito ninja ou de desafio",
+    "desc": "Circuito de obstáculos para crianças maiores e adolescentes."
+   },
+   {
+    "title": "Pequenos e faz de conta",
+    "desc": "Área baixa e cidade de faz de conta perto dos assentos."
+   }
+  ],
+  "columns": [
+   "Conceito",
+   "Dados do local",
+   "Lista de equipamentos",
+   "Interfaces e responsabilidades"
+  ],
+  "rows": [
+   [
+    "A: Soft play + faz de conta + pequenos",
+    "Altura livre para a estrutura principal",
+    "Estrutura, estações da cidade, conjunto para pequenos",
+    "O fornecedor projeta os equipamentos; o espaço cuida das obras"
+   ],
+   [
+    "B: Soft play + trampolins + desafio",
+    "Alturas dos vãos para trampolins e circuito",
+    "Estrutura, quadras de trampolim, circuito",
+    "Zonas e pontos de supervisão separados"
+   ],
+   [
+    "Ambos",
+    "Saídas, pilares, instalações",
+    "Discriminada por zona",
+    "Sequência de instalação acordada no orçamento"
+   ],
+   [
+    "Não incluído aqui",
+    "—",
+    "Fliperamas, brinquedos mecânicos, equipamentos médicos",
+    "Fora do escopo desta página"
+   ]
+  ],
+  "tableTitle": "Conceito A vs conceito B — cenário de 2000 m²",
+  "tableNote": "Orientação de planejamento; não é uma declaração universal de capacidade, preço, retorno ou conformidade. Confirme desenhos, documentos e exigências locais do projeto antes de comprar.",
+  "faq": [
+   {
+    "title": "São necessários 2.000 m²?",
+    "desc": "Não. É o tamanho de exemplo para esta comparação; espaços menores ou maiores seguem os mesmos dados."
+   },
+   {
+    "title": "Que parte da área cada zona deve ocupar?",
+    "desc": "Não há porcentagem universal. Depende do seu edifício, do público e dos equipamentos escolhidos."
+   },
+   {
+    "title": "Vocês podem informar um prazo de retorno do investimento?",
+    "desc": "Não. Fornecemos desenhos de equipamentos e orçamentos discriminados; projeções de negócio pertencem ao seu próprio plano."
+   },
+   {
+    "title": "A imagem é um projeto concluído?",
+    "desc": "Não. É um render conceitual 3D de uma configuração possível."
+   }
+  ],
+  "imageAlt": "Playground indoor multizona de 2000 m² com soft play, trampolins e área de pequenos — render conceitual 3D ilustrativo",
+  "captions": [
+   "Conceito multizona; não é um projeto concluído de 2000 m².",
+   "Referência da estrutura principal.",
+   "Referência de conexão entre zonas."
+  ],
+  "ui": {
+   "home": "Início",
+   "products": "Produtos",
+   "design": "Solicitar uma conversa sobre projeto 3D",
+   "whatsapp": "Conversar no WhatsApp",
+   "compare": "Comparar opções",
+   "gallery": "Referências de projeto",
+   "relatedTitle": "Guias de planejamento relacionados",
+   "faqTitle": "Perguntas de compradores",
+   "sourcesTitle": "Fontes e escopo",
+   "sourcesIntro": "As fontes indicadas explicam seu próprio escopo técnico ou jurisdicional. Não são certificados de produto. As recomendações de compra desta página são orientação de planejamento; solicite uma análise específica do projeto.",
+   "updated": "Atualizado em 3 de dezembro de 2026",
+   "author": "NinescapeLand · Planejamento de recreação comercial",
+   "imageNote": "As imagens são renders conceituais 3D ilustrativos de configurações possíveis, não projetos concluídos de clientes nem comprovação de conformidade.",
+   "inquiryIntro": "Envie os desenhos do local, o pé-direito, o país e o público previsto para uma conversa específica sobre o projeto."
+  },
+  "parents": [
+   {
+    "slug": "complete-indoor-play-center-solutions",
+    "label": "Soluções completas para centros de recreação indoor"
+   },
+   {
+    "slug": "indoor-playground-business-plan",
+    "label": "Plano de negócios de playground indoor"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Especificação de segurança para equipamentos de recreação macia fechados",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Define o escopo dos equipamentos de recreação macia fechados; confirme qual edição e quais documentos se aplicam ao seu projeto."
+   },
+   {
+    "label": "ASTM F2970 Prática padrão para quadras de trampolim",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f2970-22.html",
+    "note": "Referência de escopo para quadras de trampolim; não define o layout do espaço."
+   },
+   {
+    "label": "NFPA 101 Código de Segurança da Vida",
+    "publisher": "National Fire Protection Association",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "note": "Exemplo de código de segurança em edificações; as autoridades locais de incêndio e obras decidem o que se aplica."
+   }
+  ],
+  "checklistTitle": "Informações a enviar antes dos conceitos",
+  "checklist": [
+   "Planta medida com pilares e saídas.",
+   "Altura livre de cada vão.",
+   "Zonas que deseja comparar.",
+   "Faixas etárias de público."
+  ]
+ }
+}

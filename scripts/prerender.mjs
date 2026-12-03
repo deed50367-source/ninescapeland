@@ -36,6 +36,11 @@ const BASE_URL = `http://localhost:${PORT}`;
 
 // All core routes to prerender
 const CORE_ROUTES = [
+  "/commercial-indoor-jungle-gym-equipment",
+  "/pirate-ship-themed-indoor-playground-equipment",
+  "/space-themed-indoor-playground-equipment",
+  "/commercial-role-play-town-equipment",
+  "/2000-sqm-indoor-playground-equipment-configuration",
   "/blog/indoor-playground-air-quality",
   "/blog/soft-play-disinfectant-compatibility",
   "/blog/indoor-playground-quiet-hours",

@@ -69,6 +69,7 @@ import AstmCertifiedIndoorPlaygroundStructures from "./pages/AstmCertifiedIndoor
 import { b14Pages } from "@/config/weeklyAggregationB14Registry";
 import { b15Slugs } from "@/config/weeklyAggregationB15Registry";
 import { b16Slugs } from "@/config/weeklyAggregationB16Registry";
+import { b17Slugs } from "@/config/weeklyAggregationB17Registry";
 import { b13Pages } from "@/config/weeklyAggregationB13Registry";
 
 // Resilient lazy: if a chunk fails to load (e.g. Hostinger 429), render nothing
@@ -117,6 +118,7 @@ const IAAPAAsia2026 = lazy(() => import("./pages/IAAPAAsia2026"));
 const TAAPE2026 = lazy(() => import("./pages/TAAPE2026"));
 const WeeklyAggregationPageB15 = lazy(() => import("./pages/WeeklyAggregationPageB15"));
 const WeeklyAggregationPageB16 = lazy(() => import("./pages/WeeklyAggregationPageB16"));
+const WeeklyAggregationPageB17 = lazy(() => import("./pages/WeeklyAggregationPageB17"));
 const WeeklyAggregationPageB14 = lazy(() => import("./pages/WeeklyAggregationPageB14"));
 const WeeklyAggregationPageB13 = lazy(() => import("./pages/WeeklyAggregationPageB13"));
 const IndoorPlaygroundROIUK = lazy(() => import("./pages/IndoorPlaygroundROIUK"));
@@ -183,6 +185,7 @@ const pageRoutes = (
     <Route path="gamified-attractions-manufacturer" element={<GamifiedAttractionsManufacturer />} />
     <Route path="custom-indoor-playground-cost-free-3d-design" element={<CustomIndoorPlaygroundCost />} />
     {b16Slugs.map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB16 slug={slug} />} />)}
+    {b17Slugs.map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB17 slug={slug} />} />)}
     <Route path="iaapa-asia-2026-hong-kong" element={<IAAPAAsia2026 />} />
     <Route path="taape-2026-bangkok" element={<TAAPE2026 />} />
     <Route path="indoor-playground-roi-analysis-uk" element={<IndoorPlaygroundROIUK />} />

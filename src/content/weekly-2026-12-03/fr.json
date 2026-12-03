@@ -1,0 +1,796 @@
+{
+ "commercial-indoor-jungle-gym-equipment": {
+  "slug": "commercial-indoor-jungle-gym-equipment",
+  "title": "Équipements de jungle gym commercial intérieur",
+  "metaTitle": "Équipements de jungle gym commercial intérieur",
+  "metaDescription": "Comparez les configurations de jungle gym commercial intérieur selon hauteur libre, niveaux, liaisons, accès et documents avant de demander un devis.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Jeux commerciaux · Choix des équipements",
+  "intro": "Un jungle gym commercial intérieur est une structure de jeu fermée à plusieurs niveaux conçue pour un usage public continu, et non une grande structure d’escalade domestique. Sa configuration dépend de la hauteur libre du site, des obstacles, des âges visés et de l’accès pour l’entretien.",
+  "answerQuestion": "Que doit vérifier un acheteur avant de choisir un jungle gym commercial intérieur pour un site à plafond bas ?",
+  "answer": "Commencez par la hauteur libre mesurée sous les poutres, gaines et luminaires, puis définissez le nombre de niveaux, les liaisons toboggans et tubes et les accès pour les adultes. Demandez un plan de la configuration complète et les documents applicables aux composants chiffrés, plutôt qu’une hauteur ou une capacité reprise d’un autre projet.",
+  "frameworkTitle": "Concevoir la structure à partir du site",
+  "framework": [
+   {
+    "title": "Mesurer la hauteur libre réelle",
+    "desc": "Relevez le point le plus bas sous les poutres, sprinklers, gaines et éclairages, ainsi que la position des poteaux. Le niveau supérieur et le filet de toiture se définissent à partir de cette mesure."
+   },
+   {
+    "title": "Choisir les niveaux et les parcours",
+    "desc": "Choisissez un ou plusieurs niveaux, puis la façon dont escalade, tunnels et toboggans se relient pour que les enfants circulent dans un seul sens, sans goulets d’étranglement."
+   },
+   {
+    "title": "Garder l’accès des adultes libre",
+    "desc": "Prévoyez des accès permettant au personnel d’atteindre chaque niveau pour surveiller, aider et nettoyer. L’accès ne doit pas dépendre du démontage de panneaux."
+   },
+   {
+    "title": "Définir le périmètre du devis",
+    "desc": "Listez structure, plateformes, protections, filets, toboggans, tubes, sol et installation en lignes séparées pour pouvoir comparer les offres."
+   }
+  ],
+  "equipmentTitle": "Principaux composants à spécifier",
+  "equipment": [
+   {
+    "title": "Structure et plateformes",
+    "desc": "Finition de la structure acier, dimensions des plateformes et revêtement, avec un plan indiquant les points de fixation au sol."
+   },
+   {
+    "title": "Filets et protections",
+    "desc": "Type de maille, zones fermées et protections sur poteaux et arêtes ; demandez les informations matériaux par composant."
+   },
+   {
+    "title": "Toboggans et tubes",
+    "desc": "Type de toboggan, zone de sortie et liaisons par tubes entre niveaux, adaptés au plafond et à l’emprise."
+   },
+   {
+    "title": "Zone basse pour les petits",
+    "desc": "Une zone basse séparée pour les plus jeunes, avec son propre accès, pour qu’ils ne passent pas par les niveaux supérieurs."
+   }
+  ],
+  "columns": [
+   "Sujet",
+   "Structure commerciale",
+   "Structure domestique",
+   "À demander"
+  ],
+  "rows": [
+   [
+    "Usage prévu",
+    "Usage public continu, site surveillé",
+    "Usage privé et occasionnel",
+    "Âges et cadre d’utilisation déclarés"
+   ],
+   [
+    "Plans",
+    "Implantation et élévation propres au site",
+    "Taille catalogue fixe",
+    "Plan et élévation avec hauteur libre mesurée"
+   ],
+   [
+    "Matériaux",
+    "Spécifiés par composant",
+    "Génériques",
+    "Informations matériaux pour structure, protections et filets"
+   ],
+   [
+    "Installation et service",
+    "Périmètre d’installation, pièces détachées et guide d’inspection",
+    "Montage par l’utilisateur",
+    "Méthode d’installation, liste de pièces, manuel d’entretien"
+   ]
+  ],
+  "tableTitle": "Structure commerciale ou domestique — comparatif acheteur",
+  "tableNote": "Guide de planification ; ce n’est pas une déclaration universelle de capacité, de prix, de rentabilité ou de conformité. Confirmez plans, documents et exigences locales du projet avant de commander.",
+  "faq": [
+   {
+    "title": "Existe-t-il une hauteur de plafond minimale ?",
+    "desc": "Il n’y a pas de chiffre unique. Le nombre de niveaux et le filet de toiture sont conçus à partir de votre hauteur libre mesurée et de vos obstacles."
+   },
+   {
+    "title": "Peut-on agrandir une structure existante plus tard ?",
+    "desc": "Souvent, si les plans d’origine et le système de composants sont connus. Conservez l’implantation et la liste des composants pour que les ajouts soient compatibles."
+   },
+   {
+    "title": "Quels documents doivent accompagner le devis ?",
+    "desc": "Plans d’implantation et d’élévation, liste des composants, informations matériaux et documents d’essai correspondant aux composants chiffrés. L’équipe commerciale les fournit lors du suivi du projet."
+   },
+   {
+    "title": "Combien de temps prend la conception ?",
+    "desc": "Cela dépend de la complétude des informations du site. Envoyez des plans cotés et des photos pour lancer l’échange sur le concept 3D."
+   }
+  ],
+  "imageAlt": "Jungle gym commercial intérieur avec toboggan tube, filets et niveaux d’escalade — rendu conceptuel 3D illustratif",
+  "captions": [
+   "Concept de structure fermée à plusieurs niveaux ; configuration uniquement.",
+   "Référence de liaison toboggans et tubes.",
+   "Référence filets et protections."
+  ],
+  "ui": {
+   "home": "Accueil",
+   "products": "Produits",
+   "design": "Demander un échange sur un design 3D",
+   "whatsapp": "Discuter sur WhatsApp",
+   "compare": "Comparer les options",
+   "gallery": "Références de conception",
+   "relatedTitle": "Guides de planification associés",
+   "faqTitle": "Questions des acheteurs",
+   "sourcesTitle": "Sources et périmètre",
+   "sourcesIntro": "Les sources citées expliquent leur propre champ technique ou juridique. Ce ne sont pas des certificats produit. Les recommandations d’achat de cette page sont des conseils de planification ; demandez un examen propre à votre projet.",
+   "updated": "Mis à jour le 3 décembre 2026",
+   "author": "NinescapeLand · Planification de jeux commerciaux",
+   "imageNote": "Les images sont des rendus conceptuels 3D illustratifs de configurations possibles, et non des projets clients réalisés ni des preuves de conformité.",
+   "inquiryIntro": "Envoyez les plans du site, la hauteur sous plafond, le pays et les usagers prévus pour un échange propre à votre projet."
+  },
+  "parents": [
+   {
+    "slug": "products/indoor-playground",
+    "label": "Équipements d’aire de jeux intérieure"
+   },
+   {
+    "slug": "commercial-indoor-playground-tunnels-and-tubes",
+    "label": "Tunnels et tubes de jeux commerciaux"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Spécification de sécurité des équipements de jeu souples fermés",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Définit le champ des équipements de jeu souples fermés ; vérifiez quelle édition et quels documents s’appliquent à votre projet."
+   },
+   {
+    "label": "Guide de sécurité des aires de jeux publiques",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Guide américain pour les aires de jeux publiques ; utile pour le vocabulaire des risques, ce n’est le certificat d’aucun produit."
+   },
+   {
+    "label": "Guide des normes d’accessibilité ADA — Aires de jeux",
+    "publisher": "U.S. Access Board",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "Guide américain d’accessibilité des aires de jeux ; les autres pays appliquent leurs propres règles."
+   }
+  ],
+  "checklistTitle": "Informations à envoyer avant le devis",
+  "checklist": [
+   "Plan avec poteaux, portes et hauteur libre mesurée.",
+   "Tranches d’âge visées et usage attendu.",
+   "Niveaux, toboggans et éléments thématiques souhaités.",
+   "Pays et éventuel contrôle local que le site doit passer."
+  ]
+ },
+ "pirate-ship-themed-indoor-playground-equipment": {
+  "slug": "pirate-ship-themed-indoor-playground-equipment",
+  "title": "Équipements d’aire de jeux intérieure bateau pirate",
+  "metaTitle": "Aire de jeux intérieure bateau pirate",
+  "metaDescription": "Concevez une aire de jeux bateau pirate : coque jouable, filets d’abordage, toboggans et décor, avec visibilité, accès d’entretien et périmètre de devis.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Jeux thématiques · Configuration des équipements",
+  "intro": "Une aire de jeux bateau pirate fonctionne quand le bateau fait partie du parcours — filets d’abordage, ponts, passerelles et toboggans — et pas seulement d’un décor peint. La conception sépare la structure jouable du décor afin de spécifier, chiffrer et entretenir chaque partie.",
+  "answerQuestion": "Comment une aire de jeux intérieure à thème pirate peut-elle préserver la visibilité du personnel et l’accès d’entretien ?",
+  "answer": "Gardez la coque assez ouverte pour que le personnel voie les ponts depuis le sol, placez les panneaux décoratifs pleins uniquement là où ils ne masquent pas la vue et prévoyez des portes ou accès vers chaque pont. Spécifiez séparément les parties jouables et décoratives pour que le décor ne cache jamais une structure à inspecter.",
+  "frameworkTitle": "Transformer le thème en parcours de jeu",
+  "framework": [
+   {
+    "title": "Partir du parcours",
+    "desc": "Définissez d’abord l’abordage, les ponts, les passerelles et les sorties de toboggan, puis dessinez la coque autour de ce parcours."
+   },
+   {
+    "title": "Séparer jeu et décor",
+    "desc": "Indiquez quelles parties les enfants escaladent et lesquelles sont des panneaux, mâts ou accessoires purement visuels."
+   },
+   {
+    "title": "Préserver la visibilité",
+    "desc": "Utilisez filets et garde-corps ouverts sur les ponts ; réservez les panneaux pleins aux zones que le personnel peut encore voir."
+   },
+   {
+    "title": "Utiliser un thème original",
+    "desc": "Utilisez un thème pirate générique ou un thème dont vous détenez les droits ; ne copiez pas de personnages de films ou de marques."
+   }
+  ],
+  "equipmentTitle": "Éléments du bateau à spécifier",
+  "equipment": [
+   {
+    "title": "Coque et ponts jouables",
+    "desc": "Niveaux de pont, fermeture, protections et liaison avec toboggans et passerelles."
+   },
+   {
+    "title": "Abordage et escalade",
+    "desc": "Filets d’abordage, rampes ou grimpeurs avec leurs zones d’entrée et de sortie."
+   },
+   {
+    "title": "Passerelles et toboggans",
+    "desc": "Passerelles en corde ou en panneaux et types de toboggans, placés pour éviter les flux croisés."
+   },
+   {
+    "title": "Zone basse pour les jeunes enfants",
+    "desc": "Une zone basse « plage » ou proue avec des éléments bas et un accès séparé."
+   }
+  ],
+  "columns": [
+   "Élément",
+   "Structure jouable",
+   "Décor uniquement",
+   "Devis et entretien"
+  ],
+  "rows": [
+   [
+    "Coque",
+    "Ponts, fermeture et protections",
+    "Panneaux extérieurs mis en forme",
+    "À lister séparément ; inspecter les fixations des deux"
+   ],
+   [
+    "Mât et voiles",
+    "Escaladable seulement si conçu comme structure",
+    "Mât ou tissu décoratif",
+    "Confirmer ce qui est porteur"
+   ],
+   [
+    "Passerelles",
+    "Passerelles corde/panneau entre ponts",
+    "Garde-corps façon gréement",
+    "Points d’inspection sur les plans"
+   ],
+   [
+    "Accessoires",
+    "Barre ou longue-vue interactive fixe",
+    "Tonneaux, drapeaux, panneaux",
+    "Mode de fixation et matériau de chacun"
+   ]
+  ],
+  "tableTitle": "Structure jouable ou décor — périmètre du bateau pirate",
+  "tableNote": "Guide de planification ; ce n’est pas une déclaration universelle de capacité, de prix, de rentabilité ou de conformité. Confirmez plans, documents et exigences locales du projet avant de commander.",
+  "faq": [
+   {
+    "title": "Un bateau pirate convient-il aux petits sites ?",
+    "desc": "Il peut être réduit à un bateau à un pont avec toboggan ; le plan doit montrer comment il s’intègre à votre surface et à votre plafond."
+   },
+   {
+    "title": "Peut-on utiliser un pirate de film célèbre ?",
+    "desc": "Uniquement avec une licence du titulaire des droits. Nous concevons des thèmes pirates originaux et génériques."
+   },
+   {
+    "title": "Les panneaux décoratifs font-ils partie des documents de sécurité ?",
+    "desc": "Demandez aussi les informations matériaux des panneaux décoratifs, car ils sont installés dans l’aire de jeux."
+   },
+   {
+    "title": "Peut-on changer le thème plus tard ?",
+    "desc": "Les panneaux décoratifs se remplacent plus facilement que la structure ; prévoyez-le dans le devis."
+   }
+  ],
+  "imageAlt": "Aire de jeux intérieure bateau pirate avec filets d’abordage et toboggan — rendu conceptuel 3D illustratif",
+  "captions": [
+   "Concept original de bateau pirate ; pas un projet réalisé.",
+   "Référence du parcours pont, filet et toboggan.",
+   "Référence de zone basse."
+  ],
+  "ui": {
+   "home": "Accueil",
+   "products": "Produits",
+   "design": "Demander un échange sur un design 3D",
+   "whatsapp": "Discuter sur WhatsApp",
+   "compare": "Comparer les options",
+   "gallery": "Références de conception",
+   "relatedTitle": "Guides de planification associés",
+   "faqTitle": "Questions des acheteurs",
+   "sourcesTitle": "Sources et périmètre",
+   "sourcesIntro": "Les sources citées expliquent leur propre champ technique ou juridique. Ce ne sont pas des certificats produit. Les recommandations d’achat de cette page sont des conseils de planification ; demandez un examen propre à votre projet.",
+   "updated": "Mis à jour le 3 décembre 2026",
+   "author": "NinescapeLand · Planification de jeux commerciaux",
+   "imageNote": "Les images sont des rendus conceptuels 3D illustratifs de configurations possibles, et non des projets clients réalisés ni des preuves de conformité.",
+   "inquiryIntro": "Envoyez les plans du site, la hauteur sous plafond, le pays et les usagers prévus pour un échange propre à votre projet."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Conception d’aires de jeux thématiques"
+   },
+   {
+    "slug": "products/indoor-playground",
+    "label": "Équipements d’aire de jeux intérieure"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Spécification de sécurité des équipements de jeu souples fermés",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Définit le champ des équipements de jeu souples fermés ; vérifiez quelle édition et quels documents s’appliquent à votre projet."
+   },
+   {
+    "label": "Guide de sécurité des aires de jeux publiques",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Guide américain pour les aires de jeux publiques ; utile pour le vocabulaire des risques, ce n’est le certificat d’aucun produit."
+   },
+   {
+    "label": "Propriété intellectuelle et merchandising de personnages",
+    "publisher": "World Intellectual Property Organization",
+    "url": "https://www.wipo.int/copyright/en/",
+    "note": "Informations générales sur le droit d’auteur ; les licences d’un thème précis nécessitent un conseil professionnel."
+   }
+  ],
+  "checklistTitle": "Informations à envoyer avant la conception",
+  "checklist": [
+   "Plan et hauteur libre mesurée.",
+   "Les âges que le bateau doit accueillir.",
+   "Références de style que vous possédez ou pouvez utiliser.",
+   "Matériaux décoratifs exigés par le contrôle local."
+  ]
+ },
+ "space-themed-indoor-playground-equipment": {
+  "slug": "space-themed-indoor-playground-equipment",
+  "title": "Équipements d’aire de jeux intérieure thème espace",
+  "metaTitle": "Aire de jeux intérieure thème espace",
+  "metaDescription": "Concevez une aire de jeux thème espace : entrées fusée, modules de station, toboggans et éclairage, en séparant l’équipement jouable des systèmes électriques.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Jeux thématiques · Configuration des équipements",
+  "intro": "Un thème spatial devient un équipement de jeu quand tours-fusées, modules de station et toboggans de lancement forment le parcours des enfants. Éclairage, projection et son sont des systèmes électriques distincts, avec leurs propres installateurs et entretien, et ne doivent pas assombrir l’aire de jeux.",
+  "answerQuestion": "Quelles parties d’une aire de jeux thème espace sont des équipements jouables, et lesquelles relèvent du décor ou des systèmes électriques ?",
+  "answer": "L’équipement jouable est ce sur quoi les enfants grimpent, rampent et glissent : tours-fusées, modules de station, tubes et toboggans. Le décor comprend planètes, panneaux et graphismes. Éclairage, projection et son sont des systèmes électriques qui nécessitent leur propre spécification, installateur et responsable d’entretien. Gardez le site suffisamment lumineux pour la surveillance.",
+  "frameworkTitle": "Prévoir trois couches distinctes",
+  "framework": [
+   {
+    "title": "Structure",
+    "desc": "Entrée fusée, plateformes de station, tubes et toboggans formant une seule structure fermée."
+   },
+   {
+    "title": "Décor",
+    "desc": "Planètes, panneaux et graphismes fixés à la structure ou aux murs, spécifiés par matériau."
+   },
+   {
+    "title": "Électrique et interactif",
+    "desc": "Éclairage, projection ou jeux interactifs spécifiés avec les responsabilités d’alimentation, d’installation et de maintenance."
+   },
+   {
+    "title": "Luminosité et surveillance",
+    "desc": "Ne comptez pas sur des salles sombres ou de forts effets clignotants ; le personnel doit voir clairement l’aire de jeux."
+   }
+  ],
+  "equipmentTitle": "Éléments spatiaux à spécifier",
+  "equipment": [
+   {
+    "title": "Tour d’entrée fusée",
+    "desc": "Un point d’entrée reconnaissable qui mène au parcours d’escalade."
+   },
+   {
+    "title": "Modules de station",
+    "desc": "Plateformes et tunnels reliés au style de station spatiale."
+   },
+   {
+    "title": "Toboggans de lancement",
+    "desc": "Toboggans placés pour que les sorties restent à l’écart des entrées."
+   },
+   {
+    "title": "Zone planètes pour les petits",
+    "desc": "Formes souples basses dans une zone séparée."
+   }
+  ],
+  "columns": [
+   "Niveau",
+   "Contenu",
+   "Qui installe",
+   "À demander"
+  ],
+  "rows": [
+   [
+    "Décor souple",
+    "Graphismes, planètes en mousse",
+    "Fournisseur de l’équipement",
+    "Informations matériaux et mode de fixation"
+   ],
+   [
+    "Thématisation structurelle",
+    "Tour-fusée, panneaux de station sur la structure",
+    "Fournisseur de l’équipement",
+    "Plans distinguant structure et panneaux"
+   ],
+   [
+    "Électrique / interactif",
+    "Lumières, projection, jeux interactifs",
+    "Fournisseur ou électricien local",
+    "Besoins électriques, périmètre d’installation, responsable maintenance"
+   ],
+   [
+    "Éclairage du site",
+    "Niveau d’éclairage général",
+    "Entreprise de bâtiment",
+    "Plan d’éclairage gardant les aires de jeux visibles"
+   ]
+  ],
+  "tableTitle": "Niveaux de configuration du thème espace",
+  "tableNote": "Guide de planification ; ce n’est pas une déclaration universelle de capacité, de prix, de rentabilité ou de conformité. Confirmez plans, documents et exigences locales du projet avant de commander.",
+  "faq": [
+   {
+    "title": "Faut-il une projection interactive ?",
+    "desc": "Non. Un thème spatial fonctionne avec la structure et le décor seuls ; les systèmes interactifs sont une couche facultative."
+   },
+   {
+    "title": "Qui entretient les éclairages de la structure ?",
+    "desc": "Fixez-le dans le devis : pièces du fournisseur, installation par un électricien local et responsable maintenance du site."
+   },
+   {
+    "title": "La salle peut-elle être sombre pour l’effet ?",
+    "desc": "Gardez l’aire de jeux bien éclairée pour la surveillance ; jouez sur la couleur plutôt que sur l’obscurité."
+   },
+   {
+    "title": "Le projet spatial d’un concurrent prouve-t-il la demande ?",
+    "desc": "Non. Fondez vos décisions sur votre propre site et l’étude de votre public."
+   }
+  ],
+  "imageAlt": "Aire de jeux intérieure thème espace avec tour-fusée et toboggans — rendu conceptuel 3D illustratif",
+  "captions": [
+   "Concept thème espace ; pas un projet réalisé.",
+   "Référence fusée et modules de station.",
+   "Référence zone planètes."
+  ],
+  "ui": {
+   "home": "Accueil",
+   "products": "Produits",
+   "design": "Demander un échange sur un design 3D",
+   "whatsapp": "Discuter sur WhatsApp",
+   "compare": "Comparer les options",
+   "gallery": "Références de conception",
+   "relatedTitle": "Guides de planification associés",
+   "faqTitle": "Questions des acheteurs",
+   "sourcesTitle": "Sources et périmètre",
+   "sourcesIntro": "Les sources citées expliquent leur propre champ technique ou juridique. Ce ne sont pas des certificats produit. Les recommandations d’achat de cette page sont des conseils de planification ; demandez un examen propre à votre projet.",
+   "updated": "Mis à jour le 3 décembre 2026",
+   "author": "NinescapeLand · Planification de jeux commerciaux",
+   "imageNote": "Les images sont des rendus conceptuels 3D illustratifs de configurations possibles, et non des projets clients réalisés ni des preuves de conformité.",
+   "inquiryIntro": "Envoyez les plans du site, la hauteur sous plafond, le pays et les usagers prévus pour un échange propre à votre projet."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Conception d’aires de jeux thématiques"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Équipements de jeux souples"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Spécification de sécurité des équipements de jeu souples fermés",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Définit le champ des équipements de jeu souples fermés ; vérifiez quelle édition et quels documents s’appliquent à votre projet."
+   },
+   {
+    "label": "Guide de sécurité des aires de jeux publiques",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Guide américain pour les aires de jeux publiques ; utile pour le vocabulaire des risques, ce n’est le certificat d’aucun produit."
+   },
+   {
+    "label": "NFPA 101 Life Safety Code",
+    "publisher": "National Fire Protection Association",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "note": "Exemple de code de sécurité des bâtiments ; les autorités locales incendie et construction décident de ce qui s’applique."
+   }
+  ],
+  "checklistTitle": "Informations à envoyer avant la conception",
+  "checklist": [
+   "Plan et hauteur libre mesurée.",
+   "Si vous souhaitez des systèmes interactifs ou d’éclairage.",
+   "Exigences locales d’installation électrique.",
+   "Tranches d’âge visées."
+  ]
+ },
+ "commercial-role-play-town-equipment": {
+  "slug": "commercial-role-play-town-equipment",
+  "title": "Équipements de village de jeux de rôle commercial",
+  "metaTitle": "Équipements de village de jeux de rôle commercial",
+  "metaDescription": "Concevez un village commercial de jeux de rôle : stations boutique, rue, comptoirs, accessoires et rangements, avec visibilité et suivi des remplacements.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Jeu d’imitation · Configuration des équipements",
+  "intro": "Un village de jeux de rôle est un ensemble de stations à taille d’enfant — boutique, cuisine, caserne de pompiers, etc. — disposées le long d’une petite rue. Pour un site commercial, il s’agit de choisir les stations, de les garder visibles et de gérer les accessoires qui se perdent ou s’usent.",
+  "answerQuestion": "Que doit contenir la liste d’équipements d’un village commercial de jeux de rôle ?",
+  "answer": "Listez chaque station avec sa taille, ses comptoirs et éléments fixes, les accessoires mobiles fournis, leur rangement et le registre de remplacement. Ajoutez le plan de la rue montrant la visibilité depuis le poste de surveillance. Vérifiez les types de stations et les accessoires dans la gamme réelle du fournisseur avant de commander.",
+  "frameworkTitle": "Établir la liste du village",
+  "framework": [
+   {
+    "title": "Choisir les stations",
+    "desc": "Sélectionnez des stations adaptées à votre public et à votre surface ; vérifiez que chacune figure dans la gamme du fournisseur."
+   },
+   {
+    "title": "Tracer la rue",
+    "desc": "Disposez des façades ouvertes le long d’une allée pour que le personnel voie l’intérieur de chaque station."
+   },
+   {
+    "title": "Séparer fixe et mobile",
+    "desc": "Comptoirs et aménagements sont fixes ; les accessoires de jeu sont mobiles et ont leur propre liste."
+   },
+   {
+    "title": "Prévoir rangement et remplacement",
+    "desc": "Donnez à chaque station un rangement et un registre de comptage et de remplacement des accessoires."
+   }
+  ],
+  "equipmentTitle": "Types de stations à envisager",
+  "equipment": [
+   {
+    "title": "Boutique",
+    "desc": "Comptoir, étagères et produits factices."
+   },
+   {
+    "title": "Cuisine",
+    "desc": "Mobilier de cuisine à taille d’enfant et dînette."
+   },
+   {
+    "title": "Caserne de pompiers",
+    "desc": "Façade thématique et rangement des déguisements."
+   },
+   {
+    "title": "Atelier ou garage",
+    "desc": "Panneau à outils fixe et véhicules de jeu."
+   }
+  ],
+  "columns": [
+   "Option",
+   "Données nécessaires",
+   "Visibilité",
+   "Accessoires et entretien"
+  ],
+  "rows": [
+   [
+    "Station unique",
+    "Espace mural, tranche d’âge",
+    "Simple",
+    "Une liste d’accessoires et un meuble de rangement"
+   ],
+   [
+    "Petite rue (3–4 stations)",
+    "Surface, largeur de l’allée",
+    "Façades ouvertes le long d’un parcours",
+    "Liste d’accessoires par station"
+   ],
+   [
+    "Village complet",
+    "Plan d’implantation, thème",
+    "Plan des postes de surveillance",
+    "Registres par station et calendrier de remplacement"
+   ],
+   [
+    "Associé aux jeux souples",
+    "Limites de zones",
+    "Séparation nette du jeu actif",
+    "Nettoyage et contrôles distincts"
+   ]
+  ],
+  "tableTitle": "Station unique ou village à plusieurs stations",
+  "tableNote": "Guide de planification ; ce n’est pas une déclaration universelle de capacité, de prix, de rentabilité ou de conformité. Confirmez plans, documents et exigences locales du projet avant de commander.",
+  "faq": [
+   {
+    "title": "Pouvez-vous fournir tous les types de stations ?",
+    "desc": "Les villages de jeux de rôle peuvent être conçus et fournis ; vérifiez chaque station et accessoire dans les informations produit avant de commander."
+   },
+   {
+    "title": "Comment gérer les accessoires perdus ?",
+    "desc": "Tenez un comptage par station et commandez les remplacements à partir de la liste d’accessoires."
+   },
+   {
+    "title": "Le jeu de rôle garantit-il des résultats d’apprentissage ?",
+    "desc": "Non. Nous décrivons les équipements et l’implantation, pas des résultats éducatifs ou financiers."
+   },
+   {
+    "title": "Un village peut-il rejoindre une aire de jeux souples existante ?",
+    "desc": "Oui, avec une limite nette pour que le jeu actif ne traverse pas les stations."
+   }
+  ],
+  "imageAlt": "Village commercial de jeux de rôle avec boutique, cuisine et caserne — rendu conceptuel 3D illustratif",
+  "captions": [
+   "Concept de village de jeux de rôle ; stations à confirmer par projet.",
+   "Référence rue et façades.",
+   "Référence rangement."
+  ],
+  "ui": {
+   "home": "Accueil",
+   "products": "Produits",
+   "design": "Demander un échange sur un design 3D",
+   "whatsapp": "Discuter sur WhatsApp",
+   "compare": "Comparer les options",
+   "gallery": "Références de conception",
+   "relatedTitle": "Guides de planification associés",
+   "faqTitle": "Questions des acheteurs",
+   "sourcesTitle": "Sources et périmètre",
+   "sourcesIntro": "Les sources citées expliquent leur propre champ technique ou juridique. Ce ne sont pas des certificats produit. Les recommandations d’achat de cette page sont des conseils de planification ; demandez un examen propre à votre projet.",
+   "updated": "Mis à jour le 3 décembre 2026",
+   "author": "NinescapeLand · Planification de jeux commerciaux",
+   "imageNote": "Les images sont des rendus conceptuels 3D illustratifs de configurations possibles, et non des projets clients réalisés ni des preuves de conformité.",
+   "inquiryIntro": "Envoyez les plans du site, la hauteur sous plafond, le pays et les usagers prévus pour un échange propre à votre projet."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Conception d’aires de jeux thématiques"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Équipements de jeux souples"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Guide de sécurité des aires de jeux publiques",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Guide américain pour les aires de jeux publiques ; utile pour le vocabulaire des risques, ce n’est le certificat d’aucun produit."
+   },
+   {
+    "label": "Guide des normes d’accessibilité ADA — Aires de jeux",
+    "publisher": "U.S. Access Board",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "Guide américain d’accessibilité des aires de jeux ; les autres pays appliquent leurs propres règles."
+   }
+  ],
+  "checklistTitle": "Informations à envoyer avant le devis",
+  "checklist": [
+   "Surface et emplacement dans le site.",
+   "Stations souhaitées.",
+   "Âges visés.",
+   "Plan de rangement et de personnel."
+  ]
+ },
+ "2000-sqm-indoor-playground-equipment-configuration": {
+  "slug": "2000-sqm-indoor-playground-equipment-configuration",
+  "title": "Configuration d’équipements pour aire de jeux intérieure de 2000 m²",
+  "metaTitle": "Aire de jeux intérieure de 2000 m²",
+  "metaDescription": "Comparez les configurations d’équipements d’une aire de jeux multizone de 2000 m² : zones, données du site, listes d’équipements et périmètre d’installation.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Grands sites · Configuration des équipements",
+  "intro": "Pour un site d’environ 2 000 m², la comparaison utile porte sur des combinaisons d’équipements — par exemple une structure principale de jeux souples avec zones de jeux de rôle et de tout-petits, ou une structure principale avec trampolines et parcours défi. 2 000 m² est le scénario de cette page, pas une taille minimale.",
+  "answerQuestion": "Quelles données d’équipement un acheteur doit-il fournir avant de comparer deux concepts multizones pour un site de 2 000 m² ?",
+  "answer": "Fournissez le plan coté avec poteaux et hauteurs libres, entrées et issues de secours, les âges visés et les zones envisagées. On peut alors dessiner deux concepts avec leurs listes d’équipements et liaisons entre zones, pour comparer de vraies implantations plutôt que des pourcentages.",
+  "frameworkTitle": "Comparer les concepts sur les mêmes données",
+  "framework": [
+   {
+    "title": "Mesurer le bâtiment",
+    "desc": "Poteaux, hauteur libre par travée, portes et issues déterminent où placer les équipements hauts."
+   },
+   {
+    "title": "Choisir les zones candidates",
+    "desc": "Choisissez parmi les équipements existants : structure de jeux souples, trampolines, parcours ninja, zone tout-petits, village de jeux de rôle."
+   },
+   {
+    "title": "Dessiner deux concepts",
+    "desc": "Dessinez chaque combinaison à la même échelle avec sa liste d’équipements."
+   },
+   {
+    "title": "Comparer les interfaces",
+    "desc": "Vérifiez allées, limites de zones, postes de surveillance et séquence d’installation."
+   }
+  ],
+  "equipmentTitle": "Zones candidates",
+  "equipment": [
+   {
+    "title": "Structure principale de jeux souples",
+    "desc": "Structure à plusieurs niveaux dans la travée la plus haute."
+   },
+   {
+    "title": "Zone trampolines",
+    "desc": "Terrains de trampoline avec accès et surveillance propres."
+   },
+   {
+    "title": "Parcours ninja ou défi",
+    "desc": "Parcours d’obstacles pour grands enfants et adolescents."
+   },
+   {
+    "title": "Tout-petits et jeux de rôle",
+    "desc": "Zone basse et village d’imitation près des places assises."
+   }
+  ],
+  "columns": [
+   "Concept",
+   "Données du site",
+   "Liste d’équipements",
+   "Interfaces et responsabilités"
+  ],
+  "rows": [
+   [
+    "A : jeux souples + jeux de rôle + tout-petits",
+    "Hauteur libre pour la structure principale",
+    "Structure, stations du village, ensemble tout-petits",
+    "Le fournisseur conçoit les équipements ; le site gère les travaux du bâtiment"
+   ],
+   [
+    "B : jeux souples + trampolines + défi",
+    "Hauteurs de travée pour trampolines et parcours",
+    "Structure, terrains de trampoline, parcours",
+    "Zones et postes de surveillance distincts"
+   ],
+   [
+    "Les deux",
+    "Issues, poteaux, réseaux",
+    "Détaillée par zone",
+    "Séquence d’installation fixée dans le devis"
+   ],
+   [
+    "Non inclus ici",
+    "—",
+    "Arcades, manèges, équipements médicaux",
+    "Hors du champ de cette page"
+   ]
+  ],
+  "tableTitle": "Concept A ou concept B — scénario 2000 m²",
+  "tableNote": "Guide de planification ; ce n’est pas une déclaration universelle de capacité, de prix, de rentabilité ou de conformité. Confirmez plans, documents et exigences locales du projet avant de commander.",
+  "faq": [
+   {
+    "title": "Faut-il 2 000 m² ?",
+    "desc": "Non. C’est la taille d’exemple pour cette comparaison ; les sites plus petits ou plus grands suivent les mêmes données."
+   },
+   {
+    "title": "Quelle part de la surface chaque zone doit-elle occuper ?",
+    "desc": "Il n’existe pas de pourcentage universel. Cela dépend de votre bâtiment, de votre public et des équipements choisis."
+   },
+   {
+    "title": "Pouvez-vous indiquer un délai de retour sur investissement ?",
+    "desc": "Non. Nous fournissons des plans d’équipements et des devis détaillés ; les projections financières relèvent de votre propre plan."
+   },
+   {
+    "title": "L’image est-elle un projet réalisé ?",
+    "desc": "Non. C’est un rendu conceptuel 3D d’une configuration possible."
+   }
+  ],
+  "imageAlt": "Aire de jeux intérieure multizone de 2000 m² avec jeux souples, trampolines et zone tout-petits — rendu conceptuel 3D illustratif",
+  "captions": [
+   "Concept multizone ; pas un projet de 2000 m² réalisé.",
+   "Référence structure principale.",
+   "Référence liaison entre zones."
+  ],
+  "ui": {
+   "home": "Accueil",
+   "products": "Produits",
+   "design": "Demander un échange sur un design 3D",
+   "whatsapp": "Discuter sur WhatsApp",
+   "compare": "Comparer les options",
+   "gallery": "Références de conception",
+   "relatedTitle": "Guides de planification associés",
+   "faqTitle": "Questions des acheteurs",
+   "sourcesTitle": "Sources et périmètre",
+   "sourcesIntro": "Les sources citées expliquent leur propre champ technique ou juridique. Ce ne sont pas des certificats produit. Les recommandations d’achat de cette page sont des conseils de planification ; demandez un examen propre à votre projet.",
+   "updated": "Mis à jour le 3 décembre 2026",
+   "author": "NinescapeLand · Planification de jeux commerciaux",
+   "imageNote": "Les images sont des rendus conceptuels 3D illustratifs de configurations possibles, et non des projets clients réalisés ni des preuves de conformité.",
+   "inquiryIntro": "Envoyez les plans du site, la hauteur sous plafond, le pays et les usagers prévus pour un échange propre à votre projet."
+  },
+  "parents": [
+   {
+    "slug": "complete-indoor-play-center-solutions",
+    "label": "Solutions complètes pour centres de jeux intérieurs"
+   },
+   {
+    "slug": "indoor-playground-business-plan",
+    "label": "Business plan d’aire de jeux intérieure"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Spécification de sécurité des équipements de jeu souples fermés",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Définit le champ des équipements de jeu souples fermés ; vérifiez quelle édition et quels documents s’appliquent à votre projet."
+   },
+   {
+    "label": "ASTM F2970 Pratique standard pour les terrains de trampoline",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f2970-22.html",
+    "note": "Référence de champ pour les terrains de trampoline ; elle ne fixe pas l’implantation du site."
+   },
+   {
+    "label": "NFPA 101 Life Safety Code",
+    "publisher": "National Fire Protection Association",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "note": "Exemple de code de sécurité des bâtiments ; les autorités locales incendie et construction décident de ce qui s’applique."
+   }
+  ],
+  "checklistTitle": "Informations à envoyer avant les concepts",
+  "checklist": [
+   "Plan coté avec poteaux et issues.",
+   "Hauteur libre de chaque travée.",
+   "Zones que vous souhaitez comparer.",
+   "Tranches d’âge visées."
+  ]
+ }
+}

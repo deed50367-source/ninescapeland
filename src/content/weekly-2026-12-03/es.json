@@ -1,0 +1,796 @@
+{
+ "commercial-indoor-jungle-gym-equipment": {
+  "slug": "commercial-indoor-jungle-gym-equipment",
+  "title": "Equipos de jungle gym comercial interior",
+  "metaTitle": "Equipos de jungle gym comercial interior",
+  "metaDescription": "Compare configuraciones de jungle gym comercial interior por altura libre, niveles, conexiones, accesos y documentos antes de pedir una cotización.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Juego comercial · Selección de equipos",
+  "intro": "Un jungle gym comercial interior es una estructura de juego cerrada de varios niveles pensada para uso público continuo, no un columpio doméstico más grande. Su configuración depende de la altura libre del local, los obstáculos, las edades previstas y el acceso para mantenimiento.",
+  "answerQuestion": "¿Qué debe verificar un comprador antes de elegir un jungle gym comercial interior para un local de techo bajo?",
+  "answer": "Empiece por la altura libre medida bajo vigas, conductos y luminarias; después decida el número de niveles, las conexiones de toboganes y tubos y las rutas de acceso para adultos. Pida un plano de la configuración completa y los documentos aplicables a los componentes cotizados, en lugar de una altura o capacidad tomada de otro proyecto.",
+  "frameworkTitle": "Planifique la estructura según el local",
+  "framework": [
+   {
+    "title": "Mida la altura libre real",
+    "desc": "Registre el punto más bajo bajo vigas, rociadores, conductos e iluminación, además de la posición de las columnas. El nivel superior y la red de techo se definen a partir de esta medida."
+   },
+   {
+    "title": "Elija niveles y recorridos de juego",
+    "desc": "Decida entre uno o varios niveles y cómo se conectan escalada, túneles y toboganes para que los niños circulen en un solo sentido y no se formen atascos."
+   },
+   {
+    "title": "Mantenga abierto el acceso de adultos",
+    "desc": "Marque rutas para que el personal llegue a cada nivel para supervisar, ayudar y limpiar. El acceso no debe depender de retirar paneles."
+   },
+   {
+    "title": "Defina qué cubre la cotización",
+    "desc": "Liste estructura, plataformas, acolchado, redes, toboganes, tubos, suelo e instalación en partidas separadas para poder comparar ofertas."
+   }
+  ],
+  "equipmentTitle": "Componentes principales a especificar",
+  "equipment": [
+   {
+    "title": "Estructura y plataformas",
+    "desc": "Acabado de la estructura de acero, tamaño de plataformas y revestimiento, con un plano que muestre los puntos de fijación al suelo."
+   },
+   {
+    "title": "Redes y acolchado",
+    "desc": "Tipo de malla, zonas cerradas y cobertura de acolchado en postes y bordes; pida información del material por componente."
+   },
+   {
+    "title": "Toboganes y tubos",
+    "desc": "Tipo de tobogán, zona de salida y conexiones de tubos entre niveles, adaptados al techo y a la superficie."
+   },
+   {
+    "title": "Zona baja para pequeños",
+    "desc": "Una zona baja separada para niños pequeños con entrada propia, para que no tengan que pasar por los niveles superiores."
+   }
+  ],
+  "columns": [
+   "Tema",
+   "Estructura comercial",
+   "Estructura doméstica",
+   "Qué solicitar"
+  ],
+  "rows": [
+   [
+    "Uso previsto",
+    "Uso público continuo, local supervisado",
+    "Uso privado y ocasional",
+    "Edades y entorno de uso declarados"
+   ],
+   [
+    "Planos",
+    "Distribución y alzado específicos del local",
+    "Tamaño fijo de catálogo",
+    "Planta y alzado con altura libre medida"
+   ],
+   [
+    "Materiales",
+    "Especificados por componente",
+    "Genéricos",
+    "Información de material de estructura, acolchado y redes"
+   ],
+   [
+    "Instalación y servicio",
+    "Alcance de instalación, repuestos y guía de inspección",
+    "Montaje por el usuario",
+    "Método de instalación, lista de repuestos, manual de mantenimiento"
+   ]
+  ],
+  "tableTitle": "Estructura comercial vs doméstica — comparación para compradores",
+  "tableNote": "Guía de planificación; no es una declaración universal de capacidad, precio, rentabilidad o cumplimiento. Confirme planos, documentos y requisitos locales del proyecto antes de pedir.",
+  "faq": [
+   {
+    "title": "¿Existe una altura mínima de techo?",
+    "desc": "No hay una cifra única. El número de niveles y la red de techo se diseñan a partir de su altura libre medida y sus obstáculos."
+   },
+   {
+    "title": "¿Se puede ampliar una estructura existente más adelante?",
+    "desc": "A menudo sí, si se conocen los planos originales y el sistema de componentes. Conserve la distribución y la lista de componentes para que las ampliaciones coincidan."
+   },
+   {
+    "title": "¿Qué documentos deben acompañar la cotización?",
+    "desc": "Planos de distribución y alzado, lista de componentes, información de materiales y los documentos de ensayo correspondientes a los componentes cotizados. El equipo comercial los entrega durante el seguimiento del proyecto."
+   },
+   {
+    "title": "¿Cuánto tarda el diseño?",
+    "desc": "Depende de lo completa que sea la información del local. Envíe planos medidos y fotos para iniciar una conversación sobre el concepto 3D."
+   }
+  ],
+  "imageAlt": "Jungle gym comercial interior con tobogán de tubo, redes y niveles de escalada — render conceptual 3D ilustrativo",
+  "captions": [
+   "Concepto de estructura cerrada de varios niveles; solo configuración.",
+   "Referencia de conexión de toboganes y tubos.",
+   "Referencia de redes y acolchado."
+  ],
+  "ui": {
+   "home": "Inicio",
+   "products": "Productos",
+   "design": "Solicitar una conversación de diseño 3D",
+   "whatsapp": "Chatear por WhatsApp",
+   "compare": "Comparar opciones",
+   "gallery": "Referencias de diseño",
+   "relatedTitle": "Guías de planificación relacionadas",
+   "faqTitle": "Preguntas de compradores",
+   "sourcesTitle": "Fuentes y alcance",
+   "sourcesIntro": "Las fuentes enlazadas explican su propio alcance técnico o jurisdiccional. No son certificados de producto. Las recomendaciones de compra de esta página son orientación de planificación; solicite una revisión específica del proyecto.",
+   "updated": "Actualizado el 3 de diciembre de 2026",
+   "author": "NinescapeLand · Planificación de juego comercial",
+   "imageNote": "Las imágenes son renders conceptuales 3D ilustrativos de posibles configuraciones, no proyectos terminados de clientes ni pruebas de cumplimiento.",
+   "inquiryIntro": "Envíe los planos del local, la altura de techo, el país y los usuarios previstos para una conversación específica del proyecto."
+  },
+  "parents": [
+   {
+    "slug": "products/indoor-playground",
+    "label": "Equipos de parque infantil interior"
+   },
+   {
+    "slug": "commercial-indoor-playground-tunnels-and-tubes",
+    "label": "Túneles y tubos de juego comerciales"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Especificación de seguridad para equipos de juego blando cerrados",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Define el alcance de los equipos de juego blando cerrados; confirme qué edición y documentos aplican a su proyecto."
+   },
+   {
+    "label": "Manual de seguridad de parques infantiles públicos",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Guía de EE. UU. para parques públicos; útil para el vocabulario de riesgos, no es un certificado de ningún producto."
+   },
+   {
+    "label": "Guía de las normas de accesibilidad ADA — Áreas de juego",
+    "publisher": "U.S. Access Board",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "Guía de accesibilidad de EE. UU. para áreas de juego; otros países aplican sus propias normas."
+   }
+  ],
+  "checklistTitle": "Información a enviar antes de la cotización",
+  "checklist": [
+   "Planta con columnas, puertas y altura libre medida.",
+   "Edades previstas y patrón de uso esperado.",
+   "Niveles, toboganes y elementos temáticos preferidos.",
+   "País y cualquier revisión local que deba superar el local."
+  ]
+ },
+ "pirate-ship-themed-indoor-playground-equipment": {
+  "slug": "pirate-ship-themed-indoor-playground-equipment",
+  "title": "Equipos de parque interior con barco pirata",
+  "metaTitle": "Parque interior con barco pirata",
+  "metaDescription": "Planifique un parque interior con barco pirata: casco jugable, redes de abordaje, toboganes y decoración, con visibilidad, acceso de mantenimiento y alcance.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Juego temático · Configuración de equipos",
+  "intro": "Un parque con barco pirata funciona cuando el barco forma parte del recorrido de juego —redes de abordaje, cubiertas, puentes y toboganes— y no es solo un decorado pintado. El diseño separa la estructura jugable de la decoración para especificar, cotizar y mantener cada parte.",
+  "answerQuestion": "¿Cómo puede un parque interior con temática pirata mantener la visibilidad del personal y el acceso de mantenimiento?",
+  "answer": "Deje el casco lo bastante abierto para que el personal vea las cubiertas desde el suelo, coloque paneles decorativos macizos solo donde no bloqueen la vista y planifique puertas o rutas de acceso a cada cubierta. Especifique por separado las partes jugables y las decorativas para que la decoración nunca oculte una estructura que requiere inspección.",
+  "frameworkTitle": "Convierta el tema en un recorrido de juego",
+  "framework": [
+   {
+    "title": "Empiece por el recorrido",
+    "desc": "Defina primero abordaje, cubiertas, puentes y salidas de tobogán; después dé forma al casco alrededor de ese recorrido."
+   },
+   {
+    "title": "Separe juego y decoración",
+    "desc": "Indique qué partes escalan los niños y cuáles son paneles, mástiles o accesorios solo visuales."
+   },
+   {
+    "title": "Proteja la visibilidad",
+    "desc": "Use redes y barandillas abiertas en las cubiertas; reserve los paneles macizos para zonas que el personal pueda seguir viendo."
+   },
+   {
+    "title": "Use un tema original",
+    "desc": "Use un tema pirata genérico o uno del que tenga derechos; no copie personajes de películas o marcas."
+   }
+  ],
+  "equipmentTitle": "Elementos del barco a especificar",
+  "equipment": [
+   {
+    "title": "Casco y cubiertas jugables",
+    "desc": "Niveles de cubierta, cerramiento, acolchado y conexión con toboganes y puentes."
+   },
+   {
+    "title": "Abordaje y escalada",
+    "desc": "Redes de abordaje, rampas o escaladores con sus zonas de entrada y salida."
+   },
+   {
+    "title": "Puentes y toboganes",
+    "desc": "Puentes de cuerda o paneles y tipos de tobogán, colocados para evitar cruces de flujos."
+   },
+   {
+    "title": "Zona baja para los más pequeños",
+    "desc": "Una zona baja de «playa» o proa con elementos bajos y entrada propia."
+   }
+  ],
+  "columns": [
+   "Elemento",
+   "Estructura jugable",
+   "Solo decoración",
+   "Cotización y mantenimiento"
+  ],
+  "rows": [
+   [
+    "Casco",
+    "Cubiertas, cerramiento y acolchado",
+    "Paneles exteriores con forma",
+    "Listar por separado; inspeccionar fijaciones de ambos"
+   ],
+   [
+    "Mástil y velas",
+    "Escalable solo si se diseña como estructura",
+    "Mástil o tela visual",
+    "Confirmar cuál es portante"
+   ],
+   [
+    "Puentes",
+    "Puentes de cuerda/panel entre cubiertas",
+    "Barandillas con aspecto de jarcia",
+    "Puntos de inspección en planos"
+   ],
+   [
+    "Accesorios",
+    "Timón o catalejo interactivo fijo",
+    "Barriles, banderas, carteles",
+    "Método de fijación y material de cada uno"
+   ]
+  ],
+  "tableTitle": "Estructura jugable vs decoración — alcance del barco pirata",
+  "tableNote": "Guía de planificación; no es una declaración universal de capacidad, precio, rentabilidad o cumplimiento. Confirme planos, documentos y requisitos locales del proyecto antes de pedir.",
+  "faq": [
+   {
+    "title": "¿Un barco pirata sirve para locales pequeños?",
+    "desc": "Puede reducirse a un barco de una cubierta con tobogán; el plano debe mostrar cómo encaja en su superficie y techo."
+   },
+   {
+    "title": "¿Podemos usar un pirata famoso de cine?",
+    "desc": "Solo con licencia del titular de los derechos. Diseñamos temas piratas originales y genéricos."
+   },
+   {
+    "title": "¿Los paneles decorativos forman parte de los documentos de seguridad?",
+    "desc": "Pida también información de material de los paneles decorativos, porque se instalan en el área de juego."
+   },
+   {
+    "title": "¿Se puede cambiar el tema más adelante?",
+    "desc": "Los paneles decorativos se sustituyen más fácilmente que la estructura; prevéalo en la cotización."
+   }
+  ],
+  "imageAlt": "Parque interior con barco pirata, redes de abordaje y tobogán — render conceptual 3D ilustrativo",
+  "captions": [
+   "Concepto original de barco pirata; no es un proyecto terminado.",
+   "Referencia de recorrido por cubierta, redes y tobogán.",
+   "Referencia de zona baja."
+  ],
+  "ui": {
+   "home": "Inicio",
+   "products": "Productos",
+   "design": "Solicitar una conversación de diseño 3D",
+   "whatsapp": "Chatear por WhatsApp",
+   "compare": "Comparar opciones",
+   "gallery": "Referencias de diseño",
+   "relatedTitle": "Guías de planificación relacionadas",
+   "faqTitle": "Preguntas de compradores",
+   "sourcesTitle": "Fuentes y alcance",
+   "sourcesIntro": "Las fuentes enlazadas explican su propio alcance técnico o jurisdiccional. No son certificados de producto. Las recomendaciones de compra de esta página son orientación de planificación; solicite una revisión específica del proyecto.",
+   "updated": "Actualizado el 3 de diciembre de 2026",
+   "author": "NinescapeLand · Planificación de juego comercial",
+   "imageNote": "Las imágenes son renders conceptuales 3D ilustrativos de posibles configuraciones, no proyectos terminados de clientes ni pruebas de cumplimiento.",
+   "inquiryIntro": "Envíe los planos del local, la altura de techo, el país y los usuarios previstos para una conversación específica del proyecto."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Diseño de parques infantiles temáticos"
+   },
+   {
+    "slug": "products/indoor-playground",
+    "label": "Equipos de parque infantil interior"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Especificación de seguridad para equipos de juego blando cerrados",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Define el alcance de los equipos de juego blando cerrados; confirme qué edición y documentos aplican a su proyecto."
+   },
+   {
+    "label": "Manual de seguridad de parques infantiles públicos",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Guía de EE. UU. para parques públicos; útil para el vocabulario de riesgos, no es un certificado de ningún producto."
+   },
+   {
+    "label": "Propiedad intelectual y comercialización de personajes",
+    "publisher": "World Intellectual Property Organization",
+    "url": "https://www.wipo.int/copyright/en/",
+    "note": "Información general sobre derechos de autor; las licencias de un tema concreto requieren asesoramiento profesional."
+   }
+  ],
+  "checklistTitle": "Información a enviar antes del diseño",
+  "checklist": [
+   "Planta y altura libre medida.",
+   "A qué edades debe servir el barco.",
+   "Referencias de estilo que posea o pueda usar.",
+   "Materiales decorativos que exija el revisor local."
+  ]
+ },
+ "space-themed-indoor-playground-equipment": {
+  "slug": "space-themed-indoor-playground-equipment",
+  "title": "Equipos de parque interior con temática espacial",
+  "metaTitle": "Parque interior con temática espacial",
+  "metaDescription": "Planifique un parque interior espacial: entradas cohete, módulos de estación, toboganes e iluminación, separando el equipo jugable de los sistemas eléctricos.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Juego temático · Configuración de equipos",
+  "intro": "Una temática espacial se convierte en equipo de juego cuando torres cohete, módulos de estación y toboganes de lanzamiento forman el recorrido de los niños. Iluminación, proyección y sonido son sistemas eléctricos aparte, con sus propios instaladores y mantenimiento, y no deben oscurecer el área de juego.",
+  "answerQuestion": "¿Qué partes de un parque con temática espacial son equipo jugable y cuáles son decoración o sistemas eléctricos?",
+  "answer": "El equipo jugable es aquello por lo que los niños escalan, gatean y se deslizan: torres cohete, módulos de estación, tubos y toboganes. La decoración incluye planetas, paneles y gráficos. Iluminación, proyección y sonido son sistemas eléctricos que necesitan su propia especificación, instalador y responsable de mantenimiento. Mantenga el local lo bastante iluminado para supervisar.",
+  "frameworkTitle": "Planifique tres capas separadas",
+  "framework": [
+   {
+    "title": "Estructura",
+    "desc": "Entrada cohete, plataformas de estación, tubos y toboganes como una sola estructura cerrada."
+   },
+   {
+    "title": "Decoración",
+    "desc": "Planetas, paneles y gráficos fijados a la estructura o a las paredes, especificados por material."
+   },
+   {
+    "title": "Eléctrico e interactivo",
+    "desc": "Iluminación, proyección o juegos interactivos especificados con responsabilidades de alimentación, instalación y servicio."
+   },
+   {
+    "title": "Luminosidad y supervisión",
+    "desc": "No dependa de salas oscuras ni de destellos intensos; el personal debe ver claramente el área de juego."
+   }
+  ],
+  "equipmentTitle": "Elementos espaciales a especificar",
+  "equipment": [
+   {
+    "title": "Torre de entrada cohete",
+    "desc": "Un punto de entrada reconocible que conduce al recorrido de escalada."
+   },
+   {
+    "title": "Módulos de estación",
+    "desc": "Plataformas y túneles conectados con estilo de estación espacial."
+   },
+   {
+    "title": "Toboganes de lanzamiento",
+    "desc": "Toboganes colocados para que las salidas no interfieran con las entradas."
+   },
+   {
+    "title": "Zona planetaria para pequeños",
+    "desc": "Formas blandas bajas en una zona separada."
+   }
+  ],
+  "columns": [
+   "Nivel",
+   "Qué incluye",
+   "Quién instala",
+   "Qué solicitar"
+  ],
+  "rows": [
+   [
+    "Decoración blanda",
+    "Gráficos, formas blandas de planetas",
+    "Proveedor del equipo",
+    "Información de material y método de fijación"
+   ],
+   [
+    "Tematización estructural",
+    "Torre cohete, paneles de estación sobre la estructura",
+    "Proveedor del equipo",
+    "Planos que distingan estructura y paneles"
+   ],
+   [
+    "Eléctrico / interactivo",
+    "Luces, proyección, juegos interactivos",
+    "Proveedor o electricista local",
+    "Necesidades eléctricas, alcance de instalación, responsable de servicio"
+   ],
+   [
+    "Iluminación del local",
+    "Nivel general de iluminación",
+    "Contratista de obra",
+    "Plan de iluminación que mantenga visibles las áreas de juego"
+   ]
+  ],
+  "tableTitle": "Niveles de configuración de la temática espacial",
+  "tableNote": "Guía de planificación; no es una declaración universal de capacidad, precio, rentabilidad o cumplimiento. Confirme planos, documentos y requisitos locales del proyecto antes de pedir.",
+  "faq": [
+   {
+    "title": "¿Necesitamos proyección interactiva?",
+    "desc": "No. Una temática espacial funciona solo con estructura y decoración; los sistemas interactivos son una capa opcional."
+   },
+   {
+    "title": "¿Quién mantiene las luces de la estructura?",
+    "desc": "Acuérdelo en la cotización: piezas del proveedor, instalación por electricista local y responsable de servicio del local."
+   },
+   {
+    "title": "¿Puede la sala estar oscura para crear efecto?",
+    "desc": "Mantenga el área de juego bien iluminada para supervisar; use el color en lugar de la oscuridad."
+   },
+   {
+    "title": "¿El proyecto espacial de un competidor prueba que hay demanda?",
+    "desc": "No. Base sus decisiones en su propio local y en la investigación de su público."
+   }
+  ],
+  "imageAlt": "Parque interior con temática espacial, torre cohete y toboganes — render conceptual 3D ilustrativo",
+  "captions": [
+   "Concepto de temática espacial; no es un proyecto terminado.",
+   "Referencia de cohete y módulos de estación.",
+   "Referencia de zona planetaria."
+  ],
+  "ui": {
+   "home": "Inicio",
+   "products": "Productos",
+   "design": "Solicitar una conversación de diseño 3D",
+   "whatsapp": "Chatear por WhatsApp",
+   "compare": "Comparar opciones",
+   "gallery": "Referencias de diseño",
+   "relatedTitle": "Guías de planificación relacionadas",
+   "faqTitle": "Preguntas de compradores",
+   "sourcesTitle": "Fuentes y alcance",
+   "sourcesIntro": "Las fuentes enlazadas explican su propio alcance técnico o jurisdiccional. No son certificados de producto. Las recomendaciones de compra de esta página son orientación de planificación; solicite una revisión específica del proyecto.",
+   "updated": "Actualizado el 3 de diciembre de 2026",
+   "author": "NinescapeLand · Planificación de juego comercial",
+   "imageNote": "Las imágenes son renders conceptuales 3D ilustrativos de posibles configuraciones, no proyectos terminados de clientes ni pruebas de cumplimiento.",
+   "inquiryIntro": "Envíe los planos del local, la altura de techo, el país y los usuarios previstos para una conversación específica del proyecto."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Diseño de parques infantiles temáticos"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Equipos de juego blando"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Especificación de seguridad para equipos de juego blando cerrados",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Define el alcance de los equipos de juego blando cerrados; confirme qué edición y documentos aplican a su proyecto."
+   },
+   {
+    "label": "Manual de seguridad de parques infantiles públicos",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Guía de EE. UU. para parques públicos; útil para el vocabulario de riesgos, no es un certificado de ningún producto."
+   },
+   {
+    "label": "NFPA 101 Código de Seguridad Humana",
+    "publisher": "National Fire Protection Association",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "note": "Ejemplo de código de seguridad en edificios; las autoridades locales de incendios y edificación deciden qué aplica."
+   }
+  ],
+  "checklistTitle": "Información a enviar antes del diseño",
+  "checklist": [
+   "Planta y altura libre medida.",
+   "Si desea sistemas interactivos o de iluminación.",
+   "Requisitos locales de instalación eléctrica.",
+   "Grupos de edad objetivo."
+  ]
+ },
+ "commercial-role-play-town-equipment": {
+  "slug": "commercial-role-play-town-equipment",
+  "title": "Equipos comerciales de pueblo de juego de roles",
+  "metaTitle": "Equipos comerciales de pueblo de juego de roles",
+  "metaDescription": "Planifique un pueblo comercial de juego de roles: estaciones tipo tienda, calle, mostradores, accesorios y almacenaje, con visibilidad y registro de reposición.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Juego simbólico · Configuración de equipos",
+  "intro": "Un pueblo de juego de roles es un conjunto de estaciones a escala infantil —tienda, cocina, estación de bomberos y similares— dispuestas a lo largo de una pequeña calle. En un local comercial, el trabajo consiste en elegir estaciones, mantenerlas visibles y gestionar los accesorios que se pierden o se desgastan.",
+  "answerQuestion": "¿Qué debe incluir la lista de equipos de un pueblo comercial de juego de roles?",
+  "answer": "Enumere cada estación con su tamaño, mostradores y elementos fijos, los accesorios sueltos suministrados, su almacenaje y el registro de reposición. Añada la distribución de la calle con la visibilidad desde el punto de supervisión. Confirme los tipos de estación y los accesorios con la gama real del proveedor antes de pedir.",
+  "frameworkTitle": "Elabore la lista del pueblo",
+  "framework": [
+   {
+    "title": "Elija las estaciones",
+    "desc": "Seleccione estaciones adecuadas para su público y superficie; confirme que cada una está en la gama del proveedor."
+   },
+   {
+    "title": "Diseñe la calle",
+    "desc": "Disponga fachadas abiertas a lo largo de un pasillo para que el personal vea el interior de cada estación."
+   },
+   {
+    "title": "Separe elementos fijos y sueltos",
+    "desc": "Mostradores y accesorios de montaje son fijos; los accesorios de juego son piezas sueltas con su propia lista."
+   },
+   {
+    "title": "Planifique almacenaje y reposición",
+    "desc": "Dé a cada estación un almacenaje y un registro de recuento y reposición de accesorios."
+   }
+  ],
+  "equipmentTitle": "Tipos de estación a considerar",
+  "equipment": [
+   {
+    "title": "Tienda",
+    "desc": "Mostrador, estanterías y productos de juego."
+   },
+   {
+    "title": "Cocina",
+    "desc": "Mobiliario de cocina a escala infantil y comida de juguete."
+   },
+   {
+    "title": "Estación de bomberos",
+    "desc": "Fachada temática y almacenaje de disfraces."
+   },
+   {
+    "title": "Taller o garaje",
+    "desc": "Panel de herramientas fijo y vehículos de juego."
+   }
+  ],
+  "columns": [
+   "Opción",
+   "Datos necesarios",
+   "Visibilidad",
+   "Accesorios y mantenimiento"
+  ],
+  "rows": [
+   [
+    "Estación única",
+    "Espacio de pared, grupo de edad",
+    "Sencilla",
+    "Una lista de accesorios y un mueble de almacenaje"
+   ],
+   [
+    "Calle pequeña (3–4 estaciones)",
+    "Superficie, ancho del pasillo",
+    "Fachadas abiertas a lo largo de un recorrido",
+    "Lista de accesorios por estación"
+   ],
+   [
+    "Pueblo completo",
+    "Plano de distribución, tema",
+    "Plan de puntos de supervisión",
+    "Registros por estación y calendario de reposición"
+   ],
+   [
+    "Combinado con juego blando",
+    "Límites de zona",
+    "Separación clara del juego activo",
+    "Limpieza y revisiones separadas"
+   ]
+  ],
+  "tableTitle": "Estación única vs pueblo de varias estaciones",
+  "tableNote": "Guía de planificación; no es una declaración universal de capacidad, precio, rentabilidad o cumplimiento. Confirme planos, documentos y requisitos locales del proyecto antes de pedir.",
+  "faq": [
+   {
+    "title": "¿Pueden suministrar todos los tipos de estación?",
+    "desc": "Los pueblos de juego de roles se pueden diseñar y suministrar; confirme cada estación y accesorio con la información de producto antes de pedir."
+   },
+   {
+    "title": "¿Cómo gestionamos los accesorios perdidos?",
+    "desc": "Lleve un recuento por estación y pida reposiciones a partir de la lista de accesorios."
+   },
+   {
+    "title": "¿El juego de roles garantiza resultados de aprendizaje?",
+    "desc": "No. Describimos equipos y distribución, no resultados educativos ni de ingresos."
+   },
+   {
+    "title": "¿Puede un pueblo unirse a un área de juego blando existente?",
+    "desc": "Sí, con un límite claro para que el juego activo no atraviese las estaciones."
+   }
+  ],
+  "imageAlt": "Pueblo comercial de juego de roles con tienda, cocina y estación de bomberos — render conceptual 3D ilustrativo",
+  "captions": [
+   "Concepto de pueblo de roles; estaciones a confirmar por proyecto.",
+   "Referencia de calle y fachadas.",
+   "Referencia de almacenaje."
+  ],
+  "ui": {
+   "home": "Inicio",
+   "products": "Productos",
+   "design": "Solicitar una conversación de diseño 3D",
+   "whatsapp": "Chatear por WhatsApp",
+   "compare": "Comparar opciones",
+   "gallery": "Referencias de diseño",
+   "relatedTitle": "Guías de planificación relacionadas",
+   "faqTitle": "Preguntas de compradores",
+   "sourcesTitle": "Fuentes y alcance",
+   "sourcesIntro": "Las fuentes enlazadas explican su propio alcance técnico o jurisdiccional. No son certificados de producto. Las recomendaciones de compra de esta página son orientación de planificación; solicite una revisión específica del proyecto.",
+   "updated": "Actualizado el 3 de diciembre de 2026",
+   "author": "NinescapeLand · Planificación de juego comercial",
+   "imageNote": "Las imágenes son renders conceptuales 3D ilustrativos de posibles configuraciones, no proyectos terminados de clientes ni pruebas de cumplimiento.",
+   "inquiryIntro": "Envíe los planos del local, la altura de techo, el país y los usuarios previstos para una conversación específica del proyecto."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Diseño de parques infantiles temáticos"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Equipos de juego blando"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Manual de seguridad de parques infantiles públicos",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Guía de EE. UU. para parques públicos; útil para el vocabulario de riesgos, no es un certificado de ningún producto."
+   },
+   {
+    "label": "Guía de las normas de accesibilidad ADA — Áreas de juego",
+    "publisher": "U.S. Access Board",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "Guía de accesibilidad de EE. UU. para áreas de juego; otros países aplican sus propias normas."
+   }
+  ],
+  "checklistTitle": "Información a enviar antes de la cotización",
+  "checklist": [
+   "Superficie y ubicación dentro del local.",
+   "Estaciones preferidas.",
+   "Edades objetivo.",
+   "Plan de almacenaje y personal."
+  ]
+ },
+ "2000-sqm-indoor-playground-equipment-configuration": {
+  "slug": "2000-sqm-indoor-playground-equipment-configuration",
+  "title": "Configuración de equipos para parque infantil interior de 2000 m²",
+  "metaTitle": "Diseño de parque infantil interior de 2000 m²",
+  "metaDescription": "Compare configuraciones de equipos para un parque interior multizona de 2000 m²: zonas, datos del local, listas de equipos y alcance de instalación.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Grandes locales · Configuración de equipos",
+  "intro": "Para un local de unos 2.000 m², la comparación útil es entre combinaciones de equipos: por ejemplo, una estructura principal de juego blando con zonas de juego de roles y de pequeños, o una estructura principal con camas elásticas y un circuito de desafío. 2.000 m² es el escenario de esta página, no un tamaño mínimo.",
+  "answerQuestion": "¿Qué datos de equipos debe aportar un comprador antes de comparar dos conceptos multizona para un local de 2.000 m²?",
+  "answer": "Aporte la planta medida con columnas y alturas libres, entradas y salidas de emergencia, las edades que quiere atender y las zonas que está considerando. Con esto se pueden dibujar dos conceptos con sus listas de equipos y conexiones entre zonas, para comparar distribuciones reales en lugar de porcentajes.",
+  "frameworkTitle": "Compare conceptos con los mismos datos",
+  "framework": [
+   {
+    "title": "Mida el edificio",
+    "desc": "Columnas, altura libre por crujía, puertas y salidas determinan dónde puede ir el equipo alto."
+   },
+   {
+    "title": "Elija zonas candidatas",
+    "desc": "Elija entre equipos existentes: estructura de juego blando, camas elásticas, circuito ninja, zona de pequeños, pueblo de juego de roles."
+   },
+   {
+    "title": "Dibuje dos conceptos",
+    "desc": "Dibuje cada combinación a la misma escala con su lista de equipos."
+   },
+   {
+    "title": "Compare las interfaces",
+    "desc": "Revise pasillos, límites de zona, puntos de supervisión y secuencia de instalación."
+   }
+  ],
+  "equipmentTitle": "Zonas candidatas",
+  "equipment": [
+   {
+    "title": "Estructura principal de juego blando",
+    "desc": "Estructura de varios niveles en la crujía más alta."
+   },
+   {
+    "title": "Zona de camas elásticas",
+    "desc": "Pistas de camas elásticas con entrada y supervisión propias."
+   },
+   {
+    "title": "Circuito ninja o de desafío",
+    "desc": "Circuito de obstáculos para niños mayores y adolescentes."
+   },
+   {
+    "title": "Pequeños y juego de roles",
+    "desc": "Zona baja y pueblo de juego simbólico cerca de los asientos."
+   }
+  ],
+  "columns": [
+   "Concepto",
+   "Datos del local",
+   "Lista de equipos",
+   "Interfaces y responsabilidades"
+  ],
+  "rows": [
+   [
+    "A: Juego blando + roles + pequeños",
+    "Altura libre para la estructura principal",
+    "Estructura, estaciones del pueblo, conjunto para pequeños",
+    "El proveedor diseña los equipos; el local se encarga de las obras"
+   ],
+   [
+    "B: Juego blando + camas elásticas + desafío",
+    "Alturas de crujía para camas elásticas y circuito",
+    "Estructura, pistas de camas elásticas, circuito",
+    "Zonas y puntos de supervisión separados"
+   ],
+   [
+    "Ambos",
+    "Salidas, columnas, instalaciones",
+    "Desglosada por zona",
+    "Secuencia de instalación acordada en la cotización"
+   ],
+   [
+    "No incluido aquí",
+    "—",
+    "Arcades, atracciones, equipos médicos",
+    "Fuera del alcance de esta página"
+   ]
+  ],
+  "tableTitle": "Concepto A vs concepto B — escenario de 2000 m²",
+  "tableNote": "Guía de planificación; no es una declaración universal de capacidad, precio, rentabilidad o cumplimiento. Confirme planos, documentos y requisitos locales del proyecto antes de pedir.",
+  "faq": [
+   {
+    "title": "¿Se requieren 2.000 m²?",
+    "desc": "No. Es el tamaño de ejemplo para esta comparación; locales más pequeños o más grandes siguen los mismos datos."
+   },
+   {
+    "title": "¿Qué parte de la superficie debe ocupar cada zona?",
+    "desc": "No hay un porcentaje universal. Depende de su edificio, su público y los equipos elegidos."
+   },
+   {
+    "title": "¿Pueden indicar un periodo de recuperación de la inversión?",
+    "desc": "No. Aportamos planos de equipos y cotizaciones desglosadas; las proyecciones de negocio corresponden a su propio plan."
+   },
+   {
+    "title": "¿La imagen es un proyecto terminado?",
+    "desc": "No. Es un render conceptual 3D de una posible configuración."
+   }
+  ],
+  "imageAlt": "Parque infantil interior multizona de 2000 m² con juego blando, camas elásticas y zona de pequeños — render conceptual 3D ilustrativo",
+  "captions": [
+   "Concepto multizona; no es un proyecto terminado de 2000 m².",
+   "Referencia de estructura principal.",
+   "Referencia de conexión entre zonas."
+  ],
+  "ui": {
+   "home": "Inicio",
+   "products": "Productos",
+   "design": "Solicitar una conversación de diseño 3D",
+   "whatsapp": "Chatear por WhatsApp",
+   "compare": "Comparar opciones",
+   "gallery": "Referencias de diseño",
+   "relatedTitle": "Guías de planificación relacionadas",
+   "faqTitle": "Preguntas de compradores",
+   "sourcesTitle": "Fuentes y alcance",
+   "sourcesIntro": "Las fuentes enlazadas explican su propio alcance técnico o jurisdiccional. No son certificados de producto. Las recomendaciones de compra de esta página son orientación de planificación; solicite una revisión específica del proyecto.",
+   "updated": "Actualizado el 3 de diciembre de 2026",
+   "author": "NinescapeLand · Planificación de juego comercial",
+   "imageNote": "Las imágenes son renders conceptuales 3D ilustrativos de posibles configuraciones, no proyectos terminados de clientes ni pruebas de cumplimiento.",
+   "inquiryIntro": "Envíe los planos del local, la altura de techo, el país y los usuarios previstos para una conversación específica del proyecto."
+  },
+  "parents": [
+   {
+    "slug": "complete-indoor-play-center-solutions",
+    "label": "Soluciones completas para centros de juego interior"
+   },
+   {
+    "slug": "indoor-playground-business-plan",
+    "label": "Plan de negocio de parque infantil interior"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Especificación de seguridad para equipos de juego blando cerrados",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Define el alcance de los equipos de juego blando cerrados; confirme qué edición y documentos aplican a su proyecto."
+   },
+   {
+    "label": "ASTM F2970 Práctica estándar para pistas de camas elásticas",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f2970-22.html",
+    "note": "Referencia de alcance para pistas de camas elásticas; no fija la distribución del local."
+   },
+   {
+    "label": "NFPA 101 Código de Seguridad Humana",
+    "publisher": "National Fire Protection Association",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "note": "Ejemplo de código de seguridad en edificios; las autoridades locales de incendios y edificación deciden qué aplica."
+   }
+  ],
+  "checklistTitle": "Información a enviar antes de los conceptos",
+  "checklist": [
+   "Planta medida con columnas y salidas.",
+   "Altura libre de cada crujía.",
+   "Zonas que desea comparar.",
+   "Grupos de edad objetivo."
+  ]
+ }
+}

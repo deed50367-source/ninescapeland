@@ -1,0 +1,796 @@
+{
+ "commercial-indoor-jungle-gym-equipment": {
+  "slug": "commercial-indoor-jungle-gym-equipment",
+  "title": "Commercial Indoor Jungle Gym Equipment",
+  "metaTitle": "Commercial Indoor Jungle Gym Equipment",
+  "metaDescription": "Compare commercial indoor jungle gym configurations by clear height, levels, connections, access and documents before requesting a project quotation.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Commercial Play · Equipment Selection",
+  "intro": "A commercial indoor jungle gym is a multi-level contained play structure built for continuous public use, not a larger home climbing frame. Its configuration depends on the venue's clear height, obstacles, intended age groups and maintenance access.",
+  "answerQuestion": "What should a buyer verify before choosing a commercial indoor jungle gym for a low-ceiling venue?",
+  "answer": "Start with measured clear height under beams, ducts and lights, then decide the number of levels, the slide and tube connections, and adult access routes. Ask for a drawing of the complete configuration and the documents that apply to the components quoted, rather than a height or capacity figure taken from another project.",
+  "frameworkTitle": "Plan the Structure Around the Site",
+  "framework": [
+   {
+    "title": "Measure the real clear height",
+    "desc": "Record the lowest point under beams, sprinklers, ducts and lighting, plus column positions. The structure's top level and roof netting are set from this measurement."
+   },
+   {
+    "title": "Choose levels and play routes",
+    "desc": "Decide single-level or multi-level layouts, then how climbing, tunnels and slides connect so children move in one direction instead of meeting at bottlenecks."
+   },
+   {
+    "title": "Keep adult access open",
+    "desc": "Mark routes for staff to reach each level for supervision, help and cleaning. Access should not depend on removing panels."
+   },
+   {
+    "title": "Define what the quotation covers",
+    "desc": "List frame, platforms, padding, netting, slides, tubes, flooring and installation as separate lines so offers can be compared."
+   }
+  ],
+  "equipmentTitle": "Main Components to Specify",
+  "equipment": [
+   {
+    "title": "Frame and platforms",
+    "desc": "Steel frame finish, platform size and deck covering, with the drawing showing fixing points to the floor."
+   },
+   {
+    "title": "Netting and padding",
+    "desc": "Mesh type, enclosure areas and pad coverage at posts and edges; ask for material information per component."
+   },
+   {
+    "title": "Slides and tubes",
+    "desc": "Slide type, exit area and tube connections between levels, matched to the ceiling and footprint."
+   },
+   {
+    "title": "Toddler and low zone",
+    "desc": "A separate low area for younger children with its own entry so they are not routed through upper levels."
+   }
+  ],
+  "columns": [
+   "Topic",
+   "Commercial structure",
+   "Home climbing frame",
+   "What to request"
+  ],
+  "rows": [
+   [
+    "Intended use",
+    "Continuous public use, supervised venue",
+    "Private, occasional use",
+    "Stated intended user ages and setting"
+   ],
+   [
+    "Drawings",
+    "Site-specific layout and elevation",
+    "Fixed catalogue size",
+    "Plan and elevation with measured clear height"
+   ],
+   [
+    "Materials",
+    "Specified per component",
+    "Generic",
+    "Material information for frame, padding and netting"
+   ],
+   [
+    "Installation & service",
+    "Installation scope, spare parts and inspection guidance",
+    "Self-assembly",
+    "Installation method, spare-parts list, maintenance manual"
+   ]
+  ],
+  "tableTitle": "Commercial vs Home Climbing Frame — Buyer Comparison",
+  "tableNote": "Planning guidance, not a universal capacity, price, return or compliance statement. Confirm project-specific drawings, documents and local requirements before ordering.",
+  "faq": [
+   {
+    "title": "Is there a minimum ceiling height?",
+    "desc": "No single figure applies. The number of levels and roof netting are designed from your measured clear height and obstacles."
+   },
+   {
+    "title": "Can an existing structure be extended later?",
+    "desc": "Often, if the original drawings and component system are known. Keep the layout and component list so additions can be matched."
+   },
+   {
+    "title": "Which documents should come with the quotation?",
+    "desc": "Layout and elevation drawings, a component list, material information and the testing documents relevant to the quoted components. Sales provide these during project follow-up."
+   },
+   {
+    "title": "How long does design take?",
+    "desc": "It depends on how complete the site information is. Send measured drawings and photos to start a 3D concept discussion."
+   }
+  ],
+  "imageAlt": "Commercial indoor jungle gym with tube slide, netting and climbing levels — illustrative 3D concept render",
+  "captions": [
+   "Multi-level contained structure concept; configuration only.",
+   "Slide and tube connection reference.",
+   "Netting and padding reference."
+  ],
+  "ui": {
+   "home": "Home",
+   "products": "Products",
+   "design": "Request a 3D Design Discussion",
+   "whatsapp": "Chat on WhatsApp",
+   "compare": "Compare Options",
+   "gallery": "Design References",
+   "relatedTitle": "Related Planning Guides",
+   "faqTitle": "Buyer Questions",
+   "sourcesTitle": "Sources & Scope",
+   "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement recommendations on this page are planning guidance; obtain a project-specific review.",
+   "updated": "Updated December 3, 2026",
+   "author": "NinescapeLand · Commercial Play Planning",
+   "imageNote": "Images are illustrative 3D concept renders of possible configurations, not completed customer projects or compliance evidence.",
+   "inquiryIntro": "Send your site drawings, ceiling height, country and intended users for a project-specific discussion."
+  },
+  "parents": [
+   {
+    "slug": "products/indoor-playground",
+    "label": "Indoor Playground Equipment"
+   },
+   {
+    "slug": "commercial-indoor-playground-tunnels-and-tubes",
+    "label": "Commercial Play Tunnels & Tubes"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Standard Safety Performance Specification for Soft Contained Play Equipment",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Defines the scope of soft contained play equipment; confirm which edition and documents apply to your project."
+   },
+   {
+    "label": "Public Playground Safety Handbook",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "US public playground guidance; useful for hazard vocabulary, not a certificate for any product."
+   },
+   {
+    "label": "Guide to the ADA Accessibility Standards — Play Areas",
+    "publisher": "U.S. Access Board",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "US accessibility guidance for play areas; other countries apply their own rules."
+   }
+  ],
+  "checklistTitle": "Information to Send Before Quotation",
+  "checklist": [
+   "Floor plan with columns, doors and measured clear height.",
+   "Intended age groups and expected use pattern.",
+   "Preferred levels, slides and themed elements.",
+   "Country and any local review the venue must pass."
+  ]
+ },
+ "pirate-ship-themed-indoor-playground-equipment": {
+  "slug": "pirate-ship-themed-indoor-playground-equipment",
+  "title": "Pirate Ship Themed Indoor Playground Equipment",
+  "metaTitle": "Pirate Ship Indoor Playground Equipment",
+  "metaDescription": "Plan pirate ship indoor playground equipment: playable hull, boarding nets, slides and decoration, with sightlines, maintenance access and quotation scope.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Themed Play · Equipment Configuration",
+  "intro": "A pirate ship playground works when the ship is part of the play route — boarding nets, decks, bridges and slides — rather than a painted backdrop. The design separates playable structure from decoration so each can be specified, priced and maintained.",
+  "answerQuestion": "How can a pirate-themed indoor playground preserve staff sightlines and maintenance access?",
+  "answer": "Keep the hull open enough for staff to see decks from the floor, place solid decorative panels only where they do not block views, and plan access doors or routes to every deck. Specify playable parts and decorative parts separately so decoration never hides a structure that needs inspection.",
+  "frameworkTitle": "Turn the Theme into a Play Route",
+  "framework": [
+   {
+    "title": "Start from the play route",
+    "desc": "Map boarding, deck, bridge and slide exits first, then shape the hull around that route."
+   },
+   {
+    "title": "Separate play and decoration",
+    "desc": "Mark which parts children climb on and which are panels, masts or props that are only visual."
+   },
+   {
+    "title": "Protect sightlines",
+    "desc": "Use netting and open rails on decks; reserve solid hull panels for areas staff can still view."
+   },
+   {
+    "title": "Use an original theme",
+    "desc": "Use a generic pirate theme or one you hold rights for; do not copy film or brand characters."
+   }
+  ],
+  "equipmentTitle": "Ship Elements to Specify",
+  "equipment": [
+   {
+    "title": "Playable hull and decks",
+    "desc": "Deck levels, enclosure, padding and the connection to slides and bridges."
+   },
+   {
+    "title": "Boarding and climbing",
+    "desc": "Boarding nets, ramps or climbers with their entry and exit areas."
+   },
+   {
+    "title": "Bridges and slides",
+    "desc": "Rope or panel bridges and slide types, placed to avoid crossing flows."
+   },
+   {
+    "title": "Low area for young children",
+    "desc": "A shallow 'shore' or bow zone with low features and separate entry."
+   }
+  ],
+  "columns": [
+   "Element",
+   "Playable structure",
+   "Decoration only",
+   "Quotation & maintenance"
+  ],
+  "rows": [
+   [
+    "Hull",
+    "Decks, enclosure and padding",
+    "Outer shaped panels",
+    "List separately; inspect fixings of both"
+   ],
+   [
+    "Mast & sails",
+    "Climbable only if designed as structure",
+    "Visual mast or fabric",
+    "Confirm which is load-bearing"
+   ],
+   [
+    "Bridges",
+    "Rope/panel bridges between decks",
+    "Rails styled as rigging",
+    "Inspection points on drawings"
+   ],
+   [
+    "Props",
+    "Interactive wheel or telescope fixed in place",
+    "Barrels, flags, signs",
+    "Fixing method and material for each"
+   ]
+  ],
+  "tableTitle": "Playable Structure vs Decoration — Pirate Ship Scope",
+  "tableNote": "Planning guidance, not a universal capacity, price, return or compliance statement. Confirm project-specific drawings, documents and local requirements before ordering.",
+  "faq": [
+   {
+    "title": "Is a pirate ship suitable for small venues?",
+    "desc": "It can be scaled down to a single-deck ship with a slide; the drawing should show how it fits your floor and ceiling."
+   },
+   {
+    "title": "Can we use a famous film pirate?",
+    "desc": "Only with a licence from the rights holder. We design original generic pirate themes."
+   },
+   {
+    "title": "Are the decorative panels part of the safety documents?",
+    "desc": "Ask for material information for decorative panels too, because they are installed in the play area."
+   },
+   {
+    "title": "Can the theme be changed later?",
+    "desc": "Decorative panels can be replaced more easily than structure; plan that in the quotation."
+   }
+  ],
+  "imageAlt": "Pirate ship themed indoor playground with boarding nets and slide — illustrative 3D concept render",
+  "captions": [
+   "Original pirate ship concept; not a completed project.",
+   "Deck, net and slide route reference.",
+   "Low area reference."
+  ],
+  "ui": {
+   "home": "Home",
+   "products": "Products",
+   "design": "Request a 3D Design Discussion",
+   "whatsapp": "Chat on WhatsApp",
+   "compare": "Compare Options",
+   "gallery": "Design References",
+   "relatedTitle": "Related Planning Guides",
+   "faqTitle": "Buyer Questions",
+   "sourcesTitle": "Sources & Scope",
+   "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement recommendations on this page are planning guidance; obtain a project-specific review.",
+   "updated": "Updated December 3, 2026",
+   "author": "NinescapeLand · Commercial Play Planning",
+   "imageNote": "Images are illustrative 3D concept renders of possible configurations, not completed customer projects or compliance evidence.",
+   "inquiryIntro": "Send your site drawings, ceiling height, country and intended users for a project-specific discussion."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Themed Indoor Playground Design"
+   },
+   {
+    "slug": "products/indoor-playground",
+    "label": "Indoor Playground Equipment"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Standard Safety Performance Specification for Soft Contained Play Equipment",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Defines the scope of soft contained play equipment; confirm which edition and documents apply to your project."
+   },
+   {
+    "label": "Public Playground Safety Handbook",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "US public playground guidance; useful for hazard vocabulary, not a certificate for any product."
+   },
+   {
+    "label": "Intellectual property and character merchandising",
+    "publisher": "World Intellectual Property Organization",
+    "url": "https://www.wipo.int/copyright/en/",
+    "note": "General copyright information; licensing questions for a specific theme need professional advice."
+   }
+  ],
+  "checklistTitle": "Information to Send Before Design",
+  "checklist": [
+   "Floor plan and measured clear height.",
+   "Which ages the ship should serve.",
+   "Theme style references you own or may use.",
+   "Any decoration materials the local reviewer requires."
+  ]
+ },
+ "space-themed-indoor-playground-equipment": {
+  "slug": "space-themed-indoor-playground-equipment",
+  "title": "Space Themed Indoor Playground Equipment",
+  "metaTitle": "Space Theme Indoor Playground Equipment",
+  "metaDescription": "Plan a space theme indoor playground: rocket entrances, station modules, slides and lighting, separating playable equipment from electrical systems.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Themed Play · Equipment Configuration",
+  "intro": "A space theme becomes play equipment when rocket towers, station modules and launch slides form the route children use. Lighting, projection and sound are separate electrical systems with their own installers and maintenance, and should not darken the play area.",
+  "answerQuestion": "Which parts of a space-themed playground are playable equipment and which are decoration or electrical systems?",
+  "answer": "Playable equipment is what children climb, crawl and slide on: rocket towers, station modules, tubes and slides. Decoration includes planets, panels and graphics. Lighting, projection and sound are electrical systems that need their own specification, installer and maintenance owner. Keep the venue bright enough for supervision.",
+  "frameworkTitle": "Plan Three Separate Layers",
+  "framework": [
+   {
+    "title": "Structure",
+    "desc": "Rocket entrance, station platforms, tubes and slides as one contained structure."
+   },
+   {
+    "title": "Decoration",
+    "desc": "Planets, panels and graphics fixed to the structure or walls, specified by material."
+   },
+   {
+    "title": "Electrical and interactive",
+    "desc": "Lighting, projection or interactive games specified with power, installation and service responsibilities."
+   },
+   {
+    "title": "Brightness and supervision",
+    "desc": "Do not rely on dark rooms or strong flashing effects; staff must see the play area clearly."
+   }
+  ],
+  "equipmentTitle": "Space Elements to Specify",
+  "equipment": [
+   {
+    "title": "Rocket entrance tower",
+    "desc": "A recognisable entry point that leads into the climbing route."
+   },
+   {
+    "title": "Station modules",
+    "desc": "Linked platforms and tunnels styled as a space station."
+   },
+   {
+    "title": "Launch slides",
+    "desc": "Slides placed so exits stay clear of entries."
+   },
+   {
+    "title": "Young children's planet zone",
+    "desc": "Low soft shapes in a separate area."
+   }
+  ],
+  "columns": [
+   "Level",
+   "What it includes",
+   "Who installs",
+   "What to request"
+  ],
+  "rows": [
+   [
+    "Soft decoration",
+    "Graphics, soft planet shapes",
+    "Equipment supplier",
+    "Material information and fixing method"
+   ],
+   [
+    "Structural theming",
+    "Rocket tower, station panels on structure",
+    "Equipment supplier",
+    "Drawings showing structure vs panels"
+   ],
+   [
+    "Electrical / interactive",
+    "Lights, projection, interactive games",
+    "Supplier or local electrician",
+    "Power needs, installation scope, service owner"
+   ],
+   [
+    "Venue lighting",
+    "General lighting level",
+    "Building contractor",
+    "Lighting plan keeping play areas visible"
+   ]
+  ],
+  "tableTitle": "Space Theme Configuration Levels",
+  "tableNote": "Planning guidance, not a universal capacity, price, return or compliance statement. Confirm project-specific drawings, documents and local requirements before ordering.",
+  "faq": [
+   {
+    "title": "Do we need interactive projection?",
+    "desc": "No. A space theme works with structure and decoration alone; interactive systems are an optional layer."
+   },
+   {
+    "title": "Who maintains lights on the structure?",
+    "desc": "Agree this in the quotation: supplier parts, local electrician installation and the venue's service owner."
+   },
+   {
+    "title": "Can the room be dark for effect?",
+    "desc": "Keep the play area well lit for supervision; use colour rather than darkness."
+   },
+   {
+    "title": "Is a competitor's space project proof of demand?",
+    "desc": "No. Base decisions on your own site and audience research."
+   }
+  ],
+  "imageAlt": "Space themed indoor playground with rocket tower and slides — illustrative 3D concept render",
+  "captions": [
+   "Space theme concept; not a completed project.",
+   "Rocket and station module reference.",
+   "Planet zone reference."
+  ],
+  "ui": {
+   "home": "Home",
+   "products": "Products",
+   "design": "Request a 3D Design Discussion",
+   "whatsapp": "Chat on WhatsApp",
+   "compare": "Compare Options",
+   "gallery": "Design References",
+   "relatedTitle": "Related Planning Guides",
+   "faqTitle": "Buyer Questions",
+   "sourcesTitle": "Sources & Scope",
+   "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement recommendations on this page are planning guidance; obtain a project-specific review.",
+   "updated": "Updated December 3, 2026",
+   "author": "NinescapeLand · Commercial Play Planning",
+   "imageNote": "Images are illustrative 3D concept renders of possible configurations, not completed customer projects or compliance evidence.",
+   "inquiryIntro": "Send your site drawings, ceiling height, country and intended users for a project-specific discussion."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Themed Indoor Playground Design"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Soft Play Equipment"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Standard Safety Performance Specification for Soft Contained Play Equipment",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Defines the scope of soft contained play equipment; confirm which edition and documents apply to your project."
+   },
+   {
+    "label": "Public Playground Safety Handbook",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "US public playground guidance; useful for hazard vocabulary, not a certificate for any product."
+   },
+   {
+    "label": "NFPA 101 Life Safety Code",
+    "publisher": "National Fire Protection Association",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "note": "Example of a building life-safety code; local fire and building authorities decide what applies."
+   }
+  ],
+  "checklistTitle": "Information to Send Before Design",
+  "checklist": [
+   "Floor plan and measured clear height.",
+   "Whether you want interactive or lighting systems.",
+   "Local electrical installation requirements.",
+   "Target age groups."
+  ]
+ },
+ "commercial-role-play-town-equipment": {
+  "slug": "commercial-role-play-town-equipment",
+  "title": "Commercial Role Play Town Equipment",
+  "metaTitle": "Commercial Role Play Town Equipment",
+  "metaDescription": "Plan commercial role play town equipment: storefront stations, street layout, counters, props and storage, with sightlines and replacement records.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Pretend Play · Equipment Configuration",
+  "intro": "A role play town is a set of child-scale stations — shop, kitchen, fire station and similar — arranged along a small street. For a commercial venue the work is choosing stations, keeping them visible, and managing the props that go missing or wear out.",
+  "answerQuestion": "What should be included in a commercial role play town equipment schedule?",
+  "answer": "List each station with its size, counters and fixed features, the loose props supplied, storage for those props and the replacement record. Add the street layout showing sightlines from the supervision point. Confirm station types and prop items against the supplier's actual product range before ordering.",
+  "frameworkTitle": "Build the Town Schedule",
+  "framework": [
+   {
+    "title": "Choose stations",
+    "desc": "Select stations that suit your audience and floor area; confirm each one is in the supplier's range."
+   },
+   {
+    "title": "Lay out the street",
+    "desc": "Arrange open storefronts along a walkway so staff can see into every station."
+   },
+   {
+    "title": "Separate fixed and loose items",
+    "desc": "Counters and fittings are fixed; props are loose items with their own list."
+   },
+   {
+    "title": "Plan storage and replacement",
+    "desc": "Give each station storage and a record of prop counts and replacements."
+   }
+  ],
+  "equipmentTitle": "Station Types to Consider",
+  "equipment": [
+   {
+    "title": "Shop",
+    "desc": "Counter, shelves and play goods."
+   },
+   {
+    "title": "Kitchen",
+    "desc": "Child-scale kitchen fittings and play food."
+   },
+   {
+    "title": "Fire station",
+    "desc": "Themed front and dress-up storage."
+   },
+   {
+    "title": "Workshop or garage",
+    "desc": "Fixed tool board and play vehicles."
+   }
+  ],
+  "columns": [
+   "Option",
+   "Inputs needed",
+   "Visibility",
+   "Props & maintenance"
+  ],
+  "rows": [
+   [
+    "Single station",
+    "Wall space, age group",
+    "Simple",
+    "One prop list and storage unit"
+   ],
+   [
+    "Small street (3–4 stations)",
+    "Floor area, walkway width",
+    "Open fronts along one route",
+    "Prop list per station"
+   ],
+   [
+    "Full town",
+    "Layout drawing, theme",
+    "Supervision point plan",
+    "Station records and replacement schedule"
+   ],
+   [
+    "Combined with soft play",
+    "Zone boundaries",
+    "Clear separation from active play",
+    "Separate cleaning and checks"
+   ]
+  ],
+  "tableTitle": "Single Station vs Multi-Station Town",
+  "tableNote": "Planning guidance, not a universal capacity, price, return or compliance statement. Confirm project-specific drawings, documents and local requirements before ordering.",
+  "faq": [
+   {
+    "title": "Can you supply every station type?",
+    "desc": "Role play towns can be designed and supplied; confirm each station and prop item against product information before ordering."
+   },
+   {
+    "title": "How do we handle missing props?",
+    "desc": "Keep a count per station and order replacements from the prop list."
+   },
+   {
+    "title": "Does role play guarantee learning outcomes?",
+    "desc": "No. We describe equipment and layout, not educational or income results."
+   },
+   {
+    "title": "Can a town join an existing soft play area?",
+    "desc": "Yes, with a clear boundary so active play does not run through stations."
+   }
+  ],
+  "imageAlt": "Commercial role play town with shop, kitchen and fire station fronts — illustrative 3D concept render",
+  "captions": [
+   "Role play town concept; stations to be confirmed per project.",
+   "Street and storefront reference.",
+   "Storage reference."
+  ],
+  "ui": {
+   "home": "Home",
+   "products": "Products",
+   "design": "Request a 3D Design Discussion",
+   "whatsapp": "Chat on WhatsApp",
+   "compare": "Compare Options",
+   "gallery": "Design References",
+   "relatedTitle": "Related Planning Guides",
+   "faqTitle": "Buyer Questions",
+   "sourcesTitle": "Sources & Scope",
+   "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement recommendations on this page are planning guidance; obtain a project-specific review.",
+   "updated": "Updated December 3, 2026",
+   "author": "NinescapeLand · Commercial Play Planning",
+   "imageNote": "Images are illustrative 3D concept renders of possible configurations, not completed customer projects or compliance evidence.",
+   "inquiryIntro": "Send your site drawings, ceiling height, country and intended users for a project-specific discussion."
+  },
+  "parents": [
+   {
+    "slug": "themed-indoor-playground-design",
+    "label": "Themed Indoor Playground Design"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Soft Play Equipment"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Public Playground Safety Handbook",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "US public playground guidance; useful for hazard vocabulary, not a certificate for any product."
+   },
+   {
+    "label": "Guide to the ADA Accessibility Standards — Play Areas",
+    "publisher": "U.S. Access Board",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "US accessibility guidance for play areas; other countries apply their own rules."
+   }
+  ],
+  "checklistTitle": "Information to Send Before Quotation",
+  "checklist": [
+   "Floor area and position in the venue.",
+   "Preferred stations.",
+   "Target ages.",
+   "Storage and staffing plan."
+  ]
+ },
+ "2000-sqm-indoor-playground-equipment-configuration": {
+  "slug": "2000-sqm-indoor-playground-equipment-configuration",
+  "title": "2000 sqm Indoor Playground Equipment Configuration",
+  "metaTitle": "2000 sqm Indoor Playground Design",
+  "metaDescription": "Compare equipment configurations for a 2000 sqm multi-zone indoor playground: zone choices, site inputs, equipment lists and installation scope.",
+  "publishedDate": "2026-12-03",
+  "kicker": "Large Venues · Equipment Configuration",
+  "intro": "For a venue of around 2,000 sqm, the useful comparison is between equipment combinations — for example a main soft play structure with role play and toddler zones, or a main structure with trampolines and a challenge course. 2,000 sqm is the scenario on this page, not a minimum size.",
+  "answerQuestion": "What equipment inputs should a buyer provide before comparing two multi-zone concepts for a 2,000 sqm venue?",
+  "answer": "Provide the measured floor plan with columns and clear heights, entrances and fire exits, the age groups you want to serve, and which zones you are considering. With these, two concepts can be drawn with their equipment lists and zone connections, so you compare real layouts rather than percentages.",
+  "frameworkTitle": "Compare Concepts on the Same Inputs",
+  "framework": [
+   {
+    "title": "Measure the building",
+    "desc": "Columns, clear height per bay, doors and exits decide where tall equipment can go."
+   },
+   {
+    "title": "Choose zone candidates",
+    "desc": "Pick from existing equipment: soft play structure, trampolines, ninja course, toddler area, role play town."
+   },
+   {
+    "title": "Draw two concepts",
+    "desc": "Draw each combination at the same scale with its equipment list."
+   },
+   {
+    "title": "Compare interfaces",
+    "desc": "Check walkways, zone boundaries, supervision points and installation sequence."
+   }
+  ],
+  "equipmentTitle": "Candidate Zones",
+  "equipment": [
+   {
+    "title": "Main soft play structure",
+    "desc": "Multi-level structure placed in the highest bay."
+   },
+   {
+    "title": "Trampoline zone",
+    "desc": "Trampoline courts with their own entry and supervision."
+   },
+   {
+    "title": "Ninja or challenge course",
+    "desc": "Obstacle course for older children and teens."
+   },
+   {
+    "title": "Toddler and role play",
+    "desc": "Low zone and pretend play town near seating."
+   }
+  ],
+  "columns": [
+   "Concept",
+   "Site inputs",
+   "Equipment list",
+   "Interfaces & responsibilities"
+  ],
+  "rows": [
+   [
+    "A: Soft play + role play + toddler",
+    "Clear height for main structure",
+    "Structure, town stations, toddler set",
+    "Supplier designs equipment; venue handles building works"
+   ],
+   [
+    "B: Soft play + trampolines + challenge",
+    "Bay heights for trampolines and course",
+    "Structure, trampoline courts, course",
+    "Separate zones and supervision points"
+   ],
+   [
+    "Both",
+    "Exits, columns, services",
+    "Itemised per zone",
+    "Installation sequence agreed in quotation"
+   ],
+   [
+    "Not included here",
+    "—",
+    "Arcades, rides, medical equipment",
+    "Out of this page's scope"
+   ]
+  ],
+  "tableTitle": "Concept A vs Concept B — 2000 sqm Scenario",
+  "tableNote": "Planning guidance, not a universal capacity, price, return or compliance statement. Confirm project-specific drawings, documents and local requirements before ordering.",
+  "faq": [
+   {
+    "title": "Is 2,000 sqm required?",
+    "desc": "No. It is the example size for this comparison; smaller and larger sites follow the same inputs."
+   },
+   {
+    "title": "What share of floor should each zone take?",
+    "desc": "There is no universal percentage. It follows your building, audience and chosen equipment."
+   },
+   {
+    "title": "Can you give a payback period?",
+    "desc": "No. We provide equipment drawings and itemised quotations; business projections belong in your own plan."
+   },
+   {
+    "title": "Is the image a completed project?",
+    "desc": "No. It is a 3D concept render of a possible configuration."
+   }
+  ],
+  "imageAlt": "2000 sqm multi-zone indoor playground with soft play, trampolines and toddler area — illustrative 3D concept render",
+  "captions": [
+   "Multi-zone concept; not a completed 2000 sqm project.",
+   "Main structure reference.",
+   "Zone connection reference."
+  ],
+  "ui": {
+   "home": "Home",
+   "products": "Products",
+   "design": "Request a 3D Design Discussion",
+   "whatsapp": "Chat on WhatsApp",
+   "compare": "Compare Options",
+   "gallery": "Design References",
+   "relatedTitle": "Related Planning Guides",
+   "faqTitle": "Buyer Questions",
+   "sourcesTitle": "Sources & Scope",
+   "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement recommendations on this page are planning guidance; obtain a project-specific review.",
+   "updated": "Updated December 3, 2026",
+   "author": "NinescapeLand · Commercial Play Planning",
+   "imageNote": "Images are illustrative 3D concept renders of possible configurations, not completed customer projects or compliance evidence.",
+   "inquiryIntro": "Send your site drawings, ceiling height, country and intended users for a project-specific discussion."
+  },
+  "parents": [
+   {
+    "slug": "complete-indoor-play-center-solutions",
+    "label": "Complete Indoor Play Center Solutions"
+   },
+   {
+    "slug": "indoor-playground-business-plan",
+    "label": "Indoor Playground Business Plan"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918 Standard Safety Performance Specification for Soft Contained Play Equipment",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f1918-21.html",
+    "note": "Defines the scope of soft contained play equipment; confirm which edition and documents apply to your project."
+   },
+   {
+    "label": "ASTM F2970 Standard Practice for Trampoline Courts",
+    "publisher": "ASTM International",
+    "url": "https://www.astm.org/f2970-22.html",
+    "note": "Scope reference for trampoline courts; it does not set a venue layout."
+   },
+   {
+    "label": "NFPA 101 Life Safety Code",
+    "publisher": "National Fire Protection Association",
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "note": "Example of a building life-safety code; local fire and building authorities decide what applies."
+   }
+  ],
+  "checklistTitle": "Information to Send Before Concepts",
+  "checklist": [
+   "Measured floor plan with columns and exits.",
+   "Clear height for each bay.",
+   "Zones you want to compare.",
+   "Target age groups."
+  ]
+ }
+}
