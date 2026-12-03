@@ -2927,7 +2927,7 @@
   },
   "dynamicProduct": {
     "quick": {
-      "certified": "ASTM & TUV Certified",
+      "certified": "Safety Documents on Request",
       "shipping": "Worldwide Shipping",
       "leadTime": "30-45 Day Lead Time"
     },
@@ -2936,8 +2936,8 @@
       "free": "Free 3D Design + Quote"
     },
     "trust": {
-      "certified": "Internationally Certified",
-      "certifiedDesc": "ASTM, EN1176, TUV certified for global safety standards",
+      "certified": "Safety Documents on Request",
+      "certifiedDesc": "Standards, reports and tested models confirmed for the quoted equipment",
       "shipping": "Worldwide Delivery",
       "shippingDesc": "Door-to-door shipping to 80+ countries",
       "support": "Lifetime Support",
@@ -2961,10 +2961,10 @@
       "globalDesc": "Trusted by operators worldwide from the USA to the Middle East, Europe to Southeast Asia. Our experience spans diverse markets and regulations.",
       "turnkey": "Turnkey Solutions",
       "turnkeyDesc": "From initial concept and venue planning to equipment manufacturing, shipping, and installation — we handle the entire process so you can focus on your business.",
-      "safety": "Safety First Approach",
-      "safetyDesc": "All products comply with international safety standards including ASTM F1918, EN1176, and TUV certifications. Safety is non-negotiable in our design philosophy.",
-      "roi": "Maximize Your ROI",
-      "roiDesc": "Strategic layout planning to maximize capacity and revenue per square meter. Our designs are optimized for operational efficiency and customer flow."
+      "safety": "Verifiable Safety Documents",
+      "safetyDesc": "Ask for the standard, report number, issuer and tested model that apply to the quoted equipment. A standard's name or testing-body logo is not proof that every product is certified.",
+      "roi": "Plan the Layout Around Your Site",
+      "roiDesc": "We plan the layout around your measured site, visitor flow, supervision and maintenance access. Capacity, revenue and payback depend on your own operating plan and are not promised."
     },
     "process": {
       "badge": "How It Works",

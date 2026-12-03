@@ -2831,7 +2831,7 @@
   },
   "dynamicProduct": {
     "quick": {
-      "certified": "Certificación ASTM y TUV",
+      "certified": "Documentos de seguridad bajo solicitud",
       "shipping": "Envío Mundial",
       "leadTime": "Plazo de 30-45 Días"
     },
@@ -2840,8 +2840,8 @@
       "free": "Diseño 3D Gratis + Cotización"
     },
     "trust": {
-      "certified": "Certificación Internacional",
-      "certifiedDesc": "Certificados ASTM, EN1176, TUV para estándares de seguridad globales",
+      "certified": "Documentos de seguridad bajo solicitud",
+      "certifiedDesc": "Normas, informes y modelos ensayados confirmados para el equipo cotizado",
       "shipping": "Entrega Mundial",
       "shippingDesc": "Envío puerta a puerta a más de 80 países",
       "support": "Soporte de por Vida",
@@ -2865,10 +2865,10 @@
       "globalDesc": "La confianza de operadores en todo el mundo, desde EE.UU. hasta Oriente Medio, Europa hasta el Sudeste Asiático.",
       "turnkey": "Soluciones Llave en Mano",
       "turnkeyDesc": "Desde el concepto inicial y la planificación del local hasta la fabricación de equipos, envío e instalación — nos encargamos de todo el proceso.",
-      "safety": "La Seguridad es Primero",
-      "safetyDesc": "Todos los productos cumplen con estándares internacionales de seguridad incluyendo ASTM F1918, EN1176 y certificaciones TUV.",
-      "roi": "Maximice su ROI",
-      "roiDesc": "Planificación estratégica del diseño para maximizar la capacidad y los ingresos por metro cuadrado."
+      "safety": "Documentos de seguridad verificables",
+      "safetyDesc": "Solicite la norma, el número de informe, el emisor y el modelo ensayado del equipo cotizado. El nombre de una norma o el logo de un laboratorio no prueba que todo producto esté certificado.",
+      "roi": "Distribución adaptada a su local",
+      "roiDesc": "Planificamos la distribución según las medidas del local, la circulación, la supervisión y el acceso de mantenimiento. Capacidad, ingresos y recuperación dependen de su plan operativo y no se garantizan."
     },
     "process": {
       "badge": "Cómo Funciona",

@@ -2831,7 +2831,7 @@
   },
   "dynamicProduct": {
     "quick": {
-      "certified": "Certificado ASTM e TUV",
+      "certified": "Documentos de segurança sob consulta",
       "shipping": "Envio Mundial",
       "leadTime": "Prazo de 30-45 Dias"
     },
@@ -2840,8 +2840,8 @@
       "free": "Design 3D Grátis + Orçamento"
     },
     "trust": {
-      "certified": "Certificação Internacional",
-      "certifiedDesc": "Certificados ASTM, EN1176, TUV para padrões globais de segurança",
+      "certified": "Documentos de segurança sob consulta",
+      "certifiedDesc": "Normas, relatórios e modelos ensaiados confirmados para o equipamento orçado",
       "shipping": "Entrega Mundial",
       "shippingDesc": "Envio porta a porta para mais de 80 países",
       "support": "Suporte Vitalício",
@@ -2865,10 +2865,10 @@
       "globalDesc": "Confiança de operadores em todo o mundo — dos EUA ao Oriente Médio, da Europa ao Sudeste Asiático.",
       "turnkey": "Soluções Chave na Mão",
       "turnkeyDesc": "Do conceito inicial à instalação — cuidamos de todo o processo para que você possa focar no seu negócio.",
-      "safety": "Segurança em Primeiro Lugar",
-      "safetyDesc": "Todos os produtos atendem aos padrões internacionais de segurança, incluindo ASTM F1918, EN1176 e TUV.",
-      "roi": "Maximize seu ROI",
-      "roiDesc": "Planejamento estratégico de layout para maximizar a capacidade e a receita por metro quadrado."
+      "safety": "Documentos de segurança verificáveis",
+      "safetyDesc": "Peça a norma, o número do relatório, o emissor e o modelo ensaiado do equipamento orçado. O nome de uma norma ou o logo de um laboratório não comprova que todo produto é certificado.",
+      "roi": "Layout planejado para o seu espaço",
+      "roiDesc": "Planejamos o layout conforme as medidas do espaço, a circulação, a supervisão e o acesso de manutenção. Capacidade, receita e retorno dependem do seu plano operacional e não são garantidos."
     },
     "process": {
       "badge": "Como Funciona",

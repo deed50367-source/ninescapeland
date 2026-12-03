@@ -1634,7 +1634,7 @@
   },
   "dynamicProduct": {
     "quick": {
-      "certified": "Certifié ASTM & TUV",
+      "certified": "Documents de sécurité sur demande",
       "shipping": "Livraison Mondiale",
       "leadTime": "Délai de 30-45 Jours"
     },
@@ -1643,8 +1643,8 @@
       "free": "Design 3D Gratuit + Devis"
     },
     "trust": {
-      "certified": "Certifié à l'International",
-      "certifiedDesc": "Certifié ASTM, EN1176, TUV pour les normes de sécurité mondiales",
+      "certified": "Documents de sécurité sur demande",
+      "certifiedDesc": "Normes, rapports et modèles testés confirmés pour l’équipement chiffré",
       "shipping": "Livraison Mondiale",
       "shippingDesc": "Expédition porte-à-porte dans plus de 80 pays",
       "support": "Support à Vie",
@@ -1668,10 +1668,10 @@
       "globalDesc": "La confiance d'opérateurs du monde entier — des États-Unis au Moyen-Orient, de l'Europe à l'Asie du Sud-Est. Notre expérience couvre des marchés et réglementations diversifiés.",
       "turnkey": "Solutions Clé en Main",
       "turnkeyDesc": "Du concept initial à la planification de l'espace, en passant par la fabrication, l'expédition et l'installation — nous gérons l'ensemble du processus pour que vous puissiez vous concentrer sur votre activité.",
-      "safety": "La Sécurité Avant Tout",
-      "safetyDesc": "Tous les produits sont conformes aux normes de sécurité internationales, y compris ASTM F1918, EN1176 et certifications TUV. La sécurité est non négociable dans notre philosophie de conception.",
-      "roi": "Maximisez votre ROI",
-      "roiDesc": "Planification stratégique de l'aménagement pour maximiser la capacité et le chiffre d'affaires par mètre carré. Nos conceptions sont optimisées pour l'efficacité opérationnelle et le flux de clients."
+      "safety": "Documents de sécurité vérifiables",
+      "safetyDesc": "Demandez la norme, le numéro de rapport, l’émetteur et le modèle testé pour l’équipement chiffré. Le nom d’une norme ou le logo d’un laboratoire ne prouve pas que tout produit est certifié.",
+      "roi": "Un aménagement adapté à votre site",
+      "roiDesc": "Nous concevons l’aménagement selon les mesures du site, la circulation, la surveillance et l’accès de maintenance. Capacité, recettes et retour dépendent de votre plan d’exploitation et ne sont pas garantis."
     },
     "process": {
       "badge": "Comment ça Marche",

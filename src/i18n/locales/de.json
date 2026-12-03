@@ -2619,7 +2619,7 @@
   },
   "dynamicProduct": {
     "quick": {
-      "certified": "ASTM & TUV Zertifiziert",
+      "certified": "Sicherheitsunterlagen auf Anfrage",
       "shipping": "Weltweiter Versand",
       "leadTime": "30-45 Tage Lieferzeit"
     },
@@ -2628,8 +2628,8 @@
       "free": "Kostenloses 3D-Design + Angebot"
     },
     "trust": {
-      "certified": "International Zertifiziert",
-      "certifiedDesc": "ASTM, EN1176, TUV-zertifiziert für globale Sicherheitsstandards",
+      "certified": "Sicherheitsunterlagen auf Anfrage",
+      "certifiedDesc": "Normen, Berichte und geprüfte Modelle für die angebotene Ausstattung bestätigt",
       "shipping": "Weltweite Lieferung",
       "shippingDesc": "Tür-zu-Tür-Versand in über 80 Länder",
       "support": "Lebenslanger Support",
@@ -2653,10 +2653,10 @@
       "globalDesc": "Vertraut von Betreibern weltweit — von den USA bis zum Nahen Osten, von Europa bis Südostasien. Unsere Erfahrung erstreckt sich über vielfältige Märkte und Vorschriften.",
       "turnkey": "Schlüsselfertige Lösungen",
       "turnkeyDesc": "Vom ersten Konzept über die Standortplanung bis zur Gerätefertigung, Versand und Installation — wir übernehmen den gesamten Prozess, damit Sie sich auf Ihr Geschäft konzentrieren können.",
-      "safety": "Sicherheit an Erster Stelle",
-      "safetyDesc": "Alle Produkte erfüllen internationale Sicherheitsstandards einschließlich ASTM F1918, EN1176 und TUV-Zertifizierungen. Sicherheit ist in unserer Designphilosophie nicht verhandelbar.",
-      "roi": "Maximieren Sie Ihren ROI",
-      "roiDesc": "Strategische Layoutplanung zur Maximierung von Kapazität und Umsatz pro Quadratmeter. Unsere Designs sind für betriebliche Effizienz und Kundenfluss optimiert."
+      "safety": "Prüfbare Sicherheitsunterlagen",
+      "safetyDesc": "Fordern Sie Norm, Berichtsnummer, Aussteller und geprüftes Modell für die angebotene Ausstattung an. Ein Normname oder Prüfstellenlogo belegt nicht, dass jedes Produkt zertifiziert ist.",
+      "roi": "Layout passend zu Ihrem Standort",
+      "roiDesc": "Wir planen das Layout nach gemessener Fläche, Besucherwegen, Aufsicht und Wartungszugang. Kapazität, Umsatz und Amortisation hängen von Ihrem Betriebskonzept ab und werden nicht zugesagt."
     },
     "process": {
       "badge": "So funktioniert es",

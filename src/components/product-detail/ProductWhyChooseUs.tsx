@@ -29,13 +29,13 @@ export const ProductWhyChooseUs = () => {
     },
     {
       icon: ShieldCheck,
-      title: t("dynamicProduct.why.safety", "Safety First Approach"),
-      desc: t("dynamicProduct.why.safetyDesc", "All products comply with international safety standards including ASTM F1918, EN1176, and TUV certifications. Safety is non-negotiable in our design philosophy."),
+      title: t("dynamicProduct.why.safety", "Verifiable Safety Documents"),
+      desc: t("dynamicProduct.why.safetyDesc", "Ask for the standard, report number, issuer and tested model that apply to the quoted equipment. A standard's name or testing-body logo is not proof that every product is certified."),
     },
     {
       icon: TrendingUp,
-      title: t("dynamicProduct.why.roi", "Maximize Your ROI"),
-      desc: t("dynamicProduct.why.roiDesc", "Strategic layout planning to maximize capacity and revenue per square meter. Our designs are optimized for operational efficiency and customer flow."),
+      title: t("dynamicProduct.why.roi", "Plan the Layout Around Your Site"),
+      desc: t("dynamicProduct.why.roiDesc", "We plan the layout around your measured site, visitor flow, supervision and maintenance access. Capacity, revenue and payback depend on your own operating plan and are not promised."),
     },
   ];
 
