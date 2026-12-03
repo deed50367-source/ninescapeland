@@ -46,6 +46,11 @@ const CORE_ROUTES = [
   "/blog/indoor-playground-quiet-hours",
   "/blog/playground-supervision-checklist",
   "/blog/church-playground-volunteer-training",
+  "/blog/indoor-playground-fire-safety",
+  "/blog/playground-equipment-drawing-revision-control",
+  "/blog/playground-equipment-unloading",
+  "/blog/playground-theme-licensing",
+  "/blog/role-play-equipment-storage",
 
   "/ninja-warrior-course-for-kids-indoor-playground",
   "/complete-indoor-play-center-solutions",

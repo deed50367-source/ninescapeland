@@ -1,0 +1,496 @@
+[
+  {
+    "slug": "indoor-playground-fire-safety",
+    "title": "Seguridad contra incendios en parques infantiles interiores: documentación de materiales y aprobación temática",
+    "seo_title": "Seguridad contra incendios en parques | NinescapeLand",
+    "seo_description": "Vincule los ensayos a cada material, prepare la documentación decorativa y revise rociadores y salidas antes de fabricar.",
+    "excerpt": "Vincule los ensayos a cada material, prepare la documentación decorativa y revise rociadores y salidas antes de fabricar.",
+    "keywords": [
+      "guides",
+      "seguridad contra incendios en parques infantiles interiores",
+      "documentación contra incendios de materiales decorativos para parques infantiles",
+      "aprobación de decoración temática para parques infantiles"
+    ],
+    "author": "Gerry",
+    "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211770046-13.jpg",
+    "parents": [
+      "soft-play-foam-and-material-specifications"
+    ],
+    "sections": [
+      {
+        "id": "tracks",
+        "title": "Separe la normativa contra incendios del edificio de las normas de seguridad de los equipos",
+        "html": "<p>La seguridad contra incendios de un parque infantil interior implica dos vías de revisión. La del edificio abarca el uso y la ocupación, las salidas, las alarmas, el alumbrado de emergencia y los rociadores, y corresponde al propietario, al proyectista del edificio y a la autoridad competente (AHJ). La de los equipos abarca los materiales de la estructura de juego y su ubicación en el recinto.</p><p>Las normas sobre equipos de juego, como <a href=\"https://store.astm.org/f1487-25.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM F1487</a> y EN 1176, se centran principalmente en riesgos mecánicos, caídas y atrapamientos. No constituyen una clasificación de reacción al fuego del conjunto de la estructura. Considere un certificado EN 1176 o CE como prueba de seguridad del equipo y recopile por separado la documentación contra incendios.</p>"
+      },
+      {
+        "id": "materials",
+        "title": "Vincule cada familia de materiales con su informe de ensayo de reacción al fuego",
+        "html": "<p>Una estructura de juego combina PVC revestido, espuma, redes, plástico rotomoldeado, tableros y, en ocasiones, elementos temáticos de fibra de vidrio o espuma. Cada material se ensaya en su propia configuración, por lo que un certificado general rara vez responde a las preguntas del inspector.</p><table><thead><tr><th>Componente</th><th>Material habitual</th><th>Métodos de ensayo solicitados con frecuencia</th><th>Qué comprobar en el informe</th></tr></thead><tbody><tr><td>Fundas de acolchados y colchonetas</td><td>PVC revestido</td><td>NFPA 701, EN 13501-1</td><td>Nombre del material, espesor, color y resultado</td></tr><tr><td>Acolchados y espuma</td><td>Espuma de PU o EPE</td><td>UL 94, ASTM E1354, EN 13501-1</td><td>Densidad, configuración de la muestra y clasificación</td></tr><tr><td>Redes</td><td>Poliéster o nailon</td><td>NFPA 701, EN 13501-1</td><td>Tipo de malla y método de ensayo</td></tr><tr><td>Toboganes y tubos</td><td>Plástico LLDPE</td><td>UL 94 o lo exigido localmente</td><td>Grado de la resina y espesor de la muestra</td></tr><tr><td>Pavimentos y tableros</td><td>Moqueta, tablero, laminado</td><td>ASTM E648, UL 723 o método local</td><td>Identificación del producto y montaje</td></tr></tbody></table><p>El método que acepta la autoridad competente depende de la jurisdicción y de la clasificación del elemento. Consulte con antelación en lugar de suponer que una misma lista se aplica en todas partes.</p>"
+      },
+      {
+        "id": "binder",
+        "title": "Prepare el expediente de aprobación antes del envío",
+        "html": "<p>Los inspectores quieren vincular cada material visible con un documento. Prepare un expediente que el establecimiento, el propietario y el revisor puedan consultar sin la presencia del proveedor:</p><ul><li>Informes de ensayo completos, no resúmenes, con laboratorio, método, descripción de la muestra y fecha.</li><li>Fichas técnicas o de datos de seguridad de los revestimientos, espumas y resinas utilizados.</li><li>Una declaración del proveedor que indique qué informe corresponde a cada componente del pedido.</li><li>Un alzado anotado o una lámina 3D con indicaciones de dónde aparece cada material.</li></ul><p>Lea el nombre del cliente y la descripción del producto en cada informe. Un informe emitido a nombre de un fabricante de materiales u otra empresa puede ser pertinente, pero solo si identifica el mismo material que está comprando. En los proyectos de NinescapeLand, las copias disponibles de los informes de ensayo de reacción al fuego de materiales específicos de espuma, tableros, redes, elementos acolchados y plástico de toboganes se facilitan con el presupuesto para vincularlas con los artículos presupuestados.</p>"
+      },
+      {
+        "id": "theme",
+        "title": "Someta la decoración temática a revisión antes de fabricarla",
+        "html": "<p>Las rocas esculpidas, los cascos de barcos, las cubiertas con forma de nube y los gráficos murales impresos suelen considerarse acabados decorativos. Los revisores pueden examinar su material, su tamaño y si se sitúan bajo los rociadores o cerca de las salidas.</p><p>Envíe alzados a escala y detalles de las cubiertas para una revisión preliminar antes de fabricar los moldes. Los techos grandes y macizos, las cubiertas cerradas y las decoraciones colgantes densas pueden interferir con la cobertura de los rociadores; podrían exigirse perforaciones, aberturas u otra distribución. Estos cambios resultan económicos en un plano y costosos después de la fabricación.</p>"
+      },
+      {
+        "id": "lease",
+        "title": "Contraste el contrato de alquiler y el manual del arrendatario con la distribución",
+        "html": "<p>Los propietarios de centros comerciales y locales suelen añadir sus propios requisitos contra incendios y sobre acabados en un manual de diseño para arrendatarios. Antes de firmar, compárelo con la distribución 3D y la lista de materiales:</p><ul><li>Altura libre bajo los deflectores de los rociadores frente a las alturas de la plataforma superior y las cubiertas.</li><li>Rutas de evacuación y distancias de recorrido alrededor del área de juego, según <a href=\"https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101\" target=\"_blank\" rel=\"noopener noreferrer\">NFPA 101</a> o la normativa local que utilice el revisor.</li><li>Qué ensayos acepta el propietario para acabados, textiles y pavimentos.</li><li>Quién prepara y sella los planos para su presentación a la autoridad local.</li></ul>"
+      },
+      {
+        "id": "followup",
+        "title": "Mantenga la documentación actualizada tras la apertura",
+        "html": "<p>Las fundas de recambio, las nuevas decoraciones o un cambio de proveedor de redes pueden quedar fuera de la documentación original. Lleve un registro de cambios que vincule cada sustitución con su informe y pregunte al revisor si una actualización requiere aprobación.</p><p>Este artículo ofrece orientación para la planificación, no una evaluación de ingeniería de protección contra incendios. Facilite a NinescapeLand el plano con medidas, el plano de techos y el manual del arrendatario para coordinar la distribución y la documentación de materiales; la aprobación sigue correspondiendo a la autoridad local.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Un certificado EN 1176 o ASTM F1487 acredita el comportamiento frente al fuego?",
+        "a": "No. Estas normas abarcan la seguridad de los equipos. El comportamiento frente al fuego requiere informes de ensayo específicos de cada material aceptados por el revisor local."
+      },
+      {
+        "q": "¿Qué documentos debo enviar para aprobar la decoración temática?",
+        "a": "Alzados a escala, detalles de las cubiertas, los materiales utilizados y los informes de ensayo completos correspondientes, presentados antes de la fabricación."
+      },
+      {
+        "q": "¿Puedo reutilizar un informe de otro proyecto?",
+        "a": "Solo si identifica el mismo material y la misma configuración suministrados en su pedido y el revisor lo acepta."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nfpa.org/codes-and-standards/nfpa-701-standard-development/701",
+        "label": "NFPA 701: ensayos de propagación del fuego en textiles y láminas"
+      },
+      {
+        "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+        "label": "NFPA 101 Life Safety Code: contexto de evacuación y ocupación"
+      },
+      {
+        "url": "https://store.astm.org/f1487-25.html",
+        "label": "ASTM F1487: alcance de la seguridad de los equipos de juego de uso público"
+      }
+    ],
+    "figures": [
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211768915-12.jpg",
+        "alt": "Representación 3D de una estructura de juego blando de varios niveles con toboganes y piscina de bolas",
+        "caption": "Ilustración conceptual 3D del sitio; no representa un establecimiento instalado ni acredita aprobación, resultados de ensayos o conformidad."
+      },
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fpirate-ship-concept.jpg",
+        "alt": "Representación 3D de una estructura de juego con temática de barco pirata",
+        "caption": "Ilustración conceptual 3D del sitio; no representa un establecimiento instalado ni acredita aprobación, resultados de ensayos o conformidad."
+      }
+    ],
+    "relatedLabels": [
+      "Especificaciones de Espuma y Materiales para Juegos Blandos"
+    ],
+    "ui": {
+      "relatedTitle": "Guías de planificación relacionadas",
+      "authorBio": "Gerry · NinescapeLand. Orientación general de planificación; prevalecen las instrucciones del equipo, los documentos del proyecto y la revisión local cualificada.",
+      "faqTitle": "Preguntas frecuentes",
+      "sourcesTitle": "Fuentes y alcance",
+      "sourceNote": "Referencias públicas comprobadas en la fecha del artículo. Las fuentes respaldan únicamente su alcance declarado, no una certificación de producto, asesoramiento jurídico ni aprobación local. Confirme los requisitos aplicables con la autoridad competente y asesores cualificados.",
+      "contactLabel": "Comente su proyecto con NinescapeLand",
+      "imageNote": "Representación conceptual 3D del sitio; no es un proyecto terminado ni un registro de inspección o aprobación."
+    }
+  },
+  {
+    "slug": "playground-equipment-drawing-revision-control",
+    "title": "Control de revisiones de planos de equipos de juego antes de fabricar",
+    "seo_title": "Control de revisiones de planos | NinescapeLand",
+    "seo_description": "Use un registro de cambios numerado y una lista de planos aprobados para alinear presupuesto, planos de fábrica y condiciones del local antes de fabricar.",
+    "excerpt": "Use un registro de cambios numerado y una lista de planos aprobados para alinear presupuesto, planos de fábrica y condiciones del local antes de fabricar.",
+    "keywords": [
+      "guides",
+      "control de revisiones de planos de equipos de juego",
+      "registro de cambios de diseño de parques infantiles interiores",
+      "lista de verificación de planos aprobados de parques infantiles"
+    ],
+    "author": "Gerry",
+    "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211771144-3.jpg",
+    "parents": [
+      "indoor-playground-factory-acceptance-checklist"
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "title": "Por qué los planos sin numerar provocan errores en fábrica",
+        "html": "<p>El control de revisiones de planos implica que cada planta, alzado y vista 3D intercambiados entre comprador y fábrica lleve un número de revisión, una fecha y un estado, y que solo una revisión esté aprobada para fabricación en cada momento. Cuando los archivos circulan como capturas sin nombre en un chat, tres elementos dejan de coincidir: el presupuesto, el plano de fábrica y el local.</p><p>Desplazar la salida de un tobogán o una lona de trampolín puede modificar las zonas de caída, las rutas de evacuación y la lista de piezas. Los requisitos de seguridad, como <a href=\"https://store.astm.org/f1487-25.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM F1487</a> o EN 1176, se comprueban sobre la disposición final, por lo que un cambio de ubicación tardío requiere la misma revisión que la distribución original.</p>"
+      },
+      {
+        "id": "types",
+        "title": "Sepa qué tipo de plano está aprobando",
+        "html": "<table><thead><tr><th>Plano</th><th>Uso previsto</th><th>No adecuado para</th></tr></thead><tbody><tr><td>Representación conceptual 3D</td><td>Temática, circulación y conversaciones con el propietario</td><td>Fabricación o replanteo en obra</td></tr><tr><td>Plano de distribución acotado</td><td>Adaptación al local medido, pilares y salidas</td><td>Detallado de piezas</td></tr><tr><td>Planos de fabricación y lista de piezas</td><td>Fabricación y embalaje en fábrica</td><td>Cambiar el alcance sin una nueva revisión</td></tr><tr><td>Planos de instalación</td><td>Replanteo y montaje en obra</td><td>Sustituir los planos de la licencia de obras</td></tr></tbody></table><p>Un concepto 3D gratuito es útil al principio, pero aprobar la fabricación a partir de una imagen en perspectiva es la causa más habitual de disputas.</p>"
+      },
+      {
+        "id": "register",
+        "title": "Lleve un registro de cambios de diseño",
+        "html": "<p>Utilice un único registro compartido en lugar de cadenas de correos. Cada línea debe recoger:</p><table><thead><tr><th>Campo</th><th>Ejemplo de entrada</th></tr></thead><tbody><tr><td>Número y fecha del cambio</td><td>C-07, fecha de solicitud</td></tr><tr><td>Solicitado por</td><td>Comprador, propietario, contratista o fábrica</td></tr><tr><td>Descripción y motivo</td><td>Tobogán desplazado para dejar espacio a una nueva montante de rociadores</td></tr><tr><td>Planos afectados</td><td>Planta Rev C, alzado Rev B</td></tr><tr><td>Efecto en precio, plazos y revisión de seguridad</td><td>Pendiente de confirmación por la fábrica</td></tr><tr><td>Decisión y firmas</td><td>Aprobado, rechazado o en espera</td></tr></tbody></table><p>Los nombres de archivo deben repetir el proyecto, el tipo de plano y la revisión, por ejemplo, Proyecto-Planta-RevC. Los archivos sustituidos deben guardarse en una carpeta de archivo, no en la carpeta de trabajo.</p>"
+      },
+      {
+        "id": "site",
+        "title": "Vuelva a medir cuando cambie el edificio",
+        "html": "<p>Las reformas del local suelen incorporar nuevos pilares, conductos, bajantes de rociadores o puertas reubicadas. Fije la distribución solo tras un levantamiento de las condiciones finales del edificio y anote en el registro cualquier cambio posterior del propietario o de las instalaciones mecánicas, eléctricas y de fontanería, junto con los planos afectados.</p><p>Si las medidas del local siguen siendo estimaciones, marque la distribución como preliminar e indique qué cotas están pendientes de confirmar.</p>"
+      },
+      {
+        "id": "checklist",
+        "title": "Revise la lista de planos aprobados antes de fabricar",
+        "html": "<ul><li>El número de revisión y la fecha coinciden en todas las láminas y en la lista de piezas.</li><li>Las dimensiones del local, las alturas de techo, los pilares y las salidas proceden de un levantamiento con medidas.</li><li>Se han revisado las zonas de caída, las vías de acceso y las áreas por edades en esta revisión.</li><li>Los colores, los elementos temáticos y los materiales están enumerados y coinciden con el presupuesto.</li><li>Los asuntos pendientes quedan por escrito con un responsable, no en mensajes de chat.</li><li>Comprador y fábrica firman la misma revisión antes de empezar a cortar.</li></ul>"
+      },
+      {
+        "id": "freeze",
+        "title": "Gestione los cambios tras el cierre del diseño para fabricación",
+        "html": "<p>Tras la firma, un cambio se convierte en una nueva revisión con su propio impacto en precio y plazos. Algunas piezas pueden estar ya cortadas, impresas o revestidas. Pida a la fábrica que indique qué piezas se ven afectadas antes de aprobar el cambio.</p><p>La lista de aceptación en fábrica enlazada más abajo abarca la siguiente fase de inspección. Envíe a NinescapeLand su plano con medidas y la revisión actual para revisar el conjunto de planos antes de fabricar.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Cuándo debe fijarse la distribución definitiva?",
+        "a": "Tras el levantamiento del local y las revisiones de seguridad y del propietario, cuando comprador y fábrica firmen la misma revisión numerada."
+      },
+      {
+        "q": "¿Quién debe firmar los planos aprobados?",
+        "a": "El responsable del proyecto del comprador y el ingeniero responsable del proveedor, además del proyectista local que requiera el proyecto."
+      },
+      {
+        "q": "¿Se puede aprobar la fabricación con una representación 3D?",
+        "a": "No. Apruebe planos de fabricación acotados y la lista de piezas con un número de revisión."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://store.astm.org/f1487-25.html",
+        "label": "ASTM F1487: requisitos de seguridad afectados por cambios de distribución"
+      },
+      {
+        "url": "https://www.iso.org/standard/62085.html",
+        "label": "ISO 9001:2015: principios generales de gestión de la calidad para cambios controlados"
+      }
+    ],
+    "figures": [
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211773143-5.jpg",
+        "alt": "Representación 3D de toboganes, piscina de bolas y estructura portante",
+        "caption": "Ilustración conceptual 3D del sitio; no representa un establecimiento instalado ni acredita aprobación, resultados de ensayos o conformidad."
+      },
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211747377-11%20(3).jpg",
+        "alt": "Representación 3D de la distribución de una zona de trampolines",
+        "caption": "Ilustración conceptual 3D del sitio; no representa un establecimiento instalado ni acredita aprobación, resultados de ensayos o conformidad."
+      }
+    ],
+    "relatedLabels": [
+      "Lista de Verificación para Aceptación en Fábrica de Parques Infantiles Cubiertos"
+    ],
+    "ui": {
+      "relatedTitle": "Guías de planificación relacionadas",
+      "authorBio": "Gerry · NinescapeLand. Orientación general de planificación; prevalecen las instrucciones del equipo, los documentos del proyecto y la revisión local cualificada.",
+      "faqTitle": "Preguntas frecuentes",
+      "sourcesTitle": "Fuentes y alcance",
+      "sourceNote": "Referencias públicas comprobadas en la fecha del artículo. Las fuentes respaldan únicamente su alcance declarado, no una certificación de producto, asesoramiento jurídico ni aprobación local. Confirme los requisitos aplicables con la autoridad competente y asesores cualificados.",
+      "contactLabel": "Comente su proyecto con NinescapeLand",
+      "imageNote": "Representación conceptual 3D del sitio; no es un proyecto terminado ni un registro de inspección o aprobación."
+    }
+  },
+  {
+    "slug": "playground-equipment-unloading",
+    "title": "Descarga de equipos de juego: llegada del contenedor y recepción en el local",
+    "seo_title": "Descarga de equipos de juego | NinescapeLand",
+    "seo_description": "Planifique acceso, medios de descarga, registro de daños y recuento de bultos para recibir y almacenar equipos de juego sin demoras.",
+    "excerpt": "Planifique acceso, medios de descarga, registro de daños y recuento de bultos para recibir y almacenar equipos de juego sin demoras.",
+    "keywords": [
+      "guides",
+      "descarga de equipos de juego",
+      "descarga de contenedores de parques infantiles interiores",
+      "inspección de entrega de equipos de juego"
+    ],
+    "author": "Gerry",
+    "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211749925-11%20(4).jpg",
+    "parents": [
+      "indoor-playground-equipment-import-shipping-terms"
+    ],
+    "sections": [
+      {
+        "id": "before",
+        "title": "Confirme las responsabilidades antes de que llegue el contenedor",
+        "html": "<p>La descarga empieza mucho antes de que llegue el camión. La condición de transporte del contrato determina quién paga y organiza la entrega en el local, pero el establecimiento suele facilitar el acceso, la mano de obra y los medios de descarga. Deje por escrito quién reserva la entrega, quién descarga, quién firma el albarán y quién presenta las reclamaciones por daños.</p><p>El importador y el agente de aduanas se encargan del despacho aduanero y de los documentos de importación; consulte la <a href=\"https://www.cbp.gov/trade/basic-import-export\" target=\"_blank\" rel=\"noopener noreferrer\">guía básica de importación de US CBP</a> o a la autoridad aduanera local. Este artículo abarca lo que ocurre a la llegada al establecimiento.</p>"
+      },
+      {
+        "id": "access",
+        "title": "Compruebe el recorrido desde la calle hasta la zona de almacenamiento",
+        "html": "<ul><li>Si un camión portacontenedores puede llegar y estacionar en el punto de descarga, y en qué horarios permite entregas el centro comercial o el edificio.</li><li>Anchuras de puertas, dimensiones de ascensores y capacidad de carga del suelo en el recorrido interior.</li><li>Dónde se almacenarán las cajas y los paquetes, protegidos de la humedad y alejados de las salidas.</li><li>Si el propietario exige protección del suelo, permisos o un supervisor.</li></ul><p>Solicite al proveedor la lista de embalaje con el número de bultos, las dimensiones y los pesos antes del envío, para realizar estas comprobaciones con datos reales.</p>"
+      },
+      {
+        "id": "equipment",
+        "title": "Organice medios de descarga y personal adecuados",
+        "html": "<p>Las estructuras de acero, las plataformas y los grandes tramos de tobogán pueden ser largos o pesados. Adapte los medios a la lista de embalaje: transpaletas, una carretilla elevadora con operador formado o manipulación manual para cajas ligeras. El uso de carretillas elevadoras se rige por la normativa laboral local; la <a href=\"https://www.osha.gov/powered-industrial-trucks\" target=\"_blank\" rel=\"noopener noreferrer\">guía de OSHA sobre carretillas industriales motorizadas</a> es una referencia para la formación de operadores en Estados Unidos.</p><p>Mantenga al público alejado de la zona de descarga y no permita que personas sin formación entren en el contenedor para tirar de objetos pesados.</p>"
+      },
+      {
+        "id": "inspect",
+        "title": "Registre el estado y cuente los bultos durante la descarga",
+        "html": "<p>Antes de abrir, fotografíe el número del contenedor y el precinto. Después, registre lo siguiente durante la descarga:</p><table><thead><tr><th>Comprobación</th><th>Registro</th></tr></thead><tbody><tr><td>Estado del precinto y del contenedor</td><td>Foto con el número visible</td></tr><tr><td>Recuento de bultos frente a la lista de embalaje</td><td>Artículos faltantes o sobrantes</td></tr><tr><td>Daños visibles en cajas, película de embalaje o piezas</td><td>Foto y anotación en el justificante de entrega</td></tr><tr><td>Embalaje mojado o aplastado</td><td>Ubicación en el contenedor y foto</td></tr></tbody></table><p>Anote los daños visibles en el documento de entrega antes de firmar. Los plazos de reclamación dependen del transportista y del seguro, así que comuníquelos rápidamente.</p>"
+      },
+      {
+        "id": "storage",
+        "title": "Almacene las piezas por orden de instalación",
+        "html": "<p>Agrupe las cajas según la numeración de los planos de instalación: primero las estructuras y los herrajes, después las plataformas, los toboganes, las redes y las fundas acolchadas. Mantenga la espuma y las fundas de vinilo secas y separadas del suelo. Las cajas de herrajes deben permanecer cerradas hasta que el instalador las necesite.</p><p>Un plan de almacenamiento claro acorta la instalación más que añadir mano de obra el primer día.</p>"
+      },
+      {
+        "id": "handover",
+        "title": "Realice la entrega al equipo de instalación",
+        "html": "<p>Entregue al instalador el albarán firmado, la lista de daños y faltantes y las ubicaciones de almacenamiento. Acuerden cómo se enviarán las piezas de recambio si fueran necesarias.</p><p>El tema sobre condiciones de transporte enlazado más abajo explica cómo se transmiten las responsabilidades y los riesgos entre vendedor y comprador. Solicite a NinescapeLand la lista de embalaje y el plano de carga del contenedor de su pedido antes del envío.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Quién descarga el contenedor en el establecimiento?",
+        "a": "Normalmente el comprador o su contratista, salvo que el contrato disponga otra cosa. Confírmelo por escrito antes del envío."
+      },
+      {
+        "q": "¿Qué debo comprobar antes de firmar el albarán?",
+        "a": "El precinto del contenedor, el recuento de bultos frente a la lista de embalaje y cualquier daño visible, con fotografías."
+      },
+      {
+        "q": "¿Puedo desembalarlo todo de una vez?",
+        "a": "Es preferible que no. Almacene las cajas por orden de instalación y mantenga los herrajes cerrados hasta que el instalador los necesite."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.osha.gov/powered-industrial-trucks",
+        "label": "OSHA: seguridad de carretillas industriales motorizadas (carretillas elevadoras)"
+      },
+      {
+        "url": "https://www.cbp.gov/trade/basic-import-export",
+        "label": "US CBP: información básica sobre importación y exportación"
+      }
+    ],
+    "figures": [
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211796877-1_10%20-%20Photo.jpg",
+        "alt": "Representación 3D del interior de un parque infantil cubierto",
+        "caption": "Ilustración conceptual 3D del sitio; no representa un establecimiento instalado ni acredita aprobación, resultados de ensayos o conformidad."
+      },
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211783008-5_1%20-%20Photo.jpg",
+        "alt": "Representación 3D de una estructura temática de juego blando",
+        "caption": "Ilustración conceptual 3D del sitio; no representa un establecimiento instalado ni acredita aprobación, resultados de ensayos o conformidad."
+      }
+    ],
+    "relatedLabels": [
+      "Términos de Envío para Importación de Equipos de Juegos Infantiles en Interiores"
+    ],
+    "ui": {
+      "relatedTitle": "Guías de planificación relacionadas",
+      "authorBio": "Gerry · NinescapeLand. Orientación general de planificación; prevalecen las instrucciones del equipo, los documentos del proyecto y la revisión local cualificada.",
+      "faqTitle": "Preguntas frecuentes",
+      "sourcesTitle": "Fuentes y alcance",
+      "sourceNote": "Referencias públicas comprobadas en la fecha del artículo. Las fuentes respaldan únicamente su alcance declarado, no una certificación de producto, asesoramiento jurídico ni aprobación local. Confirme los requisitos aplicables con la autoridad competente y asesores cualificados.",
+      "contactLabel": "Comente su proyecto con NinescapeLand",
+      "imageNote": "Representación conceptual 3D del sitio; no es un proyecto terminado ni un registro de inspección o aprobación."
+    }
+  },
+  {
+    "slug": "playground-theme-licensing",
+    "title": "Licencias de temáticas para parques infantiles: personajes, marcas y diseños originales",
+    "seo_title": "Licencias de temáticas para parques | NinescapeLand",
+    "seo_description": "Elija personajes con licencia o temas originales, revise los derechos antes de fabricar y archive las aprobaciones del diseño del parque infantil.",
+    "excerpt": "Elija personajes con licencia o temas originales, revise los derechos antes de fabricar y archive las aprobaciones del diseño del parque infantil.",
+    "keywords": [
+      "guides",
+      "licencias de temáticas para parques infantiles",
+      "parque infantil interior con personajes con licencia",
+      "diseño temático original de parques infantiles"
+    ],
+    "author": "Gerry",
+    "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fspace-theme-concept.jpg",
+    "parents": [
+      "themed-indoor-playground-design"
+    ],
+    "sections": [
+      {
+        "id": "risk",
+        "title": "Por qué una temática puede plantear cuestiones legales",
+        "html": "<p>Los personajes de dibujos animados, los universos cinematográficos, las marcas de juguetes y los logotipos suelen estar protegidos por derechos de autor, marcas o ambos. Utilizarlos en toboganes, gráficos murales, señalización o publicidad suele requerir el permiso del titular de los derechos. Consulte las introducciones de <a href=\"https://www.wipo.int/copyright/en/\" target=\"_blank\" rel=\"noopener noreferrer\">WIPO sobre derechos de autor</a> y <a href=\"https://www.wipo.int/trademarks/en/\" target=\"_blank\" rel=\"noopener noreferrer\">marcas</a> para conocer los conceptos básicos; las normas aplicables a su establecimiento dependen de la legislación local.</p><p>Que un fabricante reproduzca un personaje a petición del comprador no significa que su uso esté autorizado por una licencia. Este artículo ofrece información general, no asesoramiento jurídico.</p>"
+      },
+      {
+        "id": "choose",
+        "title": "Elija entre una licencia y una temática original",
+        "html": "<table><thead><tr><th>Opción</th><th>Ventajas</th><th>Aspectos que planificar</th></tr></thead><tbody><tr><td>Personaje o marca con licencia</td><td>Reconocimiento inmediato</td><td>Tarifas, fases de aprobación, territorio, duración y normas de estilo</td></tr><tr><td>Temática original</td><td>Libertad para adaptar y ampliar</td><td>Requiere un diseño sólido para generar reconocimiento</td></tr><tr><td>Temática genérica (océano, espacio, selva)</td><td>Sencilla y ampliamente comprensible</td><td>Evitar copiar una estética de marca concreta</td></tr></tbody></table><p>Muchos operadores eligen una temática original o genérica para los equipos y utilizan contenido con licencia, si lo hay, en eventos o venta minorista cuando el acuerdo lo permite.</p>"
+      },
+      {
+        "id": "licence",
+        "title": "Si utiliza una licencia, lea qué cubre el acuerdo",
+        "html": "<ul><li>Qué personajes, logotipos e ilustraciones pueden utilizarse y en qué territorio.</li><li>Si el acuerdo cubre los equipos físicos, los gráficos murales, la señalización y el marketing en línea.</li><li>Cuánto dura la licencia y qué ocurre con los elementos instalados cuando termina.</li><li>Qué diseños requieren la aprobación del licenciante antes de fabricar.</li><li>Quién proporciona los archivos gráficos aprobados.</li></ul><p>Comparta los archivos gráficos aprobados y el registro de aprobación con el fabricante y consérvelos en el expediente del proyecto.</p>"
+      },
+      {
+        "id": "original",
+        "title": "Si opta por un diseño original, mantenga una identidad propia",
+        "html": "<p>Una temática original puede acercarse demasiado a una marca conocida si se copian las referencias. Explique al diseñador la historia, los colores y el ambiente que desea en lugar de enviar capturas de un personaje famoso. Solicite bocetos originales de la mascota y deje constancia de quién posee los derechos de los diseños finales según su contrato.</p><p>Los temas genéricos, como barcos piratas o estaciones espaciales, son habituales, pero los logotipos, nombres y diseños de personajes específicos no son genéricos.</p>"
+      },
+      {
+        "id": "production",
+        "title": "Compruebe los derechos antes de que empiece la fábrica",
+        "html": "<p>Añada una línea sobre derechos a la lista de planos aprobados: para cada panel impreso, escultura y letrero, indique si es original, genérico o con licencia y dónde se archiva el permiso. Los gráficos son difíciles de modificar después de imprimirlos y moldearlos, por lo que esta comprobación corresponde a la fase previa a la fabricación, no a después de la instalación.</p>"
+      },
+      {
+        "id": "next",
+        "title": "Planifique la temática pensando en la ampliación",
+        "html": "<p>Las temáticas originales pueden ampliarse con nuevas zonas y personajes sin nuevas negociaciones. El tema sobre diseño temático enlazado más abajo muestra cómo se planifican las temáticas según las zonas y las edades. NinescapeLand diseña temáticas 3D originales para su revisión; el contenido con licencia requiere un acuerdo del comprador con el titular de los derechos.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Puede una fábrica imprimir un personaje de dibujos animados famoso en mi parque infantil?",
+        "a": "Solo con permiso del titular de los derechos. El comprador debe disponer de la licencia y de los archivos gráficos aprobados."
+      },
+      {
+        "q": "¿Se puede utilizar una temática pirata o espacial sin problemas?",
+        "a": "Los temas genéricos son habituales, pero evite copiar personajes, logotipos o nombres de una marca concreta."
+      },
+      {
+        "q": "¿A quién pertenece un diseño temático original?",
+        "a": "Depende de su contrato. Acuerde por escrito la titularidad de los diseños finales."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wipo.int/copyright/en/",
+        "label": "WIPO: conceptos básicos de derechos de autor"
+      },
+      {
+        "url": "https://www.wipo.int/trademarks/en/",
+        "label": "WIPO: conceptos básicos de marcas"
+      }
+    ],
+    "figures": [
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fpirate-ship-concept.jpg",
+        "alt": "Representación 3D de una temática original de barco pirata",
+        "caption": "Ilustración conceptual 3D del sitio; no representa un establecimiento instalado ni acredita aprobación, resultados de ensayos o conformidad."
+      },
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fspace-theme-concept.jpg",
+        "alt": "Representación 3D de una temática espacial original",
+        "caption": "Ilustración conceptual 3D del sitio; no representa un establecimiento instalado ni acredita aprobación, resultados de ensayos o conformidad."
+      }
+    ],
+    "relatedLabels": [
+      "Diseño de Parque Infantil Temático Interior"
+    ],
+    "ui": {
+      "relatedTitle": "Guías de planificación relacionadas",
+      "authorBio": "Gerry · NinescapeLand. Orientación general de planificación; prevalecen las instrucciones del equipo, los documentos del proyecto y la revisión local cualificada.",
+      "faqTitle": "Preguntas frecuentes",
+      "sourcesTitle": "Fuentes y alcance",
+      "sourceNote": "Referencias públicas comprobadas en la fecha del artículo. Las fuentes respaldan únicamente su alcance declarado, no una certificación de producto, asesoramiento jurídico ni aprobación local. Confirme los requisitos aplicables con la autoridad competente y asesores cualificados.",
+      "contactLabel": "Comente su proyecto con NinescapeLand",
+      "imageNote": "Representación conceptual 3D del sitio; no es un proyecto terminado ni un registro de inspección o aprobación."
+    }
+  },
+  {
+    "slug": "role-play-equipment-storage",
+    "title": "Almacenamiento de equipos de juego de roles: accesorios, disfraces y orden diario",
+    "seo_title": "Almacenamiento para juegos de roles | NinescapeLand",
+    "seo_description": "Planifique el almacenaje de accesorios, disfraces y recambios del pueblo de juego de roles, con orden y limpieza diarios que despejen salidas y zonas de juego.",
+    "excerpt": "Planifique el almacenaje de accesorios, disfraces y recambios del pueblo de juego de roles, con orden y limpieza diarios que despejen salidas y zonas de juego.",
+    "keywords": [
+      "guides",
+      "almacenamiento de equipos de juego de roles",
+      "almacenamiento de accesorios de juego simbólico",
+      "orden diario del área de juego de roles"
+    ],
+    "author": "Gerry",
+    "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Frole-play-town-concept.jpg",
+    "parents": [
+      "commercial-role-play-town-equipment"
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "title": "Por qué el juego de roles necesita su propio plan de almacenamiento",
+        "html": "<p>Un pueblo de juego de roles con casitas, tiendas y talleres incluye elementos sueltos: alimentos de juguete, herramientas, disfraces, cajas registradoras y accesorios. Sin un plan, se dispersan por el suelo, acaban en las zonas de paso y desaparecen. El almacenamiento forma parte del diseño del equipo; no es algo que deba resolverse después.</p>"
+      },
+      {
+        "id": "inside",
+        "title": "Integre el almacenamiento en los módulos de juego",
+        "html": "<table><thead><tr><th>Artículo</th><th>Almacenamiento en el módulo</th><th>Almacenamiento en la zona de servicio</th></tr></thead><tbody><tr><td>Alimentos de juguete y artículos de tienda</td><td>Estantes abiertos o cestas en cada tienda</td><td>Juegos de reserva y recambios</td></tr><tr><td>Disfraces</td><td>Ganchos bajos o una barra corta</td><td>Juego limpio de rotación</td></tr><tr><td>Herramientas y accesorios</td><td>Contenedores etiquetados correspondientes a cada módulo</td><td>Artículos rotos o retirados temporalmente</td></tr><tr><td>Productos de limpieza</td><td>Fuera de las áreas de juego</td><td>Armario cerrado con llave</td></tr></tbody></table><p>Solicite estantes a la altura de los niños, bordes redondeados y etiquetas o imágenes para que niños y personal sepan dónde va cada cosa. Mantenga el almacenamiento dentro del perímetro del módulo para no estrechar las vías de paso.</p>"
+      },
+      {
+        "id": "exits",
+        "title": "Mantenga despejadas las salidas y las vías de paso",
+        "html": "<p>Los carros, los contenedores de reserva y los percheros de disfraces no deben dejarse en las rutas de evacuación ni delante de los equipos contra incendios. <a href=\"https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101\" target=\"_blank\" rel=\"noopener noreferrer\">NFPA 101</a> y las normativas locales exigen que las vías de evacuación permanezcan libres de obstáculos. Incluya desde el principio un almacén o armario en la distribución y dimensione su capacidad para accesorios de reserva, ropa para lavar y piezas de recambio.</p>"
+      },
+      {
+        "id": "reset",
+        "title": "Establezca una rutina diaria de orden",
+        "html": "<ul><li>Devuelva los accesorios a los contenedores de sus módulos durante los periodos tranquilos y al cierre.</li><li>Cuente los artículos que más se pierden y anote las piezas que falten.</li><li>Retire los artículos dañados y los que tengan bordes afilados o piezas pequeñas sueltas para repararlos o desecharlos.</li><li>Rote los disfraces para su lavado con una periodicidad fija.</li></ul><p>Una foto de cada tienda correctamente organizada ayuda al personal nuevo a volver a ordenarla en minutos.</p>"
+      },
+      {
+        "id": "clean",
+        "title": "Adapte la limpieza a los materiales",
+        "html": "<p>Los alimentos de plástico, los accesorios de madera, los disfraces de tela y las fundas acolchadas necesitan métodos de limpieza distintos. Siga las instrucciones de cuidado del producto y compruebe la compatibilidad de los productos de limpieza con los materiales antes de utilizarlos. El <a href=\"https://www.cpsc.gov/s3fs-public/325.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">manual de seguridad de parques infantiles de CPSC</a> describe la inspección y el mantenimiento rutinarios como una tarea continua; registre las comprobaciones para detectar los problemas a tiempo.</p>"
+      },
+      {
+        "id": "plan",
+        "title": "Planifique recambios y almacenamiento al realizar el pedido",
+        "html": "<p>Pida juegos de recambio de los accesorios de mayor desgaste junto con los equipos y confirme qué artículos podrá reponer el proveedor más adelante. El tema sobre pueblos de juego de roles enlazado más abajo abarca la distribución y la elección de módulos. Envíe a NinescapeLand su plano de planta para integrar el almacenamiento en la distribución del juego de roles desde el primer concepto.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "¿Cuánto almacenamiento necesita un área de juego de roles?",
+        "a": "Depende del número de módulos y accesorios. Prevea un espacio de servicio para recambios y ropa para lavar, además de almacenamiento dentro de cada módulo."
+      },
+      {
+        "q": "¿Con qué frecuencia deben ordenarse los accesorios?",
+        "a": "Como mínimo al cierre, además de repasos rápidos durante los periodos tranquilos."
+      },
+      {
+        "q": "¿Dónde deben guardarse los accesorios de reserva?",
+        "a": "En un almacén o armario identificado, nunca en las rutas de evacuación ni delante de los equipos contra incendios."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+        "label": "Manual de seguridad de parques infantiles públicos de US CPSC: contexto de inspección y mantenimiento"
+      },
+      {
+        "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+        "label": "NFPA 101 Life Safety Code: mantener despejadas las vías de evacuación"
+      }
+    ],
+    "figures": [
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Frole-play-town-concept.jpg",
+        "alt": "Representación 3D de un pueblo de juego de roles con fachadas de pequeñas tiendas",
+        "caption": "Ilustración conceptual 3D del sitio; no representa un establecimiento instalado ni acredita aprobación, resultados de ensayos o conformidad."
+      },
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211783008-5_1%20-%20Photo.jpg",
+        "alt": "Representación 3D de un área de juego interior temática",
+        "caption": "Ilustración conceptual 3D del sitio; no representa un establecimiento instalado ni acredita aprobación, resultados de ensayos o conformidad."
+      }
+    ],
+    "relatedLabels": [
+      "Equipos comerciales de pueblo de juego de roles"
+    ],
+    "ui": {
+      "relatedTitle": "Guías de planificación relacionadas",
+      "authorBio": "Gerry · NinescapeLand. Orientación general de planificación; prevalecen las instrucciones del equipo, los documentos del proyecto y la revisión local cualificada.",
+      "faqTitle": "Preguntas frecuentes",
+      "sourcesTitle": "Fuentes y alcance",
+      "sourceNote": "Referencias públicas comprobadas en la fecha del artículo. Las fuentes respaldan únicamente su alcance declarado, no una certificación de producto, asesoramiento jurídico ni aprobación local. Confirme los requisitos aplicables con la autoridad competente y asesores cualificados.",
+      "contactLabel": "Comente su proyecto con NinescapeLand",
+      "imageNote": "Representación conceptual 3D del sitio; no es un proyecto terminado ni un registro de inspección o aprobación."
+    }
+  }
+]

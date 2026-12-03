@@ -1,0 +1,496 @@
+[
+  {
+    "slug": "indoor-playground-fire-safety",
+    "title": "Brandschutz für Indoor-Spielplätze: Materialnachweise und Freigabe der Themengestaltung",
+    "seo_title": "Brandschutz für Indoor-Spielplätze | NinescapeLand",
+    "seo_description": "Ordnen Sie Brandprüfberichte den Spielmaterialien zu, reichen Sie Themendekorationen ein und prüfen Sie Sprinkler und Fluchtwege vor der Fertigung.",
+    "excerpt": "Ordnen Sie Brandprüfberichte den Spielmaterialien zu, reichen Sie Themendekorationen ein und prüfen Sie Sprinkler und Fluchtwege vor der Fertigung.",
+    "keywords": [
+      "guides",
+      "Brandschutz für Indoor-Spielplätze",
+      "Brandnachweise für Spielplatz-Dekorationsmaterialien",
+      "Freigabe der Spielplatz-Themendekoration"
+    ],
+    "author": "Gerry",
+    "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211770046-13.jpg",
+    "parents": [
+      "soft-play-foam-and-material-specifications"
+    ],
+    "sections": [
+      {
+        "id": "tracks",
+        "title": "Baulichen Brandschutz von Gerätesicherheitsnormen trennen",
+        "html": "<p>Beim Brandschutz für Indoor-Spielplätze gibt es zwei Prüfbereiche. Der Gebäudebereich umfasst Nutzung und Belegung, Ausgänge, Alarmierung, Sicherheitsbeleuchtung und Sprinkler. Hier entscheiden Vermieter, Gebäudeplaner und zuständige Behörde (AHJ). Der Gerätebereich betrifft die Materialien der Spielanlage und ihre Anordnung im Raum.</p><p>Spielgerätenormen wie <a href=\"https://store.astm.org/f1487-25.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM F1487</a> und EN 1176 behandeln vor allem mechanische Gefährdungen, Stürze und Fangstellen. Sie stellen keine Brandklassifizierung der gesamten Anlage dar. Betrachten Sie eine EN 1176- oder CE-Bescheinigung als Nachweis der Gerätesicherheit und sammeln Sie Brandschutzunterlagen gesondert.</p>"
+      },
+      {
+        "id": "materials",
+        "title": "Jeder Materialgruppe einen Brandprüfbericht zuordnen",
+        "html": "<p>Eine Spielanlage kombiniert beschichtetes PVC, Schaumstoff, Netze, rotationsgeformten Kunststoff, Platten und mitunter Glasfaser- oder Schaumstoffdekorationen. Jedes Material wird in seiner jeweiligen Form geprüft. Ein pauschales Zertifikat beantwortet daher selten die Frage des Prüfers.</p><table><thead><tr><th>Bauteil</th><th>Typisches Material</th><th>Häufig verlangte Prüfverfahren</th><th>Im Bericht zu prüfen</th></tr></thead><tbody><tr><td>Polsterbezüge und Matten</td><td>Beschichtetes PVC</td><td>NFPA 701, EN 13501-1</td><td>Materialbezeichnung, Dicke, Farbe, Ergebnis</td></tr><tr><td>Polsterung und Schaumstoff</td><td>PU- oder EPE-Schaumstoff</td><td>UL 94, ASTM E1354, EN 13501-1</td><td>Dichte, Probenform, Klassifizierung</td></tr><tr><td>Netze</td><td>Polyester oder Nylon</td><td>NFPA 701, EN 13501-1</td><td>Netztyp und angewandtes Prüfverfahren</td></tr><tr><td>Rutschen und Röhren</td><td>LLDPE-Kunststoff</td><td>UL 94 oder örtlich vorgeschriebenes Verfahren</td><td>Harzqualität und Probendicke</td></tr><tr><td>Bodenbeläge und Platten</td><td>Teppich, Platte, Laminat</td><td>ASTM E648, UL 723 oder örtliches Verfahren</td><td>Produktidentität und Einbauart</td></tr></tbody></table><p>Welches Verfahren die zuständige Behörde akzeptiert, hängt vom Rechtsraum und der Einstufung des Bauteils ab. Fragen Sie frühzeitig nach, statt von einer überall gültigen Liste auszugehen.</p>"
+      },
+      {
+        "id": "binder",
+        "title": "Die Einreichungsunterlagen vor dem Versand zusammenstellen",
+        "html": "<p>Prüfer möchten jedes sichtbare Material einem Nachweis zuordnen können. Erstellen Sie einen Ordner, den Betreiber, Vermieter und Prüfer auch ohne den Lieferanten verstehen:</p><ul><li>Vollständige Prüfberichte statt Zusammenfassungen, mit Labor, Verfahren, Probenbeschreibung und Datum.</li><li>Material- oder Sicherheitsdatenblätter der verwendeten Beschichtungen, Schaumstoffe und Harze.</li><li>Eine Lieferantenerklärung, die für jedes Bauteil Ihrer Bestellung den zugehörigen Bericht nennt.</li><li>Eine beschriftete Ansicht oder 3D-Übersicht, die zeigt, wo welches Material eingesetzt wird.</li></ul><p>Prüfen Sie in jedem Bericht Auftraggeber und Produktbeschreibung. Ein Bericht für einen Materialhersteller oder ein anderes Unternehmen kann relevant sein, aber nur, wenn er dasselbe Material beschreibt, das Sie kaufen. Für NinescapeLand-Projekte werden verfügbare Brandprüfberichtskopien für bestimmte Schaumstoffe, Platten, Netze, Weichpolster- und Rutschenkunststoffe mit dem Angebot bereitgestellt, damit sie den angebotenen Positionen zugeordnet werden können.</p>"
+      },
+      {
+        "id": "theme",
+        "title": "Themendekorationen vor der Fertigung prüfen lassen",
+        "html": "<p>Modellierte Felsen, Schiffsrümpfe, Wolkenüberdachungen und bedruckte Wandgrafiken werden häufig als dekorative Ausbauten betrachtet. Prüfer können Material, Größe und die Lage unter Sprinklern oder in Ausgangsnähe berücksichtigen.</p><p>Reichen Sie maßstäbliche Ansichten und Überdachungsdetails zur Vorprüfung ein, bevor Formen hergestellt werden. Große geschlossene Dächer, geschlossene Überdachungen und dichte Hängedekorationen können die Sprinklerabdeckung beeinträchtigen; Perforationen, Öffnungen oder eine andere Anordnung können erforderlich sein. Solche Änderungen sind auf dem Plan günstig und nach der Fertigung teuer.</p>"
+      },
+      {
+        "id": "lease",
+        "title": "Mietvertrag und Mieterhandbuch mit der Planung abgleichen",
+        "html": "<p>Vermieter von Einkaufszentren und Ladenflächen ergänzen ihre Brandschutz- und Materialanforderungen oft in einem Gestaltungshandbuch für Mieter. Gleichen Sie es vor der Unterzeichnung mit der 3D-Planung und der Materialliste ab:</p><ul><li>Lichte Höhe unter Sprinklersprühtellern im Vergleich zu den Höhen der obersten Plattformen und Dächer.</li><li>Fluchtwege und Weglängen um die Spielfläche nach <a href=\"https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101\" target=\"_blank\" rel=\"noopener noreferrer\">NFPA 101</a> oder den örtlichen Vorschriften des Prüfers.</li><li>Vom Vermieter akzeptierte Prüfungen für Oberflächen, Textilien und Bodenbeläge.</li><li>Verantwortlichkeit für die Erstellung und fachliche Abzeichnung der örtlich einzureichenden Pläne.</li></ul>"
+      },
+      {
+        "id": "followup",
+        "title": "Unterlagen nach der Eröffnung aktuell halten",
+        "html": "<p>Ersatzbezüge, neue Dekorationen oder ein anderer Netzlieferant können außerhalb des Geltungsbereichs der ursprünglichen Unterlagen liegen. Führen Sie ein Änderungsprotokoll, das jeden Austausch mit dem zugehörigen Bericht verknüpft, und fragen Sie den Prüfer, ob die Änderung genehmigt werden muss.</p><p>Dieser Artikel dient der Planung und ersetzt keine brandschutztechnische Bewertung. Bringen Sie NinescapeLand den Aufmaßplan, den Deckenplan und das Mieterhandbuch zur Abstimmung von Layout und Materialnachweisen mit; die Genehmigung bleibt Sache der örtlichen Behörde.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Belegt eine Bescheinigung nach EN 1176 oder ASTM F1487 das Brandverhalten?",
+        "a": "Nein. Diese Normen betreffen die Gerätesicherheit. Zum Brandverhalten sind materialspezifische Prüfberichte nötig, die der örtliche Prüfer akzeptiert."
+      },
+      {
+        "q": "Welche Unterlagen brauche ich für die Freigabe der Themendekoration?",
+        "a": "Maßstäbliche Ansichten, Überdachungsdetails, Angaben zu den verwendeten Materialien und die zugehörigen vollständigen Prüfberichte, eingereicht vor der Fertigung."
+      },
+      {
+        "q": "Kann ich einen Bericht aus einem anderen Projekt wiederverwenden?",
+        "a": "Nur wenn er dasselbe Material in derselben Form wie in Ihrer Bestellung ausweist und der Prüfer ihn akzeptiert."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nfpa.org/codes-and-standards/nfpa-701-standard-development/701",
+        "label": "NFPA 701: Brandausbreitungsprüfungen für Textilien und Folien"
+      },
+      {
+        "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+        "label": "NFPA 101 Life Safety Code: Kontext zu Fluchtwegen und Belegung"
+      },
+      {
+        "url": "https://store.astm.org/f1487-25.html",
+        "label": "ASTM F1487: Geltungsbereich der Sicherheit öffentlich genutzter Spielgeräte"
+      }
+    ],
+    "figures": [
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211768915-12.jpg",
+        "alt": "3D-Darstellung einer mehrstöckigen Soft-Play-Anlage mit Rutschen und Bällebad",
+        "caption": "3D-Konzeptillustration für den Standort, keine fertig installierte Anlage und kein Nachweis einer Genehmigung, von Prüfergebnissen oder der Einhaltung von Vorschriften."
+      },
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fpirate-ship-concept.jpg",
+        "alt": "3D-Darstellung einer Spielanlage in Form eines Piratenschiffs",
+        "caption": "3D-Konzeptillustration für den Standort, keine fertig installierte Anlage und kein Nachweis einer Genehmigung, von Prüfergebnissen oder der Einhaltung von Vorschriften."
+      }
+    ],
+    "relatedLabels": [
+      "Soft-Play-Schaum- und Materialangaben"
+    ],
+    "ui": {
+      "relatedTitle": "Weitere Planungsleitfäden",
+      "authorBio": "Gerry · NinescapeLand. Allgemeine Planungshinweise; Geräteanleitungen, Projektunterlagen und die Prüfung durch qualifizierte Fachleute vor Ort haben Vorrang.",
+      "faqTitle": "Häufig gestellte Fragen",
+      "sourcesTitle": "Quellen und Geltungsbereich",
+      "sourceNote": "Öffentliche Quellen wurden zum Artikeldatum geprüft. Sie belegen nur den jeweils genannten Geltungsbereich, keine Produktzertifizierung, Rechtsberatung oder örtliche Genehmigung. Klären Sie geltende Anforderungen mit der zuständigen Behörde und qualifizierten Fachleuten.",
+      "contactLabel": "Besprechen Sie Ihr Projekt mit NinescapeLand",
+      "imageNote": "3D-Konzeptdarstellung für den Standort; kein Nachweis eines abgeschlossenen Projekts, einer Prüfung oder Genehmigung."
+    }
+  },
+  {
+    "slug": "playground-equipment-drawing-revision-control",
+    "title": "Revisionskontrolle von Spielgerätezeichnungen vor der Fertigung",
+    "seo_title": "Revisionskontrolle für Spielpläne | NinescapeLand",
+    "seo_description": "Gleichen Sie Angebot, Fertigungspläne und Standort vor Produktionsbeginn mit einem nummerierten Änderungsregister und einer Planfreigabe-Checkliste ab.",
+    "excerpt": "Gleichen Sie Angebot, Fertigungspläne und Standort vor Produktionsbeginn mit einem nummerierten Änderungsregister und einer Planfreigabe-Checkliste ab.",
+    "keywords": [
+      "guides",
+      "Revisionskontrolle für Spielgerätezeichnungen",
+      "Änderungsregister für Indoor-Spielplatzplanung",
+      "Checkliste zur Freigabe von Spielplatzzeichnungen"
+    ],
+    "author": "Gerry",
+    "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211771144-3.jpg",
+    "parents": [
+      "indoor-playground-factory-acceptance-checklist"
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "title": "Warum Zeichnungen ohne Revisionsnummer zu Fertigungsfehlern führen",
+        "html": "<p>Revisionskontrolle bedeutet: Jeder zwischen Käufer und Werk ausgetauschte Grundriss, jede Ansicht und jede 3D-Darstellung trägt Revisionsnummer, Datum und Status. Jeweils nur ein Stand ist für die Fertigung freigegeben. Werden Dateien als unbenannte Screenshots im Chat versendet, laufen drei Dinge auseinander: Angebot, Fertigungszeichnung und Standortbedingungen.</p><p>Das Versetzen eines Rutschenauslaufs oder Trampolintuchs kann Fallräume, Fluchtwege und Stückliste verändern. Sicherheitsanforderungen wie <a href=\"https://store.astm.org/f1487-25.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM F1487</a> oder EN 1176 werden anhand der endgültigen Anordnung geprüft. Eine späte Verschiebung erfordert daher dieselbe Prüfung wie die ursprüngliche Planung.</p>"
+      },
+      {
+        "id": "types",
+        "title": "Wissen, welche Zeichnung Sie freigeben",
+        "html": "<table><thead><tr><th>Zeichnung</th><th>Verwendungszweck</th><th>Nicht geeignet für</th></tr></thead><tbody><tr><td>3D-Konzeptdarstellung</td><td>Thema, Besucherführung und Abstimmung mit dem Vermieter</td><td>Fertigung oder Absteckung vor Ort</td></tr><tr><td>Bemaßter Grundriss</td><td>Abgleich mit Aufmaß, Stützen und Ausgängen</td><td>Bauteildetaillierung</td></tr><tr><td>Fertigungszeichnungen und Stückliste</td><td>Fertigung und Verpackung im Werk</td><td>Umfangsänderungen ohne neue Revision</td></tr><tr><td>Montagezeichnungen</td><td>Absteckung und Montage vor Ort</td><td>Ersatz für Baugenehmigungspläne</td></tr></tbody></table><p>Ein kostenloses 3D-Konzept ist anfangs hilfreich. Die Produktionsfreigabe anhand eines perspektivischen Bildes ist jedoch die häufigste Ursache für Streitigkeiten.</p>"
+      },
+      {
+        "id": "register",
+        "title": "Ein Planungsänderungsregister führen",
+        "html": "<p>Verwenden Sie ein gemeinsames Register statt E-Mail-Verläufen. Jede Zeile sollte Folgendes enthalten:</p><table><thead><tr><th>Feld</th><th>Beispieleintrag</th></tr></thead><tbody><tr><td>Änderungsnummer und Datum</td><td>C-07, Erfassungsdatum</td></tr><tr><td>Angefordert durch</td><td>Käufer, Vermieter, Auftragnehmer oder Werk</td></tr><tr><td>Beschreibung und Grund</td><td>Rutsche wegen neuer Sprinklersteigleitung versetzt</td></tr><tr><td>Betroffene Zeichnungen</td><td>Grundriss Rev C, Ansicht Rev B</td></tr><tr><td>Auswirkung auf Preis, Terminplan und Sicherheitsprüfung</td><td>Vom Werk zu bestätigen</td></tr><tr><td>Entscheidung und Unterschriften</td><td>Freigegeben, abgelehnt oder zurückgestellt</td></tr></tbody></table><p>Dateinamen sollten Projekt, Zeichnungsart und Revision wiedergeben, etwa Projekt-Grundriss-RevC. Überholte Dateien gehören in einen Archivordner, nicht in den Arbeitsordner.</p>"
+      },
+      {
+        "id": "site",
+        "title": "Bei Gebäudeänderungen erneut aufmessen",
+        "html": "<p>Umbauten bringen oft neue Stützen, Lüftungskanäle, Sprinklerabgänge oder versetzte Türen mit sich. Schreiben Sie das Layout erst nach einem Aufmaß der fertiggestellten Gebäudesituation fest. Erfassen Sie spätere Änderungen des Vermieters oder der Gebäudetechnik samt betroffenen Zeichnungen im Register.</p><p>Sind Standortmaße noch Schätzwerte, kennzeichnen Sie die Planung als vorläufig und benennen Sie unbestätigte Maße.</p>"
+      },
+      {
+        "id": "checklist",
+        "title": "Vor der Fertigung eine Planfreigabe-Checkliste durchgehen",
+        "html": "<ul><li>Revisionsnummer und Datum stimmen auf allen Blättern und der Stückliste überein.</li><li>Standortmaße, Deckenhöhen, Stützen und Ausgänge beruhen auf einem Aufmaß.</li><li>Fallräume, Zugangswege und Altersbereiche wurden für diesen Revisionsstand geprüft.</li><li>Farben, Themenelemente und Materialien sind aufgeführt und entsprechen dem Angebot.</li><li>Offene Punkte sind mit Verantwortlichen dokumentiert, nicht nur in Chatnachrichten.</li><li>Käufer und Werk unterzeichnen denselben Revisionsstand, bevor der Zuschnitt beginnt.</li></ul>"
+      },
+      {
+        "id": "freeze",
+        "title": "Änderungen nach der Fertigungsfreigabe handhaben",
+        "html": "<p>Nach der Unterzeichnung wird jede Änderung zu einer neuen Revision mit eigenen Preis- und Terminauswirkungen. Manche Teile sind möglicherweise bereits zugeschnitten, bedruckt oder beschichtet. Lassen Sie sich vor der Freigabe vom Werk benennen, welche Teile betroffen sind.</p><p>Die unten verlinkte Checkliste zur Werksabnahme behandelt die anschließende Prüfphase. Senden Sie NinescapeLand Ihren Aufmaßplan und aktuellen Revisionsstand, um den Zeichnungssatz vor der Fertigung zu prüfen.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wann sollte das Layout festgeschrieben werden?",
+        "a": "Nach dem Aufmaß sowie der Sicherheitsprüfung und Vermieterprüfung, wenn Käufer und Werk denselben nummerierten Revisionsstand unterzeichnen."
+      },
+      {
+        "q": "Wer sollte die freigegebenen Zeichnungen unterzeichnen?",
+        "a": "Die Projektleitung des Käufers und der verantwortliche Ingenieur des Lieferanten sowie gegebenenfalls ein für das Projekt erforderlicher örtlicher Planer."
+      },
+      {
+        "q": "Kann eine 3D-Darstellung zur Produktionsfreigabe dienen?",
+        "a": "Nein. Geben Sie bemaßte Fertigungszeichnungen und die Stückliste mit Revisionsnummer frei."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://store.astm.org/f1487-25.html",
+        "label": "ASTM F1487: von Layoutänderungen betroffene Sicherheitsanforderungen"
+      },
+      {
+        "url": "https://www.iso.org/standard/62085.html",
+        "label": "ISO 9001:2015: allgemeine Qualitätsmanagementgrundsätze für kontrollierte Änderungen"
+      }
+    ],
+    "figures": [
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211773143-5.jpg",
+        "alt": "3D-Darstellung von Rutschen, Bällebad und Rahmenkonstruktion",
+        "caption": "3D-Konzeptillustration für den Standort, keine fertig installierte Anlage und kein Nachweis einer Genehmigung, von Prüfergebnissen oder der Einhaltung von Vorschriften."
+      },
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211747377-11%20(3).jpg",
+        "alt": "3D-Darstellung der Anordnung einer Trampolinzone",
+        "caption": "3D-Konzeptillustration für den Standort, keine fertig installierte Anlage und kein Nachweis einer Genehmigung, von Prüfergebnissen oder der Einhaltung von Vorschriften."
+      }
+    ],
+    "relatedLabels": [
+      "Abnahmeprotokoll für Indoor-Spielplatz in der Fabrik"
+    ],
+    "ui": {
+      "relatedTitle": "Weitere Planungsleitfäden",
+      "authorBio": "Gerry · NinescapeLand. Allgemeine Planungshinweise; Geräteanleitungen, Projektunterlagen und die Prüfung durch qualifizierte Fachleute vor Ort haben Vorrang.",
+      "faqTitle": "Häufig gestellte Fragen",
+      "sourcesTitle": "Quellen und Geltungsbereich",
+      "sourceNote": "Öffentliche Quellen wurden zum Artikeldatum geprüft. Sie belegen nur den jeweils genannten Geltungsbereich, keine Produktzertifizierung, Rechtsberatung oder örtliche Genehmigung. Klären Sie geltende Anforderungen mit der zuständigen Behörde und qualifizierten Fachleuten.",
+      "contactLabel": "Besprechen Sie Ihr Projekt mit NinescapeLand",
+      "imageNote": "3D-Konzeptdarstellung für den Standort; kein Nachweis eines abgeschlossenen Projekts, einer Prüfung oder Genehmigung."
+    }
+  },
+  {
+    "slug": "playground-equipment-unloading",
+    "title": "Spielgeräte entladen: Containerankunft und Warenannahme vor Ort",
+    "seo_title": "Spielgeräte sicher entladen | NinescapeLand",
+    "seo_description": "Planen Sie Containerzufahrt, Entladegeräte, Schadensdokumentation und Stückzählung für eine reibungslose Annahme und Lagerung von Spielgeräten.",
+    "excerpt": "Planen Sie Containerzufahrt, Entladegeräte, Schadensdokumentation und Stückzählung für eine reibungslose Annahme und Lagerung von Spielgeräten.",
+    "keywords": [
+      "guides",
+      "Spielgeräte entladen",
+      "Container für Indoor-Spielplätze entladen",
+      "Wareneingangsprüfung für Spielgeräte"
+    ],
+    "author": "Gerry",
+    "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211749925-11%20(4).jpg",
+    "parents": [
+      "indoor-playground-equipment-import-shipping-terms"
+    ],
+    "sections": [
+      {
+        "id": "before",
+        "title": "Zuständigkeiten vor der Containerankunft klären",
+        "html": "<p>Das Entladen beginnt lange vor der Ankunft des Lkw. Die vertragliche Lieferklausel bestimmt, wer die Anlieferung zum Standort organisiert und bezahlt. Der Betreiber stellt jedoch in der Regel Zugang, Personal und Entladegeräte bereit. Halten Sie schriftlich fest, wer die Lieferung bucht, entlädt, den Lieferschein unterzeichnet und etwaige Schäden reklamiert.</p><p>Zollabfertigung und Einfuhrdokumente übernehmen Importeur und Zollagent; siehe die <a href=\"https://www.cbp.gov/trade/basic-import-export\" target=\"_blank\" rel=\"noopener noreferrer\">Einfuhrgrundlagen der US CBP</a> oder die örtliche Zollbehörde. Dieser Artikel behandelt die Abläufe bei der Anlieferung.</p>"
+      },
+      {
+        "id": "access",
+        "title": "Den Weg von der Straße bis zum Lager prüfen",
+        "html": "<ul><li>Kann ein Container-Lkw den Entladepunkt erreichen und dort parken, und wann erlaubt das Einkaufszentrum oder Gebäude Anlieferungen?</li><li>Türbreiten, Aufzugabmessungen und Bodentragfähigkeit auf dem inneren Transportweg.</li><li>Trockene Lagerplätze für Kisten und Bündel, fern von Ausgängen.</li><li>Vom Vermieter verlangter Bodenschutz, Genehmigungen oder Aufsicht.</li></ul><p>Fordern Sie vor dem Versand die Packliste mit Packstückzahl, Abmessungen und Gewichten an, damit diese Prüfungen auf tatsächlichen Werten beruhen.</p>"
+      },
+      {
+        "id": "equipment",
+        "title": "Geeignete Entladegeräte und Personal bereitstellen",
+        "html": "<p>Stahlrahmen, Plattformen und große Rutschensegmente können lang oder schwer sein. Wählen Sie die Hilfsmittel anhand der Packliste: Hubwagen, Gabelstapler mit geschultem Fahrer oder manuelles Tragen leichter Kartons. Für Stapler gelten örtliche Arbeitsschutzregeln; die <a href=\"https://www.osha.gov/powered-industrial-trucks\" target=\"_blank\" rel=\"noopener noreferrer\">OSHA-Hinweise zu kraftbetriebenen Flurförderzeugen</a> sind eine Referenz für die Fahrerschulung in den USA.</p><p>Halten Sie Unbeteiligte vom Entladebereich fern. Lassen Sie ungeschulte Personen nicht in den Container klettern, um schwere Teile herauszuziehen.</p>"
+      },
+      {
+        "id": "inspect",
+        "title": "Zustand und Stückzahl beim Entladen dokumentieren",
+        "html": "<p>Fotografieren Sie vor dem Öffnen Containernummer und Plombe. Dokumentieren Sie dann beim Entladen:</p><table><thead><tr><th>Prüfung</th><th>Dokumentation</th></tr></thead><tbody><tr><td>Zustand von Plombe und Container</td><td>Foto mit lesbarer Nummer</td></tr><tr><td>Packstückzahl im Abgleich mit der Packliste</td><td>Fehlende oder zusätzliche Teile</td></tr><tr><td>Sichtbare Schäden an Kisten, Folie oder Teilen</td><td>Foto und Vermerk auf dem Empfangsbeleg</td></tr><tr><td>Nasse oder eingedrückte Verpackung</td><td>Position im Container und Foto</td></tr></tbody></table><p>Vermerken Sie sichtbare Schäden vor der Unterschrift auf dem Lieferdokument. Reklamationsfristen hängen von Frachtführer und Versicherung ab; melden Sie Schäden daher schnell.</p>"
+      },
+      {
+        "id": "storage",
+        "title": "Teile in Montagereihenfolge lagern",
+        "html": "<p>Gruppieren Sie Kisten nach der Nummerierung der Montagezeichnungen: zuerst Rahmen und Befestigungsteile, dann Plattformen, Rutschen, Netze und weiche Bezüge. Lagern Sie Schaumstoff und Vinylbezüge trocken und nicht direkt auf dem Boden. Kartons mit Befestigungsteilen bleiben verschlossen, bis das Montageteam sie benötigt.</p><p>Ein klarer Lagerplan verkürzt die Montage stärker als zusätzliches Personal am ersten Tag.</p>"
+      },
+      {
+        "id": "handover",
+        "title": "An das Montageteam übergeben",
+        "html": "<p>Übergeben Sie dem Montageteam den unterschriebenen Lieferschein, die Schadens- und Fehlmengenliste sowie die Lagerorte. Vereinbaren Sie, wie bei Bedarf Ersatzteile versendet werden.</p><p>Der unten verlinkte Beitrag zu Lieferbedingungen erläutert den Übergang von Verantwortung und Risiko zwischen Verkäufer und Käufer. Fordern Sie bei NinescapeLand vor dem Versand die Packliste und den Containerladeplan Ihrer Bestellung an.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wer entlädt den Container am Standort?",
+        "a": "In der Regel der Käufer oder sein Auftragnehmer, sofern der Vertrag nichts anderes vorsieht. Klären Sie dies vor dem Versand schriftlich."
+      },
+      {
+        "q": "Was sollte ich vor der Unterschrift auf dem Lieferschein prüfen?",
+        "a": "Containerplombe, Packstückzahl im Abgleich mit der Packliste und sichtbare Schäden, jeweils mit Fotos."
+      },
+      {
+        "q": "Kann ich alles auf einmal auspacken?",
+        "a": "Besser nicht. Lagern Sie Kisten in Montagereihenfolge und lassen Sie Befestigungsteile verpackt, bis das Montageteam sie benötigt."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.osha.gov/powered-industrial-trucks",
+        "label": "OSHA: Sicherheit kraftbetriebener Flurförderzeuge (Gabelstapler)"
+      },
+      {
+        "url": "https://www.cbp.gov/trade/basic-import-export",
+        "label": "US CBP: grundlegende Informationen zu Einfuhr und Ausfuhr"
+      }
+    ],
+    "figures": [
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211796877-1_10%20-%20Photo.jpg",
+        "alt": "3D-Darstellung des Innenraums eines Indoor-Spielplatzes",
+        "caption": "3D-Konzeptillustration für den Standort, keine fertig installierte Anlage und kein Nachweis einer Genehmigung, von Prüfergebnissen oder der Einhaltung von Vorschriften."
+      },
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211783008-5_1%20-%20Photo.jpg",
+        "alt": "3D-Darstellung einer thematisch gestalteten Soft-Play-Anlage",
+        "caption": "3D-Konzeptillustration für den Standort, keine fertig installierte Anlage und kein Nachweis einer Genehmigung, von Prüfergebnissen oder der Einhaltung von Vorschriften."
+      }
+    ],
+    "relatedLabels": [
+      "Importbedingungen für Indoor-Spielplatzausrüstung"
+    ],
+    "ui": {
+      "relatedTitle": "Weitere Planungsleitfäden",
+      "authorBio": "Gerry · NinescapeLand. Allgemeine Planungshinweise; Geräteanleitungen, Projektunterlagen und die Prüfung durch qualifizierte Fachleute vor Ort haben Vorrang.",
+      "faqTitle": "Häufig gestellte Fragen",
+      "sourcesTitle": "Quellen und Geltungsbereich",
+      "sourceNote": "Öffentliche Quellen wurden zum Artikeldatum geprüft. Sie belegen nur den jeweils genannten Geltungsbereich, keine Produktzertifizierung, Rechtsberatung oder örtliche Genehmigung. Klären Sie geltende Anforderungen mit der zuständigen Behörde und qualifizierten Fachleuten.",
+      "contactLabel": "Besprechen Sie Ihr Projekt mit NinescapeLand",
+      "imageNote": "3D-Konzeptdarstellung für den Standort; kein Nachweis eines abgeschlossenen Projekts, einer Prüfung oder Genehmigung."
+    }
+  },
+  {
+    "slug": "playground-theme-licensing",
+    "title": "Lizenzen für Spielplatzthemen: Figuren, Marken und eigene Entwürfe",
+    "seo_title": "Lizenzen für Spielplatzthemen | NinescapeLand",
+    "seo_description": "Wählen Sie Lizenzfiguren oder eigene Themen, klären Sie Rechte vor der Fertigung und dokumentieren Sie Freigaben für Indoor-Spielplatzentwürfe.",
+    "excerpt": "Wählen Sie Lizenzfiguren oder eigene Themen, klären Sie Rechte vor der Fertigung und dokumentieren Sie Freigaben für Indoor-Spielplatzentwürfe.",
+    "keywords": [
+      "guides",
+      "Lizenzen für Spielplatzthemen",
+      "Indoor-Spielplatz mit Lizenzfiguren",
+      "Eigenständige Spielplatz-Themengestaltung"
+    ],
+    "author": "Gerry",
+    "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fspace-theme-concept.jpg",
+    "parents": [
+      "themed-indoor-playground-design"
+    ],
+    "sections": [
+      {
+        "id": "risk",
+        "title": "Warum ein Thema eine Rechtsfrage sein kann",
+        "html": "<p>Zeichentrickfiguren, Filmwelten, Spielzeugmarken und Logos sind meist urheberrechtlich, markenrechtlich oder durch beides geschützt. Ihre Verwendung auf Rutschen, Wandgrafiken, Beschilderungen oder in der Werbung erfordert in der Regel die Erlaubnis des Rechteinhabers. Grundlagen erläutern die WIPO-Übersichten zum <a href=\"https://www.wipo.int/copyright/en/\" target=\"_blank\" rel=\"noopener noreferrer\">Urheberrecht</a> und zum <a href=\"https://www.wipo.int/trademarks/en/\" target=\"_blank\" rel=\"noopener noreferrer\">Markenrecht</a>; die für Ihren Standort geltenden Regeln richten sich nach dem örtlichen Recht.</p><p>Wenn ein Hersteller auf Wunsch des Käufers eine Figur nachbildet, macht dies die Nutzung nicht lizenziert. Dieser Artikel bietet allgemeine Informationen, keine Rechtsberatung.</p>"
+      },
+      {
+        "id": "choose",
+        "title": "Zwischen Lizenz und eigenständigem Thema wählen",
+        "html": "<table><thead><tr><th>Option</th><th>Vorteile</th><th>Planungspunkte</th></tr></thead><tbody><tr><td>Lizenzfigur oder -marke</td><td>Sofortige Wiedererkennung</td><td>Gebühren, Freigabeschritte, Gebiet, Laufzeit und Gestaltungsregeln</td></tr><tr><td>Eigenständiges Thema</td><td>Freiheit bei Anpassung und Erweiterung</td><td>Benötigt eine starke Gestaltung für Wiedererkennung</td></tr><tr><td>Allgemeines Thema (Ozean, Weltraum, Dschungel)</td><td>Einfach und allgemein verständlich</td><td>Keine spezifische Markengestaltung kopieren</td></tr></tbody></table><p>Viele Betreiber wählen für die Geräte ein eigenständiges oder allgemeines Thema und nutzen lizenzierte Inhalte gegebenenfalls für Veranstaltungen oder den Verkauf, soweit die Vereinbarung dies erlaubt.</p>"
+      },
+      {
+        "id": "licence",
+        "title": "Bei Lizenzen den Vertragsumfang prüfen",
+        "html": "<ul><li>Welche Figuren, Logos und Grafiken dürfen in welchem Gebiet genutzt werden?</li><li>Sind Geräte, Wandgrafiken, Beschilderung und Online-Marketing gleichermaßen abgedeckt?</li><li>Wie lange gilt die Lizenz, und was geschieht nach ihrem Ablauf mit installierten Elementen?</li><li>Welche Entwürfe muss der Lizenzgeber vor der Fertigung freigeben?</li><li>Wer liefert die freigegebenen Grafikdateien?</li></ul><p>Geben Sie freigegebene Grafiken und Freigabenachweise an den Hersteller weiter und bewahren Sie sie in der Projektakte auf.</p>"
+      },
+      {
+        "id": "original",
+        "title": "Eigene Themen klar eigenständig halten",
+        "html": "<p>Auch ein eigener Themenentwurf kann einer bekannten Marke zu nahekommen, wenn Vorlagen kopiert werden. Beschreiben Sie dem Designer die gewünschte Geschichte, Farben und Stimmung statt Screenshots einer berühmten Figur zu schicken. Verlangen Sie eigenständige Maskottchenskizzen und halten Sie vertraglich fest, wem die endgültigen Grafiken gehören.</p><p>Allgemeine Motive wie Piratenschiffe oder Raumstationen sind verbreitet, spezifische Logos, Namen und Figurengestaltungen dagegen nicht.</p>"
+      },
+      {
+        "id": "production",
+        "title": "Rechte vor dem Fertigungsbeginn prüfen",
+        "html": "<p>Ergänzen Sie die Planfreigabe-Checkliste um einen Rechtevermerk: Halten Sie für jede bedruckte Platte, Skulptur und jedes Schild fest, ob die Gestaltung eigenständig, allgemein oder lizenziert ist und wo die Erlaubnis abgelegt wurde. Nach Druck und Formgebung lassen sich Grafiken schwer ändern. Diese Prüfung gehört daher vor die Fertigung, nicht nach die Montage.</p>"
+      },
+      {
+        "id": "next",
+        "title": "Erweiterungen bei der Themenplanung mitdenken",
+        "html": "<p>Eigenständige Themen lassen sich ohne neue Verhandlungen um Bereiche und Figuren erweitern. Der unten verlinkte Beitrag zur Themengestaltung zeigt die Planung nach Zonen und Altersgruppen. NinescapeLand entwirft eigenständige 3D-Themen zur Prüfung; lizenzierte Inhalte erfordern eine Vereinbarung des Käufers mit dem Rechteinhaber.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Darf ein Werk eine berühmte Zeichentrickfigur auf meinen Spielplatz drucken?",
+        "a": "Nur mit Erlaubnis des Rechteinhabers. Der Käufer sollte über die Lizenz und die freigegebenen Grafiken verfügen."
+      },
+      {
+        "q": "Kann ich ein Piraten- oder Weltraumthema bedenkenlos nutzen?",
+        "a": "Allgemeine Motive sind üblich. Kopieren Sie jedoch keine Figuren, Logos oder Namen einer bestimmten Marke."
+      },
+      {
+        "q": "Wem gehört ein eigenständiger Themenentwurf?",
+        "a": "Das hängt von Ihrem Vertrag ab. Vereinbaren Sie das Eigentum an den endgültigen Grafiken schriftlich."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wipo.int/copyright/en/",
+        "label": "WIPO: Grundlagen des Urheberrechts"
+      },
+      {
+        "url": "https://www.wipo.int/trademarks/en/",
+        "label": "WIPO: Grundlagen des Markenrechts"
+      }
+    ],
+    "figures": [
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fpirate-ship-concept.jpg",
+        "alt": "3D-Darstellung eines eigenständigen Piratenschiff-Themas",
+        "caption": "3D-Konzeptillustration für den Standort, keine fertig installierte Anlage und kein Nachweis einer Genehmigung, von Prüfergebnissen oder der Einhaltung von Vorschriften."
+      },
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fspace-theme-concept.jpg",
+        "alt": "3D-Darstellung eines eigenständigen Weltraumthemas",
+        "caption": "3D-Konzeptillustration für den Standort, keine fertig installierte Anlage und kein Nachweis einer Genehmigung, von Prüfergebnissen oder der Einhaltung von Vorschriften."
+      }
+    ],
+    "relatedLabels": [
+      "Themenorientierte Indoor-Spielplatzgestaltung"
+    ],
+    "ui": {
+      "relatedTitle": "Weitere Planungsleitfäden",
+      "authorBio": "Gerry · NinescapeLand. Allgemeine Planungshinweise; Geräteanleitungen, Projektunterlagen und die Prüfung durch qualifizierte Fachleute vor Ort haben Vorrang.",
+      "faqTitle": "Häufig gestellte Fragen",
+      "sourcesTitle": "Quellen und Geltungsbereich",
+      "sourceNote": "Öffentliche Quellen wurden zum Artikeldatum geprüft. Sie belegen nur den jeweils genannten Geltungsbereich, keine Produktzertifizierung, Rechtsberatung oder örtliche Genehmigung. Klären Sie geltende Anforderungen mit der zuständigen Behörde und qualifizierten Fachleuten.",
+      "contactLabel": "Besprechen Sie Ihr Projekt mit NinescapeLand",
+      "imageNote": "3D-Konzeptdarstellung für den Standort; kein Nachweis eines abgeschlossenen Projekts, einer Prüfung oder Genehmigung."
+    }
+  },
+  {
+    "slug": "role-play-equipment-storage",
+    "title": "Lagerung von Rollenspielausstattung: Requisiten, Kostüme und tägliches Aufräumen",
+    "seo_title": "Rollenspielausstattung lagern | NinescapeLand",
+    "seo_description": "Planen Sie Stauraum für Requisiten, Kostüme und Ersatzteile sowie tägliches Aufräumen und Reinigen, damit Ausgänge und Spielflächen frei bleiben.",
+    "excerpt": "Planen Sie Stauraum für Requisiten, Kostüme und Ersatzteile sowie tägliches Aufräumen und Reinigen, damit Ausgänge und Spielflächen frei bleiben.",
+    "keywords": [
+      "guides",
+      "Rollenspielausstattung lagern",
+      "Aufbewahrung von Rollenspielrequisiten",
+      "Tägliches Aufräumen im Rollenspielbereich"
+    ],
+    "author": "Gerry",
+    "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Frole-play-town-concept.jpg",
+    "parents": [
+      "commercial-role-play-town-equipment"
+    ],
+    "sections": [
+      {
+        "id": "why",
+        "title": "Warum Rollenspiele ein eigenes Lagerkonzept brauchen",
+        "html": "<p>Eine Rollenspielstadt mit kleinen Häusern, Läden und Werkstätten enthält viele lose Teile: Spiellebensmittel, Werkzeuge, Kostüme, Kassen und Requisiten. Ohne Konzept verteilen sie sich auf dem Boden, landen in Laufwegen und verschwinden. Stauraum gehört zur Geräteplanung und darf kein nachträglicher Gedanke sein.</p>"
+      },
+      {
+        "id": "inside",
+        "title": "Stauraum in die Spieleinheiten integrieren",
+        "html": "<table><thead><tr><th>Gegenstand</th><th>Aufbewahrung in der Einheit</th><th>Lagerung im Personalbereich</th></tr></thead><tbody><tr><td>Spiellebensmittel und Ladenartikel</td><td>Offene Regale oder Körbe in jedem Laden</td><td>Reservesätze und Ersatzartikel</td></tr><tr><td>Kostüme</td><td>Niedrige Haken oder kurze Kleiderstange</td><td>Gewaschener Wechselsatz</td></tr><tr><td>Werkzeuge und Requisiten</td><td>Beschriftete, der Einheit zugeordnete Behälter</td><td>Beschädigte oder ausgesonderte Teile</td></tr><tr><td>Reinigungsmittel</td><td>Nicht im Spielbereich</td><td>Abschließbarer Schrank</td></tr></tbody></table><p>Verlangen Sie Regale auf Kinderhöhe, abgerundete Kanten und Beschriftungen oder Bilder, damit Kinder und Personal den richtigen Platz erkennen. Stauraum muss innerhalb der Grundfläche der Einheit bleiben, damit Laufwege nicht schmaler werden.</p>"
+      },
+      {
+        "id": "exits",
+        "title": "Ausgänge und Wege freihalten",
+        "html": "<p>Wagen, Reservebehälter und Kostümständer dürfen nicht in Fluchtwegen oder vor Brandschutzeinrichtungen stehen. <a href=\"https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101\" target=\"_blank\" rel=\"noopener noreferrer\">NFPA 101</a> und örtliche Vorschriften verlangen ungehinderte Fluchtwege. Planen Sie von Anfang an einen Lagerraum oder Schrank ein, ausgelegt für Ersatzrequisiten, Wäsche und Ersatzteile.</p>"
+      },
+      {
+        "id": "reset",
+        "title": "Eine tägliche Aufräumroutine einführen",
+        "html": "<ul><li>Requisiten in ruhigen Zeiten und bei Betriebsschluss in die Behälter ihrer Einheit zurücklegen.</li><li>Häufig verlorene Artikel zählen und Fehlteile notieren.</li><li>Beschädigte Gegenstände sowie Teile mit scharfen Kanten oder losen Kleinteilen zur Reparatur oder Entsorgung entfernen.</li><li>Kostüme nach festem Plan zum Waschen austauschen.</li></ul><p>Ein Foto jedes korrekt eingerichteten Ladens hilft neuem Personal, ihn in wenigen Minuten wieder herzurichten.</p>"
+      },
+      {
+        "id": "clean",
+        "title": "Reinigung auf die Materialien abstimmen",
+        "html": "<p>Spiellebensmittel aus Kunststoff, Holzrequisiten, Stoffkostüme und weiche Bezüge brauchen unterschiedliche Reinigungsverfahren. Beachten Sie die Pflegeanleitungen und prüfen Sie vor dem Einsatz die Materialverträglichkeit der Reinigungsmittel. Das <a href=\"https://www.cpsc.gov/s3fs-public/325.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">CPSC-Handbuch zur Spielplatzsicherheit</a> beschreibt regelmäßige Inspektion und Wartung als fortlaufende Aufgabe. Dokumentieren Sie Kontrollen, um Probleme frühzeitig zu erkennen.</p>"
+      },
+      {
+        "id": "plan",
+        "title": "Ersatzteile und Stauraum mitbestellen",
+        "html": "<p>Bestellen Sie Reservesätze stark beanspruchter Requisiten mit den Geräten und klären Sie, welche Artikel der Lieferant später ersetzen kann. Der unten verlinkte Beitrag zur Rollenspielstadt behandelt Layout und Auswahl der Einheiten. Senden Sie NinescapeLand Ihren Grundriss, damit Stauraum schon im ersten Konzept in die Rollenspielplanung integriert werden kann.</p>"
+      }
+    ],
+    "faq": [
+      {
+        "q": "Wie viel Stauraum braucht ein Rollenspielbereich?",
+        "a": "Das hängt von der Anzahl der Einheiten und Requisiten ab. Planen Sie einen Personalbereich für Ersatzartikel und Wäsche sowie Stauraum in jeder Einheit."
+      },
+      {
+        "q": "Wie oft sollten Requisiten aufgeräumt werden?",
+        "a": "Mindestens bei Betriebsschluss, zusätzlich kurz in ruhigen Zeiten."
+      },
+      {
+        "q": "Wo sollten Ersatzrequisiten aufbewahrt werden?",
+        "a": "In einem gekennzeichneten Lagerraum oder Schrank, niemals in Fluchtwegen oder vor Brandschutzeinrichtungen."
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+        "label": "US CPSC Public Playground Safety Handbook: Kontext zu Inspektion und Wartung"
+      },
+      {
+        "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+        "label": "NFPA 101 Life Safety Code: Freihalten von Fluchtwegen"
+      }
+    ],
+    "figures": [
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Frole-play-town-concept.jpg",
+        "alt": "3D-Darstellung einer Rollenspielstadt mit kleinen Ladenfronten",
+        "caption": "3D-Konzeptillustration für den Standort, keine fertig installierte Anlage und kein Nachweis einer Genehmigung, von Prüfergebnissen oder der Einhaltung von Vorschriften."
+      },
+      {
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211783008-5_1%20-%20Photo.jpg",
+        "alt": "3D-Darstellung eines thematisch gestalteten Indoor-Spielbereichs",
+        "caption": "3D-Konzeptillustration für den Standort, keine fertig installierte Anlage und kein Nachweis einer Genehmigung, von Prüfergebnissen oder der Einhaltung von Vorschriften."
+      }
+    ],
+    "relatedLabels": [
+      "Gewerbliche Rollenspielstadt-Ausstattung"
+    ],
+    "ui": {
+      "relatedTitle": "Weitere Planungsleitfäden",
+      "authorBio": "Gerry · NinescapeLand. Allgemeine Planungshinweise; Geräteanleitungen, Projektunterlagen und die Prüfung durch qualifizierte Fachleute vor Ort haben Vorrang.",
+      "faqTitle": "Häufig gestellte Fragen",
+      "sourcesTitle": "Quellen und Geltungsbereich",
+      "sourceNote": "Öffentliche Quellen wurden zum Artikeldatum geprüft. Sie belegen nur den jeweils genannten Geltungsbereich, keine Produktzertifizierung, Rechtsberatung oder örtliche Genehmigung. Klären Sie geltende Anforderungen mit der zuständigen Behörde und qualifizierten Fachleuten.",
+      "contactLabel": "Besprechen Sie Ihr Projekt mit NinescapeLand",
+      "imageNote": "3D-Konzeptdarstellung für den Standort; kein Nachweis eines abgeschlossenen Projekts, einer Prüfung oder Genehmigung."
+    }
+  }
+]

@@ -1,0 +1,496 @@
+[
+ {
+  "slug": "indoor-playground-fire-safety",
+  "title": "Indoor Playground Fire Safety: Material Documents and Theme Approval",
+  "seo_title": "Indoor Playground Fire Safety | NinescapeLand",
+  "seo_description": "Match fire-test reports to each play material, prepare theme decoration submittals and check sprinkler and exit interfaces before production.",
+  "excerpt": "Match fire-test reports to each play material, prepare theme decoration submittals and check sprinkler and exit interfaces before production.",
+  "keywords": [
+   "guides",
+   "indoor playground fire safety",
+   "playground decorative material fire documentation",
+   "playground theme decoration approval"
+  ],
+  "author": "Gerry",
+  "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211770046-13.jpg",
+  "parents": [
+   "soft-play-foam-and-material-specifications"
+  ],
+  "sections": [
+   {
+    "id": "tracks",
+    "title": "Separate building fire rules from equipment safety standards",
+    "html": "<p>Indoor playground fire safety involves two review tracks. The building track covers occupancy, exits, alarms, emergency lighting and sprinklers, and is decided by the landlord, the building designer and the authority having jurisdiction (AHJ). The equipment track covers what the play structure is made of and how it sits in the room.</p><p>Play-equipment standards such as <a href=\"https://store.astm.org/f1487-25.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM F1487</a> and EN 1176 deal mainly with mechanical hazards, falls and entrapment. They are not a fire classification for the whole structure. Treat an EN 1176 or CE certificate as equipment-safety evidence, and collect fire documentation separately.</p>"
+   },
+   {
+    "id": "materials",
+    "title": "Match a fire-test report to each material family",
+    "html": "<p>A play structure combines coated PVC, foam, netting, rotomoulded plastic, boards and sometimes fibreglass or foam theming. Each material is tested in its own form, so one blanket certificate rarely answers the inspector's question.</p><table><thead><tr><th>Component</th><th>Typical material</th><th>Test methods often requested</th><th>What to check in the report</th></tr></thead><tbody><tr><td>Pad covers and mats</td><td>Coated PVC</td><td>NFPA 701, EN 13501-1</td><td>Material name, thickness, colour, result</td></tr><tr><td>Padding and foam</td><td>PU or EPE foam</td><td>UL 94, ASTM E1354, EN 13501-1</td><td>Density, sample form, classification</td></tr><tr><td>Nets</td><td>Polyester or nylon</td><td>NFPA 701, EN 13501-1</td><td>Mesh type and tested method</td></tr><tr><td>Slides and tubes</td><td>LLDPE plastic</td><td>UL 94 or as required locally</td><td>Resin grade and sample thickness</td></tr><tr><td>Flooring and boards</td><td>Carpet, board, laminate</td><td>ASTM E648, UL 723 or local method</td><td>Product identity and mounting</td></tr></tbody></table><p>The method the AHJ accepts depends on the jurisdiction and on how the item is classified. Ask early rather than assuming one list applies everywhere.</p>"
+   },
+   {
+    "id": "binder",
+    "title": "Build the submittal binder before shipment",
+    "html": "<p>Inspectors want to connect each visible material to a document. Prepare a binder that the venue, the landlord and the reviewer can read without the supplier present:</p><ul><li>Full test reports, not summary pages, with laboratory, method, sample description and date.</li><li>Material or safety data sheets for the coatings, foams and resins used.</li><li>A supplier statement that names which report covers which component in your order.</li><li>A marked elevation or 3D callout sheet showing where each material appears.</li></ul><p>Read the client name and product description on every report. A report issued to a material producer or another company can still be relevant, but only if it identifies the same material you are buying. For NinescapeLand projects, available fire-test report copies for specific foam, board, net, soft-pack and slide plastic materials are provided with the quotation so they can be matched to the quoted items.</p>"
+   },
+   {
+    "id": "theme",
+    "title": "Get theme decorations reviewed before fabrication",
+    "html": "<p>Sculpted rocks, ship hulls, cloud canopies and printed wall graphics are often treated as decorative finishes. Reviewers may look at their material, their size and whether they sit under sprinklers or near exits.</p><p>Send scaled elevations and canopy details for preliminary review before moulds are made. Large solid roofs, closed canopies and dense hanging decorations can interfere with sprinkler coverage; perforations, openings or a different layout may be required. These changes are cheap on a drawing and expensive after production.</p>"
+   },
+   {
+    "id": "lease",
+    "title": "Check the lease and tenant manual against the layout",
+    "html": "<p>Mall and retail landlords often add their own fire and finish requirements in a tenant design manual. Before signing, compare it with the 3D layout and the material list:</p><ul><li>Clear height under sprinkler deflectors compared with top deck and roof heights.</li><li>Exit routes and travel distances around the play footprint, using <a href=\"https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101\" target=\"_blank\" rel=\"noopener noreferrer\">NFPA 101</a> or the local code the reviewer uses.</li><li>Which tests the landlord accepts for finishes, textiles and flooring.</li><li>Who prepares and stamps drawings for the local submittal.</li></ul>"
+   },
+   {
+    "id": "followup",
+    "title": "Keep the record current after opening",
+    "html": "<p>Replacement covers, new decorations or a different net supplier can fall outside the original documents. Keep a change log that links each replacement to its report, and ask the reviewer whether an update needs approval.</p><p>This article is planning guidance, not a fire engineering assessment. Bring the measured plan, the ceiling plan and the tenant manual to NinescapeLand to coordinate the layout and the material documents; approval remains with the local authority.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does an EN 1176 or ASTM F1487 certificate prove fire performance?",
+    "a": "No. Those standards cover equipment safety. Fire performance needs material-specific test reports accepted by the local reviewer."
+   },
+   {
+    "q": "Which documents should I send for theme decoration approval?",
+    "a": "Scaled elevations, canopy details, the materials used and the matching full test reports, submitted before fabrication."
+   },
+   {
+    "q": "Can I reuse a report from another project?",
+    "a": "Only if it identifies the same material and form supplied in your order and the reviewer accepts it."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-701-standard-development/701",
+    "label": "NFPA 701: fire propagation tests for textiles and films"
+   },
+   {
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "label": "NFPA 101 Life Safety Code: egress and occupancy context"
+   },
+   {
+    "url": "https://store.astm.org/f1487-25.html",
+    "label": "ASTM F1487: public-use playground equipment safety scope"
+   }
+  ],
+  "figures": [
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211768915-12.jpg",
+    "alt": "3D render of multi-level soft play with slides and ball pool",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   },
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fpirate-ship-concept.jpg",
+    "alt": "3D render of a themed pirate ship play structure",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   }
+  ],
+  "relatedLabels": [
+   "Soft Play Foam and Material Specifications"
+  ],
+  "ui": {
+   "relatedTitle": "Related planning guides",
+   "authorBio": "Gerry · NinescapeLand. General planning guidance; equipment instructions, project documents and qualified local review take priority.",
+   "faqTitle": "Frequently asked questions",
+   "sourcesTitle": "Sources and scope",
+   "sourceNote": "Public references checked on the article date. Sources support only their stated scope, not product certification, legal advice or local approval. Confirm applicable requirements with the authority having jurisdiction and qualified advisers.",
+   "contactLabel": "Discuss your project with NinescapeLand",
+   "imageNote": "Site 3D concept render; not a completed project, inspection or approval record."
+  }
+ },
+ {
+  "slug": "playground-equipment-drawing-revision-control",
+  "title": "Playground Equipment Drawing Revision Control Before Production",
+  "seo_title": "Playground Drawing Revision Control | NinescapeLand",
+  "seo_description": "Use a numbered change register and an approved-drawing checklist so the quote, factory drawings and site conditions match before production starts.",
+  "excerpt": "Use a numbered change register and an approved-drawing checklist so the quote, factory drawings and site conditions match before production starts.",
+  "keywords": [
+   "guides",
+   "playground equipment drawing revision control",
+   "indoor playground design change register",
+   "playground approved drawing checklist"
+  ],
+  "author": "Gerry",
+  "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211771144-3.jpg",
+  "parents": [
+   "indoor-playground-factory-acceptance-checklist"
+  ],
+  "sections": [
+   {
+    "id": "why",
+    "title": "Why unnumbered drawings cause factory errors",
+    "html": "<p>Drawing revision control means every plan, elevation and 3D view exchanged between buyer and factory carries a revision number, a date and a status, and only one revision is approved for production at a time. When files travel as unnamed screenshots in a chat, three things drift: the quote, the factory drawing and the site.</p><p>Moving a slide exit or a trampoline bed can change fall zones, exit routes and the parts list. Safety requirements such as <a href=\"https://store.astm.org/f1487-25.html\" target=\"_blank\" rel=\"noopener noreferrer\">ASTM F1487</a> or EN 1176 are checked on the final arrangement, so a late move needs the same review as the original layout.</p>"
+   },
+   {
+    "id": "types",
+    "title": "Know which drawing you are approving",
+    "html": "<table><thead><tr><th>Drawing</th><th>Used for</th><th>Not suitable for</th></tr></thead><tbody><tr><td>3D concept render</td><td>Theme, flow and landlord discussion</td><td>Production or site setting-out</td></tr><tr><td>Layout plan with dimensions</td><td>Fit to measured site, columns and exits</td><td>Detailing parts</td></tr><tr><td>Production drawings and parts list</td><td>Factory manufacture and packing</td><td>Changing scope without a new revision</td></tr><tr><td>Installation drawings</td><td>Setting-out and assembly on site</td><td>Replacing building-permit drawings</td></tr></tbody></table><p>A free 3D concept is useful early, but approving production from a perspective image is the most common source of disputes.</p>"
+   },
+   {
+    "id": "register",
+    "title": "Keep a design change register",
+    "html": "<p>Use one shared register rather than email threads. Each line should record:</p><table><thead><tr><th>Field</th><th>Example entry</th></tr></thead><tbody><tr><td>Change number and date</td><td>C-07, date raised</td></tr><tr><td>Requested by</td><td>Buyer, landlord, contractor or factory</td></tr><tr><td>Description and reason</td><td>Slide moved to clear a new sprinkler riser</td></tr><tr><td>Drawings affected</td><td>Plan Rev C, elevation Rev B</td></tr><tr><td>Effect on price, schedule and safety review</td><td>To be confirmed by factory</td></tr><tr><td>Decision and signatures</td><td>Approved, rejected or on hold</td></tr></tbody></table><p>File names should repeat the project, drawing type and revision, for example Project-Plan-RevC. Superseded files go to an archive folder, not the working folder.</p>"
+   },
+   {
+    "id": "site",
+    "title": "Re-measure when the building changes",
+    "html": "<p>Venue retrofits often bring new columns, ducts, sprinkler drops or relocated doors. Freeze the layout only after a measured survey of the finished building conditions, and log any later landlord or MEP change in the register with the drawings it affects.</p><p>If site measurements are still estimates, mark the layout as preliminary and say which dimensions are unconfirmed.</p>"
+   },
+   {
+    "id": "checklist",
+    "title": "Run an approved-drawing checklist before production",
+    "html": "<ul><li>Revision number and date match on every sheet and on the parts list.</li><li>Site dimensions, ceiling heights, columns and exits come from a measured survey.</li><li>Fall zones, access routes and age areas have been reviewed on this revision.</li><li>Colours, theme elements and materials are listed and match the quote.</li><li>Open items are written down with an owner, not left in chat messages.</li><li>Buyer and factory sign the same revision before cutting starts.</li></ul>"
+   },
+   {
+    "id": "freeze",
+    "title": "Handle changes after the production freeze",
+    "html": "<p>After sign-off, a change becomes a new revision with its own price and schedule impact. Some parts may already be cut, printed or coated. Ask the factory to state which parts are affected before you approve it.</p><p>The factory acceptance checklist linked below covers the inspection stage that follows. Send NinescapeLand your measured plan and current revision to review the drawing set before production.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "When should the layout be frozen?",
+    "a": "After the measured site survey and the safety and landlord reviews, when buyer and factory sign the same numbered revision."
+   },
+   {
+    "q": "Who should sign the approved drawings?",
+    "a": "The buyer's project lead and the supplier's responsible engineer, plus any local designer the project requires."
+   },
+   {
+    "q": "Can a 3D render be used to approve production?",
+    "a": "No. Approve dimensioned production drawings and the parts list with a revision number."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://store.astm.org/f1487-25.html",
+    "label": "ASTM F1487: safety requirements affected by layout changes"
+   },
+   {
+    "url": "https://www.iso.org/standard/62085.html",
+    "label": "ISO 9001:2015: general quality-management principles for controlled changes"
+   }
+  ],
+  "figures": [
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211773143-5.jpg",
+    "alt": "3D render of slides, ball pool and frame structure",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   },
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211747377-11%20(3).jpg",
+    "alt": "3D render of a trampoline zone layout",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   }
+  ],
+  "relatedLabels": [
+   "Indoor Playground Factory Acceptance Checklist"
+  ],
+  "ui": {
+   "relatedTitle": "Related planning guides",
+   "authorBio": "Gerry · NinescapeLand. General planning guidance; equipment instructions, project documents and qualified local review take priority.",
+   "faqTitle": "Frequently asked questions",
+   "sourcesTitle": "Sources and scope",
+   "sourceNote": "Public references checked on the article date. Sources support only their stated scope, not product certification, legal advice or local approval. Confirm applicable requirements with the authority having jurisdiction and qualified advisers.",
+   "contactLabel": "Discuss your project with NinescapeLand",
+   "imageNote": "Site 3D concept render; not a completed project, inspection or approval record."
+  }
+ },
+ {
+  "slug": "playground-equipment-unloading",
+  "title": "Playground Equipment Unloading: Container Arrival and Site Receipt",
+  "seo_title": "Playground Equipment Unloading | NinescapeLand",
+  "seo_description": "Plan container access, unloading equipment, damage records and piece counts so playground shipments are received and stored without delays.",
+  "excerpt": "Plan container access, unloading equipment, damage records and piece counts so playground shipments are received and stored without delays.",
+  "keywords": [
+   "guides",
+   "playground equipment unloading",
+   "indoor playground container unloading",
+   "playground delivery inspection"
+  ],
+  "author": "Gerry",
+  "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211749925-11%20(4).jpg",
+  "parents": [
+   "indoor-playground-equipment-import-shipping-terms"
+  ],
+  "sections": [
+   {
+    "id": "before",
+    "title": "Confirm who is responsible before the container arrives",
+    "html": "<p>Unloading starts long before the truck arrives. The shipping term in the contract decides who pays for and arranges delivery to site, but the venue usually provides access, labour and unloading equipment. Write these down: who books the delivery, who unloads, who signs the delivery note and who files any damage claim.</p><p>Customs clearance and import documents are covered by the importer and broker; see <a href=\"https://www.cbp.gov/trade/basic-import-export\" target=\"_blank\" rel=\"noopener noreferrer\">US CBP basic import guidance</a> or the local customs authority. This article covers what happens at the door.</p>"
+   },
+   {
+    "id": "access",
+    "title": "Check the route from the street to the storage area",
+    "html": "<ul><li>Whether a container truck can reach and park at the loading point, and at what times a mall or building allows deliveries.</li><li>Door widths, lift sizes and floor loading for the route inside.</li><li>Where crates and bundles will be stored, kept dry and away from exits.</li><li>Whether the landlord requires floor protection, permits or a supervisor.</li></ul><p>Ask the supplier for the packing list with piece count, dimensions and weights before shipment, so these checks use real figures.</p>"
+   },
+   {
+    "id": "equipment",
+    "title": "Arrange suitable unloading equipment and people",
+    "html": "<p>Steel frames, platforms and large slide sections can be long or heavy. Match the equipment to the packing list: pallet jacks, a forklift with a trained operator, or manual handling for light cartons. Forklift use is governed by local workplace rules; <a href=\"https://www.osha.gov/powered-industrial-trucks\" target=\"_blank\" rel=\"noopener noreferrer\">OSHA guidance on powered industrial trucks</a> is one reference for operator training in the US.</p><p>Keep the public away from the unloading area and do not let untrained people climb inside the container to pull heavy items.</p>"
+   },
+   {
+    "id": "inspect",
+    "title": "Record condition and count while unloading",
+    "html": "<p>Before opening, photograph the container number and seal. Then record as you unload:</p><table><thead><tr><th>Check</th><th>Record</th></tr></thead><tbody><tr><td>Seal and container condition</td><td>Photo with number visible</td></tr><tr><td>Piece count against packing list</td><td>Missing or extra items</td></tr><tr><td>Visible damage to crates, film or parts</td><td>Photo and note on delivery receipt</td></tr><tr><td>Wet or crushed packaging</td><td>Location in container and photo</td></tr></tbody></table><p>Note visible damage on the delivery document before signing. Claim time limits depend on the carrier and the insurance, so report quickly.</p>"
+   },
+   {
+    "id": "storage",
+    "title": "Store parts in installation order",
+    "html": "<p>Group crates by the numbering on the installation drawings: frames and hardware first, then platforms, slides, netting and soft covers. Keep foam and vinyl covers dry and off the floor. Hardware boxes should stay sealed until the installer is ready.</p><p>A clear storage plan shortens installation more than extra labour on the first day.</p>"
+   },
+   {
+    "id": "handover",
+    "title": "Hand over to the installation team",
+    "html": "<p>Give the installer the signed delivery note, the damage and shortage list, and the storage locations. Agree how replacement parts will be shipped if needed.</p><p>The shipping-terms topic linked below explains how responsibility and risk pass between seller and buyer. Ask NinescapeLand for the packing list and container plan for your order before it ships.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Who unloads the container at the venue?",
+    "a": "Usually the buyer or its contractor, unless the contract states otherwise. Confirm it in writing before shipment."
+   },
+   {
+    "q": "What should I check before signing the delivery note?",
+    "a": "Container seal, piece count against the packing list and any visible damage, with photos."
+   },
+   {
+    "q": "Can I unpack everything at once?",
+    "a": "Better not. Store crates by installation order and keep hardware sealed until the installer needs it."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.osha.gov/powered-industrial-trucks",
+    "label": "OSHA: powered industrial trucks (forklift) safety"
+   },
+   {
+    "url": "https://www.cbp.gov/trade/basic-import-export",
+    "label": "US CBP: basic import and export information"
+   }
+  ],
+  "figures": [
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211796877-1_10%20-%20Photo.jpg",
+    "alt": "3D render of an indoor play venue interior",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   },
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211783008-5_1%20-%20Photo.jpg",
+    "alt": "3D render of themed soft play structure",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   }
+  ],
+  "relatedLabels": [
+   "Indoor Playground Equipment Import and Shipping Terms"
+  ],
+  "ui": {
+   "relatedTitle": "Related planning guides",
+   "authorBio": "Gerry · NinescapeLand. General planning guidance; equipment instructions, project documents and qualified local review take priority.",
+   "faqTitle": "Frequently asked questions",
+   "sourcesTitle": "Sources and scope",
+   "sourceNote": "Public references checked on the article date. Sources support only their stated scope, not product certification, legal advice or local approval. Confirm applicable requirements with the authority having jurisdiction and qualified advisers.",
+   "contactLabel": "Discuss your project with NinescapeLand",
+   "imageNote": "Site 3D concept render; not a completed project, inspection or approval record."
+  }
+ },
+ {
+  "slug": "playground-theme-licensing",
+  "title": "Playground Theme Licensing: Characters, Brands and Original Designs",
+  "seo_title": "Playground Theme Licensing | NinescapeLand",
+  "seo_description": "Decide between licensed characters and original themes, check rights before production and keep approvals on file for indoor playground designs.",
+  "excerpt": "Decide between licensed characters and original themes, check rights before production and keep approvals on file for indoor playground designs.",
+  "keywords": [
+   "guides",
+   "playground theme licensing",
+   "licensed character indoor playground",
+   "original playground theme design"
+  ],
+  "author": "Gerry",
+  "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fspace-theme-concept.jpg",
+  "parents": [
+   "themed-indoor-playground-design"
+  ],
+  "sections": [
+   {
+    "id": "risk",
+    "title": "Why a theme can be a legal question",
+    "html": "<p>Cartoon characters, film worlds, toy brands and logos are usually protected by copyright, trademark or both. Using them on slides, wall graphics, signage or marketing generally needs permission from the rights holder. See the <a href=\"https://www.wipo.int/copyright/en/\" target=\"_blank\" rel=\"noopener noreferrer\">WIPO copyright</a> and <a href=\"https://www.wipo.int/trademarks/en/\" target=\"_blank\" rel=\"noopener noreferrer\">trademark</a> overviews for the basic concepts; the rules that apply to your venue depend on local law.</p><p>A manufacturer reproducing a character because the buyer asked does not make the use licensed. This article is general information, not legal advice.</p>"
+   },
+   {
+    "id": "choose",
+    "title": "Choose between a licence and an original theme",
+    "html": "<table><thead><tr><th>Option</th><th>Benefits</th><th>Points to plan</th></tr></thead><tbody><tr><td>Licensed character or brand</td><td>Instant recognition</td><td>Fees, approval steps, territory, term and style rules</td></tr><tr><td>Original theme</td><td>Freedom to adjust and expand</td><td>Needs strong design to build recognition</td></tr><tr><td>Generic theme (ocean, space, jungle)</td><td>Simple, broadly understood</td><td>Avoid copying a specific branded look</td></tr></tbody></table><p>Many operators choose an original or generic theme for the equipment and use licensed content, if any, for events or retail where the agreement allows it.</p>"
+   },
+   {
+    "id": "licence",
+    "title": "If you license, read what the agreement covers",
+    "html": "<ul><li>Which characters, logos and artwork may be used, and in which territory.</li><li>Whether physical equipment, wall graphics, signage and online marketing are all covered.</li><li>How long the licence lasts and what happens to installed items when it ends.</li><li>Which designs need the licensor's approval before production.</li><li>Who supplies the approved artwork files.</li></ul><p>Share the approved artwork and approval record with the manufacturer, and keep them in the project file.</p>"
+   },
+   {
+    "id": "original",
+    "title": "If you go original, keep it clearly your own",
+    "html": "<p>An original theme can still drift too close to a known brand when references are copied. Brief the designer with the story, colours and mood you want rather than screenshots of a famous character. Ask for original mascot sketches and record who owns the final artwork under your contract.</p><p>Generic subjects like pirate ships or space stations are common, but specific logos, names and character designs are not.</p>"
+   },
+   {
+    "id": "production",
+    "title": "Check rights before the factory starts",
+    "html": "<p>Add a rights line to the approved-drawing checklist: for every printed panel, sculpture and sign, note whether it is original, generic or licensed, and where the permission is filed. Graphics are hard to change after printing and moulding, so this check belongs before production, not after installation.</p>"
+   },
+   {
+    "id": "next",
+    "title": "Plan the theme with expansion in mind",
+    "html": "<p>Original themes can be extended with new zones and characters without new negotiations. The themed-design topic linked below shows how themes are planned around zones and ages. NinescapeLand designs original 3D themes for review; licensed content requires the buyer's agreement with the rights holder.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a factory print a famous cartoon character on my playground?",
+    "a": "Only with permission from the rights holder. The buyer should hold the licence and approved artwork."
+   },
+   {
+    "q": "Is a pirate or space theme safe to use?",
+    "a": "Generic subjects are commonly used, but avoid copying a specific brand's characters, logos or names."
+   },
+   {
+    "q": "Who owns an original theme design?",
+    "a": "It depends on your contract. Agree ownership of the final artwork in writing."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.wipo.int/copyright/en/",
+    "label": "WIPO: copyright basics"
+   },
+   {
+    "url": "https://www.wipo.int/trademarks/en/",
+    "label": "WIPO: trademark basics"
+   }
+  ],
+  "figures": [
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fpirate-ship-concept.jpg",
+    "alt": "3D render of an original pirate ship theme",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   },
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Fspace-theme-concept.jpg",
+    "alt": "3D render of an original space theme",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   }
+  ],
+  "relatedLabels": [
+   "Themed Indoor Playground Design"
+  ],
+  "ui": {
+   "relatedTitle": "Related planning guides",
+   "authorBio": "Gerry · NinescapeLand. General planning guidance; equipment instructions, project documents and qualified local review take priority.",
+   "faqTitle": "Frequently asked questions",
+   "sourcesTitle": "Sources and scope",
+   "sourceNote": "Public references checked on the article date. Sources support only their stated scope, not product certification, legal advice or local approval. Confirm applicable requirements with the authority having jurisdiction and qualified advisers.",
+   "contactLabel": "Discuss your project with NinescapeLand",
+   "imageNote": "Site 3D concept render; not a completed project, inspection or approval record."
+  }
+ },
+ {
+  "slug": "role-play-equipment-storage",
+  "title": "Role Play Equipment Storage: Props, Costumes and Daily Reset",
+  "seo_title": "Role Play Equipment Storage | NinescapeLand",
+  "seo_description": "Plan storage for role play town props, costumes and spare parts, with a daily reset and cleaning routine that keeps exits and play areas clear.",
+  "excerpt": "Plan storage for role play town props, costumes and spare parts, with a daily reset and cleaning routine that keeps exits and play areas clear.",
+  "keywords": [
+   "guides",
+   "role play equipment storage",
+   "pretend play prop storage",
+   "role play area daily reset"
+  ],
+  "author": "Gerry",
+  "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Frole-play-town-concept.jpg",
+  "parents": [
+   "commercial-role-play-town-equipment"
+  ],
+  "sections": [
+   {
+    "id": "why",
+    "title": "Why role play needs its own storage plan",
+    "html": "<p>A role play town of small houses, shops and workshops comes with loose parts: toy food, tools, costumes, cash registers and props. Without a plan they spread across the floor, end up in walkways and disappear. Storage is part of the equipment design, not an afterthought.</p>"
+   },
+   {
+    "id": "inside",
+    "title": "Build storage into the play units",
+    "html": "<table><thead><tr><th>Item</th><th>Storage in the unit</th><th>Back-of-house storage</th></tr></thead><tbody><tr><td>Toy food and shop items</td><td>Open shelves or baskets in each shop</td><td>Spare sets and replacements</td></tr><tr><td>Costumes</td><td>Low hooks or a short rail</td><td>Laundered rotation set</td></tr><tr><td>Tools and props</td><td>Labelled bins matched to the unit</td><td>Broken or quarantined items</td></tr><tr><td>Cleaning supplies</td><td>Not in play areas</td><td>Locked cupboard</td></tr></tbody></table><p>Ask for shelves at child height, rounded edges and labels or pictures so children and staff know where things go. Keep storage within the unit footprint so it does not narrow walkways.</p>"
+   },
+   {
+    "id": "exits",
+    "title": "Keep exits and routes clear",
+    "html": "<p>Carts, spare bins and costume racks must not be parked in exit routes or in front of fire equipment. <a href=\"https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101\" target=\"_blank\" rel=\"noopener noreferrer\">NFPA 101</a> and local codes require means of egress to stay unobstructed. Mark a storage room or cupboard on the layout from the start, and size it for spare props, laundry and replacement parts.</p>"
+   },
+   {
+    "id": "reset",
+    "title": "Use a daily reset routine",
+    "html": "<ul><li>Return props to their unit bins during quiet periods and at closing.</li><li>Count high-loss items and note missing pieces.</li><li>Remove damaged items, and anything with sharp edges or small loose parts, for repair or disposal.</li><li>Rotate costumes for laundering on a fixed schedule.</li></ul><p>A photo of each shop set up correctly helps new staff reset it in minutes.</p>"
+   },
+   {
+    "id": "clean",
+    "title": "Match cleaning to the materials",
+    "html": "<p>Plastic food, wooden props, fabric costumes and soft covers need different cleaning methods. Follow the product care instructions, and check cleaning products against the materials before use. The <a href=\"https://www.cpsc.gov/s3fs-public/325.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">CPSC playground safety handbook</a> describes routine inspection and maintenance as an ongoing task; record checks so problems are spotted early.</p>"
+   },
+   {
+    "id": "plan",
+    "title": "Plan spares and storage with the order",
+    "html": "<p>Order spare sets of high-wear props with the equipment, and confirm which items the supplier can replace later. The role play town topic linked below covers layout and unit choices. Send NinescapeLand your floor plan, and storage can be drawn into the role play layout from the first concept.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "How much storage does a role play area need?",
+    "a": "It depends on the number of units and props. Plan a back-of-house space for spares and laundry plus storage inside each unit."
+   },
+   {
+    "q": "How often should props be reset?",
+    "a": "At least at closing, plus quick resets during quiet periods."
+   },
+   {
+    "q": "Where should spare props be kept?",
+    "a": "In a marked storage room or cupboard, never in exit routes or in front of fire equipment."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "label": "US CPSC Public Playground Safety Handbook: inspection and maintenance context"
+   },
+   {
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "label": "NFPA 101 Life Safety Code: keeping egress clear"
+   }
+  ],
+  "figures": [
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-11-28%2Frole-play-town-concept.jpg",
+    "alt": "3D render of a role play town with small shop fronts",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   },
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/1f0c4f9b-582f-4fca-b0f2-a7a01cf17a9e/1773211783008-5_1%20-%20Photo.jpg",
+    "alt": "3D render of a themed indoor play area",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   }
+  ],
+  "relatedLabels": [
+   "Commercial Role Play Town Equipment"
+  ],
+  "ui": {
+   "relatedTitle": "Related planning guides",
+   "authorBio": "Gerry · NinescapeLand. General planning guidance; equipment instructions, project documents and qualified local review take priority.",
+   "faqTitle": "Frequently asked questions",
+   "sourcesTitle": "Sources and scope",
+   "sourceNote": "Public references checked on the article date. Sources support only their stated scope, not product certification, legal advice or local approval. Confirm applicable requirements with the authority having jurisdiction and qualified advisers.",
+   "contactLabel": "Discuss your project with NinescapeLand",
+   "imageNote": "Site 3D concept render; not a completed project, inspection or approval record."
+  }
+ }
+]
