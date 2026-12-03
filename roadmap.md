@@ -1,6 +1,7 @@
 # Roadmap
 
-- [ ] December 1 repair round 3: audit existing mall/replacement-parts blogs and regional ROI pages; correct verified unsupported claims and multilingual content, preserve existing routes and dates, and verify affected pages before completion. No new topics, blogs or production deployment.
+- [x] December 1 repair round 3: investment hub, UK/Canada and six country ROI pages rebuilt as six-language planning checklists; unsupported market sizes, margins, payback periods, revenue mixes, certifications and default DDP/customs claims removed. Original dates kept (Feb 25 / Apr 29), revision and sitemap Dec 1; 54 locale pages checked for canonical/lang/H1/unique titles, Spanish hub-to-country and inquiry anchor, EN/AR mobile, zero page errors; 64 tests passed.
+- [ ] Repair round 4: mall-indoor-playground blog (six CMS records) still contains unsupported factory-direct, TUV-seal and design-outcome claims; revise and save via the admin account after review. Replacement-parts blog and remaining product-page ROI copy to be rechecked.
 
 - [x] December 1 repair round 2: corrected homepage/FAQ certification claims and primary-source scope; repaired existing safety and Indonesia pages in six languages, separating standards/testing providers/project evidence and removing unsupported local-office/default customs/return promises. Metadata, original dates, sources, comparison tables, Spanish inquiry/related navigation and EN/AR mobile verified; first-round FEC regression passed, zero runtime errors, 19 tests/132 assertions passed and build OK. No new topics, blogs or production deployment.
 

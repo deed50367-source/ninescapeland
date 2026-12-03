@@ -26,6 +26,7 @@
 - Existing-topic refresh bundles override only their registered legacy routes, preserve original publication dates and update modification dates; shared reciprocal links keep established URLs discoverable.
 - Stable solution refreshes may supply localized section labels, source scope and original publication dates; route-specific content bundles keep factual revisions isolated while shared rendering retains citation and modification metadata.
 - Reviewed safety scopes and procurement answers are shared by existing safety/Indonesia routes, homepage and FAQ schemas; standards and testing-provider references never imply possession of a manufacturer certificate, and original content dates remain separate from revision dates.
+- Regional investment routes share one reviewed six-language planning template; publish no market size, margin, payback or default customs claims without project evidence, and keep country first in search titles so truncation cannot duplicate them.
 - Weekly planning link inventories combine refresh bundles with unique destination keys so repeated parent relationships do not render duplicate links.
 - Prerender captures require the exact route canonical and locale, not template head markers; any failed capture must fail deployment so fallback homepage metadata cannot reach production.
 - Prerender readiness uses document.title (Helmet does not mark title), the route-owned canonical/description and locale/H1; stop on the first failed batch to prevent repeated full-site timeouts.
