@@ -29,7 +29,7 @@ export const ProductProcessSteps = ({ productName }: Props) => {
     {
       num: "03",
       title: t("dynamicProduct.process.step3Title", "Manufacturing & QC"),
-      desc: t("dynamicProduct.process.step3Desc", "Production begins in our ISO-certified factory with strict quality checkpoints. We send progress photos and videos throughout the manufacturing process."),
+      desc: t("dynamicProduct.process.step3Desc", "Production begins in our factory with strict quality checkpoints. We send progress photos and videos throughout the manufacturing process."),
       detail: t("dynamicProduct.process.step3Detail", "30-45 days production with weekly updates"),
     },
     {
