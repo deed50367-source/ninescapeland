@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { optimizedStorageImage, type ImageDeliveryOptions } from "@/lib/imageDelivery";
+import { readSiteImageSnapshot, saveSiteImageSnapshot, removeSiteImageSnapshot } from "@/lib/siteImageSnapshot";
 
 interface SiteImageConfig {
   config_key: string;
@@ -41,7 +42,9 @@ const defaultImages: Record<string, string> = {
 };
 
 // 缓存
-let cachedImages: Record<string, string> | null = null;
+// Keep the last successful public configuration for the first paint only.
+// Timestamp stays zero so a new document always revalidates with the backend.
+let cachedImages: Record<string, string> | null = readSiteImageSnapshot();
 let cachePromise: Promise<Record<string, string>> | null = null;
 let cacheTimestamp: number = 0;
 const CACHE_DURATION = 5 * 60 * 1000; // 5分钟缓存
@@ -53,7 +56,7 @@ const fetchImages = async (): Promise<Record<string, string>> => {
   
   if (error || !data) {
     console.error("Failed to fetch site images:", error);
-    return defaultImages;
+    return cachedImages || defaultImages;
   }
   
   const images: Record<string, string> = { ...defaultImages };
@@ -62,6 +65,7 @@ const fetchImages = async (): Promise<Record<string, string>> => {
   });
   
   cacheTimestamp = Date.now();
+  saveSiteImageSnapshot(images);
   return images;
 };
 
@@ -179,6 +183,7 @@ export const preloadSiteImages = async () => {
 
 // 清除缓存（用于管理后台更新后）
 export const clearSiteImagesCache = () => {
+  removeSiteImageSnapshot();
   cachedImages = null;
   cachePromise = null;
   cacheTimestamp = 0;

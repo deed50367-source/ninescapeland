@@ -92,6 +92,8 @@ const retireStaleAppShell = async () => {
   }
 
   let cleaned = false;
+  // Deleting an unused cache must not reload an already current page.
+  const wasControlled = "serviceWorker" in navigator && Boolean(navigator.serviceWorker.controller);
 
   if ("serviceWorker" in navigator) {
     const registrations = await navigator.serviceWorker.getRegistrations();
@@ -106,7 +108,7 @@ const retireStaleAppShell = async () => {
     await allSettledCompat(appCaches.map((name) => caches.delete(name)));
   }
 
-  return cleaned;
+  return cleaned && wasControlled;
 };
 
 const withTimeout = <T,>(promise: Promise<T>, fallback: T, timeoutMs = 2500) =>

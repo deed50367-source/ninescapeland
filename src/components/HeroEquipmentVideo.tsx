@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { Pause, Play } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import equipmentVideo from "@/assets/ningbo-equipment-walkthrough.mp4.asset.json";
+import equipmentPoster from "@/assets/ningbo-equipment-poster.webp.asset.json";
 
 const labels: Record<string, { play: string; pause: string }> = {
   en: { play: "Play equipment video", pause: "Pause equipment video" },
@@ -13,7 +14,7 @@ const labels: Record<string, { play: string; pause: string }> = {
   fr: { play: "Lire la vidéo des équipements", pause: "Mettre la vidéo en pause" },
 };
 
-/** One silent equipment walkthrough, with the existing image available underneath. */
+/** Render the same still in prerender and first paint; playback is progressive. */
 export function HeroEquipmentVideo() {
   const { i18n } = useTranslation();
   const video = useRef<HTMLVideoElement>(null);
@@ -54,21 +55,28 @@ export function HeroEquipmentVideo() {
     };
   }, [enabled]);
 
-  if (!enabled || failed) return null;
   return <div className="home-hero-video-frame">
-    <video
+    <img
+      src={equipmentPoster.url}
+      alt="Ningbo indoor playground equipment walkthrough"
+      className="absolute inset-0 h-full w-full object-cover"
+      width={960} height={544} loading="eager" decoding="async"
+    />
+    {enabled && !failed && <video
       ref={video}
       src={equipmentVideo.url}
-      className={`h-full w-full object-cover transition-opacity duration-300 ${ready ? "opacity-100" : "opacity-0"}`}
-      muted playsInline autoPlay preload="metadata" aria-hidden="true" tabIndex={-1}
+      poster={equipmentPoster.url}
+      className={`relative h-full w-full object-cover transition-opacity duration-300 ${ready ? "opacity-100" : "opacity-0"}`}
+      muted playsInline autoPlay preload="auto" aria-hidden="true" tabIndex={-1}
       onLoadedData={() => setReady(true)}
       onPlay={() => setPlaying(true)}
       onPause={() => setPlaying(false)}
       onEnded={() => { requested.current = false; setPlaying(false); }}
       onError={() => setFailed(true)}
-    />
-    <Button
+    />}
+    {enabled && !failed && <Button
       variant="secondary" size="icon"
+      disabled={!ready}
       className="absolute end-3 top-3 z-20 h-11 w-11 border border-border shadow-soft"
       aria-label={playing ? text.pause : text.play}
       title={playing ? text.pause : text.play}
@@ -84,6 +92,6 @@ export function HeroEquipmentVideo() {
       }}
     >
       {playing ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
-    </Button>
+    </Button>}
   </div>;
 }
