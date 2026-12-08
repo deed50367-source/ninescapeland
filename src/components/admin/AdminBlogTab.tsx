@@ -301,7 +301,7 @@ const AdminBlogTab = () => {
     if (error) {
       toast.error("操作失败: " + error.message);
     } else {
-      toast.success(newStatus === "published" ? "文章已发布" : "文章已下架");
+      toast.success(newStatus === "published" ? "文章已保存，正式网站上线处理中" : "文章已下架，正式网站更新处理中");
       fetchPosts();
     }
   };
@@ -851,7 +851,7 @@ const AdminBlogTab = () => {
                 onClick={() => handleViewPost(formData.slug, formData.language)}
               >
                 <ExternalLink className="w-4 h-4 mr-2" />
-                查看已发布
+                查看页面
               </Button>
             )}
             <Button onClick={handleSave} disabled={isSaving}>

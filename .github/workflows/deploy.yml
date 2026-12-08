@@ -4,7 +4,16 @@ name: Build and Deploy to Hostinger
 on:
   push:
     branches: [main]
-  workflow_dispatch: # Allow manual trigger
+  workflow_dispatch:
+    inputs:
+      cms_batch_id:
+        description: Content release batch (empty for a manual code release)
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  id-token: write
 
 # Serialize uploads; GitHub keeps only the latest pending release in this group.
 concurrency:
@@ -16,6 +25,9 @@ jobs:
     runs-on: ubuntu-latest
     # Covers a full six-language prerender plus a first full FTPS upload and acceptance.
     timeout-minutes: 75
+    env:
+      CMS_BATCH_ID: ${{ inputs.cms_batch_id || '' }}
+      VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL || 'https://gianldlquknsdhfpqqfe.supabase.co' }}
     
     steps:
       - name: Checkout code
@@ -37,6 +49,9 @@ jobs:
         with:
           chrome-version: stable
 
+      - name: Read current content route inventory
+        run: node scripts/cms_release_callback.mjs inventory
+
       - name: Build and Prerender static HTML
         run: |
           set -o pipefail
@@ -44,6 +59,7 @@ jobs:
         env:
           PUPPETEER_EXECUTABLE_PATH: ${{ steps.setup-chrome.outputs.chrome-path }}
           PRERENDER_CONCURRENCY: '6'
+          CMS_RELEASE_INVENTORY: /tmp/cms-release-inventory.json
           # Backend endpoint is configurable so the self-hosted VPS backend can be
           # switched in without a code change. Falls back to the current hosted
           # backend when the repo secrets are not set yet.
@@ -78,9 +94,20 @@ jobs:
         run: python3 scripts/production_acceptance.py verify
 
       - name: Verify production browser and equipment playback
+        id: production-browser
         run: node scripts/production_browser.mjs
         env:
           PUPPETEER_EXECUTABLE_PATH: ${{ steps.setup-chrome.outputs.chrome-path }}
+
+      - name: Verify retired content URLs remain HTTP 404
+        id: retired-content
+        run: node scripts/production_cms_acceptance.mjs
+
+      - name: Acknowledge content release after acceptance
+        if: always()
+        run: node scripts/cms_release_callback.mjs complete
+        env:
+          RELEASE_SUCCESS: ${{ steps.production-browser.outcome == 'success' && steps.retired-content.outcome == 'success' }}
 
       - name: Retain generation logs and production acceptance
         if: always()

@@ -24,6 +24,7 @@ import { routeHeadReady } from "./lib/prerenderHead.mjs";
 import { browserRouteReady } from "./lib/prerenderReady.mjs";
 import { normalizePrerenderDocument } from "./lib/prerenderDocument.mjs";
 import { cmsPublicRoutes, productionFallbackRules } from "./lib/productionRouting.mjs";
+import { releaseRouteInventory, retiredRouteRules, releaseSitemap } from "./lib/cmsReleaseInventory.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const DIST_DIR = join(__dirname, "..", "dist");
@@ -271,7 +272,8 @@ async function prepareProductionRouting() {
       if (batch.length < 1000) return rows;
     }
   }
-  const [posts, products] = await Promise.all([
+  const snapshot = process.env.CMS_RELEASE_INVENTORY ? JSON.parse(readFileSync(process.env.CMS_RELEASE_INVENTORY, 'utf8')) : null;
+  const [posts, products] = snapshot ? [snapshot.posts, snapshot.products] : await Promise.all([
     readRows('blog_posts', 'select=slug,language,status&status=eq.published'),
     readRows('products', 'select=slug,is_active&is_active=eq.true'),
   ]);
@@ -279,10 +281,16 @@ async function prepareProductionRouting() {
   const sitemap = readFileSync(join(__dirname, '..', 'public', 'sitemap.xml'), 'utf8');
   const sitemapPaths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1]).pathname);
   const registered = [...CORE_ROUTES, ...LANGUAGES.flatMap(lang => CORE_ROUTES.map(route => route === '/' ? `/${lang}` : `/${lang}${route}`)), ...ENGLISH_ONLY_ROUTES, ...sitemapPaths];
-  const rules = productionFallbackRules([...registered, ...cmsPublicRoutes(posts, products)]);
+  const inventory = releaseRouteInventory(registered, { posts, products, previousPaths: snapshot?.previousPaths ?? [] });
+  const rules = productionFallbackRules(inventory.allowed);
   const template = readFileSync(join(__dirname, '..', 'public', '.htaccess'), 'utf8');
-  writeFileSync(join(DIST_DIR, '.htaccess'), template.replace(/  # BEGIN GENERATED PUBLIC ROUTES[\s\S]*?  # END GENERATED PUBLIC ROUTES/, `  # BEGIN GENERATED PUBLIC ROUTES\n${rules}\n  # END GENERATED PUBLIC ROUTES`));
-  console.log(`Exact public routing inventory: ${new Set([...registered, ...cmsPublicRoutes(posts, products)]).size} paths`);
+  writeFileSync(join(DIST_DIR, '.htaccess'), template
+    .replace(/  # BEGIN GENERATED PUBLIC ROUTES[\s\S]*?  # END GENERATED PUBLIC ROUTES/, `  # BEGIN GENERATED PUBLIC ROUTES\n${rules}\n  # END GENERATED PUBLIC ROUTES`)
+    .replace(/  # BEGIN GENERATED RETIRED ROUTES[\s\S]*?  # END GENERATED RETIRED ROUTES/, `  # BEGIN GENERATED RETIRED ROUTES\n${retiredRouteRules(inventory.blocked)}\n  # END GENERATED RETIRED ROUTES`));
+  writeFileSync(join(DIST_DIR,'sitemap.xml'), releaseSitemap(sitemap,inventory.allowed,inventory.blocked,new Date().toISOString().slice(0,10)));
+  writeFileSync(join(DIST_DIR,'cms-retired-routes.json'),JSON.stringify(inventory.blocked));
+  console.log(`Exact public routing inventory: ${inventory.allowed.length} paths; ${inventory.blocked.length} retired paths`);
+  return { ...inventory, cmsRoutes: cmsPublicRoutes(posts,products) };
 }
 
 // Simple static file server for dist/
@@ -542,8 +550,11 @@ async function main() {
     process.exit(1);
   }
 
-  const routes = generateAllRoutes();
-  await prepareProductionRouting();
+  const inventory = await prepareProductionRouting();
+  const allowed = new Set(inventory.allowed);
+  const baseRoutes = generateAllRoutes().filter(route => route === '/' || allowed.has(route));
+  const dynamicRoutes = inventory.cmsRoutes;
+  const routes = [...new Set([...baseRoutes,...dynamicRoutes])].filter(route => !process.env.PRERENDER_ONLY || process.env.PRERENDER_ONLY.split(',').map(r=>r.trim()).includes(route));
   console.log(`📝 ${routes.length} routes to prerender\n`);
 
   // Start local server

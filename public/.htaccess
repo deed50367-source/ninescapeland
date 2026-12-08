@@ -27,6 +27,10 @@ AddType text/plain .txt
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^(.*)$ https://%1/$1 [R=301,L]
 
+  # Retired CMS URLs must be blocked even when an older FTPS release left HTML behind.
+  # BEGIN GENERATED RETIRED ROUTES
+  # END GENERATED RETIRED ROUTES
+
   # Serve prerendered static HTML if it exists (e.g., /about-us → /about-us/index.html)
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d

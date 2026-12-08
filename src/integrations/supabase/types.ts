@@ -22,6 +22,7 @@ export type Database = {
           parent_id: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -59,6 +60,7 @@ export type Database = {
           updated_at: string
           width: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           file_name: string
@@ -111,6 +113,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           content?: string | null
@@ -154,6 +157,7 @@ export type Database = {
           new_slug: string
           old_slug: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -183,6 +187,7 @@ export type Database = {
           project_type: string
           title: string
         }
+        ComputedFields: never
         Insert: {
           area_sqm?: number | null
           city?: string | null
@@ -224,6 +229,7 @@ export type Database = {
           role: string
           session_id: string
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string
@@ -253,6 +259,7 @@ export type Database = {
           provider_reference: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           message_id: string
@@ -296,6 +303,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           assigned_to?: string | null
           created_at?: string
@@ -338,6 +346,85 @@ export type Database = {
         }
         Relationships: []
       }
+      cms_release_batches: {
+        Row: {
+          created_at: string
+          error: string | null
+          finished_at: string | null
+          id: string
+          revision: string | null
+          run_id: string | null
+          status: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          error?: string | null
+          finished_at?: string | null
+          id?: string
+          revision?: string | null
+          run_id?: string | null
+          status?: string
+        }
+        Update: {
+          created_at?: string
+          error?: string | null
+          finished_at?: string | null
+          id?: string
+          revision?: string | null
+          run_id?: string | null
+          status?: string
+        }
+        Relationships: []
+      }
+      cms_release_events: {
+        Row: {
+          attempts: number
+          batch_id: string | null
+          created_at: string
+          entity: string
+          entity_id: string
+          error: string | null
+          finished_at: string | null
+          id: string
+          paths: string[]
+          status: string
+        }
+        ComputedFields: never
+        Insert: {
+          attempts?: number
+          batch_id?: string | null
+          created_at?: string
+          entity: string
+          entity_id: string
+          error?: string | null
+          finished_at?: string | null
+          id?: string
+          paths: string[]
+          status?: string
+        }
+        Update: {
+          attempts?: number
+          batch_id?: string | null
+          created_at?: string
+          entity?: string
+          entity_id?: string
+          error?: string | null
+          finished_at?: string | null
+          id?: string
+          paths?: string[]
+          status?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "cms_release_events_batch_id_fkey"
+            columns: ["batch_id"]
+            isOneToOne: false
+            referencedRelation: "cms_release_batches"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       inquiries: {
         Row: {
           assigned_to: string | null
@@ -354,6 +441,7 @@ export type Database = {
           status: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           assigned_to?: string | null
           country: string
@@ -404,6 +492,7 @@ export type Database = {
           sort_order: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -455,6 +544,7 @@ export type Database = {
           stock_quantity: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -529,6 +619,7 @@ export type Database = {
           specifications: Json | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category_id?: string | null
           created_at?: string
@@ -618,6 +709,7 @@ export type Database = {
           provider_reference: string | null
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           dedupe_key: string
@@ -647,6 +739,7 @@ export type Database = {
           title: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string | null
           content: string
@@ -681,6 +774,7 @@ export type Database = {
           sort_order: number | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           category?: string
           config_key: string
@@ -715,6 +809,7 @@ export type Database = {
           old_image_url: string | null
           user_email: string | null
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string
           changed_by?: string | null
@@ -744,6 +839,7 @@ export type Database = {
           permission: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           granted_at?: string | null
@@ -769,6 +865,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -796,6 +893,7 @@ export type Database = {
           source: string
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           country?: string | null
           created_at?: string
@@ -833,6 +931,7 @@ export type Database = {
           status: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string | null
@@ -865,6 +964,7 @@ export type Database = {
           status: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           assigned_to?: string | null
           created_at?: string | null
@@ -896,8 +996,19 @@ export type Database = {
     }
     Functions: {
       chat_session_exists: { Args: { _session_id: string }; Returns: boolean }
+      claim_cms_release: { Args: Record<PropertyKey, never>; Returns: string }
+      finish_cms_release: {
+        Args: {
+          p_batch: string
+          p_error?: string
+          p_revision: string
+          p_run: string
+          p_success: boolean
+        }
+        Returns: boolean
+      }
       get_recent_inquiry_countries: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           country: string
           created_at: string
@@ -923,6 +1034,7 @@ export type Database = {
         }
         Returns: boolean
       }
+      retry_cms_release: { Args: { p_event: string }; Returns: string }
     }
     Enums: {
       app_role: "admin" | "staff" | "user"
