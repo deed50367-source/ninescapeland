@@ -2,15 +2,12 @@ import "https://deno.land/x/xhr@0.1.0/mod.ts";
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import { createClient } from 'https://esm.sh/@supabase/supabase-js@2.49.1';
 import { resolveAiProvider } from "../_shared/ai-provider.ts";
-
-const corsHeaders = {
-  'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Headers': 'authorization, x-client-info, apikey, content-type, x-supabase-client-platform, x-supabase-client-platform-version, x-supabase-client-runtime, x-supabase-client-runtime-version',
-};
+import { blockedLinkHosts, linkSafetyReply } from '../_shared/link-safety.ts';
+import { corsHeaders } from 'npm:@supabase/supabase-js@2/cors';
 
 
-const SUPABASE_URL = Deno.env.get('SUPABASE_URL')!;
-const SUPABASE_SERVICE_ROLE_KEY = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
+const SUPABASE_URL = Deno.env.get('SUPABASE_URL');
+const SUPABASE_SERVICE_ROLE_KEY = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
 
 serve(async (req) => {
   // Handle CORS preflight requests
@@ -20,6 +17,15 @@ serve(async (req) => {
 
   try {
     const { messages, language = 'en', session_id, business_hours = false } = await req.json();
+
+    if (!Array.isArray(messages) || !messages.length ||
+        messages.some(m => !m || !['user', 'assistant'].includes(m.role) || typeof m.content !== 'string') ||
+        typeof language !== 'string') {
+      return new Response(JSON.stringify({ error: 'Invalid conversation' }), {
+        status: 400, headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+      });
+    }
+    if (!SUPABASE_URL || !SUPABASE_SERVICE_ROLE_KEY) throw new Error('Chat service configuration missing');
 
     // Session validation - require valid session_id to prevent abuse
     if (!session_id || typeof session_id !== 'string' || session_id.length < 10) {
@@ -74,6 +80,13 @@ serve(async (req) => {
       );
     }
 
+    const latestUser = [...messages].reverse().find(m => m.role === 'user');
+    if (latestUser && blockedLinkHosts(latestUser.content).length) {
+      return new Response(JSON.stringify({ message: linkSafetyReply(language), blocked: true }), {
+        headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+      });
+    }
+    const safeMessages = messages.filter(m => !blockedLinkHosts(m.content).length);
     const aiProvider = resolveAiProvider('chat');
     console.log(`Using AI provider: ${aiProvider.name} (${aiProvider.model})`);
 
@@ -225,7 +238,7 @@ Please answer customer questions in a friendly and professional manner while ski
           { role: 'system', content: systemPrompt },
           { role: 'system', content: stageInstruction },
           { role: 'system', content: '[LANGUAGE RULE] Reply in English by default. Only switch language if the visitor clearly writes their message in another language, then reply in that same language. Never reply in Chinese unless the visitor writes in Chinese.' },
-          ...messages
+          ...safeMessages
         ],
         max_tokens: 1000,
         temperature: 0.7,

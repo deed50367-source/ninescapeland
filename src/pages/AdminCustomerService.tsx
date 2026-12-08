@@ -37,6 +37,7 @@ import { supabase } from '@/integrations/supabase/client';
 import { useAdminAuth } from '@/hooks/useAdminAuth';
 import { useCurrentUserPermissions } from '@/hooks/useUserPermissions';
 import { toast } from 'sonner';
+import { MessageLinkWarning } from '@/components/admin/MessageLinkWarning';
 
 interface QuickReplyTemplate {
   id: string;
@@ -638,9 +639,9 @@ const AdminCustomerService = () => {
         {/* Stats Panel */}
         <AdminStatsPanel />
         
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 h-[calc(100vh-180px)]">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:h-[max(860px,calc(100dvh-360px))]">
           {/* Sessions List */}
-          <div className="lg:col-span-1 border rounded-lg bg-card overflow-hidden flex flex-col">
+          <div className="lg:col-span-1 min-h-0 h-[480px] lg:h-auto border rounded-lg bg-card overflow-hidden flex flex-col">
             <div className="p-4 border-b space-y-3">
               <div className="relative">
                 <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
@@ -743,7 +744,7 @@ const AdminCustomerService = () => {
           </div>
 
           {/* Chat Window */}
-          <div className="lg:col-span-2 border rounded-lg bg-card overflow-hidden flex flex-col">
+          <div className="lg:col-span-2 min-h-0 min-w-0 border rounded-lg bg-card overflow-hidden flex flex-col">
             {selectedSession ? (
               <>
                 {/* Chat Header with Status Control */}
@@ -914,7 +915,7 @@ const AdminCustomerService = () => {
                 )}
 
                 {/* Messages */}
-                <ScrollArea className="flex-1 p-4">
+                <ScrollArea aria-label="Conversation messages" className="h-[480px] shrink-0 lg:h-0 lg:min-h-[380px] lg:flex-1 lg:shrink p-4">
                   <div className="space-y-4">
                     {messages.map((message) => (
                       <div
@@ -931,6 +932,7 @@ const AdminCustomerService = () => {
                           }`}
                         >
                           <p className="text-sm whitespace-pre-wrap">{message.content}</p>
+                          {message.role === 'user' && <MessageLinkWarning content={message.content} />}
                           <div className={`flex items-center gap-1 mt-1 text-[10px] ${
                             message.role === 'user' 
                               ? 'text-muted-foreground' 

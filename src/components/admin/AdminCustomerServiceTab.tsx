@@ -36,6 +36,7 @@ import {
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
 import { ChatMessageContent } from '@/components/ChatMessageContent';
+import { MessageLinkWarning } from '@/components/admin/MessageLinkWarning';
 
 // Language display names for the UI
 const LANGUAGE_DISPLAY_NAMES: Record<string, string> = {
@@ -670,9 +671,9 @@ const AdminCustomerServiceTab = () => {
         </Button>
       </div>
       
-      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 h-[calc(100vh-380px)]">
+      <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:h-[max(860px,calc(100dvh-360px))]">
         {/* Sessions List */}
-        <div className="lg:col-span-1 border rounded-lg bg-card overflow-hidden flex flex-col">
+        <div className="lg:col-span-1 min-h-0 h-[480px] lg:h-auto border rounded-lg bg-card overflow-hidden flex flex-col">
           <div className="p-4 border-b space-y-3">
             <div className="relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
@@ -774,7 +775,7 @@ const AdminCustomerServiceTab = () => {
         </div>
 
         {/* Chat Window */}
-        <div className="lg:col-span-2 border rounded-lg bg-card overflow-hidden flex flex-col">
+        <div className="lg:col-span-2 min-h-0 min-w-0 border rounded-lg bg-card overflow-hidden flex flex-col">
           {selectedSession ? (
             <>
               <div className="p-4 border-b bg-muted/30">
@@ -930,7 +931,7 @@ const AdminCustomerServiceTab = () => {
                 </div>
               )}
 
-              <ScrollArea className="flex-1 p-4">
+              <ScrollArea aria-label="Conversation messages" className="h-[480px] shrink-0 lg:h-0 lg:min-h-[380px] lg:flex-1 lg:shrink p-4">
                 <div className="space-y-4">
                   {messages.map((message) => (
                     <div
@@ -947,6 +948,7 @@ const AdminCustomerServiceTab = () => {
                         }`}
                       >
                         <ChatMessageContent content={message.content} role={message.role} />
+                        {message.role === 'user' && <MessageLinkWarning content={message.content} />}
                         <div className={`flex items-center gap-1 mt-1 text-[10px] ${
                           message.role === 'user' 
                             ? 'text-muted-foreground' 
@@ -968,7 +970,7 @@ const AdminCustomerServiceTab = () => {
                 </div>
               </ScrollArea>
 
-              <div className="p-4 border-t bg-background space-y-3">
+              <div className="shrink-0 p-4 border-t bg-background space-y-3">
                 {/* Customer language indicator and translate toggle */}
                 {customerMetadata?.customer_language && !customerMetadata.customer_language.startsWith('zh') && (
                   <div className="flex items-center justify-between px-3 py-2 bg-primary/5 border border-primary/20 rounded-lg">

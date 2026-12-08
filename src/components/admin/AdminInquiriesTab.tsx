@@ -3,6 +3,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
+import { MessageLinkWarning } from '@/components/admin/MessageLinkWarning';
 import { 
   Table, 
   TableBody, 
@@ -485,6 +486,7 @@ const AdminInquiriesTab = () => {
               {selectedInquiry.message && (
                 <div>
                   <h4 className="font-medium mb-2">Customer Message</h4>
+                  <MessageLinkWarning content={selectedInquiry.message} />
                   <div className="text-sm text-muted-foreground bg-muted p-4 rounded-lg whitespace-pre-wrap break-words max-h-[45vh] overflow-y-auto leading-relaxed">
                     {selectedInquiry.message}
                   </div>

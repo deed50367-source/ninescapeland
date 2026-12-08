@@ -8,6 +8,7 @@ import { Input } from '@/components/ui/input';
 import { supabase } from '@/integrations/supabase/client';
 import { useWhatsAppTracking } from '@/hooks/useWhatsAppTracking';
 import { ChatMessageContent } from '@/components/ChatMessageContent';
+import { blockedLinkHosts, linkSafetyReply } from '../../supabase/functions/_shared/link-safety';
 
 interface Message {
   id: string;
@@ -248,10 +249,19 @@ export const LiveChat = () => {
       });
       if (messageError) throw messageError;
 
+      // Retain the original for staff review, but never forward a known threat to AI.
+      if (blockedLinkHosts(userMessage.content).length) {
+        setMessages(prev => [...prev, {
+          id: `safety_${Date.now()}`, role: 'system',
+          content: linkSafetyReply(i18n.language), timestamp: new Date(), isAI: false,
+        }]);
+        return;
+      }
+
       if (!isHumanMode) {
         // AI mode - get AI response
         const conversationHistory = messages
-          .filter(m => m.role !== 'system')
+          .filter(m => m.role !== 'system' && !blockedLinkHosts(m.content).length)
           .map(m => ({ role: m.role, content: m.content }));
         
         conversationHistory.push({ role: 'user', content: userMessage.content });
