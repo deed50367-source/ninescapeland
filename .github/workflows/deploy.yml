@@ -23,8 +23,9 @@ concurrency:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
-    # Covers a full six-language prerender plus a first full FTPS upload and acceptance.
-    timeout-minutes: 75
+    # ~2200 prerendered pages: page generation (~30 min) plus a full FTPS upload of
+    # every HTML file whenever bundle hashes change, plus acceptance.
+    timeout-minutes: 150
     env:
       CMS_BATCH_ID: ${{ inputs.cms_batch_id || '' }}
       VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL || 'https://gianldlquknsdhfpqqfe.supabase.co' }}
@@ -74,6 +75,7 @@ jobs:
           python3 scripts/production_acceptance.py manifest --revision "$GITHUB_SHA"
 
       - name: Deploy to Hostinger via FTPS (port 21)
+        timeout-minutes: 75
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
           server: ${{ secrets.FTP_SERVER }}
@@ -88,7 +90,7 @@ jobs:
           # Bump this name to force a full re-upload (the old state file made the
           # action skip HTML whose size was unchanged, leaving stale pages online).
           state-name: .ftp-deploy-sync-state-geo.json
-          log-level: verbose
+          log-level: minimal
 
       - name: Verify formal-domain release and all captured pages
         run: python3 scripts/production_acceptance.py verify
