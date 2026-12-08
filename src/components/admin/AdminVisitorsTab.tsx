@@ -4,10 +4,9 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Loader2, RefreshCw } from "lucide-react";
-import { channelOf, formLabel, INTENT_LABELS } from "@/lib/leadSource";
+import { channelOf } from "@/lib/leadSource";
 
 interface View { created_at: string; visit_id: string; path: string; language: string | null; referrer_host: string | null; utm_source: string | null; utm_medium: string | null; device: string | null }
-interface Lead { created_at: string; lead_source: string | null; source_page: string | null; referrer: string | null; utm_source: string | null; utm_medium: string | null; intent: string | null }
 
 const MAX_ROWS = 20000;
 const count = <T,>(rows: T[], key: (r: T) => string) => {
@@ -34,7 +33,6 @@ const RankList = ({ title, rows, total }: { title: string; rows: [string, number
 const AdminVisitorsTab = () => {
   const [days, setDays] = useState("7");
   const [views, setViews] = useState<View[]>([]);
-  const [leads, setLeads] = useState<Lead[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [truncated, setTruncated] = useState(false);
@@ -50,9 +48,7 @@ const AdminVisitorsTab = () => {
         all.push(...(data ?? []));
         if (!data || data.length < 1000) break;
       }
-      const { data: leadRows, error: leadError } = await supabase.from("inquiries").select("created_at,lead_source,source_page,referrer,utm_source,utm_medium,intent").gte("created_at", since);
-      if (leadError) throw leadError;
-      setViews(all); setLeads(leadRows ?? []); setTruncated(all.length >= MAX_ROWS);
+      setViews(all); setTruncated(all.length >= MAX_ROWS);
     } catch (e) {
       setError(e instanceof Error ? e.message : "Failed to load visitor data");
     } finally { setLoading(false); }
@@ -73,21 +69,16 @@ const AdminVisitorsTab = () => {
       languages: count(visits, v => (v.language ?? "en").toUpperCase()),
       devices: count(visits, v => v.device ?? "unknown"),
       byDay,
-      leadChannels: count(leads, l => channelOf(l)),
-      leadForms: count(leads, l => formLabel(l.lead_source)),
-      leadPages: count(leads.filter(l => l.source_page), l => l.source_page!),
-      leadIntent: count(leads, l => (l.intent ? INTENT_LABELS[l.intent] : "Not rated")),
     };
-  }, [views, leads]);
+  }, [views]);
   const maxDay = Math.max(1, ...stats.byDay.map(d => d[1]));
-  const conversion = stats.visits ? ((leads.length / stats.visits) * 100).toFixed(2) : "0.00";
 
   return (
     <div className="space-y-6">
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <h2 className="text-2xl font-bold">Visitor Analytics</h2>
-          <p className="text-muted-foreground">Live-site page views and where leads come from. Admin and preview traffic is excluded.</p>
+          <p className="text-muted-foreground">Live-site page views and traffic sources. Admin and preview traffic is excluded.</p>
         </div>
         <div className="flex gap-2">
           <Select value={days} onValueChange={setDays}>
@@ -105,8 +96,8 @@ const AdminVisitorsTab = () => {
       {error && <p className="text-sm text-destructive">{error}</p>}
       {loading ? <div className="flex justify-center py-12"><Loader2 className="w-8 h-8 animate-spin text-primary" /></div> : (
         <>
-          <div className="grid gap-4 grid-cols-2 lg:grid-cols-4">
-            {[["Page views", views.length], ["Visits", stats.visits], ["Leads", leads.length], ["Lead rate", `${conversion}%`]].map(([label, value]) => (
+          <div className="grid gap-4 grid-cols-1 sm:grid-cols-3">
+            {[["Page views", views.length], ["Visits", stats.visits], ["Pages per visit", stats.visits ? (views.length / stats.visits).toFixed(1) : "0"]].map(([label, value]) => (
               <Card key={label as string}><CardContent className="pt-6"><p className="text-sm text-muted-foreground">{label}</p><p className="text-3xl font-bold tabular-nums">{value}</p></CardContent></Card>
             ))}
           </div>
@@ -126,7 +117,6 @@ const AdminVisitorsTab = () => {
               )}
             </CardContent>
           </Card>
-          <h3 className="text-lg font-semibold">Visitors</h3>
           <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
             <RankList title="Top pages" rows={stats.pages} total={views.length} />
             <RankList title="Landing pages" rows={stats.landing} total={stats.visits} />
@@ -134,13 +124,6 @@ const AdminVisitorsTab = () => {
             <RankList title="Referring sites" rows={stats.referrers} total={stats.visits} />
             <RankList title="Languages" rows={stats.languages} total={stats.visits} />
             <RankList title="Devices" rows={stats.devices} total={stats.visits} />
-          </div>
-          <h3 className="text-lg font-semibold">Leads</h3>
-          <div className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-            <RankList title="Lead channels" rows={stats.leadChannels} total={leads.length} />
-            <RankList title="Lead forms" rows={stats.leadForms} total={leads.length} />
-            <RankList title="Pages that generated leads" rows={stats.leadPages} total={leads.length} />
-            <RankList title="Lead intent" rows={stats.leadIntent} total={leads.length} />
           </div>
         </>
       )}

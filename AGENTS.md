@@ -41,4 +41,4 @@
 - Homepage video frames render a matching poster before playback, including prerender; public image snapshots seed repeat visits but revalidate on each new document, preventing fallback flashes without locking stale configuration.
 - New topic batches add a dated content bundle plus registry/page/media, then register routes, prerender CORE_ROUTES, sitemap and contentDates together; parent pages surface them via WeeklyPlanningLinks so no topic is orphaned.
 - WeeklyPlanningLinks owns its blog section; never add WeeklyBlogLinks beside it.
-- Admin copy is English; Visitors tab reads site_page_views (anon insert-only); inquiries store first-touch source and staff-set intent.
+- Admin copy is English; Visitors = page data (site_page_views); inquiries keep source + staff intent.
