@@ -19,6 +19,10 @@ AddType text/plain .txt
   RewriteEngine On
   RewriteBase /
 
+  # Internal subrequests (rewritten files, error documents) skip the rules again.
+  RewriteCond %{ENV:REDIRECT_STATUS} .
+  RewriteRule ^ - [L]
+
   # Force HTTPS
   RewriteCond %{HTTPS} off
   RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]

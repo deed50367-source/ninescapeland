@@ -272,16 +272,22 @@ async function prepareProductionRouting() {
       if (batch.length < 1000) return rows;
     }
   }
-  const snapshot = process.env.CMS_RELEASE_INVENTORY ? JSON.parse(readFileSync(process.env.CMS_RELEASE_INVENTORY, 'utf8')) : null;
-  const [posts, products] = snapshot ? [snapshot.posts, snapshot.products] : await Promise.all([
+  const [posts, products] = await Promise.all([
     readRows('blog_posts', 'select=slug,language,status&status=eq.published'),
     readRows('products', 'select=slug,is_active&is_active=eq.true'),
   ]);
+  // CMS pages the live site listed last release; any no longer published become retired
+  // 404 rules, because FTPS never deletes HTML an older release uploaded.
+  let previousPaths = [];
+  try {
+    const live = await fetch(`https://indoorplaygroundsolution.com/sitemap.xml?build=${Date.now()}`, { signal: AbortSignal.timeout(30000) });
+    if (live.ok) previousPaths = [...(await live.text()).matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]).pathname);
+  } catch (error) { console.warn('Live sitemap unavailable; retired CMS paths limited to the repository sitemap', error.message); }
   // Ignore the local PRERENDER_ONLY smoke-test filter when preserving production routes.
   const sitemap = readFileSync(join(__dirname, '..', 'public', 'sitemap.xml'), 'utf8');
   const sitemapPaths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => new URL(match[1]).pathname);
   const registered = [...CORE_ROUTES, ...LANGUAGES.flatMap(lang => CORE_ROUTES.map(route => route === '/' ? `/${lang}` : `/${lang}${route}`)), ...ENGLISH_ONLY_ROUTES, ...sitemapPaths];
-  const inventory = releaseRouteInventory(registered, { posts, products, previousPaths: snapshot?.previousPaths ?? [] });
+  const inventory = releaseRouteInventory(registered, { posts, products, previousPaths });
   const rules = productionFallbackRules(inventory.allowed);
   const template = readFileSync(join(__dirname, '..', 'public', '.htaccess'), 'utf8');
   writeFileSync(join(DIST_DIR, '.htaccess'), template
