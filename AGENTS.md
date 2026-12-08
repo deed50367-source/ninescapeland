@@ -42,3 +42,4 @@
 - New topic batches add a dated content bundle plus registry/page/media, then register routes, prerender CORE_ROUTES, sitemap and contentDates together; parent pages surface them via WeeklyPlanningLinks so no topic is orphaned.
 - WeeklyPlanningLinks owns its blog section; never add WeeklyBlogLinks beside it.
 - Admin copy is English; Visitors = page data (site_page_views); inquiries keep source + staff intent.
+- Prerender uses a steady worker pool (PRERENDER_CONCURRENCY) that stops on first failure, and blog body HTML demotes <h1> to <h2>; per-batch waits and CMS body headings previously caused 33-minute builds and single-H1 acceptance failures.

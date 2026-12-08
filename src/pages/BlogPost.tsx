@@ -496,7 +496,7 @@ const BlogPost = () => {
                   prose-hr:my-12 prose-hr:border-border
                   prose-figure:my-8
                   prose-figcaption:text-center prose-figcaption:text-muted-foreground prose-figcaption:mt-2"
-                dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(post.content || "") }}
+                dangerouslySetInnerHTML={{ __html: DOMPurify.sanitize(post.content || "").replace(/<(\/?)h1(\s|>)/gi, "<$1h2$2") }}
               />
 
               {/* Article Footer */}

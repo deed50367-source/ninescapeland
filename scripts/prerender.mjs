@@ -579,17 +579,24 @@ async function main() {
     ],
   });
 
-  // Process routes in small batches (smaller = less rAF contention per page)
-  const BATCH_SIZE = Math.max(1, Number(process.env.PRERENDER_CONCURRENCY) || 6);
+  // Worker pool: keep N pages in flight instead of waiting for the slowest page of
+  // each batch, which left most workers idle on the 2,000+ route CMS site.
+  const BATCH_SIZE = Math.max(1, Number(process.env.PRERENDER_CONCURRENCY) || 8);
   try {
-    for (let i = 0; i < routes.length; i += BATCH_SIZE) {
-      const batch = routes.slice(i, i + BATCH_SIZE);
-      await Promise.all(batch.map((route) => prerenderRoute(browser, route)));
-      // Do not spend 45 minutes repeating a shared failure over hundreds of pages.
-      if (FAILED_ROUTES.length > 0) {
-        throw new Error(`Prerender failed: ${FAILED_ROUTES.join(', ')}; refusing production upload.`);
+    let next = 0;
+    let done = 0;
+    const worker = async () => {
+      while (next < routes.length && FAILED_ROUTES.length === 0) {
+        const route = routes[next++];
+        await prerenderRoute(browser, route);
+        done++;
+        if (done % 25 === 0 || done === routes.length) console.log(`Progress: ${done}/${routes.length}`);
       }
-      console.log(`Progress: ${Math.min(i + BATCH_SIZE, routes.length)}/${routes.length}`);
+    };
+    await Promise.all(Array.from({ length: BATCH_SIZE }, worker));
+    // Do not spend the job timeout repeating a shared failure over hundreds of pages.
+    if (FAILED_ROUTES.length > 0) {
+      throw new Error(`Prerender failed: ${FAILED_ROUTES.join(', ')}; refusing production upload.`);
     }
   } finally {
     await browser.close();
