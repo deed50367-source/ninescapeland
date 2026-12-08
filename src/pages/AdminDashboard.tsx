@@ -33,7 +33,6 @@ import AdminProductsTab from "@/components/admin/AdminProductsTab";
 import AdminSiteImagesTab from "@/components/admin/AdminSiteImagesTab";
 import AdminUsersTab from "@/components/admin/AdminUsersTab";
 import AdminVisitorsTab from "@/components/admin/AdminVisitorsTab";
-import { CmsReleaseStatus } from "@/components/admin/CmsReleaseStatus";
 
 const AdminDashboard = () => {
   const { t } = useTranslation();
@@ -205,7 +204,6 @@ const AdminDashboard = () => {
 
       {/* Main Content */}
       <main className="container-wide py-8">
-        {(hasPermission('blog') || hasPermission('products')) && <CmsReleaseStatus />}
         <Tabs value={activeTab} onValueChange={setActiveTab} className="w-full">
           <TabsList className="flex h-auto w-full justify-start gap-1 overflow-x-auto mb-8 rounded-lg border border-border bg-card p-1.5">
             {visibleTabs.map(tab => (
