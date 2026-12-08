@@ -130,7 +130,7 @@ export const weeklyAggregationPagesB8: Record<string, StableSolutionPageProps> =
     related: [
       { label: "Soft play cost breakdown", href: "/soft-play-equipment-supplier-cost-breakdown" },
       { label: "Manufacturer certification checklist", href: "/custom-playground-manufacturer-certification-checklist" },
-      { label: "Custom indoor playground cost", href: "/custom-indoor-playground-cost" },
+      { label: "Custom indoor playground cost", href: "/custom-indoor-playground-cost-free-3d-design" },
       { label: "Complete play center solutions", href: "/complete-indoor-play-center-solutions" },
       { label: "Profit margin structure", href: "/commercial-indoor-playground-profit-margin" },
       { label: "Toddler soft play area design", href: "/toddler-soft-play-area-design" },
@@ -459,7 +459,7 @@ export const weeklyAggregationPagesB8: Record<string, StableSolutionPageProps> =
     related: [
       { label: "Factory-direct equipment price", href: "/indoor-playground-equipment-factory-direct-price" },
       { label: "Custom soft play for schools", href: "/custom-soft-play-equipment-manufacturer-for-schools" },
-      { label: "Custom indoor playground cost", href: "/custom-indoor-playground-cost" },
+      { label: "Custom indoor playground cost", href: "/custom-indoor-playground-cost-free-3d-design" },
       { label: "Total cost of ownership", href: "/indoor-playground-total-cost-of-ownership" },
       { label: "Manufacturer certification checklist", href: "/custom-playground-manufacturer-certification-checklist" },
     ],

@@ -1,6 +1,7 @@
 # Roadmap
 
-- [ ] December 8 monitoring: verify five hypotheses; fix duplicate B16 blog links, quick-reply layout and cost destinations; verify inactive standalone customer-service evidence against the routed dashboard; prepare approval plan for post-build CMS direct URLs without weakening real HTTP 404s.
+- [x] December 8 monitoring: removed duplicate blog sections in B16/B17; repaired both template pickers and all four broken cost-link occurrences. Actual /admin signed-out and sign-out redirects verified; unused standalone customer-service finding marked stale. Six topic pages, cost navigation and seven existing templates/draft selection verified with zero runtime errors; 22 tests/1309 assertions pass. No customer messages sent or settled records changed; temporary test role removed.
+- [ ] December 8 monitoring: post-build CMS direct URLs need an approved automatic content-release workflow and server-only deployment credentials; preserve exact routing/real HTTP 404. Plan prepared; production deployment not performed.
 
 - [x] December 7 homepage first-paint check: production HTML omits the effect-enabled video frame; public image config replaces defaults after fetching. Added matching video poster for prerender/initial render/failure/reduced motion, retained last successful public image configuration with per-document revalidation, and restricted main-entry cache reloads to SW-controlled pages. Desktop/mobile, blocked video, delayed configuration, repeat navigation and play/pause verified; 11 tests/52 assertions pass. Production deployment not performed.
 
