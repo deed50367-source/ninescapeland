@@ -31,7 +31,7 @@
 - Weekly planning link inventories combine refresh bundles with unique destination keys so repeated parent relationships do not render duplicate links.
 - Prerender captures require the exact route canonical and locale, not template head markers; any failed capture must fail deployment so fallback homepage metadata cannot reach production.
 - Prerender readiness uses document.title (Helmet does not mark title), the route-owned canonical/description and locale/H1; stop on the first failed batch to prevent repeated full-site timeouts.
-- Hostinger releases materialize CDN pointers only into dist and verify the deployed revision, every captured page's SEO/content/schema, referenced scripts/styles (checksum), images (delivery only, since the Hostinger CDN re-encodes them), the sitemap at origin and the unknown-URL fallback before reporting success; retain acceptance reports and generation logs for diagnosis.
+- Hostinger releases verify the deployed revision, captured-page SEO/content/schema, script/style checksums, image delivery (CDN re-encodes), origin sitemap and unknown-URL fallback before success; keep acceptance reports.
 - Formal-domain routing falls back to index.html for extensionless paths (missing files stay HTTP 404); the app renders a noindex 404 page, so newly published CMS content opens without a redeploy.
 - Saved prerender heads retain one route-owned metadata value and one declaration per shared entity; homepage output must stay within the project's 125KB HTML budget without removing primary answers or sources.
 - Storage-image sizing uses a shared delivery helper to preserve image identity and leave unrelated asset origins untouched.
