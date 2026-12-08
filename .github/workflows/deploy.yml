@@ -4,6 +4,13 @@ name: Build and Deploy to Hostinger
 on:
   push:
     branches: [main]
+    # Notes, plans, tests and database migrations do not change the website.
+    paths-ignore:
+      - '**.md'
+      - '.lovable/**'
+      - 'scripts/tests/**'
+      - 'drizzle/**'
+      - 'supabase/**'
   workflow_dispatch:
 
 permissions:
@@ -18,9 +25,8 @@ concurrency:
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
-    # ~2200 prerendered pages: page generation (~30 min) plus a full FTPS upload of
-    # every HTML file whenever bundle hashes change, plus acceptance.
-    timeout-minutes: 150
+    # ~2200 prerendered pages (~30 min); the release ships as one archive.
+    timeout-minutes: 90
     env:
       VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL || 'https://gianldlquknsdhfpqqfe.supabase.co' }}
     
@@ -64,7 +70,46 @@ jobs:
           python3 scripts/production_acceptance.py media
           python3 scripts/production_acceptance.py manifest --revision "$GITHUB_SHA"
 
-      - name: Deploy to Hostinger via FTPS (port 21)
+      - name: Package release as one archive
+        id: package
+        run: python3 scripts/release_package.py dist release-out
+
+      # One archive instead of ~2200 separate FTPS uploads; unpacked on Hostinger
+      # by a single-use, token-checked PHP file that deletes itself.
+      - name: Upload release archive and unpack on Hostinger
+        id: archive-deploy
+        continue-on-error: true
+        timeout-minutes: 20
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          RELEASE_ID: ${{ steps.package.outputs.id }}
+          RELEASE_TOKEN: ${{ steps.package.outputs.token }}
+        run: |
+          set -euo pipefail
+          ftp() { curl --fail --silent --show-error --ssl-reqd --insecure --retry 3 --user "$FTP_USERNAME:$FTP_PASSWORD" "$@"; }
+          ftp -T "release-out/release-$RELEASE_ID.zip" "ftp://$FTP_SERVER/public_html/release-$RELEASE_ID.zip"
+          ftp -T "release-out/release-$RELEASE_ID.php" "ftp://$FTP_SERVER/public_html/release-$RELEASE_ID.php"
+          result=$(curl --fail --silent --show-error --max-time 600 -X POST --data-urlencode "token=$RELEASE_TOKEN" "https://indoorplaygroundsolution.com/release-$RELEASE_ID.php")
+          echo "$result"
+          echo "$result" | grep -q '"ok":true'
+
+      - name: Remove release archive leftovers
+        if: always() && steps.package.outputs.id != ''
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          RELEASE_ID: ${{ steps.package.outputs.id }}
+        run: |
+          for file in "release-$RELEASE_ID.php" "release-$RELEASE_ID.zip"; do
+            curl --silent --ssl-reqd --insecure --user "$FTP_USERNAME:$FTP_PASSWORD" "ftp://$FTP_SERVER/" -Q "DELE public_html/$file" -o /dev/null || true
+          done
+
+      # Fallback only if the archive path fails (e.g. PHP ZipArchive unavailable).
+      - name: Fallback upload via FTPS file by file
+        if: steps.archive-deploy.outcome == 'failure'
         timeout-minutes: 75
         uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
@@ -77,8 +122,6 @@ jobs:
           port: 21
           timeout: 300000
           dangerous-clean-slate: false
-          # Bump this name to force a full re-upload (the old state file made the
-          # action skip HTML whose size was unchanged, leaving stale pages online).
           state-name: .ftp-deploy-sync-state-geo.json
           log-level: minimal
 

@@ -140,6 +140,11 @@ ErrorDocument 404 /404/index.html
     Header unset Expires
   </FilesMatch>
 
+  # Release marker is read by deploy acceptance right after upload.
+  <Files "deployment-version.json">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </Files>
+
   # Service worker & manifest must never be cached
   <FilesMatch "(manifest\.webmanifest|sw\.js|service-worker\.js|workbox-.*\.js)$">
     Header set Cache-Control "no-cache, no-store, must-revalidate"

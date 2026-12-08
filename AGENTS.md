@@ -30,8 +30,8 @@
 - Regional investment routes share one reviewed six-language planning template; publish no market size, margin, payback or default customs claims without project evidence, and keep country first in search titles so truncation cannot duplicate them.
 - Weekly planning link inventories combine refresh bundles with unique destination keys so repeated parent relationships do not render duplicate links.
 - Prerender captures require the exact route canonical and locale, not template head markers; any failed capture must fail deployment so fallback homepage metadata cannot reach production.
-- Prerender readiness uses document.title (Helmet does not mark title), the route-owned canonical/description and locale/H1; stop on the first failed batch to prevent repeated full-site timeouts.
-- Hostinger releases verify the deployed revision, captured-page SEO/content/schema, script/style checksums, image delivery (CDN re-encodes), origin sitemap and unknown-URL fallback before success; keep acceptance reports.
+- Prerender readiness uses document.title (Helmet does not mark title), route canonical/description and locale/H1.
+- Hostinger releases verify revision, page SEO/content/schema, asset checksums, image delivery (CDN re-encodes), origin sitemap and unknown-URL fallback; keep reports.
 - Formal-domain routing falls back to index.html for extensionless paths (missing files stay HTTP 404); the app renders a noindex 404 page, so newly published CMS content opens without a redeploy.
 - Saved prerender heads retain one route-owned metadata value and one declaration per shared entity; homepage output must stay within the project's 125KB HTML budget without removing primary answers or sources.
 - Storage-image sizing uses a shared delivery helper to preserve image identity and leave unrelated asset origins untouched.
@@ -42,4 +42,5 @@
 - New topic batches add a dated content bundle plus registry/page/media, then register routes, prerender CORE_ROUTES, sitemap and contentDates together; parent pages surface them via WeeklyPlanningLinks so no topic is orphaned.
 - WeeklyPlanningLinks owns its blog section; never add WeeklyBlogLinks beside it.
 - Admin copy is English; Visitors = page data (site_page_views); inquiries keep source + staff intent.
+- Hostinger releases ship as one archive unpacked by a single-use token-checked PHP file; per-file FTPS (fallback only) took over an hour.
 - Prerender: steady worker pool, stop on first failure; blog body <h1> renders as <h2> (single-H1 acceptance).

@@ -166,7 +166,9 @@ def verify(manifest_file, report_file):
         error = ''
         for attempt in range(3):
             try:
-                status, content_type, data = request(ORIGIN + path)
+                # The release marker is a JSON file the CDN may keep; ask the origin directly.
+                url = f'{ORIGIN}{path}?release={revision[:12]}' if kind == 'revision' else ORIGIN + path
+                status, content_type, data = request(url)
                 if status != 200: raise ValueError(f'HTTP {status}')
                 if kind == 'revision':
                     if json.loads(data).get('revision') != revision: raise ValueError('Deployed revision mismatch')
@@ -192,7 +194,7 @@ def verify(manifest_file, report_file):
     items = [('revision', '/deployment-version.json', None)]
     items += [('page', path, expected) for path, expected in inventory['pages'].items()]
     items += [('asset', path, expected) for path, expected in inventory['assets'].items()]
-    with ThreadPoolExecutor(max_workers=3) as pool:
+    with ThreadPoolExecutor(max_workers=8) as pool:
         for result in pool.map(checked, items):
             report['results'].append(result)
             if result.get('warning'):
