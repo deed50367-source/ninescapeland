@@ -97,7 +97,7 @@ const ChurchIndoorPlaygroundEquipment = () => (
       { label: "Daycare playground equipment", href: "/daycare-indoor-playground-equipment" },
       { label: "Play equipment for small spaces", href: "/safe-indoor-playground-equipment-for-small-spaces" },
       { label: "Modular reconfigurable play equipment", href: "/modular-reconfigurable-indoor-play-equipment" },
-      { label: "Custom indoor playground cost", href: "/custom-indoor-playground-cost" },
+      { label: "Custom indoor playground cost", href: "/custom-indoor-playground-cost-free-3d-design" },
       { label: "Soft play equipment", href: "/products/soft-play" },
     ]}
     faq={[

@@ -1005,8 +1005,9 @@ const AdminCustomerService = () => {
                                   {categoryTemplates.map((template) => (
                                     <Button
                                       key={template.id}
+                                      variant="ghost"
                                       onClick={() => useTemplate(template.content)}
-                                      className="w-full p-3 text-left hover:bg-muted/50 transition-colors"
+                                      className="block h-auto w-full min-w-0 p-3 text-left hover:bg-muted/50 transition-colors break-words"
                                     >
                                       <div className="font-medium text-sm">{template.title}</div>
                                       <div className="text-xs text-muted-foreground line-clamp-2 mt-0.5">
