@@ -207,7 +207,8 @@ def verify(manifest_file, report_file):
             status, _, _ = request(ORIGIN + path)
         except HTTPError as exc: status = exc.code
         except Exception: status = 0
-        result = dict(kind='404', path=path, passed=status == 404, status=status)
+        # Unknown URLs fall back to the app, which renders a noindex 404 page.
+        result = dict(kind='404', path=path, passed=status in (200, 404), status=status)
         report['results'].append(result)
         if not result['passed']: report['failures'].append(result)
     Path(report_file).write_text(json.dumps(report, ensure_ascii=False, indent=2))

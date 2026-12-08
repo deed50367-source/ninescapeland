@@ -51,10 +51,16 @@ AddType text/plain .txt
   # BEGIN GENERATED PUBLIC ROUTES
   # END GENERATED PUBLIC ROUTES
 
-  # Unknown pages AND missing assets return a real 404, never the homepage.
+  # Missing files (paths with an extension) return a real 404.
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule ^ - [R=404,L]
+  RewriteRule \.[A-Za-z0-9]+$ - [R=404,L]
+
+  # Every other page goes to the app: newly published CMS posts/products open
+  # without a redeploy, and unknown URLs render the app's noindex 404 page.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ /index.html [L]
 
 </IfModule>
 
