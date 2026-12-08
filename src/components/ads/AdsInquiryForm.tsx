@@ -6,6 +6,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useToast } from "@/hooks/use-toast";
 import { useRateLimit } from "@/hooks/useRateLimit";
 import { supabase } from "@/integrations/supabase/client";
+import { leadAttributionFields } from "@/lib/visitAttribution";
 import { z } from "zod";
 
 // Fire a Google Ads / GA4 gtag event, safe on SSR/prerender.
@@ -106,6 +107,7 @@ export const AdsInquiryForm = ({ campaign, projectTypes, variant = "hero" }: Pro
         project_type: parsed.data.projectType,
         message: `[${source}] ${extra}`.trim(),
         status: "new",
+        ...leadAttributionFields(source),
       });
 
       if (error) throw error;

@@ -31,7 +31,7 @@ const AdminUsersTab = () => {
 
       if (rolesError) {
         console.error("Error fetching roles:", rolesError);
-        toast.error("获取用户列表失败");
+        toast.error("Failed to load users");
         return;
       }
 
@@ -57,7 +57,7 @@ const AdminUsersTab = () => {
       // Build users list - use user_id as identifier since we can't access auth.users
       const usersList: UserWithPermissions[] = rolesData.map(role => ({
         id: role.user_id,
-        email: `用户 ${role.user_id.slice(0, 8)}...`,
+        email: `Users ${role.user_id.slice(0, 8)}...`,
         created_at: role.created_at,
         role: role.role,
         permissions: permissionsMap[role.user_id] || [],
@@ -69,7 +69,7 @@ const AdminUsersTab = () => {
       setUsers(usersList);
     } catch (error) {
       console.error("Error:", error);
-      toast.error("获取用户列表失败");
+      toast.error("Failed to load users");
     } finally {
       setIsLoading(false);
     }
@@ -97,7 +97,7 @@ const AdminUsersTab = () => {
             ? { ...u, permissions: u.permissions.filter(p => p !== permission) }
             : u
         ));
-        toast.success("权限已移除");
+        toast.success("Permission removed");
       } else {
         // Add permission
         const { error } = await supabase
@@ -111,11 +111,11 @@ const AdminUsersTab = () => {
             ? { ...u, permissions: [...u.permissions, permission] }
             : u
         ));
-        toast.success("权限已添加");
+        toast.success("Permission added");
       }
     } catch (error) {
       console.error("Error toggling permission:", error);
-      toast.error("操作失败");
+      toast.error("Action failed");
     } finally {
       setSavingUserId(null);
     }
@@ -139,10 +139,10 @@ const AdminUsersTab = () => {
           ? { ...u, permissions: ALL_PERMISSIONS.filter(p => p.key !== 'user_management').map(p => p.key) }
           : u
       ));
-      toast.success("已授予所有权限");
+      toast.success("All permissions granted");
     } catch (error) {
       console.error("Error granting all permissions:", error);
-      toast.error("操作失败");
+      toast.error("Action failed");
     } finally {
       setSavingUserId(null);
     }
@@ -163,10 +163,10 @@ const AdminUsersTab = () => {
           ? { ...u, permissions: [] }
           : u
       ));
-      toast.success("已移除所有权限");
+      toast.success("All permissions removed");
     } catch (error) {
       console.error("Error revoking permissions:", error);
-      toast.error("操作失败");
+      toast.error("Action failed");
     } finally {
       setSavingUserId(null);
     }
@@ -184,21 +184,21 @@ const AdminUsersTab = () => {
     <div className="space-y-6">
       <div className="flex items-center justify-between">
         <div>
-          <h2 className="text-xl font-semibold">用户权限管理</h2>
+          <h2 className="text-xl font-semibold">User Permissions</h2>
           <p className="text-sm text-muted-foreground">
-            管理注册用户的后台访问权限
+            Manage backend access for registered users
           </p>
         </div>
         <Button variant="outline" size="sm" onClick={fetchUsers}>
           <RefreshCw className="w-4 h-4 mr-2" />
-          刷新
+          Refresh
         </Button>
       </div>
 
       {users.length === 0 ? (
         <Card>
           <CardContent className="py-12 text-center">
-            <p className="text-muted-foreground">暂无注册用户</p>
+            <p className="text-muted-foreground">No registered users</p>
           </CardContent>
         </Card>
       ) : (
@@ -214,11 +214,11 @@ const AdminUsersTab = () => {
                     {user.role === 'admin' && (
                       <Badge variant="default" className="bg-primary">
                         <Shield className="w-3 h-3 mr-1" />
-                        管理员
+                        Admin
                       </Badge>
                     )}
                     {user.role === 'staff' && (
-                      <Badge variant="secondary">员工</Badge>
+                      <Badge variant="secondary">Staff</Badge>
                     )}
                   </div>
                   <div className="flex items-center gap-2">
@@ -231,7 +231,7 @@ const AdminUsersTab = () => {
                           disabled={savingUserId === user.id}
                         >
                           <UserCheck className="w-4 h-4 mr-1" />
-                          全部授权
+                          Grant all
                         </Button>
                         <Button
                           variant="ghost"
@@ -240,20 +240,20 @@ const AdminUsersTab = () => {
                           disabled={savingUserId === user.id}
                         >
                           <UserX className="w-4 h-4 mr-1" />
-                          全部移除
+                          Remove all
                         </Button>
                       </>
                     )}
                   </div>
                 </div>
                 <p className="text-xs text-muted-foreground">
-                  注册时间: {new Date(user.created_at).toLocaleString('zh-CN')}
+                  Registered: {new Date(user.created_at).toLocaleString('zh-CN')}
                 </p>
               </CardHeader>
               <CardContent>
                 {user.role === 'admin' ? (
                   <p className="text-sm text-muted-foreground">
-                    管理员拥有所有权限
+                    Admins have all permissions
                   </p>
                 ) : (
                   <div className="grid grid-cols-2 md:grid-cols-4 gap-4">

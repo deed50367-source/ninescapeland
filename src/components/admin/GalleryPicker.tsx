@@ -146,7 +146,7 @@ const GalleryPicker = ({ open, onOpenChange, onSelect, multiple = false }: Galle
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-4xl max-h-[80vh]">
         <DialogHeader>
-          <DialogTitle>从图库选择图片</DialogTitle>
+          <DialogTitle>Select image from gallery</DialogTitle>
         </DialogHeader>
 
         <div className="space-y-4">
@@ -154,7 +154,7 @@ const GalleryPicker = ({ open, onOpenChange, onSelect, multiple = false }: Galle
           <div className="relative">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
-              placeholder="搜索图片..."
+              placeholder="Search images..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="pl-9"
@@ -169,7 +169,7 @@ const GalleryPicker = ({ open, onOpenChange, onSelect, multiple = false }: Galle
                 !currentFolderId ? "font-medium" : "text-muted-foreground"
               }`}
             >
-              图库根目录
+              Gallery root
             </button>
             {folderPath.map((folder, i) => (
               <div key={folder.id} className="flex items-center gap-2">
@@ -203,7 +203,7 @@ const GalleryPicker = ({ open, onOpenChange, onSelect, multiple = false }: Galle
                   }}
                 >
                   <ArrowLeft className="w-8 h-8 text-muted-foreground" />
-                  <span className="text-xs text-muted-foreground mt-1">返回上级</span>
+                  <span className="text-xs text-muted-foreground mt-1">Back</span>
                 </div>
               )}
 
@@ -258,8 +258,8 @@ const GalleryPicker = ({ open, onOpenChange, onSelect, multiple = false }: Galle
                 !currentFolderId && (
                   <div className="col-span-full text-center py-12 text-muted-foreground">
                     <ImageIcon className="w-12 h-12 mx-auto mb-3 opacity-50" />
-                    <p>图库为空</p>
-                    <p className="text-sm">请先在素材图库中上传图片</p>
+                    <p>Gallery is empty</p>
+                    <p className="text-sm">Upload images to the gallery first</p>
                   </div>
                 )}
             </div>
@@ -269,9 +269,9 @@ const GalleryPicker = ({ open, onOpenChange, onSelect, multiple = false }: Galle
           {multiple && selectedAssets.length > 0 && (
             <div className="flex items-center justify-between pt-4 border-t">
               <span className="text-sm text-muted-foreground">
-                已选择 {selectedAssets.length} 张图片
+                Selected {selectedAssets.length}  images
               </span>
-              <Button onClick={handleConfirm}>确认选择</Button>
+              <Button onClick={handleConfirm}>Confirm</Button>
             </div>
           )}
         </div>

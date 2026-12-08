@@ -5,6 +5,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
 import { ScrollToTop } from "@/components/ScrollToTop";
+import { PageViewTracker } from "@/components/PageViewTracker";
 import { LanguageWrapper } from "@/components/LanguageWrapper";
 import PageLoader from "@/components/PageLoader";
 import AppErrorBoundary from "@/components/AppErrorBoundary";
@@ -267,6 +268,7 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <ScrollToTop />
+        <PageViewTracker />
         <AppErrorBoundary>
           <Suspense fallback={<PageLoader />}>
             <Routes>

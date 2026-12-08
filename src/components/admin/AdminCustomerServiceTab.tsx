@@ -39,38 +39,38 @@ import { ChatMessageContent } from '@/components/ChatMessageContent';
 
 // Language display names for the UI
 const LANGUAGE_DISPLAY_NAMES: Record<string, string> = {
-  'en': '英语',
-  'en-US': '英语 (美国)',
-  'en-GB': '英语 (英国)',
-  'zh': '中文',
-  'zh-CN': '中文 (简体)',
-  'zh-TW': '中文 (繁体)',
-  'ar': '阿拉伯语',
-  'ar-SA': '阿拉伯语',
-  'de': '德语',
-  'de-DE': '德语',
-  'es': '西班牙语',
-  'es-ES': '西班牙语',
-  'pt': '葡萄牙语',
-  'pt-BR': '葡萄牙语 (巴西)',
-  'pt-PT': '葡萄牙语',
-  'fr': '法语',
-  'fr-FR': '法语',
-  'ja': '日语',
-  'ko': '韩语',
-  'ru': '俄语',
-  'it': '意大利语',
-  'nl': '荷兰语',
-  'tr': '土耳其语',
-  'vi': '越南语',
-  'th': '泰语',
-  'id': '印尼语',
-  'ms': '马来语',
-  'hi': '印地语',
+  'en': 'English',
+  'en-US': 'English (US)',
+  'en-GB': 'English (UK)',
+  'zh': 'Chinese',
+  'zh-CN': 'Chinese (Simplified)',
+  'zh-TW': 'Chinese (Traditional)',
+  'ar': 'Arabic',
+  'ar-SA': 'Arabic',
+  'de': 'German',
+  'de-DE': 'German',
+  'es': 'Spanish',
+  'es-ES': 'Spanish',
+  'pt': 'Portuguese',
+  'pt-BR': 'Portuguese (Brazil)',
+  'pt-PT': 'Portuguese',
+  'fr': 'French',
+  'fr-FR': 'French',
+  'ja': 'Japanese',
+  'ko': 'Korean',
+  'ru': 'Russian',
+  'it': 'Italian',
+  'nl': 'Dutch',
+  'tr': 'Turkish',
+  'vi': 'Vietnamese',
+  'th': 'Thai',
+  'id': 'Indonesian',
+  'ms': 'Malay',
+  'hi': 'Hindi',
 };
 
 function getLanguageDisplayName(langCode: string | null): string {
-  if (!langCode) return '未知';
+  if (!langCode) return 'Unknown';
   if (LANGUAGE_DISPLAY_NAMES[langCode]) return LANGUAGE_DISPLAY_NAMES[langCode];
   const baseCode = langCode.split('-')[0];
   if (LANGUAGE_DISPLAY_NAMES[baseCode]) return LANGUAGE_DISPLAY_NAMES[baseCode];
@@ -127,10 +127,10 @@ interface SessionStatus {
 }
 
 const STATUS_CONFIG = {
-  new: { label: '新消息', color: 'bg-destructive', icon: Circle },
-  in_progress: { label: '处理中', color: 'bg-warning', icon: AlertCircle },
-  resolved: { label: '已解决', color: 'bg-success', icon: CheckCircle },
-  closed: { label: '已关闭', color: 'bg-muted-foreground', icon: CheckCheck },
+  new: { label: 'New message', color: 'bg-destructive', icon: Circle },
+  in_progress: { label: 'Processing', color: 'bg-warning', icon: AlertCircle },
+  resolved: { label: 'Resolved', color: 'bg-success', icon: CheckCircle },
+  closed: { label: 'Closed', color: 'bg-muted-foreground', icon: CheckCheck },
 };
 
 const AdminCustomerServiceTab = () => {
@@ -230,7 +230,7 @@ const AdminCustomerServiceTab = () => {
       setSessions(Array.from(sessionMap.values()));
     } catch (error) {
       console.error('Error fetching sessions:', error);
-      toast.error('加载客服会话失败');
+      toast.error('Failed to load chat sessions');
     } finally {
       setIsLoading(false);
     }
@@ -255,7 +255,7 @@ const AdminCustomerServiceTab = () => {
 
   const addTemplate = async () => {
     if (!newTemplate.title.trim() || !newTemplate.content.trim()) {
-      toast.error('请填写模板标题和内容');
+      toast.error('Enter template title and content');
       return;
     }
 
@@ -273,10 +273,10 @@ const AdminCustomerServiceTab = () => {
       
       setNewTemplate({ title: '', content: '', category: '' });
       fetchTemplates();
-      toast.success('模板已添加');
+      toast.success('Template added');
     } catch (error) {
       console.error('Error adding template:', error);
-      toast.error('添加模板失败');
+      toast.error('Failed to add template');
     }
   };
 
@@ -295,10 +295,10 @@ const AdminCustomerServiceTab = () => {
       
       setEditingTemplate(null);
       fetchTemplates();
-      toast.success('模板已更新');
+      toast.success('Template updated');
     } catch (error) {
       console.error('Error updating template:', error);
-      toast.error('更新模板失败');
+      toast.error('Failed to update template');
     }
   };
 
@@ -312,10 +312,10 @@ const AdminCustomerServiceTab = () => {
       if (error) throw error;
       
       fetchTemplates();
-      toast.success('模板已删除');
+      toast.success('Template deleted');
     } catch (error) {
       console.error('Error deleting template:', error);
-      toast.error('删除模板失败');
+      toast.error('Failed to delete template');
     }
   };
 
@@ -422,7 +422,7 @@ const AdminCustomerServiceTab = () => {
       }
     } catch (error) {
       console.error('Error fetching messages:', error);
-      toast.error('加载聊天消息失败');
+      toast.error('Failed to load messages');
     }
   }, [sessionStatuses, isAdmin]);
 
@@ -468,10 +468,10 @@ const AdminCustomerServiceTab = () => {
           : s
       ));
 
-      toast.success('状态已更新');
+      toast.success('Status updated');
     } catch (error) {
       console.error('Error updating status:', error);
-      toast.error('更新状态失败');
+      toast.error('Failed to update status');
     } finally {
       setIsUpdatingStatus(false);
     }
@@ -510,10 +510,10 @@ const AdminCustomerServiceTab = () => {
         return newMap;
       });
 
-      toast.success('备注已保存');
+      toast.success('Note saved');
     } catch (error) {
       console.error('Error saving notes:', error);
-      toast.error('保存备注失败');
+      toast.error('Failed to save note');
     } finally {
       setIsUpdatingStatus(false);
     }
@@ -558,10 +558,10 @@ const AdminCustomerServiceTab = () => {
         setIsTranslating(true);
         try {
           finalContent = await translateText(finalContent, customerLang);
-          toast.success(`已翻译为${getLanguageDisplayName(customerLang)}`);
+          toast.success(`Translated to ${getLanguageDisplayName(customerLang)}`);
         } catch (translateError) {
           // If translation fails, ask user if they want to send original
-          toast.warning('翻译失败，将发送原文');
+          toast.warning('Translation failed; sending original text');
           console.error('Translation failed:', translateError);
         }
         setIsTranslating(false);
@@ -584,10 +584,10 @@ const AdminCustomerServiceTab = () => {
       }
 
       setReplyText('');
-      toast.success('回复已发送');
+      toast.success('Reply sent');
     } catch (error) {
       console.error('Error sending reply:', error);
-      toast.error('发送失败');
+      toast.error('Send failed');
     } finally {
       setIsSending(false);
       setIsTranslating(false);
@@ -610,7 +610,7 @@ const AdminCustomerServiceTab = () => {
     if (hours < 24) {
       return date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
     } else if (hours < 48) {
-      return '昨天';
+      return 'Yesterday';
     } else {
       return date.toLocaleDateString();
     }
@@ -661,12 +661,12 @@ const AdminCustomerServiceTab = () => {
       <div className="flex items-center justify-between">
         <div>
           <p className="text-sm text-muted-foreground">
-            {statusCounts.new} 新消息 · {statusCounts.in_progress} 处理中
+            {statusCounts.new} New message · {statusCounts.in_progress} Processing
           </p>
         </div>
         <Button variant="outline" size="sm" onClick={() => { fetchSessionStatuses(); fetchSessions(); }}>
           <RefreshCw className="w-4 h-4 mr-2" />
-          刷新
+          Refresh
         </Button>
       </div>
       
@@ -677,7 +677,7 @@ const AdminCustomerServiceTab = () => {
             <div className="relative">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
               <Input
-                placeholder="搜索编号、IP或留言..."
+                placeholder="Search ID, IP or message..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="pl-9"
@@ -685,7 +685,7 @@ const AdminCustomerServiceTab = () => {
             </div>
             
             <div className="flex flex-wrap gap-1">
-              {Object.entries({ all: '全部', ...Object.fromEntries(Object.entries(STATUS_CONFIG).map(([k, v]) => [k, v.label])) }).map(([key, label]) => (
+              {Object.entries({ all: 'All', ...Object.fromEntries(Object.entries(STATUS_CONFIG).map(([k, v]) => [k, v.label])) }).map(([key, label]) => (
                 <Button
                   key={key}
                   variant={statusFilter === key ? 'default' : 'outline'}
@@ -710,7 +710,7 @@ const AdminCustomerServiceTab = () => {
             ) : sortedSessions.length === 0 ? (
               <div className="text-center py-8 text-muted-foreground">
                 <MessageCircle className="w-12 h-12 mx-auto mb-3 opacity-50" />
-                <p>暂无会话</p>
+                <p>No sessions</p>
               </div>
             ) : (
               <div className="divide-y">
@@ -736,10 +736,10 @@ const AdminCustomerServiceTab = () => {
                               status === 'resolved' ? 'text-green-500' :
                               'text-gray-500'
                             }`} />
-                            <span className="font-medium text-sm">访客会话</span>
+                            <span className="font-medium text-sm">Visitor session</span>
                             {status === 'new' && (
                               <Badge variant="destructive" className="h-5 text-xs">
-                                新
+                                New
                               </Badge>
                             )}
                           </div>
@@ -762,7 +762,7 @@ const AdminCustomerServiceTab = () => {
                           {STATUS_CONFIG[status]?.label}
                         </Badge>
                         <Badge variant="outline" className="text-xs">
-                          {session.message_count} 消息
+                          {session.message_count} Messages
                         </Badge>
                       </div>
                     </Button>
@@ -786,7 +786,7 @@ const AdminCustomerServiceTab = () => {
                     <div>
                       <ChatSessionIdentity sessionId={selectedSession} ip={sessionStatuses.get(selectedSession)?.customer_ip} canViewIp={isAdmin} />
                       <p className="text-xs text-muted-foreground">
-                        {messages.length} 条消息
+                        {messages.length}  messages
                       </p>
                     </div>
                   </div>
@@ -798,7 +798,7 @@ const AdminCustomerServiceTab = () => {
                       onClick={() => setShowCustomerInfo(!showCustomerInfo)}
                     >
                       <User className="w-3 h-3" />
-                      客户信息
+                      Customer info
                     </Button>
                     
                     <Select
@@ -839,7 +839,7 @@ const AdminCustomerServiceTab = () => {
                 
                 <div className="mt-3 flex gap-2">
                   <Input
-                    placeholder="添加备注..."
+                    placeholder="Add note..."
                     value={sessionNotes}
                     onChange={(e) => setSessionNotes(e.target.value)}
                     className="flex-1 h-8 text-sm"
@@ -851,7 +851,7 @@ const AdminCustomerServiceTab = () => {
                     disabled={isUpdatingStatus}
                     className="h-8"
                   >
-                    保存备注
+                    Save note
                   </Button>
                 </div>
               </div>
@@ -868,8 +868,8 @@ const AdminCustomerServiceTab = () => {
                         <Monitor className="w-4 h-4 text-muted-foreground mt-0.5" />
                       )}
                       <div>
-                        <p className="text-xs text-muted-foreground">设备</p>
-                        <p className="text-sm font-medium">{customerMetadata.customer_device || '未知'}</p>
+                        <p className="text-xs text-muted-foreground">Device</p>
+                        <p className="text-sm font-medium">{customerMetadata.customer_device || 'Unknown'}</p>
                         <p className="text-xs text-muted-foreground">
                           {customerMetadata.customer_os} · {customerMetadata.customer_browser}
                         </p>
@@ -879,10 +879,10 @@ const AdminCustomerServiceTab = () => {
                     <div className="flex items-start gap-2">
                       <Globe className="w-4 h-4 text-muted-foreground mt-0.5" />
                       <div>
-                        <p className="text-xs text-muted-foreground">语言/时区</p>
-                        <p className="text-sm font-medium">{customerMetadata.customer_language || '未知'}</p>
+                        <p className="text-xs text-muted-foreground">Language/Timezone</p>
+                        <p className="text-sm font-medium">{customerMetadata.customer_language || 'Unknown'}</p>
                         <p className="text-xs text-muted-foreground truncate max-w-[150px]" title={customerMetadata.customer_timezone}>
-                          {customerMetadata.customer_timezone || '未知'}
+                          {customerMetadata.customer_timezone || 'Unknown'}
                         </p>
                       </div>
                     </div>
@@ -890,7 +890,7 @@ const AdminCustomerServiceTab = () => {
                     <div className="flex items-start gap-2">
                       <Link className="w-4 h-4 text-muted-foreground mt-0.5" />
                       <div className="min-w-0 flex-1">
-                        <p className="text-xs text-muted-foreground">来源页面</p>
+                        <p className="text-xs text-muted-foreground">Source page</p>
                         {customerMetadata.page_url ? (
                           <a 
                             href={customerMetadata.page_url} 
@@ -904,7 +904,7 @@ const AdminCustomerServiceTab = () => {
                             <ExternalLink className="w-3 h-3 shrink-0" />
                           </a>
                         ) : (
-                          <p className="text-sm font-medium">未知</p>
+                          <p className="text-sm font-medium">Unknown</p>
                         )}
                       </div>
                     </div>
@@ -912,7 +912,7 @@ const AdminCustomerServiceTab = () => {
                     <div className="flex items-start gap-2">
                       <Clock className="w-4 h-4 text-muted-foreground mt-0.5" />
                       <div>
-                        <p className="text-xs text-muted-foreground">会话时间</p>
+                        <p className="text-xs text-muted-foreground">Session time</p>
                         <p className="text-sm font-medium">
                           {customerMetadata.created_at 
                             ? new Date(customerMetadata.created_at).toLocaleString('zh-CN', { 
@@ -921,7 +921,7 @@ const AdminCustomerServiceTab = () => {
                                 hour: '2-digit', 
                                 minute: '2-digit' 
                               })
-                            : '未知'
+                            : 'Unknown'
                           }
                         </p>
                       </div>
@@ -974,13 +974,13 @@ const AdminCustomerServiceTab = () => {
                   <div className="flex items-center justify-between px-3 py-2 bg-primary/5 border border-primary/20 rounded-lg">
                     <div className="flex items-center gap-2 text-sm">
                       <Languages className="w-4 h-4 text-primary" />
-                      <span className="text-muted-foreground">客户语言：</span>
+                      <span className="text-muted-foreground">Customer language: </span>
                       <Badge variant="secondary" className="font-medium">
                         {getLanguageDisplayName(customerMetadata.customer_language)}
                       </Badge>
                     </div>
                     <div className="flex items-center gap-2">
-                      <span className="text-xs text-muted-foreground">自动翻译</span>
+                      <span className="text-xs text-muted-foreground">Auto-translate</span>
                       <Switch
                         checked={autoTranslate}
                         onCheckedChange={setAutoTranslate}
@@ -995,13 +995,13 @@ const AdminCustomerServiceTab = () => {
                     <PopoverTrigger asChild>
                       <Button variant="outline" size="sm" className="h-8 gap-1">
                         <Zap className="w-3 h-3" />
-                        快捷回复
+                        Quick replies
                       </Button>
                     </PopoverTrigger>
                     <PopoverContent className="w-80 p-0" align="start">
                       <div className="p-3 border-b">
                         <div className="flex items-center justify-between">
-                          <h4 className="font-medium text-sm">快捷回复模板</h4>
+                          <h4 className="font-medium text-sm">Quick reply templates</h4>
                           <Button 
                             variant="ghost" 
                             size="sm" 
@@ -1009,7 +1009,7 @@ const AdminCustomerServiceTab = () => {
                             onClick={() => setShowTemplateManager(true)}
                           >
                             <Edit2 className="w-3 h-3 mr-1" />
-                            管理
+                            Manage
                           </Button>
                         </div>
                       </div>
@@ -1020,13 +1020,13 @@ const AdminCustomerServiceTab = () => {
                           </div>
                         ) : templates.length === 0 ? (
                           <div className="text-center py-8 text-muted-foreground text-sm">
-                            暂无模板
+                            No templates
                           </div>
                         ) : (
                           <div className="divide-y">
                             {Object.entries(
                               templates.reduce((acc, t) => {
-                                const cat = t.category || '未分类';
+                                const cat = t.category || 'Uncategorized';
                                 if (!acc[cat]) acc[cat] = [];
                                 acc[cat].push(t);
                                 return acc;
@@ -1081,8 +1081,8 @@ const AdminCustomerServiceTab = () => {
                     onKeyPress={handleKeyPress}
                     placeholder={
                       autoTranslate && customerMetadata?.customer_language && !customerMetadata.customer_language.startsWith('zh')
-                        ? `输入中文，发送时自动翻译为${getLanguageDisplayName(customerMetadata.customer_language)}`
-                        : "输入回复内容... (Enter发送)"
+                        ? `Type in Chinese; auto-translated on send to ${getLanguageDisplayName(customerMetadata.customer_language)}`
+                        : "Type a reply... (Enter to send)"
                     }
                     disabled={isSending || isTranslating}
                     className="flex-1 min-h-[44px] max-h-32 resize-none"
@@ -1096,7 +1096,7 @@ const AdminCustomerServiceTab = () => {
                     {isTranslating ? (
                       <div className="flex items-center gap-1">
                         <Loader2 className="w-4 h-4 animate-spin" />
-                        <span className="text-xs">翻译中</span>
+                        <span className="text-xs">Translating</span>
                       </div>
                     ) : isSending ? (
                       <Loader2 className="w-4 h-4 animate-spin" />
@@ -1110,36 +1110,36 @@ const AdminCustomerServiceTab = () => {
               <Dialog open={showTemplateManager} onOpenChange={setShowTemplateManager}>
                 <DialogContent className="max-w-2xl max-h-[80vh] overflow-hidden flex flex-col">
                   <DialogHeader>
-                    <DialogTitle>管理快捷回复模板</DialogTitle>
+                    <DialogTitle>Manage quick reply templates</DialogTitle>
                   </DialogHeader>
                   
                   <div className="space-y-4 overflow-hidden flex flex-col flex-1">
                     <div className="p-4 border rounded-lg bg-muted/30 space-y-3">
                       <h4 className="font-medium text-sm flex items-center gap-2">
                         <Plus className="w-4 h-4" />
-                        添加新模板
+                        Add new template
                       </h4>
                       <div className="grid grid-cols-2 gap-3">
                         <Input
-                          placeholder="模板标题"
+                          placeholder="Template title"
                           value={newTemplate.title}
                           onChange={(e) => setNewTemplate(prev => ({ ...prev, title: e.target.value }))}
                         />
                         <Input
-                          placeholder="分类 (可选)"
+                          placeholder="Category (optional)"
                           value={newTemplate.category}
                           onChange={(e) => setNewTemplate(prev => ({ ...prev, category: e.target.value }))}
                         />
                       </div>
                       <Textarea
-                        placeholder="模板内容"
+                        placeholder="Template content"
                         value={newTemplate.content}
                         onChange={(e) => setNewTemplate(prev => ({ ...prev, content: e.target.value }))}
                         rows={2}
                       />
                       <Button size="sm" onClick={addTemplate}>
                         <Plus className="w-4 h-4 mr-1" />
-                        添加模板
+                        Add template
                       </Button>
                     </div>
                     
@@ -1153,12 +1153,12 @@ const AdminCustomerServiceTab = () => {
                                   <Input
                                     value={editingTemplate.title}
                                     onChange={(e) => setEditingTemplate(prev => prev ? { ...prev, title: e.target.value } : null)}
-                                    placeholder="标题"
+                                    placeholder="Title"
                                   />
                                   <Input
                                     value={editingTemplate.category || ''}
                                     onChange={(e) => setEditingTemplate(prev => prev ? { ...prev, category: e.target.value } : null)}
-                                    placeholder="分类"
+                                    placeholder="Category"
                                   />
                                 </div>
                                 <Textarea
@@ -1169,11 +1169,11 @@ const AdminCustomerServiceTab = () => {
                                 <div className="flex gap-2">
                                   <Button size="sm" onClick={() => updateTemplate(editingTemplate)}>
                                     <Save className="w-3 h-3 mr-1" />
-                                    保存
+                                    Save
                                   </Button>
                                   <Button size="sm" variant="ghost" onClick={() => setEditingTemplate(null)}>
                                     <X className="w-3 h-3 mr-1" />
-                                    取消
+                                    Cancel
                                   </Button>
                                 </div>
                               </div>
@@ -1216,7 +1216,7 @@ const AdminCustomerServiceTab = () => {
                         ))}
                         {templates.length === 0 && (
                           <div className="text-center py-8 text-muted-foreground">
-                            暂无模板，请添加新模板
+                            No templates. Add a new one
                           </div>
                         )}
                       </div>
@@ -1229,8 +1229,8 @@ const AdminCustomerServiceTab = () => {
             <div className="flex-1 flex items-center justify-center text-muted-foreground">
               <div className="text-center">
                 <MessageCircle className="w-16 h-16 mx-auto mb-4 opacity-30" />
-                <p className="text-lg font-medium">选择一个会话</p>
-                <p className="text-sm">点击左侧会话查看消息</p>
+                <p className="text-lg font-medium">Select a session</p>
+                <p className="text-sm">Select a session on the left to view messages</p>
               </div>
             </div>
           )}

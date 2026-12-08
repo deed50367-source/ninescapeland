@@ -11,6 +11,7 @@ import { useToast } from "@/hooks/use-toast";
 import { useRTL } from "@/hooks/useRTL";
 import { useRateLimit } from "@/hooks/useRateLimit";
 import { supabase } from "@/integrations/supabase/client";
+import { leadAttributionFields } from "@/lib/visitAttribution";
 import { z } from "zod";
 import { useWhatsAppTracking } from "@/hooks/useWhatsAppTracking";
 
@@ -170,6 +171,7 @@ export const ContactSection = () => {
         country: validatedData.country,
         project_type: validatedData.projectType,
         message: validatedData.message || null,
+        ...leadAttributionFields("contact_form"),
       });
 
       if (error) throw error;

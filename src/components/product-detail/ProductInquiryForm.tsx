@@ -10,6 +10,7 @@ import { useToast } from "@/hooks/use-toast";
 import { useRateLimit } from "@/hooks/useRateLimit";
 import { useWhatsAppTracking } from "@/hooks/useWhatsAppTracking";
 import { supabase } from "@/integrations/supabase/client";
+import { leadAttributionFields } from "@/lib/visitAttribution";
 import { z } from "zod";
 
 const formSchema = z.object({
@@ -76,6 +77,7 @@ export const ProductInquiryForm = ({ productName, productSlug, copy }: Props) =>
         project_type: productSlug,
         message: `[Product Inquiry: ${productName}] ${result.data.message || ""}`.trim(),
         status: "new",
+        ...leadAttributionFields("product_inquiry"),
       });
 
       if (error) throw error;

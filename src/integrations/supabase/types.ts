@@ -434,12 +434,20 @@ export type Database = {
           estimated_area: number | null
           estimated_budget: string | null
           id: string
+          intent: string | null
+          landing_page: string | null
+          lead_source: string | null
           message: string | null
           name: string
           phone: string | null
           project_type: string
+          referrer: string | null
+          source_page: string | null
           status: string | null
           updated_at: string
+          utm_campaign: string | null
+          utm_medium: string | null
+          utm_source: string | null
         }
         ComputedFields: never
         Insert: {
@@ -450,12 +458,20 @@ export type Database = {
           estimated_area?: number | null
           estimated_budget?: string | null
           id?: string
+          intent?: string | null
+          landing_page?: string | null
+          lead_source?: string | null
           message?: string | null
           name: string
           phone?: string | null
           project_type: string
+          referrer?: string | null
+          source_page?: string | null
           status?: string | null
           updated_at?: string
+          utm_campaign?: string | null
+          utm_medium?: string | null
+          utm_source?: string | null
         }
         Update: {
           assigned_to?: string | null
@@ -465,12 +481,20 @@ export type Database = {
           estimated_area?: number | null
           estimated_budget?: string | null
           id?: string
+          intent?: string | null
+          landing_page?: string | null
+          lead_source?: string | null
           message?: string | null
           name?: string
           phone?: string | null
           project_type?: string
+          referrer?: string | null
+          source_page?: string | null
           status?: string | null
           updated_at?: string
+          utm_campaign?: string | null
+          utm_medium?: string | null
+          utm_source?: string | null
         }
         Relationships: []
       }
@@ -827,6 +851,46 @@ export type Database = {
           new_image_url?: string
           old_image_url?: string | null
           user_email?: string | null
+        }
+        Relationships: []
+      }
+      site_page_views: {
+        Row: {
+          created_at: string
+          device: string | null
+          id: string
+          language: string | null
+          path: string
+          referrer_host: string | null
+          utm_campaign: string | null
+          utm_medium: string | null
+          utm_source: string | null
+          visit_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          device?: string | null
+          id?: string
+          language?: string | null
+          path: string
+          referrer_host?: string | null
+          utm_campaign?: string | null
+          utm_medium?: string | null
+          utm_source?: string | null
+          visit_id: string
+        }
+        Update: {
+          created_at?: string
+          device?: string | null
+          id?: string
+          language?: string | null
+          path?: string
+          referrer_host?: string | null
+          utm_campaign?: string | null
+          utm_medium?: string | null
+          utm_source?: string | null
+          visit_id?: string
         }
         Relationships: []
       }

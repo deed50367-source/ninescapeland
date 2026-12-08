@@ -42,6 +42,7 @@ import {
 import { toast } from "sonner";
 import { format } from "date-fns";
 import { exportToExcel, inquiryExportColumns } from "@/utils/excelExport";
+import { channelOf, formLabel, INTENT_LABELS } from "@/lib/leadSource";
 
 interface Inquiry {
   id: string;
@@ -56,6 +57,14 @@ interface Inquiry {
   estimated_budget: string | null;
   created_at: string;
   updated_at: string;
+  lead_source: string | null;
+  source_page: string | null;
+  landing_page: string | null;
+  referrer: string | null;
+  utm_source: string | null;
+  utm_medium: string | null;
+  utm_campaign: string | null;
+  intent: string | null;
 }
 
 const statusColors: Record<string, string> = {
@@ -144,6 +153,28 @@ const AdminInquiriesTab = () => {
       toast.error("Failed to update status");
     }
   };
+
+  const handleIntentChange = async (inquiryId: string, value: string) => {
+    const intent = value === "none" ? null : value;
+    const { error } = await supabase.from("inquiries").update({ intent }).eq("id", inquiryId);
+    if (error) {
+      toast.error("Failed to update intent");
+      return;
+    }
+    setInquiries((prev) => prev.map((inq) => (inq.id === inquiryId ? { ...inq, intent } : inq)));
+    if (selectedInquiry?.id === inquiryId) setSelectedInquiry({ ...selectedInquiry, intent });
+    toast.success("Intent updated");
+  };
+
+  const intentSelect = (inq: Inquiry, className: string) => (
+    <Select value={inq.intent ?? "none"} onValueChange={(v) => handleIntentChange(inq.id, v)}>
+      <SelectTrigger className={className} aria-label="Intent"><SelectValue /></SelectTrigger>
+      <SelectContent>
+        <SelectItem value="none">Not rated</SelectItem>
+        {Object.entries(INTENT_LABELS).map(([v, l]) => <SelectItem key={v} value={v}>{l}</SelectItem>)}
+      </SelectContent>
+    </Select>
+  );
 
   const handleDelete = async (inquiryId: string) => {
     if (!confirm("Are you sure you want to delete this inquiry? This action cannot be undone.")) return;
@@ -266,6 +297,8 @@ const AdminInquiriesTab = () => {
               <TableRow>
                 <TableHead>Customer Info</TableHead>
                 <TableHead>Project Type</TableHead>
+                <TableHead>Source</TableHead>
+                <TableHead>Intent</TableHead>
                 <TableHead>Country</TableHead>
                 <TableHead>Status</TableHead>
                 <TableHead>Submitted</TableHead>
@@ -286,6 +319,13 @@ const AdminInquiriesTab = () => {
                       {projectTypeLabels[inquiry.project_type] || inquiry.project_type}
                     </Badge>
                   </TableCell>
+                  <TableCell>
+                    <p className="text-sm">{channelOf(inquiry)}</p>
+                    <p className="text-xs text-muted-foreground max-w-[220px] truncate" title={inquiry.source_page ?? undefined}>
+                      {inquiry.lead_source ? `${formLabel(inquiry.lead_source)} · ${inquiry.source_page ?? ""}` : "Not recorded"}
+                    </p>
+                  </TableCell>
+                  <TableCell>{intentSelect(inquiry, "w-28 h-8")}</TableCell>
                   <TableCell>{inquiry.country}</TableCell>
                   <TableCell>
                     <Select
@@ -421,6 +461,25 @@ const AdminInquiriesTab = () => {
                   )}
                 </div>
               )}
+
+              {/* Lead source */}
+              <div className="p-4 bg-muted rounded-lg grid gap-2 sm:grid-cols-2 text-sm">
+                {[
+                  ["Channel", channelOf(selectedInquiry)],
+                  ["Form", formLabel(selectedInquiry.lead_source)],
+                  ["Submitted on", selectedInquiry.source_page],
+                  ["Landing page", selectedInquiry.landing_page],
+                  ["Referring site", selectedInquiry.referrer],
+                  ["Campaign", [selectedInquiry.utm_source, selectedInquiry.utm_medium, selectedInquiry.utm_campaign].filter(Boolean).join(" / ")],
+                ].map(([label, value]) => (
+                  <p key={label} className="break-all"><span className="text-muted-foreground">{label}: </span>{value || "Not recorded"}</p>
+                ))}
+              </div>
+
+              <div className="flex items-center justify-between">
+                <span className="text-sm text-muted-foreground">Intent</span>
+                {intentSelect(selectedInquiry, "w-32")}
+              </div>
 
               {/* Message */}
               {selectedInquiry.message && (

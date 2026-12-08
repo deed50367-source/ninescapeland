@@ -63,7 +63,7 @@ const AdminSiteImagesTab = () => {
       .order("config_key");
     
     if (error) {
-      toast.error("加载配置失败");
+      toast.error("Failed to load configuration");
       console.error(error);
     } else {
       setConfigs(data || []);
@@ -80,7 +80,7 @@ const AdminSiteImagesTab = () => {
       .limit(50);
     
     if (error) {
-      toast.error("加载日志失败");
+      toast.error("Failed to load logs");
       console.error(error);
     } else {
       setLogs(data || []);
@@ -95,29 +95,29 @@ const AdminSiteImagesTab = () => {
   const handleSelectImage = async (url: string) => {
     if (!editingConfig) return;
     
-    // 从完整URL提取相对路径
+    // Extract relative path from full URL
     const relativePath = url.replace(`${STORAGE_URL}/`, '');
     const oldImageUrl = editingConfig.image_url;
     
     setSaving(editingConfig.id);
     
-    // 获取当前用户信息
+    // get current user
     const { data: { user } } = await supabase.auth.getUser();
     
-    // 更新配置
+    // Update configuration
     const { error: updateError } = await supabase
       .from("site_image_config")
       .update({ image_url: relativePath })
       .eq("id", editingConfig.id);
     
     if (updateError) {
-      toast.error("保存失败");
+      toast.error("Save failed");
       console.error(updateError);
       setSaving(null);
       return;
     }
     
-    // 记录操作日志
+    // record activity log
     const { error: logError } = await supabase
       .from("site_image_config_logs")
       .insert({
@@ -129,11 +129,11 @@ const AdminSiteImagesTab = () => {
       });
     
     if (logError) {
-      console.error("日志记录失败:", logError);
-      // 不阻塞主流程
+      console.error("Failed to record log:", logError);
+      // do not block the main flow
     }
     
-    toast.success("图片已更新");
+    toast.success("Image updated");
     setConfigs(prev => 
       prev.map(c => c.id === editingConfig.id ? { ...c, image_url: relativePath } : c)
     );
@@ -154,21 +154,21 @@ const AdminSiteImagesTab = () => {
   };
 
   const categories = [
-    { value: "hero", label: "页面 Hero", description: "各页面顶部大图背景", pageLink: null },
-    { value: "product", label: "产品 Gallery", description: "产品详情页的图片画廊区域（每个产品6张图）", pageLink: "/en/products/indoor-playground" },
-    { value: "project", label: "项目案例", description: "首页和项目页的案例展示区域", pageLink: "/en/projects" },
-    { value: "feature", label: "特性展示", description: "功能特性区块配图", pageLink: null },
+    { value: "hero", label: "Page Hero", description: "Top banner backgrounds on each page", pageLink: null },
+    { value: "product", label: "Products Gallery", description: "Product detail page gallery (6 images per product)", pageLink: "/en/products/indoor-playground" },
+    { value: "project", label: "Projects", description: "Case showcase on home and project pages", pageLink: "/en/projects" },
+    { value: "feature", label: "Feature showcase", description: "Feature section images", pageLink: null },
   ];
 
   const filteredConfigs = configs.filter(c => c.category === activeCategory);
 
-  // 对产品图片按类型分组
+  // Group product images by type
   const groupedProductConfigs = () => {
     if (activeCategory !== 'product') return null;
     
     const groups: Record<string, SiteImageConfig[]> = {};
     filteredConfigs.forEach(config => {
-      // 提取产品类型，例如 product.indoorPlayground.2 -> indoorPlayground
+      // Extract product type, e.g. product.indoorPlayground.2 -> indoorPlayground
       const parts = config.config_key.split('.');
       const productType = parts[1];
       if (!groups[productType]) {
@@ -177,7 +177,7 @@ const AdminSiteImagesTab = () => {
       groups[productType].push(config);
     });
     
-    // 按 sort_order 排序每个组内的图片
+    // Sort images within each group by sort_order
     Object.keys(groups).forEach(key => {
       groups[key].sort((a, b) => {
         const aOrder = a.config_key.includes('.') ? parseInt(a.config_key.split('.')[2] || '0') : 0;
@@ -192,25 +192,25 @@ const AdminSiteImagesTab = () => {
   const productGroups = groupedProductConfigs();
 
   const productTypeLabels: Record<string, { name: string; pageLink: string }> = {
-    indoorPlayground: { name: '室内游乐场 Gallery', pageLink: '/en/products/indoor-playground' },
-    trampolinePark: { name: '蹦床公园 Gallery', pageLink: '/en/products/trampoline-park' },
-    ninjaCourse: { name: '忍者课程 Gallery', pageLink: '/en/products/ninja-course' },
-    softPlay: { name: '软体游乐 Gallery', pageLink: '/en/products/soft-play' },
+    indoorPlayground: { name: 'Indoor Playground Gallery', pageLink: '/en/products/indoor-playground' },
+    trampolinePark: { name: 'Trampoline Park Gallery', pageLink: '/en/products/trampoline-park' },
+    ninjaCourse: { name: 'Ninja Course Gallery', pageLink: '/en/products/ninja-course' },
+    softPlay: { name: 'Soft Play Gallery', pageLink: '/en/products/soft-play' },
   };
 
-  // 根据config_key获取label
+  // get by config_keylabel
   const getLabelForKey = (key: string) => {
     const config = configs.find(c => c.config_key === key);
     return config?.label || key;
   };
   
-  // 获取图片序号标签
+  // get image index label
   const getImageOrderLabel = (configKey: string) => {
     const parts = configKey.split('.');
     if (parts.length === 3) {
-      return `图${parts[2]}`;
+      return `Image ${parts[2]}`;
     }
-    return '图1';
+    return 'Image 1';
   };
 
   if (isLoading) {
@@ -226,17 +226,17 @@ const AdminSiteImagesTab = () => {
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <h2 className="text-2xl font-bold">页面配图管理</h2>
-          <p className="text-muted-foreground">点击图片更换网站各位置的配图</p>
+          <h2 className="text-2xl font-bold">Page image management</h2>
+          <p className="text-muted-foreground">Click an image to replace site images</p>
         </div>
         <div className="flex gap-2">
           <Button variant="outline" onClick={openLogs}>
             <History className="w-4 h-4 mr-2" />
-            操作日志
+            Activity log
           </Button>
           <Button variant="outline" onClick={fetchConfigs}>
             <RefreshCw className="w-4 h-4 mr-2" />
-            刷新
+            Refresh
           </Button>
         </div>
       </div>
@@ -259,7 +259,7 @@ const AdminSiteImagesTab = () => {
                 <CardDescription>{cat.description}</CardDescription>
               </CardHeader>
               <CardContent>
-                {/* 产品图片按类型分组显示 */}
+                {/* Product images grouped by type */}
                 {cat.value === 'product' && productGroups ? (
                   <div className="space-y-8">
                     {Object.entries(productGroups).map(([productType, images]) => {
@@ -278,12 +278,12 @@ const AdminSiteImagesTab = () => {
                                 className="text-xs text-muted-foreground hover:text-primary flex items-center gap-1"
                               >
                                 <Globe className="w-3 h-3" />
-                                查看页面位置
+                                View page location
                               </a>
                             )}
                           </div>
                           <p className="text-xs text-muted-foreground mb-4">
-                            这些图片显示在产品详情页的 "Gallery" 图片画廊区域，按顺序从左到右、从上到下排列
+                            These images appear in the product detail page  "Gallery" gallery area, ordered left to right, top to bottom
                           </p>
                           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
                             {images.map(config => (
@@ -316,7 +316,7 @@ const AdminSiteImagesTab = () => {
                                     ) : (
                                       <div className="text-center text-white">
                                         <ImageIcon className="w-6 h-6 mx-auto mb-1" />
-                                        <span className="text-xs">点击更换</span>
+                                        <span className="text-xs">Click to replace</span>
                                       </div>
                                     )}
                                   </div>
@@ -334,7 +334,7 @@ const AdminSiteImagesTab = () => {
                     })}
                   </div>
                 ) : (
-                  /* 其他分类保持原有布局 */
+                  /* other categories keep the original layout */
                   <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     {filteredConfigs.map(config => (
                       <div
@@ -360,7 +360,7 @@ const AdminSiteImagesTab = () => {
                             ) : (
                               <div className="text-center text-white">
                                 <ImageIcon className="w-8 h-8 mx-auto mb-2" />
-                                <span className="text-sm">点击更换图片</span>
+                                <span className="text-sm">Click to replace image</span>
                               </div>
                             )}
                           </div>
@@ -381,7 +381,7 @@ const AdminSiteImagesTab = () => {
                     {filteredConfigs.length === 0 && (
                       <div className="col-span-full text-center py-12 text-muted-foreground">
                         <ImageIcon className="w-12 h-12 mx-auto mb-3 opacity-50" />
-                        <p>该分类暂无配置项</p>
+                        <p>No items in this category</p>
                       </div>
                     )}
                   </div>
@@ -406,9 +406,9 @@ const AdminSiteImagesTab = () => {
       <Dialog open={logsOpen} onOpenChange={setLogsOpen}>
         <DialogContent className="max-w-3xl max-h-[80vh]">
           <DialogHeader>
-            <DialogTitle>配图更换记录</DialogTitle>
+            <DialogTitle>Image change history</DialogTitle>
             <DialogDescription>
-              查看最近50条配图更换操作记录
+              View the latest 50 image changes
             </DialogDescription>
           </DialogHeader>
           
@@ -420,7 +420,7 @@ const AdminSiteImagesTab = () => {
             ) : logs.length === 0 ? (
               <div className="text-center py-12 text-muted-foreground">
                 <History className="w-12 h-12 mx-auto mb-3 opacity-50" />
-                <p>暂无操作记录</p>
+                <p>No activity yet</p>
               </div>
             ) : (
               <div className="space-y-4">
@@ -447,12 +447,12 @@ const AdminSiteImagesTab = () => {
                     
                     <div className="grid grid-cols-2 gap-4">
                       <div>
-                        <p className="text-xs text-muted-foreground mb-1">旧图片</p>
+                        <p className="text-xs text-muted-foreground mb-1">Old image</p>
                         <div className="aspect-video bg-muted rounded overflow-hidden">
                           {log.old_image_url ? (
                             <img
                               src={getFullUrl(log.old_image_url)}
-                              alt="旧图片"
+                              alt="Old image"
                               className="w-full h-full object-cover"
                               onError={(e) => {
                                 e.currentTarget.src = '/placeholder.svg';
@@ -460,17 +460,17 @@ const AdminSiteImagesTab = () => {
                             />
                           ) : (
                             <div className="w-full h-full flex items-center justify-center text-muted-foreground text-xs">
-                              无
+                              None
                             </div>
                           )}
                         </div>
                       </div>
                       <div>
-                        <p className="text-xs text-muted-foreground mb-1">新图片</p>
+                        <p className="text-xs text-muted-foreground mb-1">New image</p>
                         <div className="aspect-video bg-muted rounded overflow-hidden">
                           <img
                             src={getFullUrl(log.new_image_url)}
-                            alt="新图片"
+                            alt="New image"
                             className="w-full h-full object-cover"
                             onError={(e) => {
                               e.currentTarget.src = '/placeholder.svg';

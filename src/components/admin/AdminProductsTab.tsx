@@ -302,7 +302,7 @@ const AdminProductsTab = () => {
 
   const saveCategory = async () => {
     if (!categoryForm.name || !categoryForm.slug) {
-      toast.error("请填写分类名称和URL别名");
+      toast.error("Enter category name and URL slug");
       return;
     }
 
@@ -327,19 +327,19 @@ const AdminProductsTab = () => {
         .update(categoryData)
         .eq("id", editingCategory.id);
       if (error) {
-        toast.error("更新失败");
+        toast.error("Update failed");
         return;
       }
-      toast.success("分类已更新");
+      toast.success("Category updated");
     } else {
       const { error } = await supabase
         .from("product_categories")
         .insert(categoryData);
       if (error) {
-        toast.error("创建失败");
+        toast.error("Create failed");
         return;
       }
-      toast.success("分类已创建");
+      toast.success("Category created");
     }
 
     setIsCategoryDialogOpen(false);
@@ -347,16 +347,16 @@ const AdminProductsTab = () => {
   };
 
   const deleteCategory = async (id: string) => {
-    if (!confirm("确定要删除此分类吗？")) return;
+    if (!confirm("Delete this category?")) return;
     const { error } = await supabase
       .from("product_categories")
       .delete()
       .eq("id", id);
     if (error) {
-      toast.error("删除失败");
+      toast.error("Delete failed");
       return;
     }
-    toast.success("分类已删除");
+    toast.success("Category deleted");
     fetchCategories();
   };
 
@@ -438,7 +438,7 @@ const AdminProductsTab = () => {
 
   const saveProduct = async () => {
     if (!productForm.name || !productForm.slug) {
-      toast.error("请填写产品名称和URL别名");
+      toast.error("Enter product name and URL slug");
       return;
     }
 
@@ -480,19 +480,19 @@ const AdminProductsTab = () => {
         .update(productData)
         .eq("id", editingProduct.id);
       if (error) {
-        toast.error("更新失败");
+        toast.error("Update failed");
         return;
       }
-      toast.success("产品已更新");
+      toast.success("Product updated");
     } else {
       const { error } = await supabase
         .from("products")
         .insert(productData);
       if (error) {
-        toast.error("创建失败");
+        toast.error("Create failed");
         return;
       }
-      toast.success("产品已创建");
+      toast.success("Product created");
     }
 
     setIsProductDialogOpen(false);
@@ -500,16 +500,16 @@ const AdminProductsTab = () => {
   };
 
   const deleteProduct = async (id: string) => {
-    if (!confirm("确定要删除此产品吗？相关变体也会被删除。")) return;
+    if (!confirm("Delete this product? Its variants will also be deleted.")) return;
     const { error } = await supabase
       .from("products")
       .delete()
       .eq("id", id);
     if (error) {
-      toast.error("删除失败");
+      toast.error("Delete failed");
       return;
     }
-    toast.success("产品已删除");
+    toast.success("Product deleted");
     fetchProducts();
   };
 
@@ -520,7 +520,7 @@ const AdminProductsTab = () => {
       .eq("id", product.id);
     if (!error) {
       fetchProducts();
-      toast.success(product.is_active ? "产品已下架" : "产品已上架");
+      toast.success(product.is_active ? "Product deactivated" : "Product activated");
     }
   };
 
@@ -531,7 +531,7 @@ const AdminProductsTab = () => {
       .eq("id", product.id);
     if (!error) {
       fetchProducts();
-      toast.success(product.is_featured ? "已取消推荐" : "已设为推荐");
+      toast.success(product.is_featured ? "Removed from featured" : "Marked as featured");
     }
   };
 
@@ -626,7 +626,7 @@ const AdminProductsTab = () => {
 
   const saveVariant = async () => {
     if (!variantForm.name || !editingProduct) {
-      toast.error("请填写变体名称");
+      toast.error("Enter variant name");
       return;
     }
 
@@ -648,19 +648,19 @@ const AdminProductsTab = () => {
         .update(variantData)
         .eq("id", editingVariant.id);
       if (error) {
-        toast.error("更新失败");
+        toast.error("Update failed");
         return;
       }
-      toast.success("变体已更新");
+      toast.success("Variant updated");
     } else {
       const { error } = await supabase
         .from("product_variants")
         .insert(variantData);
       if (error) {
-        toast.error("创建失败");
+        toast.error("Create failed");
         return;
       }
-      toast.success("变体已创建");
+      toast.success("Variant created");
     }
 
     setIsVariantDialogOpen(false);
@@ -668,16 +668,16 @@ const AdminProductsTab = () => {
   };
 
   const deleteVariant = async (id: string) => {
-    if (!confirm("确定要删除此变体吗？")) return;
+    if (!confirm("Delete this variant?")) return;
     const { error } = await supabase
       .from("product_variants")
       .delete()
       .eq("id", id);
     if (error) {
-      toast.error("删除失败");
+      toast.error("Delete failed");
       return;
     }
-    toast.success("变体已删除");
+    toast.success("Variant deleted");
     if (editingProduct) fetchVariants(editingProduct.id);
   };
 
@@ -736,11 +736,11 @@ const AdminProductsTab = () => {
         <TabsList>
           <TabsTrigger value="products" className="flex items-center gap-2">
             <Package className="w-4 h-4" />
-            产品列表
+            Product list
           </TabsTrigger>
           <TabsTrigger value="categories" className="flex items-center gap-2">
             <Tags className="w-4 h-4" />
-            分类管理
+            Categories
           </TabsTrigger>
         </TabsList>
 
@@ -750,18 +750,18 @@ const AdminProductsTab = () => {
             <div className="flex items-center gap-2">
               <Button onClick={() => openProductDialog()}>
                 <Plus className="w-4 h-4 mr-2" />
-                添加产品
+                Add product
               </Button>
               <Button onClick={handleExportProducts} variant="outline">
                 <Download className="w-4 h-4 mr-2" />
-                导出Excel
+                ExportExcel
               </Button>
               <Select value={selectedCategory} onValueChange={setSelectedCategory}>
                 <SelectTrigger className="w-40">
-                  <SelectValue placeholder="选择分类" />
+                  <SelectValue placeholder="Select category" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="all">全部分类</SelectItem>
+                  <SelectItem value="all">All categories</SelectItem>
                   {categories.map((cat) => (
                     <SelectItem key={cat.id} value={cat.id}>
                       {cat.name}
@@ -773,7 +773,7 @@ const AdminProductsTab = () => {
             <div className="relative w-full md:w-64">
               <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
               <Input
-                placeholder="搜索产品..."
+                placeholder="Search products..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 className="pl-9"
@@ -785,12 +785,12 @@ const AdminProductsTab = () => {
             <Table>
               <TableHeader>
                 <TableRow>
-                  <TableHead className="w-16">图片</TableHead>
-                  <TableHead>产品名称</TableHead>
-                  <TableHead>分类</TableHead>
-                  <TableHead>价格</TableHead>
-                  <TableHead className="w-24">状态</TableHead>
-                  <TableHead className="w-32">操作</TableHead>
+                  <TableHead className="w-16">Image</TableHead>
+                  <TableHead>Product name</TableHead>
+                  <TableHead>Category</TableHead>
+                  <TableHead>Price</TableHead>
+                  <TableHead className="w-24">Status</TableHead>
+                  <TableHead className="w-32">Actions</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -817,7 +817,7 @@ const AdminProductsTab = () => {
                     </TableCell>
                     <TableCell>
                       {product.category?.name || (
-                        <span className="text-muted-foreground">未分类</span>
+                        <span className="text-muted-foreground">Uncategorized</span>
                       )}
                     </TableCell>
                     <TableCell>
@@ -828,7 +828,7 @@ const AdminProductsTab = () => {
                           {product.price_max && `${product.price_max}`}
                         </span>
                       ) : (
-                        <span className="text-muted-foreground">询价</span>
+                        <span className="text-muted-foreground">On request</span>
                       )}
                     </TableCell>
                     <TableCell>
@@ -886,7 +886,7 @@ const AdminProductsTab = () => {
                 {filteredProducts.length === 0 && (
                   <TableRow>
                     <TableCell colSpan={6} className="text-center py-8 text-muted-foreground">
-                      暂无产品
+                      No products
                     </TableCell>
                   </TableRow>
                 )}
@@ -901,11 +901,11 @@ const AdminProductsTab = () => {
             <div className="flex items-center gap-2">
               <Button onClick={() => openCategoryDialog()}>
                 <Plus className="w-4 h-4 mr-2" />
-                添加分类
+                Add category
               </Button>
               <Button onClick={handleExportCategories} variant="outline">
                 <Download className="w-4 h-4 mr-2" />
-                导出Excel
+                ExportExcel
               </Button>
             </div>
           </div>
@@ -955,10 +955,10 @@ const AdminProductsTab = () => {
                 <CardContent>
                   <div className="flex items-center gap-2">
                     <Badge variant={category.is_active ? "default" : "secondary"}>
-                      {category.is_active ? "启用" : "禁用"}
+                      {category.is_active ? "Active" : "Inactive"}
                     </Badge>
                     <span className="text-sm text-muted-foreground">
-                      排序: {category.sort_order}
+                      Sort: {category.sort_order}
                     </span>
                   </div>
                 </CardContent>
@@ -973,24 +973,24 @@ const AdminProductsTab = () => {
         <DialogContent className="max-w-4xl max-h-[90vh] overflow-y-auto">
           <DialogHeader>
             <DialogTitle>
-              {editingProduct ? "编辑产品" : "添加产品"}
+              {editingProduct ? "Edit product" : "Add product"}
             </DialogTitle>
           </DialogHeader>
 
           <Tabs defaultValue="basic" className="w-full">
             <TabsList className="grid w-full grid-cols-6">
-              <TabsTrigger value="basic">基本信息</TabsTrigger>
-              <TabsTrigger value="i18n">多语言</TabsTrigger>
-              <TabsTrigger value="media">图片媒体</TabsTrigger>
-              <TabsTrigger value="specs">规格参数</TabsTrigger>
-              <TabsTrigger value="variants">产品变体</TabsTrigger>
-              <TabsTrigger value="seo">SEO设置</TabsTrigger>
+              <TabsTrigger value="basic">Basics</TabsTrigger>
+              <TabsTrigger value="i18n">Languages</TabsTrigger>
+              <TabsTrigger value="media">Media</TabsTrigger>
+              <TabsTrigger value="specs">Specifications</TabsTrigger>
+              <TabsTrigger value="variants">Variants</TabsTrigger>
+              <TabsTrigger value="seo">SEO settings</TabsTrigger>
             </TabsList>
 
             <TabsContent value="basic" className="space-y-4 mt-4">
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
-                  <Label>产品名称 (中文) *</Label>
+                  <Label>Product name (Chinese) *</Label>
                   <Input
                     value={productForm.name}
                     onChange={(e) => {
@@ -1000,11 +1000,11 @@ const AdminProductsTab = () => {
                         slug: productForm.slug || generateSlug(e.target.value),
                       });
                     }}
-                    placeholder="输入产品名称"
+                    placeholder="Enter product name"
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label>产品名称 (英文)</Label>
+                  <Label>Product name (English)</Label>
                   <Input
                     value={productForm.name_en}
                     onChange={(e) =>
@@ -1017,7 +1017,7 @@ const AdminProductsTab = () => {
 
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
-                  <Label>URL别名 *</Label>
+                  <Label>URLSlug *</Label>
                   <Input
                     value={productForm.slug}
                     onChange={(e) =>
@@ -1027,7 +1027,7 @@ const AdminProductsTab = () => {
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label>所属分类</Label>
+                  <Label>Category</Label>
                   <Select
                     value={productForm.category_id}
                     onValueChange={(value) =>
@@ -1035,7 +1035,7 @@ const AdminProductsTab = () => {
                     }
                   >
                     <SelectTrigger>
-                      <SelectValue placeholder="选择分类" />
+                      <SelectValue placeholder="Select category" />
                     </SelectTrigger>
                     <SelectContent>
                       {categories.map((cat) => (
@@ -1049,32 +1049,32 @@ const AdminProductsTab = () => {
               </div>
 
               <div className="space-y-2">
-                <Label>简短描述</Label>
+                <Label>Short description</Label>
                 <Textarea
                   value={productForm.short_description}
                   onChange={(e) =>
                     setProductForm({ ...productForm, short_description: e.target.value })
                   }
-                  placeholder="简要描述产品特点"
+                  placeholder="Briefly describe product features"
                   rows={2}
                 />
               </div>
 
               <div className="space-y-2">
-                <Label>详细描述</Label>
+                <Label>Description</Label>
                 <Textarea
                   value={productForm.description}
                   onChange={(e) =>
                     setProductForm({ ...productForm, description: e.target.value })
                   }
-                  placeholder="详细产品介绍"
+                  placeholder="Detailed product description"
                   rows={4}
                 />
               </div>
 
               <div className="grid grid-cols-3 gap-4">
                 <div className="space-y-2">
-                  <Label>最低价格</Label>
+                  <Label>Min price</Label>
                   <Input
                     type="number"
                     value={productForm.price_min}
@@ -1085,7 +1085,7 @@ const AdminProductsTab = () => {
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label>最高价格</Label>
+                  <Label>Max price</Label>
                   <Input
                     type="number"
                     value={productForm.price_max}
@@ -1096,7 +1096,7 @@ const AdminProductsTab = () => {
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label>货币单位</Label>
+                  <Label>Currency</Label>
                   <Select
                     value={productForm.price_unit}
                     onValueChange={(value) =>
@@ -1118,7 +1118,7 @@ const AdminProductsTab = () => {
 
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
-                  <Label>排序 (越小越靠前)</Label>
+                  <Label>Sort order (lower first)</Label>
                   <Input
                     type="number"
                     value={productForm.sort_order}
@@ -1138,7 +1138,7 @@ const AdminProductsTab = () => {
                         setProductForm({ ...productForm, is_active: checked })
                       }
                     />
-                    <Label>启用</Label>
+                    <Label>Active</Label>
                   </div>
                   <div className="flex items-center gap-2">
                     <Switch
@@ -1147,7 +1147,7 @@ const AdminProductsTab = () => {
                         setProductForm({ ...productForm, is_featured: checked })
                       }
                     />
-                    <Label>推荐</Label>
+                    <Label>Featured</Label>
                   </div>
                 </div>
               </div>
@@ -1156,7 +1156,7 @@ const AdminProductsTab = () => {
             <TabsContent value="i18n" className="space-y-4 mt-4">
               <div className="bg-muted/30 rounded-lg p-4 mb-4">
                 <p className="text-sm text-muted-foreground">
-                  在此编辑各语言版本的产品名称和描述。如果某语言字段留空，将自动使用英文或中文内容。
+                  Edit product names and descriptions for each language. Empty fields fall back to English or Chinese.
                 </p>
               </div>
 
@@ -1164,10 +1164,10 @@ const AdminProductsTab = () => {
                 {/* Arabic */}
                 <div className="border rounded-lg p-4 space-y-4">
                   <h4 className="font-medium flex items-center gap-2">
-                    🇸🇦 阿拉伯语 (Arabic)
+                    🇸🇦 Arabic
                   </h4>
                   <div className="space-y-2">
-                    <Label>产品名称 (阿拉伯语)</Label>
+                    <Label>Product name (Arabic)</Label>
                     <Input
                       value={productForm.name_ar}
                       onChange={(e) =>
@@ -1178,7 +1178,7 @@ const AdminProductsTab = () => {
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label>产品描述 (阿拉伯语)</Label>
+                    <Label>Product description (Arabic)</Label>
                     <Textarea
                       value={productForm.description_ar}
                       onChange={(e) =>
@@ -1194,10 +1194,10 @@ const AdminProductsTab = () => {
                 {/* German */}
                 <div className="border rounded-lg p-4 space-y-4">
                   <h4 className="font-medium flex items-center gap-2">
-                    🇩🇪 德语 (German)
+                    🇩🇪 German
                   </h4>
                   <div className="space-y-2">
-                    <Label>产品名称 (德语)</Label>
+                    <Label>Product name (German)</Label>
                     <Input
                       value={productForm.name_de}
                       onChange={(e) =>
@@ -1207,7 +1207,7 @@ const AdminProductsTab = () => {
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label>产品描述 (德语)</Label>
+                    <Label>Product description (German)</Label>
                     <Textarea
                       value={productForm.description_de}
                       onChange={(e) =>
@@ -1222,10 +1222,10 @@ const AdminProductsTab = () => {
                 {/* Spanish */}
                 <div className="border rounded-lg p-4 space-y-4">
                   <h4 className="font-medium flex items-center gap-2">
-                    🇪🇸 西班牙语 (Spanish)
+                    🇪🇸 Spanish
                   </h4>
                   <div className="space-y-2">
-                    <Label>产品名称 (西班牙语)</Label>
+                    <Label>Product name (Spanish)</Label>
                     <Input
                       value={productForm.name_es}
                       onChange={(e) =>
@@ -1235,7 +1235,7 @@ const AdminProductsTab = () => {
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label>产品描述 (西班牙语)</Label>
+                    <Label>Product description (Spanish)</Label>
                     <Textarea
                       value={productForm.description_es}
                       onChange={(e) =>
@@ -1250,10 +1250,10 @@ const AdminProductsTab = () => {
                 {/* Portuguese */}
                 <div className="border rounded-lg p-4 space-y-4">
                   <h4 className="font-medium flex items-center gap-2">
-                    🇧🇷 葡萄牙语 (Portuguese)
+                    🇧🇷 Portuguese
                   </h4>
                   <div className="space-y-2">
-                    <Label>产品名称 (葡萄牙语)</Label>
+                    <Label>Product name (Portuguese)</Label>
                     <Input
                       value={productForm.name_pt}
                       onChange={(e) =>
@@ -1263,7 +1263,7 @@ const AdminProductsTab = () => {
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label>产品描述 (葡萄牙语)</Label>
+                    <Label>Product description (Portuguese)</Label>
                     <Textarea
                       value={productForm.description_pt}
                       onChange={(e) =>
@@ -1278,10 +1278,10 @@ const AdminProductsTab = () => {
                 {/* French */}
                 <div className="border rounded-lg p-4 space-y-4">
                   <h4 className="font-medium flex items-center gap-2">
-                    🇫🇷 法语 (French)
+                    🇫🇷 French
                   </h4>
                   <div className="space-y-2">
-                    <Label>产品名称 (法语)</Label>
+                    <Label>Product name (French)</Label>
                     <Input
                       value={productForm.name_fr}
                       onChange={(e) =>
@@ -1291,7 +1291,7 @@ const AdminProductsTab = () => {
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label>产品描述 (法语)</Label>
+                    <Label>Product description (French)</Label>
                     <Textarea
                       value={productForm.description_fr}
                       onChange={(e) =>
@@ -1307,7 +1307,7 @@ const AdminProductsTab = () => {
 
             <TabsContent value="media" className="space-y-4 mt-4">
               <div className="space-y-2">
-                <Label>主图</Label>
+                <Label>Main image</Label>
                 <div className="flex items-start gap-4">
                   {productForm.featured_image ? (
                     <div className="relative">
@@ -1337,7 +1337,7 @@ const AdminProductsTab = () => {
                     >
                       <FolderOpen className="w-8 h-8 text-muted-foreground" />
                       <span className="text-sm text-muted-foreground mt-2">
-                        从图库选择
+                        Select from gallery
                       </span>
                     </div>
                   )}
@@ -1349,14 +1349,14 @@ const AdminProductsTab = () => {
                         setIsGalleryOpen(true);
                       }}
                     >
-                      更换图片
+                      Replace image
                     </Button>
                   )}
                 </div>
               </div>
 
               <div className="space-y-2">
-                <Label>产品图库</Label>
+                <Label>Product gallery</Label>
                 <div className="flex flex-wrap gap-4">
                   {productForm.gallery_images.map((img, index) => (
                     <div key={index} className="relative">
@@ -1390,21 +1390,21 @@ const AdminProductsTab = () => {
 
             <TabsContent value="specs" className="space-y-4 mt-4">
               <div className="space-y-2">
-                <Label>规格参数</Label>
+                <Label>Specifications</Label>
                 <div className="flex gap-2">
                   <Input
-                    placeholder="参数名"
+                    placeholder="Parameter"
                     value={newSpecKey}
                     onChange={(e) => setNewSpecKey(e.target.value)}
                     className="w-40"
                   />
                   <Input
-                    placeholder="参数值"
+                    placeholder="Value"
                     value={newSpecValue}
                     onChange={(e) => setNewSpecValue(e.target.value)}
                     className="flex-1"
                   />
-                  <Button onClick={addSpec}>添加</Button>
+                  <Button onClick={addSpec}>Add</Button>
                 </div>
                 <div className="space-y-2 mt-4">
                   {Object.entries(productForm.specifications).map(([key, value]) => (
@@ -1429,16 +1429,16 @@ const AdminProductsTab = () => {
               </div>
 
               <div className="space-y-2">
-                <Label>产品特性</Label>
+                <Label>Product features</Label>
                 <div className="flex gap-2">
                   <Input
-                    placeholder="添加产品特性"
+                    placeholder="Add feature"
                     value={newFeature}
                     onChange={(e) => setNewFeature(e.target.value)}
                     onKeyDown={(e) => e.key === "Enter" && addFeature()}
                     className="flex-1"
                   />
-                  <Button onClick={addFeature}>添加</Button>
+                  <Button onClick={addFeature}>Add</Button>
                 </div>
                 <div className="flex flex-wrap gap-2 mt-4">
                   {productForm.features.map((feature, index) => (
@@ -1463,15 +1463,15 @@ const AdminProductsTab = () => {
             <TabsContent value="variants" className="space-y-4 mt-4">
               {!editingProduct ? (
                 <p className="text-center text-muted-foreground py-8">
-                  请先保存产品后再添加变体
+                  Save the product before adding variants
                 </p>
               ) : (
                 <>
                   <div className="flex justify-between items-center">
-                    <Label>产品变体</Label>
+                    <Label>Variants</Label>
                     <Button size="sm" onClick={() => openVariantDialog()}>
                       <Plus className="w-4 h-4 mr-2" />
-                      添加变体
+                      Add variant
                     </Button>
                   </div>
                   <div className="space-y-2">
@@ -1508,7 +1508,7 @@ const AdminProductsTab = () => {
                             </span>
                           )}
                           <Badge variant={variant.is_active ? "default" : "secondary"}>
-                            {variant.is_active ? "启用" : "禁用"}
+                            {variant.is_active ? "Active" : "Inactive"}
                           </Badge>
                           <div className="flex gap-1">
                             <Button
@@ -1533,7 +1533,7 @@ const AdminProductsTab = () => {
                     ))}
                     {variants.length === 0 && (
                       <p className="text-center text-muted-foreground py-8">
-                        暂无变体，点击上方按钮添加
+                        No variants. Use the button above to add one
                       </p>
                     )}
                   </div>
@@ -1543,42 +1543,42 @@ const AdminProductsTab = () => {
 
             <TabsContent value="seo" className="space-y-4 mt-4">
               <div className="space-y-2">
-                <Label>SEO标题</Label>
+                <Label>SEOTitle</Label>
                 <Input
                   value={productForm.seo_title}
                   onChange={(e) =>
                     setProductForm({ ...productForm, seo_title: e.target.value })
                   }
-                  placeholder="搜索引擎显示的标题"
+                  placeholder="Search result title"
                 />
                 <p className="text-xs text-muted-foreground">
-                  建议60字符以内，留空则使用产品名称
+                  Under 60 characters recommended; falls back to the product name
                 </p>
               </div>
 
               <div className="space-y-2">
-                <Label>SEO描述</Label>
+                <Label>SEODescription</Label>
                 <Textarea
                   value={productForm.seo_description}
                   onChange={(e) =>
                     setProductForm({ ...productForm, seo_description: e.target.value })
                   }
-                  placeholder="搜索引擎显示的描述"
+                  placeholder="Search result description"
                   rows={3}
                 />
                 <p className="text-xs text-muted-foreground">
-                  建议160字符以内，留空则使用简短描述
+                  Under 160 characters recommended; falls back to the short description
                 </p>
               </div>
 
               <div className="space-y-2">
-                <Label>SEO关键词</Label>
+                <Label>SEOKeywords</Label>
                 <Input
                   value={productForm.seo_keywords}
                   onChange={(e) =>
                     setProductForm({ ...productForm, seo_keywords: e.target.value })
                   }
-                  placeholder="关键词，用英文逗号分隔"
+                  placeholder="Keywords, comma separated"
                 />
               </div>
             </TabsContent>
@@ -1586,9 +1586,9 @@ const AdminProductsTab = () => {
 
           <div className="flex justify-end gap-2 mt-6 pt-4 border-t">
             <Button variant="outline" onClick={() => setIsProductDialogOpen(false)}>
-              取消
+              Cancel
             </Button>
-            <Button onClick={saveProduct}>保存</Button>
+            <Button onClick={saveProduct}>Save</Button>
           </div>
         </DialogContent>
       </Dialog>
@@ -1598,14 +1598,14 @@ const AdminProductsTab = () => {
         <DialogContent>
           <DialogHeader>
             <DialogTitle>
-              {editingCategory ? "编辑分类" : "添加分类"}
+              {editingCategory ? "Edit category" : "Add category"}
             </DialogTitle>
           </DialogHeader>
 
           <div className="space-y-4 max-h-[60vh] overflow-y-auto pr-2">
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-2">
-                <Label>分类名称 (中文) *</Label>
+                <Label>Category name (Chinese) *</Label>
                 <Input
                   value={categoryForm.name}
                   onChange={(e) => {
@@ -1615,11 +1615,11 @@ const AdminProductsTab = () => {
                       slug: categoryForm.slug || generateSlug(e.target.value),
                     });
                   }}
-                  placeholder="输入分类名称"
+                  placeholder="Enter category name"
                 />
               </div>
               <div className="space-y-2">
-                <Label>分类名称 (英文)</Label>
+                <Label>Category name (English)</Label>
                 <Input
                   value={categoryForm.name_en}
                   onChange={(e) =>
@@ -1631,7 +1631,7 @@ const AdminProductsTab = () => {
             </div>
 
             <div className="space-y-2">
-              <Label>URL别名 *</Label>
+              <Label>URLSlug *</Label>
               <Input
                 value={categoryForm.slug}
                 onChange={(e) =>
@@ -1643,10 +1643,10 @@ const AdminProductsTab = () => {
 
             {/* Multi-language category names */}
             <div className="border rounded-lg p-4 space-y-4">
-              <h4 className="font-medium text-sm text-muted-foreground">其他语言名称 (可选)</h4>
+              <h4 className="font-medium text-sm text-muted-foreground">Other language names (optional)</h4>
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
-                  <Label className="text-sm">🇸🇦 阿拉伯语</Label>
+                  <Label className="text-sm">🇸🇦 Arabic</Label>
                   <Input
                     value={categoryForm.name_ar}
                     onChange={(e) =>
@@ -1657,7 +1657,7 @@ const AdminProductsTab = () => {
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label className="text-sm">🇩🇪 德语</Label>
+                  <Label className="text-sm">🇩🇪 German</Label>
                   <Input
                     value={categoryForm.name_de}
                     onChange={(e) =>
@@ -1667,7 +1667,7 @@ const AdminProductsTab = () => {
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label className="text-sm">🇪🇸 西班牙语</Label>
+                  <Label className="text-sm">🇪🇸 Spanish</Label>
                   <Input
                     value={categoryForm.name_es}
                     onChange={(e) =>
@@ -1677,7 +1677,7 @@ const AdminProductsTab = () => {
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label className="text-sm">🇧🇷 葡萄牙语</Label>
+                  <Label className="text-sm">🇧🇷 Portuguese</Label>
                   <Input
                     value={categoryForm.name_pt}
                     onChange={(e) =>
@@ -1687,7 +1687,7 @@ const AdminProductsTab = () => {
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label className="text-sm">🇫🇷 法语</Label>
+                  <Label className="text-sm">🇫🇷 French</Label>
                   <Input
                     value={categoryForm.name_fr}
                     onChange={(e) =>
@@ -1700,19 +1700,19 @@ const AdminProductsTab = () => {
             </div>
 
             <div className="space-y-2">
-              <Label>分类描述</Label>
+              <Label>Category description</Label>
               <Textarea
                 value={categoryForm.description}
                 onChange={(e) =>
                   setCategoryForm({ ...categoryForm, description: e.target.value })
                 }
-                placeholder="分类描述"
+                placeholder="Category description"
                 rows={2}
               />
             </div>
 
             <div className="space-y-2">
-              <Label>分类图片</Label>
+              <Label>Category image</Label>
               <div className="flex items-center gap-4">
                 {categoryForm.image_url ? (
                   <div className="relative">
@@ -1752,7 +1752,7 @@ const AdminProductsTab = () => {
                       setIsGalleryOpen(true);
                     }}
                   >
-                    更换
+                    Replace
                   </Button>
                 )}
               </div>
@@ -1760,7 +1760,7 @@ const AdminProductsTab = () => {
 
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-2">
-                <Label>排序</Label>
+                <Label>Sort</Label>
                 <Input
                   type="number"
                   value={categoryForm.sort_order}
@@ -1779,16 +1779,16 @@ const AdminProductsTab = () => {
                     setCategoryForm({ ...categoryForm, is_active: checked })
                   }
                 />
-                <Label>启用</Label>
+                <Label>Active</Label>
               </div>
             </div>
           </div>
 
           <div className="flex justify-end gap-2 mt-4">
             <Button variant="outline" onClick={() => setIsCategoryDialogOpen(false)}>
-              取消
+              Cancel
             </Button>
-            <Button onClick={saveCategory}>保存</Button>
+            <Button onClick={saveCategory}>Save</Button>
           </div>
         </DialogContent>
       </Dialog>
@@ -1798,20 +1798,20 @@ const AdminProductsTab = () => {
         <DialogContent>
           <DialogHeader>
             <DialogTitle>
-              {editingVariant ? "编辑变体" : "添加变体"}
+              {editingVariant ? "Edit variant" : "Add variant"}
             </DialogTitle>
           </DialogHeader>
 
           <div className="space-y-4">
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-2">
-                <Label>变体名称 *</Label>
+                <Label>Variant name *</Label>
                 <Input
                   value={variantForm.name}
                   onChange={(e) =>
                     setVariantForm({ ...variantForm, name: e.target.value })
                   }
-                  placeholder="如：大号、红色"
+                  placeholder="e.g. Large, Red"
                 />
               </div>
               <div className="space-y-2">
@@ -1821,14 +1821,14 @@ const AdminProductsTab = () => {
                   onChange={(e) =>
                     setVariantForm({ ...variantForm, sku: e.target.value })
                   }
-                  placeholder="产品编号"
+                  placeholder="Product number"
                 />
               </div>
             </div>
 
             <div className="grid grid-cols-2 gap-4">
               <div className="space-y-2">
-                <Label>价格</Label>
+                <Label>Price</Label>
                 <Input
                   type="number"
                   value={variantForm.price}
@@ -1839,7 +1839,7 @@ const AdminProductsTab = () => {
                 />
               </div>
               <div className="space-y-2">
-                <Label>库存</Label>
+                <Label>Stock</Label>
                 <Input
                   type="number"
                   value={variantForm.stock_quantity}
@@ -1860,15 +1860,15 @@ const AdminProductsTab = () => {
                   setVariantForm({ ...variantForm, is_active: checked })
                 }
               />
-              <Label>启用</Label>
+              <Label>Active</Label>
             </div>
           </div>
 
           <div className="flex justify-end gap-2 mt-4">
             <Button variant="outline" onClick={() => setIsVariantDialogOpen(false)}>
-              取消
+              Cancel
             </Button>
-            <Button onClick={saveVariant}>保存</Button>
+            <Button onClick={saveVariant}>Save</Button>
           </div>
         </DialogContent>
       </Dialog>

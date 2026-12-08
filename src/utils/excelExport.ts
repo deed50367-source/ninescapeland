@@ -89,6 +89,13 @@ export const inquiryExportColumns = [
   { key: 'email' as const, header: 'Email' },
   { key: 'phone' as const, header: 'Phone' },
   { key: 'country' as const, header: 'Country' },
+  { key: 'lead_source' as const, header: 'Lead Form' },
+  { key: 'source_page' as const, header: 'Submitted On' },
+  { key: 'landing_page' as const, header: 'Landing Page' },
+  { key: 'referrer' as const, header: 'Referring Site' },
+  { key: 'utm_source' as const, header: 'UTM Source' },
+  { key: 'utm_campaign' as const, header: 'UTM Campaign' },
+  { key: 'intent' as const, header: 'Intent' },
   { 
     key: 'project_type' as const, 
     header: 'Project Type',

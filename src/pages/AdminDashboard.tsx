@@ -18,7 +18,8 @@ import {
   Package,
   Palette,
   Users,
-  Lock
+  Lock,
+  BarChart3
 } from "lucide-react";
 import { toast } from "sonner";
 import logo from "@/assets/logo.png";
@@ -31,6 +32,7 @@ import AdminInquiriesTab from "@/components/admin/AdminInquiriesTab";
 import AdminProductsTab from "@/components/admin/AdminProductsTab";
 import AdminSiteImagesTab from "@/components/admin/AdminSiteImagesTab";
 import AdminUsersTab from "@/components/admin/AdminUsersTab";
+import AdminVisitorsTab from "@/components/admin/AdminVisitorsTab";
 import { CmsReleaseStatus } from "@/components/admin/CmsReleaseStatus";
 
 const AdminDashboard = () => {
@@ -45,13 +47,14 @@ const AdminDashboard = () => {
 
   // Tab configuration with permission requirements
   const tabs = [
-    { key: "inquiries", icon: Inbox, label: "询盘", permission: "inquiries" as Permission },
-    { key: "products", icon: Package, label: "产品", permission: "products" as Permission },
-    { key: "site-images", icon: Palette, label: "配图", permission: "site_images" as Permission },
-    { key: "gallery", icon: ImageIcon, label: "图库", permission: "gallery" as Permission },
-    { key: "customer-service", icon: MessageSquare, label: "客服", permission: "customer_service" as Permission },
-    { key: "blog", icon: FileText, label: "博客", permission: "blog" as Permission },
-    { key: "users", icon: Users, label: "用户", permission: "user_management" as Permission },
+    { key: "inquiries", icon: Inbox, label: "Inquiries", permission: "inquiries" as Permission },
+    { key: "visitors", icon: BarChart3, label: "Visitors", permission: "inquiries" as Permission },
+    { key: "products", icon: Package, label: "Products", permission: "products" as Permission },
+    { key: "site-images", icon: Palette, label: "Site Images", permission: "site_images" as Permission },
+    { key: "gallery", icon: ImageIcon, label: "Gallery", permission: "gallery" as Permission },
+    { key: "customer-service", icon: MessageSquare, label: "Customer Service", permission: "customer_service" as Permission },
+    { key: "blog", icon: FileText, label: "Blog", permission: "blog" as Permission },
+    { key: "users", icon: Users, label: "Users", permission: "user_management" as Permission },
   ];
 
   // Get visible tabs based on permissions - memoize to prevent unnecessary re-renders
@@ -80,7 +83,7 @@ const AdminDashboard = () => {
 
   const handleSignOut = async () => {
     await signOut();
-    toast.success("已退出登录");
+    toast.success("Signed out");
     navigate("/admin/login");
   };
 
@@ -95,19 +98,19 @@ const AdminDashboard = () => {
       <div className="min-h-screen flex items-center justify-center bg-background">
         <div className="flex flex-col items-center gap-4">
           <Loader2 className="w-8 h-8 animate-spin text-primary" />
-          <p className="text-muted-foreground">验证身份中...</p>
+          <p className="text-muted-foreground">Verifying identity...</p>
 
           {loadingTimedOut && (
             <div className="mt-2 text-center max-w-md">
               <p className="text-sm text-muted-foreground">
-                加载超时（可能是网络或权限请求异常）。你可以刷新重试，或重新登录。
+                Loading timed out (network or permission request issue). Refresh or sign in again.
               </p>
               <div className="mt-4 flex flex-col sm:flex-row gap-3 justify-center">
                 <Button variant="outline" onClick={() => window.location.reload()}>
-                  刷新重试
+                  Refresh
                 </Button>
                 <Button onClick={handleSwitchAccount}>
-                  重新登录
+                  Sign in again
                 </Button>
               </div>
             </div>
@@ -124,14 +127,14 @@ const AdminDashboard = () => {
         <div className="flex flex-col items-center gap-4">
           <UserX className="w-12 h-12 text-muted-foreground" />
           <p className="text-muted-foreground">
-            {checkFailed ? "登录状态检查超时，账号不会被自动退出" : "正在跳转到登录页..."}
+            {checkFailed ? "Sign-in check timed out; you will not be signed out automatically" : "Redirecting to sign in..."}
           </p>
           {checkFailed && (
             <div className="flex gap-3">
               <Button variant="outline" onClick={() => window.location.reload()}>
-                刷新重试
+                Refresh
               </Button>
-              <Button onClick={handleSwitchAccount}>重新登录</Button>
+              <Button onClick={handleSwitchAccount}>Sign in again</Button>
             </div>
           )}
         </div>
@@ -151,23 +154,23 @@ const AdminDashboard = () => {
             <ShieldX className="w-8 h-8 text-muted-foreground" />
           </div>
           <h2 className="text-2xl font-bold text-foreground mb-2">
-            {accessCheckFailed ? "权限读取失败" : "等待开放模块"}
+            {accessCheckFailed ? "Permission check failed" : "No modules assigned"}
           </h2>
           <p className="text-sm text-muted-foreground mb-4 bg-muted px-3 py-2 rounded-md">
             {user.email}
           </p>
           <p className="text-muted-foreground mb-6">
             {accessCheckFailed
-              ? "暂时无法读取您的权限信息，这不代表账号没有权限，请点击刷新重试"
-              : "账号已登录，但管理员还没有为您开放任何模块"}
+              ? "Unable to load your permissions. This does not mean you lack access; please refresh."
+              : "You are signed in, but no modules have been assigned yet"}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             <Button variant="outline" onClick={() => window.location.reload()} className="w-full sm:w-auto">
-              刷新重试
+              Refresh
             </Button>
             <Button onClick={handleSignOut} className="w-full sm:w-auto">
               <LogOut className="w-4 h-4 mr-2" />
-              退出登录
+              Sign out
             </Button>
           </div>
         </div>
@@ -185,7 +188,7 @@ const AdminDashboard = () => {
               <img src={logo} alt="Logo" className="h-8" />
             </Link>
             <span className="text-muted-foreground">/</span>
-            <h1 className="text-lg font-semibold">管理后台</h1>
+            <h1 className="text-lg font-semibold">Admin</h1>
           </div>
           
           <div className="flex items-center gap-4">
@@ -194,7 +197,7 @@ const AdminDashboard = () => {
             </span>
             <Button variant="ghost" size="sm" onClick={handleSignOut}>
               <LogOut className="w-4 h-4 mr-2" />
-              退出
+              Sign out
             </Button>
           </div>
         </div>
@@ -216,6 +219,12 @@ const AdminDashboard = () => {
           {hasPermission('inquiries') && (
             <TabsContent value="inquiries" className="mt-0">
               <AdminInquiriesTab />
+            </TabsContent>
+          )}
+
+          {hasPermission('inquiries') && (
+            <TabsContent value="visitors" className="mt-0">
+              <AdminVisitorsTab />
             </TabsContent>
           )}
 

@@ -98,13 +98,13 @@
        setPostsWithIssues(postsWithMissingAlt);
        
        if (postsWithMissingAlt.length === 0) {
-         toast.success("所有图片都已有 Alt 描述！");
+         toast.success("All images have Alt text!");
        } else {
-         toast.info(`发现 ${postsWithMissingAlt.length} 篇文章共 ${postsWithMissingAlt.reduce((sum, p) => sum + p.images.length, 0)} 张图片缺少 Alt`);
+         toast.info(`Found ${postsWithMissingAlt.length} articles, ${postsWithMissingAlt.reduce((sum, p) => sum + p.images.length, 0)} images missing Alt text`);
        }
      } catch (error: any) {
        console.error("Error scanning posts:", error);
-       toast.error("扫描失败: " + error.message);
+       toast.error("Scan failed: " + error.message);
      } finally {
        setIsScanning(false);
      }
@@ -123,7 +123,7 @@
    const saveAltTexts = async (post: PostWithImages) => {
      const postAltTexts = altTexts[post.id];
      if (!postAltTexts || Object.keys(postAltTexts).length === 0) {
-       toast.error("请至少输入一个 Alt 描述");
+       toast.error("Enter at least one Alt text");
        return;
      }
  
@@ -159,7 +159,7 @@
  
        if (error) throw error;
  
-       toast.success(`"${post.title}" 的图片 Alt 已更新`);
+       toast.success(`"${post.title}"  image Alt text updated`);
        
        // Remove fixed post from list
        setPostsWithIssues(prev => prev.filter(p => p.id !== post.id));
@@ -171,7 +171,7 @@
        setEditingPost(null);
      } catch (error: any) {
        console.error("Error saving alt texts:", error);
-       toast.error("保存失败: " + error.message);
+       toast.error("Save failed: " + error.message);
      } finally {
        setIsSaving(false);
      }
@@ -181,21 +181,21 @@
      <div className="space-y-6">
        <div className="flex items-center justify-between">
          <div>
-           <h3 className="text-lg font-semibold">图片 Alt 属性修复工具</h3>
+           <h3 className="text-lg font-semibold">Image Alt Fixer</h3>
            <p className="text-sm text-muted-foreground">
-             扫描并修复博客文章中缺少 Alt 描述的图片，提升 SEO 和无障碍访问
+             Scan blog posts for images missing Alt text and fix them for SEO and accessibility
            </p>
          </div>
          <Button onClick={scanPosts} disabled={isScanning}>
            {isScanning ? (
              <>
                <Loader2 className="w-4 h-4 mr-2 animate-spin" />
-               扫描中...
+               Scanning...
              </>
            ) : (
              <>
                <Search className="w-4 h-4 mr-2" />
-               扫描文章
+               Scan articles
              </>
            )}
          </Button>
@@ -206,8 +206,8 @@
            <CardContent className="flex items-center gap-3 py-6">
              <Check className="w-8 h-8 text-success" />
              <div>
-               <p className="font-medium">所有图片都已有 Alt 描述</p>
-               <p className="text-sm text-muted-foreground">太棒了！您的博客图片都符合 SEO 最佳实践</p>
+               <p className="font-medium">All images have Alt text</p>
+               <p className="text-sm text-muted-foreground">Great! All blog images follow SEO best practices</p>
              </div>
            </CardContent>
          </Card>
@@ -218,7 +218,7 @@
            <div className="flex items-center gap-2 text-amber-600 dark:text-amber-400">
              <AlertTriangle className="w-5 h-5" />
              <span className="font-medium">
-               发现 {postsWithIssues.length} 篇文章的 {postsWithIssues.reduce((sum, p) => sum + p.images.length, 0)} 张图片缺少 Alt 描述
+               Found {postsWithIssues.length} articles with {postsWithIssues.reduce((sum, p) => sum + p.images.length, 0)} images missing Alt text
              </span>
            </div>
  
@@ -234,7 +234,7 @@
                            {LANGUAGES[post.language]?.flag} {LANGUAGES[post.language]?.name}
                          </Badge>
                          <Badge variant="secondary">
-                           {post.images.length} 张图片
+                           {post.images.length}  images
                          </Badge>
                        </div>
                        <Button
@@ -242,7 +242,7 @@
                          size="sm"
                          onClick={() => setEditingPost(editingPost === post.id ? null : post.id)}
                        >
-                         {editingPost === post.id ? "收起" : "展开修复"}
+                         {editingPost === post.id ? "Collapse" : "Expand to fix"}
                        </Button>
                      </div>
                    </CardHeader>
@@ -267,12 +267,12 @@
                                  {img.src}
                                </p>
                                <Input
-                                 placeholder="输入图片描述，例如：儿童在蹦床公园玩耍"
+                                 placeholder="Image description, e.g. Children playing in a trampoline park"
                                  value={altTexts[post.id]?.[img.index] || ''}
                                  onChange={(e) => handleAltChange(post.id, img.index, e.target.value)}
                                />
                                <p className="text-xs text-muted-foreground">
-                                 请简洁描述图片内容，帮助搜索引擎和视障用户理解
+                                 Briefly describe the image for search engines and screen readers
                                </p>
                              </div>
                            </div>
@@ -283,7 +283,7 @@
                              variant="outline"
                              onClick={() => setEditingPost(null)}
                            >
-                             取消
+                             Cancel
                            </Button>
                            <Button
                              onClick={() => saveAltTexts(post)}
@@ -292,12 +292,12 @@
                              {isSaving ? (
                                <>
                                  <Loader2 className="w-4 h-4 mr-2 animate-spin" />
-                                 保存中...
+                                 Saving...
                                </>
                              ) : (
                                <>
                                  <Check className="w-4 h-4 mr-2" />
-                                 保存 Alt 描述
+                                 Save Alt text
                                </>
                              )}
                            </Button>
@@ -317,7 +317,7 @@
            <CardContent className="flex flex-col items-center justify-center py-12">
              <ImageIcon className="w-12 h-12 text-muted-foreground mb-4" />
              <p className="text-muted-foreground text-center">
-               点击"扫描文章"按钮检查缺少 Alt 描述的图片
+               Click "Scan articles" to check for images missing Alt text
              </p>
            </CardContent>
          </Card>

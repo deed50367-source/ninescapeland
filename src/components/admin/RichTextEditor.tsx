@@ -76,7 +76,7 @@ const isHTML = (text: string): boolean => {
 
 type SourceMode = "wysiwyg" | "html" | "markdown";
 
-const RichTextEditor = ({ content, onChange, placeholder = "开始编写内容..." }: RichTextEditorProps) => {
+const RichTextEditor = ({ content, onChange, placeholder = "Start writing..." }: RichTextEditorProps) => {
   const [isGalleryOpen, setIsGalleryOpen] = useState(false);
   const [pendingImageUrl, setPendingImageUrl] = useState<string | null>(null);
   const [imageAlt, setImageAlt] = useState("");
@@ -179,7 +179,7 @@ const RichTextEditor = ({ content, onChange, placeholder = "开始编写内容..
   };
 
   const handleAddLink = () => {
-    const url = window.prompt("输入链接地址:");
+    const url = window.prompt("Enter URL:");
     if (url) {
       editor.chain().focus().setLink({ href: url }).run();
     }
@@ -270,11 +270,11 @@ const RichTextEditor = ({ content, onChange, placeholder = "开始编写内容..
             <Separator orientation="vertical" className="h-6 mx-1" />
 
             {/* Source mode toggles */}
-            <Button type="button" variant="ghost" size="sm" onClick={() => switchToSource("html")} title="HTML 源码模式">
+            <Button type="button" variant="ghost" size="sm" onClick={() => switchToSource("html")} title="HTML source mode">
               <FileCode className="w-4 h-4" />
               <span className="ml-1 text-xs hidden sm:inline">HTML</span>
             </Button>
-            <Button type="button" variant="ghost" size="sm" onClick={() => switchToSource("markdown")} title="Markdown 模式">
+            <Button type="button" variant="ghost" size="sm" onClick={() => switchToSource("markdown")} title="Markdown mode">
               <FileText className="w-4 h-4" />
               <span className="ml-1 text-xs hidden sm:inline">MD</span>
             </Button>
@@ -283,16 +283,16 @@ const RichTextEditor = ({ content, onChange, placeholder = "开始编写内容..
           <>
             <div className="flex items-center gap-2 text-sm font-medium text-muted-foreground">
               <Code2 className="w-4 h-4" />
-              {sourceMode === "html" ? "HTML 源码模式" : "Markdown 模式"}
-              <span className="text-xs">— 粘贴内容后点击「应用」，标题将自动转为 SEO 格式</span>
+              {sourceMode === "html" ? "HTML source mode" : "Markdown mode"}
+              <span className="text-xs">— Paste content and click Apply; headings convert to SEO format</span>
             </div>
             <div className="ml-auto flex gap-1">
               <Button type="button" variant="outline" size="sm" onClick={() => { setSourceMode("wysiwyg"); setSourceCode(""); }}>
-                取消
+                Cancel
               </Button>
               <Button type="button" size="sm" onClick={applySourceCode}>
                 <Eye className="w-4 h-4 mr-1" />
-                应用到编辑器
+                Apply to editor
               </Button>
             </div>
           </>
@@ -308,8 +308,8 @@ const RichTextEditor = ({ content, onChange, placeholder = "开始编写内容..
           onChange={(e) => setSourceCode(e.target.value)}
           placeholder={
             sourceMode === "html"
-              ? "在此粘贴 HTML 代码，例如：\n<h2>标题</h2>\n<p>正文内容...</p>"
-              : "在此粘贴 Markdown 内容，例如：\n## 标题\n\n正文内容...\n\n- 列表项 1\n- 列表项 2"
+              ? "Paste HTML here, e.g.:\n<h2>Title</h2>\n<p>Body...</p>"
+              : "Paste Markdown here, e.g.:\n## Heading\n\nBody text...\n\n- Item 1\n- Item 2"
           }
           className="min-h-[300px] rounded-none border-0 font-mono text-sm resize-y focus-visible:ring-0 focus-visible:ring-offset-0"
         />
@@ -326,7 +326,7 @@ const RichTextEditor = ({ content, onChange, placeholder = "开始编写内容..
       <Dialog open={!!pendingImageUrl} onOpenChange={(open) => !open && handleCancelImage()}>
         <DialogContent className="sm:max-w-md">
           <DialogHeader>
-            <DialogTitle>添加图片描述 (Alt Text)</DialogTitle>
+            <DialogTitle>Add image description (Alt Text)</DialogTitle>
           </DialogHeader>
           <div className="space-y-4">
             {pendingImageUrl && (
@@ -337,25 +337,25 @@ const RichTextEditor = ({ content, onChange, placeholder = "开始编写内容..
               />
             )}
             <div className="space-y-2">
-              <Label htmlFor="alt-text">图片描述 (用于SEO和无障碍访问)</Label>
+              <Label htmlFor="alt-text">Image description (for SEO and accessibility)</Label>
               <Input
                 id="alt-text"
                 value={imageAlt}
                 onChange={(e) => setImageAlt(e.target.value)}
-                placeholder="例如：儿童在蹦床公园玩耍"
+                placeholder="e.g. Children playing in a trampoline park"
                 autoFocus
               />
               <p className="text-xs text-muted-foreground">
-                请简洁描述图片内容，帮助搜索引擎理解图片并为视障用户提供信息
+                Briefly describe the image for search engines and screen readers
               </p>
             </div>
           </div>
           <DialogFooter>
             <Button variant="outline" onClick={handleCancelImage}>
-              取消
+              Cancel
             </Button>
             <Button onClick={handleConfirmImage}>
-              插入图片
+              Insert image
             </Button>
           </DialogFooter>
         </DialogContent>

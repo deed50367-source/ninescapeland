@@ -32,14 +32,14 @@ export type Permission =
   | 'user_management';
 
 export const ALL_PERMISSIONS: { key: Permission; label: string; description: string }[] = [
-  { key: 'backend_access', label: '后台访问', description: '允许访问管理后台' },
-  { key: 'inquiries', label: '询盘管理', description: '查看和管理客户询盘' },
-  { key: 'products', label: '产品管理', description: '管理产品和分类' },
-  { key: 'site_images', label: '配图管理', description: '管理网站配图' },
-  { key: 'gallery', label: '图库管理', description: '管理素材图库' },
-  { key: 'customer_service', label: '客服管理', description: '查看和回复客户消息' },
-  { key: 'blog', label: '博客管理', description: '管理博客文章' },
-  { key: 'user_management', label: '用户管理', description: '管理用户权限（仅管理员）' },
+  { key: 'backend_access', label: 'Admin access', description: 'Allow admin access' },
+  { key: 'inquiries', label: 'Inquiry Management', description: 'View and manage customer inquiries' },
+  { key: 'products', label: 'Product Management', description: 'Manage products and categories' },
+  { key: 'site_images', label: 'Site Images', description: 'Manage site images' },
+  { key: 'gallery', label: 'Gallery Management', description: 'Manage media gallery' },
+  { key: 'customer_service', label: 'Customer Service', description: 'View and reply to customer messages' },
+  { key: 'blog', label: 'Blog Management', description: 'Manage blog articles' },
+  { key: 'user_management', label: 'User Management', description: 'Manage user permissions (admins only)' },
 ];
 
 export const useUserPermissions = (userId?: string) => {

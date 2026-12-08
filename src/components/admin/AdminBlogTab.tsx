@@ -111,7 +111,7 @@ const AdminBlogTab = () => {
 
     if (error) {
       console.error("Error fetching posts:", error);
-      toast.error("获取文章失败");
+      toast.error("Failed to load articles");
     } else {
       setPosts(data || []);
     }
@@ -196,12 +196,12 @@ const AdminBlogTab = () => {
 
   const handleSave = async () => {
     if (!formData.title.trim()) {
-      toast.error("请输入标题");
+      toast.error("Enter a title");
       return;
     }
 
     if (!formData.slug.trim()) {
-      toast.error("请输入Slug");
+      toast.error("Enter a slug");
       return;
     }
 
@@ -240,14 +240,14 @@ const AdminBlogTab = () => {
           .eq("id", editingPost.id);
 
         if (error) throw error;
-        toast.success("文章已更新");
+        toast.success("Article updated");
       } else {
         const { error } = await supabase
           .from("blog_posts")
           .insert(postData);
 
         if (error) throw error;
-        toast.success("文章已创建");
+        toast.success("Article created");
       }
 
       // Store last saved post info for "View Published" button
@@ -262,9 +262,9 @@ const AdminBlogTab = () => {
     } catch (error: any) {
       console.error("Error saving post:", error);
       if (error.code === "23505") {
-        toast.error("Slug已存在，请使用其他名称");
+        toast.error("Slug already exists. Use another name");
       } else {
-        toast.error("保存失败: " + error.message);
+        toast.error("Save failed: " + error.message);
       }
     } finally {
       setIsSaving(false);
@@ -272,7 +272,7 @@ const AdminBlogTab = () => {
   };
 
   const handleDelete = async (post: BlogPost) => {
-    if (!confirm(`确定要删除 "${post.title}" 吗?`)) return;
+    if (!confirm(`Delete "${post.title}"?`)) return;
 
     const { error } = await supabase
       .from("blog_posts")
@@ -280,9 +280,9 @@ const AdminBlogTab = () => {
       .eq("id", post.id);
 
     if (error) {
-      toast.error("删除失败: " + error.message);
+      toast.error("Delete failed: " + error.message);
     } else {
-      toast.success("文章已删除");
+      toast.success("Article deleted");
       fetchPosts();
     }
   };
@@ -299,9 +299,9 @@ const AdminBlogTab = () => {
       .eq("id", post.id);
 
     if (error) {
-      toast.error("操作失败: " + error.message);
+      toast.error("Action failed: " + error.message);
     } else {
-      toast.success(newStatus === "published" ? "文章已保存，正式网站上线处理中" : "文章已下架，正式网站更新处理中");
+      toast.success(newStatus === "published" ? "Article saved; live site release in progress" : "Article unpublished; live site update in progress");
       fetchPosts();
     }
   };
@@ -363,11 +363,11 @@ const AdminBlogTab = () => {
   const getStatusBadge = (status: string) => {
     switch (status) {
       case "published":
-        return <Badge className="bg-success">已发布</Badge>;
+        return <Badge className="bg-success">Published</Badge>;
       case "draft":
-        return <Badge variant="secondary">草稿</Badge>;
+        return <Badge variant="secondary">Draft</Badge>;
       case "archived":
-        return <Badge variant="outline">已归档</Badge>;
+        return <Badge variant="outline">Archived</Badge>;
       default:
         return <Badge variant="outline">{status}</Badge>;
     }
@@ -384,12 +384,12 @@ const AdminBlogTab = () => {
                 <div className="flex items-center gap-3">
                   <ImageIcon className="w-5 h-5 text-amber-600" />
                   <div>
-                    <p className="font-medium text-sm">图片 Alt 属性修复工具</p>
-                    <p className="text-xs text-muted-foreground">扫描并修复缺少 Alt 描述的图片</p>
+                    <p className="font-medium text-sm">Image Alt Fixer</p>
+                    <p className="text-xs text-muted-foreground">Scan and fix images missing Alt text</p>
                   </div>
                 </div>
                 <Badge variant="outline" className="text-xs">
-                  {isAltFixerOpen ? "收起" : "展开"}
+                  {isAltFixerOpen ? "Collapse" : "Expand"}
                 </Badge>
               </div>
             </CardContent>
@@ -408,7 +408,7 @@ const AdminBlogTab = () => {
           <div className="relative flex-1 max-w-sm">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted-foreground" />
             <Input
-              placeholder="搜索文章..."
+              placeholder="Search articles..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="pl-10"
@@ -419,18 +419,18 @@ const AdminBlogTab = () => {
               <SelectValue />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="all">全部状态</SelectItem>
-              <SelectItem value="draft">草稿</SelectItem>
-              <SelectItem value="published">已发布</SelectItem>
-              <SelectItem value="archived">已归档</SelectItem>
+              <SelectItem value="all">All statuses</SelectItem>
+              <SelectItem value="draft">Draft</SelectItem>
+              <SelectItem value="published">Published</SelectItem>
+              <SelectItem value="archived">Archived</SelectItem>
             </SelectContent>
           </Select>
           <Select value={languageFilter} onValueChange={setLanguageFilter}>
             <SelectTrigger className="w-36">
-              <SelectValue placeholder="全部语言" />
+              <SelectValue placeholder="All languages" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="all">全部语言</SelectItem>
+              <SelectItem value="all">All languages</SelectItem>
               {LANGUAGES.map(lang => (
                 <SelectItem key={lang.code} value={lang.code}>
                   {lang.flag} {lang.name}
@@ -440,10 +440,10 @@ const AdminBlogTab = () => {
           </Select>
           <Select value={categoryFilter} onValueChange={setCategoryFilter}>
             <SelectTrigger className="w-40">
-              <SelectValue placeholder="全部分类" />
+              <SelectValue placeholder="All categories" />
             </SelectTrigger>
             <SelectContent>
-              <SelectItem value="all">全部分类</SelectItem>
+              <SelectItem value="all">All categories</SelectItem>
               {CATEGORIES.map(cat => (
                 <SelectItem key={cat.key} value={cat.key}>
                   <div className="flex items-center gap-2">
@@ -457,7 +457,7 @@ const AdminBlogTab = () => {
         </div>
         <Button onClick={() => openEditor()}>
           <Plus className="w-4 h-4 mr-2" />
-          新建文章
+          New article
         </Button>
       </div>
 
@@ -471,7 +471,7 @@ const AdminBlogTab = () => {
           <CardContent className="flex flex-col items-center justify-center py-12">
             <FileText className="w-12 h-12 text-muted-foreground mb-4" />
             <p className="text-muted-foreground">
-              {searchQuery || statusFilter !== "all" ? "未找到匹配的文章" : "暂无文章，点击上方按钮创建"}
+              {searchQuery || statusFilter !== "all" ? "No matching articles" : "No articles. Use the button above to create one"}
             </p>
           </CardContent>
         </Card>
@@ -511,12 +511,12 @@ const AdminBlogTab = () => {
                     <div className="flex items-center gap-4 mt-2 text-xs text-muted-foreground">
                       <span className="flex items-center gap-1">
                         <Calendar className="w-3 h-3" />
-                        创建: {format(new Date(post.created_at), "yyyy-MM-dd HH:mm")}
+                        Created: {format(new Date(post.created_at), "yyyy-MM-dd HH:mm")}
                       </span>
                       {post.published_at && (
                         <span className="flex items-center gap-1">
                           <Send className="w-3 h-3" />
-                          发布: {format(new Date(post.published_at), "yyyy-MM-dd HH:mm")}
+                          Published: {format(new Date(post.published_at), "yyyy-MM-dd HH:mm")}
                         </span>
                       )}
                     </div>
@@ -527,7 +527,7 @@ const AdminBlogTab = () => {
                       variant="ghost"
                       size="icon"
                       onClick={() => handleViewPost(post.slug, post.language)}
-                      title="在新标签页中查看文章"
+                      title="View article in new tab"
                       className={post.status !== "published" ? "opacity-50" : "text-primary hover:text-primary"}
                     >
                       <ExternalLink className="w-4 h-4" />
@@ -537,7 +537,7 @@ const AdminBlogTab = () => {
                       variant="ghost"
                       size="icon"
                       onClick={() => handlePublish(post)}
-                      title={post.status === "published" ? "下架文章" : "发布文章"}
+                      title={post.status === "published" ? "Unpublish article" : "Publish article"}
                     >
                       {post.status === "published" ? (
                         <Eye className="w-4 h-4 text-success" />
@@ -585,7 +585,7 @@ const AdminBlogTab = () => {
         >
           <DialogHeader className="flex flex-row items-center justify-between">
             <DialogTitle>
-              {editingPost ? "编辑文章" : "新建文章"}
+              {editingPost ? "Edit article" : "New article"}
             </DialogTitle>
             <Button variant="ghost" size="icon" className="h-8 w-8" onClick={() => setIsEditorOpen(false)}>
               <X className="h-4 w-4" />
@@ -596,11 +596,11 @@ const AdminBlogTab = () => {
             <TabsList className="grid w-full max-w-md grid-cols-2">
               <TabsTrigger value="content" className="flex items-center gap-2">
                 <FileEdit className="w-4 h-4" />
-                内容编辑
+                Content
               </TabsTrigger>
               <TabsTrigger value="seo" className="flex items-center gap-2">
                 <Settings className="w-4 h-4" />
-                SEO设置
+                SEO settings
               </TabsTrigger>
             </TabsList>
 
@@ -609,16 +609,16 @@ const AdminBlogTab = () => {
                 {/* Basic Info */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="space-y-2">
-                    <Label htmlFor="title">标题 *</Label>
+                    <Label htmlFor="title">Title *</Label>
                     <Input
                       id="title"
                       value={formData.title}
                       onChange={handleTitleChange}
-                      placeholder="文章标题"
+                      placeholder="Article title"
                     />
                   </div>
                   <div className="space-y-2">
-                    <Label htmlFor="title_en">英文标题 (用于生成URL) *</Label>
+                    <Label htmlFor="title_en">English title (used for URL) *</Label>
                     <Input
                       id="title_en"
                       value={formData.title_en}
@@ -631,7 +631,7 @@ const AdminBlogTab = () => {
                 {/* Slug Display */}
                 {creditedBlogAuthor(formData.slug) && (
                   <div className="space-y-2">
-                    <Label htmlFor="article-author">文章作者</Label>
+                    <Label htmlFor="article-author">Author</Label>
                     <Input id="article-author" value={creditedBlogAuthor(formData.slug)} readOnly />
                   </div>
                 )}
@@ -648,13 +648,13 @@ const AdminBlogTab = () => {
                     />
                   </div>
                   <p className="text-xs text-muted-foreground">
-                    输入英文标题后自动生成。<strong>多语言版本请使用相同的 Slug</strong>，前端会根据语言自动切换。
+                    Generated from the English title.<strong>Language versions should use the same slug</strong>; the site switches by language automatically.
                   </p>
                 </div>
 
                 {/* Cover Image */}
                 <div className="space-y-2">
-                  <Label>封面图片</Label>
+                  <Label>Cover image</Label>
                   <div className="flex gap-4 items-start">
                     {formData.cover_image ? (
                       <div className="relative w-40 h-24 rounded-lg overflow-hidden bg-muted">
@@ -684,37 +684,37 @@ const AdminBlogTab = () => {
                       onClick={() => setIsGalleryOpen(true)}
                     >
                       <ImageIcon className="w-4 h-4 mr-2" />
-                      从图库选择
+                      Select from gallery
                     </Button>
                   </div>
                 </div>
 
                 {/* Excerpt */}
                 <div className="space-y-2">
-                  <Label htmlFor="excerpt">摘要</Label>
+                  <Label htmlFor="excerpt">Excerpt</Label>
                   <Textarea
                     id="excerpt"
                     value={formData.excerpt}
                     onChange={(e) => setFormData(prev => ({ ...prev, excerpt: e.target.value }))}
-                    placeholder="文章摘要，用于列表显示..."
+                    placeholder="Article excerpt for list view..."
                     rows={2}
                   />
                 </div>
 
                 {/* Rich Text Content */}
                 <div className="space-y-2">
-                  <Label>文章内容</Label>
+                  <Label>Content</Label>
                   <RichTextEditor
                     content={formData.content}
                     onChange={(html) => setFormData(prev => ({ ...prev, content: html }))}
-                    placeholder="开始编写文章内容..."
+                    placeholder="Start writing the article..."
                   />
                 </div>
 
                 {/* Status, Language and Category */}
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                   <div className="space-y-2">
-                    <Label>状态</Label>
+                    <Label>Status</Label>
                     <Select 
                       value={formData.status} 
                       onValueChange={(value) => setFormData(prev => ({ ...prev, status: value }))}
@@ -723,14 +723,14 @@ const AdminBlogTab = () => {
                         <SelectValue />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="draft">草稿</SelectItem>
-                        <SelectItem value="published">已发布</SelectItem>
-                        <SelectItem value="archived">已归档</SelectItem>
+                        <SelectItem value="draft">Draft</SelectItem>
+                        <SelectItem value="published">Published</SelectItem>
+                        <SelectItem value="archived">Archived</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>
                   <div className="space-y-2">
-                    <Label>发布语言</Label>
+                    <Label>Language</Label>
                     <Select 
                       value={formData.language} 
                       onValueChange={(value) => setFormData(prev => ({ ...prev, language: value }))}
@@ -748,16 +748,16 @@ const AdminBlogTab = () => {
                     </Select>
                   </div>
                   <div className="space-y-2">
-                    <Label>文章分类</Label>
+                    <Label>Article category</Label>
                     <Select 
                       value={formData.category} 
                       onValueChange={(value) => setFormData(prev => ({ ...prev, category: value === "none" ? "" : value }))}
                     >
                       <SelectTrigger>
-                        <SelectValue placeholder="选择分类" />
+                        <SelectValue placeholder="Select category" />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="none">无分类</SelectItem>
+                        <SelectItem value="none">Uncategorized</SelectItem>
                         {CATEGORIES.map(cat => (
                           <SelectItem key={cat.key} value={cat.key}>
                             <div className="flex items-center gap-2">
@@ -769,7 +769,7 @@ const AdminBlogTab = () => {
                       </SelectContent>
                     </Select>
                     <p className="text-xs text-muted-foreground">
-                      分类将用于前端筛选和SEO
+                      Categories are used for front-end filtering and SEO
                     </p>
                   </div>
                 </div>
@@ -779,59 +779,59 @@ const AdminBlogTab = () => {
                 <Card>
                   <CardContent className="pt-6 space-y-4">
                     <div className="space-y-2">
-                      <Label htmlFor="seo_title">SEO标题</Label>
+                      <Label htmlFor="seo_title">SEOTitle</Label>
                       <Input
                         id="seo_title"
                         value={formData.seo_title}
                         onChange={(e) => setFormData(prev => ({ ...prev, seo_title: e.target.value }))}
-                        placeholder="搜索引擎显示的标题（建议60字符内）"
+                        placeholder="Search result title (under 60 characters)"
                         maxLength={70}
                       />
                       <p className="text-xs text-muted-foreground">
-                        {formData.seo_title.length}/70 字符
+                        {formData.seo_title.length}/70  chars
                       </p>
                     </div>
 
                     <div className="space-y-2">
-                      <Label htmlFor="seo_description">SEO描述</Label>
+                      <Label htmlFor="seo_description">SEODescription</Label>
                       <Textarea
                         id="seo_description"
                         value={formData.seo_description}
                         onChange={(e) => setFormData(prev => ({ ...prev, seo_description: e.target.value }))}
-                        placeholder="搜索引擎显示的描述（建议160字符内）"
+                        placeholder="Search result description (under 160 characters)"
                         rows={3}
                         maxLength={200}
                       />
                       <p className="text-xs text-muted-foreground">
-                        {formData.seo_description.length}/200 字符
+                        {formData.seo_description.length}/200  chars
                       </p>
                     </div>
 
                     <div className="space-y-2">
-                      <Label htmlFor="seo_keywords">SEO关键词</Label>
+                      <Label htmlFor="seo_keywords">SEOKeywords</Label>
                       <Input
                         id="seo_keywords"
                         value={formData.seo_keywords}
                         onChange={(e) => setFormData(prev => ({ ...prev, seo_keywords: e.target.value }))}
-                        placeholder="关键词，用英文逗号分隔"
+                        placeholder="Keywords, comma separated"
                       />
                       <p className="text-xs text-muted-foreground">
-                        多个关键词请用英文逗号（,）分隔
+                        Separate keywords with commas (,)
                       </p>
                     </div>
 
                     {/* Preview */}
                     <div className="mt-6 p-4 bg-muted rounded-lg">
-                      <p className="text-sm text-muted-foreground mb-2">搜索结果预览：</p>
+                      <p className="text-sm text-muted-foreground mb-2">Search preview:</p>
                       <div className="space-y-1">
                         <p className="text-primary text-lg hover:underline cursor-pointer truncate">
-                          {formData.seo_title || formData.title || "文章标题"}
+                          {formData.seo_title || formData.title || "Article title"}
                         </p>
                         <p className="text-sm text-success truncate">
                           indoorplaygroundsolution.com/blog/{formData.slug || "article-slug"}
                         </p>
                         <p className="text-sm text-muted-foreground line-clamp-2">
-                          {formData.seo_description || formData.excerpt || "文章描述将显示在这里..."}
+                          {formData.seo_description || formData.excerpt || "Article description appears here..."}
                         </p>
                       </div>
                     </div>
@@ -843,7 +843,7 @@ const AdminBlogTab = () => {
 
           <div className="flex justify-end gap-2 pt-4 border-t">
             <Button variant="outline" onClick={() => setIsEditorOpen(false)}>
-              取消
+              Cancel
             </Button>
             {editingPost && formData.status === "published" && (
               <Button 
@@ -851,12 +851,12 @@ const AdminBlogTab = () => {
                 onClick={() => handleViewPost(formData.slug, formData.language)}
               >
                 <ExternalLink className="w-4 h-4 mr-2" />
-                查看页面
+                View page
               </Button>
             )}
             <Button onClick={handleSave} disabled={isSaving}>
               {isSaving && <Loader2 className="w-4 h-4 mr-2 animate-spin" />}
-              {editingPost ? "保存" : "创建"}
+              {editingPost ? "Save" : "Create"}
             </Button>
           </div>
         </DialogContent>
