@@ -58,7 +58,7 @@ jobs:
           npm run build:static 2>&1 | tee prerender.log
         env:
           PUPPETEER_EXECUTABLE_PATH: ${{ steps.setup-chrome.outputs.chrome-path }}
-          PRERENDER_CONCURRENCY: '8'
+          PRERENDER_CONCURRENCY: '6'
           CMS_RELEASE_INVENTORY: /tmp/cms-release-inventory.json
           # Backend endpoint is configurable so the self-hosted VPS backend can be
           # switched in without a code change. Falls back to the current hosted

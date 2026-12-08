@@ -347,7 +347,7 @@ function startServer() {
   });
 }
 
-async function prerenderRoute(browser, route) {
+async function prerenderRoute(browser, route, attempt = 1) {
   const started = Date.now();
   const page = await browser.newPage();
   page.on('pageerror', error => console.error(`Runtime error on ${route}: ${error.message}`));
@@ -534,11 +534,15 @@ async function prerenderRoute(browser, route) {
     console.log(`     ✅ Saved → ${outputPath.replace(DIST_DIR, "dist")} (${Date.now() - started}ms)`);
     console.log('');
   } catch (err) {
+    console.error(`  ❌ ${route} (attempt ${attempt}) — ${err.message}`);
+    await page.close().catch(() => {});
+    // A loaded CI runner occasionally misses the readiness window on one page; retry
+    // with a fresh tab before failing the whole release. Real route bugs fail all attempts.
+    if (attempt < 3) return prerenderRoute(browser, route, attempt + 1);
     FAILED_ROUTES.push(route);
-    console.error(`  ❌ ${route} — ${err.message}`);
-  } finally {
-    await page.close();
+    return;
   }
+  await page.close().catch(() => {});
 }
 
 async function main() {
