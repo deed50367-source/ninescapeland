@@ -28,7 +28,7 @@
 - Reviewed safety scopes and procurement answers are shared by existing safety/Indonesia routes, homepage and FAQ schemas; standards and testing-provider references never imply possession of a manufacturer certificate, and original content dates remain separate from revision dates.
 - Certification claims on the site stay within the uploaded certificate package scope (EN 1176, CE, trampoline, material fire tests); no ISO, TÜV or ASTM F1918 whole-unit claims without a matching document.
 - Regional investment routes share one reviewed six-language planning template; publish no market size, margin, payback or default customs claims without project evidence, and keep country first in search titles so truncation cannot duplicate them.
-- Weekly planning link inventories combine refresh bundles with unique destination keys so repeated parent relationships do not render duplicate links.
+- Weekly planning links use unique destination keys so repeated parents never duplicate links.
 - Prerender captures require the exact route canonical and locale, not template head markers; any failed capture must fail deployment so fallback homepage metadata cannot reach production.
 - Prerender readiness uses document.title (Helmet does not mark title), route canonical/description and locale/H1.
 - Hostinger releases verify revision, page SEO/content/schema, asset checksums, image delivery (CDN re-encodes), origin sitemap and unknown-URL fallback; keep reports.
@@ -44,4 +44,4 @@
 - Admin copy is English; Visitors = page data (site_page_views); inquiries keep source + staff intent.
 - Hostinger releases ship as one archive unpacked by a single-use token-checked PHP file; per-file FTPS (fallback only) took over an hour.
 - Prerender: steady worker pool, stop on first failure; blog body <h1> renders as <h2> (single-H1 acceptance).
-- Each reviewed blog batch adds a dated content bundle and matrix (slugs, dates, one parent topic) wired into reviewedBlogContent, creditedBlogAuthor and WeeklyBlogLinks, plus prerender, sitemap and a batch test; this keeps author, dates and reciprocal links consistent.
+- Blog batches: dated bundle + matrix wired into reviewedBlogContent, creditedBlogAuthor, WeeklyBlogLinks, prerender, sitemap, test.
