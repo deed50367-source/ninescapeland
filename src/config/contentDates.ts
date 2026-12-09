@@ -84,9 +84,9 @@ export const CONTENT_DATES: Record<string, string> = {
   "/investment-opportunity/indoor-playground-investment-brazil": "2026-12-01",
 
   // Weekly aggregation pages (batch 3)
-  "/hygienic-indoor-playground-for-infants": "2026-08-14",
+  "/hygienic-indoor-playground-for-infants": "2026-12-09",
   "/home-playroom-design-for-toddlers": "2026-08-14",
-  "/safe-indoor-playground-equipment-for-small-spaces": "2026-08-14",
+  "/safe-indoor-playground-equipment-for-small-spaces": "2026-12-09",
   "/accessible-indoor-playground-design-for-disabilities": "2026-08-14",
 
   // Weekly aggregation pages (batch 4)
@@ -130,11 +130,11 @@ export const CONTENT_DATES: Record<string, string> = {
   "/indoor-playground-maintenance-and-cleaning-guide": "2026-11-18",
   "/ninja-warrior-course-for-kids-indoor-playground": "2026-11-11",
   "/indoor-trampoline-park-layout-design": "2026-10-08",
-  "/indoor-playground-cafe-business-model": "2026-10-15",
-  "/restaurant-indoor-playground-layout-design": "2026-10-15",
+  "/indoor-playground-cafe-business-model": "2026-12-09",
+  "/restaurant-indoor-playground-layout-design": "2026-12-09",
   "/commercial-indoor-playground-equipment-for-sale": "2026-10-15",
   "/indoor-playground-franchise-vs-independent": "2026-10-15",
-  "/toddler-soft-play-area-design": "2026-10-15",
+  "/toddler-soft-play-area-design": "2026-12-09",
   "/cooperative-play-equipment-for-schools": "2026-10-22",
   "/how-indoor-playgrounds-improve-child-coordination": "2026-10-22",
   "/small-indoor-playground-business-on-a-budget": "2026-10-22",

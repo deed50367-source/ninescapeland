@@ -1,0 +1,802 @@
+{
+  "toddler-soft-play-area-design": {
+    "slug": "toddler-soft-play-area-design",
+    "title": "Toddler Soft Play Area Design",
+    "metaTitle": "Toddler Soft Play Area Design",
+    "metaDescription": "Plan commercial toddler soft play with separate entries, caregiver sightlines, low activities and a site-specific equipment brief.",
+    "publishedDate": "2026-10-15",
+    "kicker": "Commercial Play · Site-Specific Planning",
+    "intro": "Toddler soft play is a dedicated commercial zone for younger users, not spare floor space beside a fast slide. This guide focuses on equipment selection and separating routes for mixed-age families; the infant hygiene guide covers cleaning and crawling-area operation.",
+    "answerQuestion": "How should a venue separate toddler soft play from older-child attractions?",
+    "answer": "Give the toddler zone a distinct boundary and controlled entry, then keep slide exits and faster through-routes outside it. Choose low activities from their stated intended-use instructions and retain a caregiver view of entries and play surfaces. Neither age labels nor a padded finish alone establish suitability for every child.",
+    "frameworkTitle": "Planning Decisions Before Equipment Selection",
+    "framework": [
+      {
+        "title": "Define the intended users",
+        "desc": "Record the age range and abilities the zone is intended to serve. Do not assume every child of the same age uses the same equipment; review the manufacturer instructions and operator admission policy."
+      },
+      {
+        "title": "Separate the routes",
+        "desc": "Draw older-child movement, slide exits and the toddler entry separately. Avoid placing the zone in a shortcut between larger attractions or alongside an unprotected landing."
+      },
+      {
+        "title": "Plan caregiver access",
+        "desc": "Locate seating and an adult access route with a clear view into the enclosure. A shared view does not replace the operator supervision plan or allow one adult to supervise every sibling automatically."
+      },
+      {
+        "title": "Specify the actual assembly",
+        "desc": "Agree the floor, boundary, gates, padding and activities together. Ask for component instructions, fixing details and relevant documents for the quoted configuration."
+      }
+    ],
+    "equipmentTitle": "Equipment and Layout Brief",
+    "equipment": [
+      {
+        "title": "Low soft play shapes",
+        "desc": "Compare ramps, steps and blocks by intended users, stability and cleaning access rather than colour alone."
+      },
+      {
+        "title": "Ground-level activity panels",
+        "desc": "Position activities where the intended users and accompanying adults can reach them without crossing active routes."
+      },
+      {
+        "title": "Boundary and entry",
+        "desc": "Choose a visible enclosure and entry arrangement that controls older-child traffic without obstructing escape or accessible circulation."
+      },
+      {
+        "title": "Surfacing and access",
+        "desc": "Match the surface to the activities and installation instructions; reserve space for adults to assist, inspect and clean."
+      }
+    ],
+    "columns": [
+      "Decision",
+      "Dedicated toddler zone",
+      "Shared mixed-age floor",
+      "Buyer verification"
+    ],
+    "rows": [
+      [
+        "Entry",
+        "Separate controlled approach",
+        "Older children pass through",
+        "Route drawing and gate details"
+      ],
+      [
+        "Activities",
+        "Selected for intended younger users",
+        "Different speeds share space",
+        "Component intended-use instructions"
+      ],
+      [
+        "Caregiver view",
+        "Seats face the zone and entry",
+        "View may be blocked",
+        "Sightline review from actual seats"
+      ],
+      [
+        "Expansion",
+        "Reviewed with the original component system",
+        "Extra activities added ad hoc",
+        "Updated drawing and assembly review"
+      ]
+    ],
+    "tableTitle": "Buyer Decision Matrix",
+    "tableNote": "No universal floor ratio, ceiling height, capacity, staffing level or return is implied. Confirm drawings, component instructions and local requirements for the actual site.",
+    "faq": [
+      {
+        "title": "Is a toddler zone the same as an infant zone?",
+        "desc": "No. Crawling-space needs and equipment intended for toddlers may differ. Define the users and admission policy instead of treating a broad age label as approval."
+      },
+      {
+        "title": "Can toddlers and older siblings play together?",
+        "desc": "The operator must decide permitted use from the equipment instructions and supervision plan. Design nearby but distinct routes rather than advertising unrestricted mixed-age access."
+      },
+      {
+        "title": "How much area is required?",
+        "desc": "There is no single minimum for all layouts. Allow for equipment, access, surfacing, boundaries, caregiver circulation and local escape requirements before setting the footprint."
+      },
+      {
+        "title": "What should be included in a quotation?",
+        "desc": "Request a measured layout, activity list, boundary and floor scope, installation instructions and documents matching the quoted components."
+      }
+    ],
+    "imageAlt": "Toddler Soft Play Area Design — illustrative 3D equipment reference",
+    "captions": [
+      "Illustrative equipment configuration; not a completed venue.",
+      "Soft play and material reference; layout must be reviewed.",
+      "Contained play structure reference; no capacity implied."
+    ],
+    "ui": {
+      "home": "Home",
+      "products": "Products",
+      "design": "Request a 3D Design Discussion",
+      "whatsapp": "Chat on WhatsApp",
+      "compare": "Compare Options",
+      "gallery": "Design References",
+      "relatedTitle": "Related Planning Guides",
+      "faqTitle": "Buyer Questions",
+      "sourcesTitle": "Sources & Scope",
+      "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement recommendations on this page are planning guidance; obtain a project-specific review.",
+      "updated": "Updated December 9, 2026",
+      "author": "NinescapeLand · Commercial Play Planning",
+      "imageNote": "Images are illustrative 3D concept renders of possible configurations, not completed customer projects or compliance evidence.",
+      "inquiryIntro": "Send measured site drawings, intended users, operating model and country for a project-specific equipment discussion."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Commercial Soft Play Equipment"
+      },
+      {
+        "slug": "indoor-playground-cafe-business-model",
+        "label": "Play Café Business Planning"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Public Playground Safety Handbook",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/Playground-Handbook",
+        "note": "US public-playground guidance on intended users, separation and hazards. It is not an infant admission policy or certification of soft contained equipment."
+      },
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://www.astm.org/f1918-21.html",
+        "note": "Standard scope reference, not a claim that the proposed complete installation holds an ASTM certificate. Confirm applicable edition and project documents."
+      },
+      {
+        "label": "Guide to the ADA Accessibility Standards — Play Areas",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "US accessibility guidance; confirm applicability and local requirements. The Access Board does not certify products."
+      }
+    ],
+    "checklistTitle": "Information Needed for a Project Quotation",
+    "checklist": [
+      "Intended users and proposed admission policy.",
+      "Site dimensions, columns, doors and adjacent slide exits.",
+      "Caregiver seating, access and staff observation positions.",
+      "Activity preferences, flooring scope and destination country."
+    ]
+  },
+  "hygienic-indoor-playground-for-infants": {
+    "slug": "hygienic-indoor-playground-for-infants",
+    "title": "Infant Indoor Play Area Hygiene Planning",
+    "metaTitle": "Infant Indoor Play Area Hygiene Planning",
+    "metaDescription": "Plan a commercial infant play area with cleanable surfaces, protected crawling routes and a documented cleaning handover; avoid blanket age approvals.",
+    "publishedDate": "2026-08-14",
+    "kicker": "Commercial Play · Site-Specific Planning",
+    "intro": "An infant play-area brief should make cleaning and protected crawling space practical. This is equipment and operation planning for venue owners, not medical advice or a statement that an eight-month-old can use any indoor playground.",
+    "answerQuestion": "Is eight months too young for an indoor playground?",
+    "answer": "Age alone cannot answer this. The venue admission policy, the specific equipment intended-use instructions and the child’s needs all matter. For buyers, the practical response is a protected ground-level space with caregiver access and a documented cleaning routine, rather than a promise that all infant visitors can use shared slides, ball pools or climbing structures.",
+    "frameworkTitle": "Planning Decisions Before Equipment Selection",
+    "framework": [
+      {
+        "title": "Define the admission scope",
+        "desc": "State which activities are offered to infants and which are excluded. Keep questions about an individual child with the caregiver and an appropriate healthcare professional when needed."
+      },
+      {
+        "title": "Keep crawling routes protected",
+        "desc": "Separate crawling surfaces from shoes, faster users and slide exits. Plan caregiver circulation, storage and changing facilities without placing them inside the activity route."
+      },
+      {
+        "title": "Verify cleanability by component",
+        "desc": "Ask about seams, removable parts, drying and approved products. Do not assume antimicrobial performance, machine washing or chemical tolerance from a generic PVC or foam description."
+      },
+      {
+        "title": "Document the cleaning handover",
+        "desc": "List cleaning, sanitizing and disinfecting tasks separately, including product label instructions, contact time, drying and when an area must close. Keep records and inspect damaged surfaces."
+      }
+    ],
+    "equipmentTitle": "Equipment and Layout Brief",
+    "equipment": [
+      {
+        "title": "Ground-level mats",
+        "desc": "Specify the actual surface, joints, edge transitions and access for inspection and drying."
+      },
+      {
+        "title": "Low activity pieces",
+        "desc": "Choose only items whose intended use matches the planned users. Remove items that cannot be inspected or cleaned adequately."
+      },
+      {
+        "title": "Boundary and shoe storage",
+        "desc": "Keep shoe handling and stored belongings outside crawling routes without obstructing entry or escape."
+      },
+      {
+        "title": "Cleaning and drying access",
+        "desc": "Provide access to removable pieces and secure product storage; agree how an area is isolated while cleaning is in progress."
+      }
+    ],
+    "columns": [
+      "Topic",
+      "Documented component check",
+      "Unsupported shortcut",
+      "What to obtain"
+    ],
+    "rows": [
+      [
+        "Surface",
+        "Material and seam information",
+        "Antimicrobial by appearance",
+        "Product specification"
+      ],
+      [
+        "Chemical",
+        "Both label and material instructions",
+        "Any alcohol or chlorine wipe",
+        "Written compatibility guidance"
+      ],
+      [
+        "Washing",
+        "Approved removal and drying method",
+        "Every cover machine-washable",
+        "Component care instructions"
+      ],
+      [
+        "Reopening",
+        "Label contact time and complete drying",
+        "Never close the play area",
+        "Operator reopening checklist"
+      ]
+    ],
+    "tableTitle": "Buyer Decision Matrix",
+    "tableNote": "No universal floor ratio, ceiling height, capacity, staffing level or return is implied. Confirm drawings, component instructions and local requirements for the actual site.",
+    "faq": [
+      {
+        "title": "Does soft padding prove infant suitability?",
+        "desc": "No. The activity, intended-use instructions, entry rules and caregiver supervision must also be reviewed."
+      },
+      {
+        "title": "Can every cover be washed at the same temperature?",
+        "desc": "No. Follow the instructions for the actual cover and filling; do not apply a universal washing temperature."
+      },
+      {
+        "title": "Can a ball pool be advertised as suitable for all babies?",
+        "desc": "No. Confirm intended users and the component instructions, inspection and cleaning method before including one in an infant-area proposal."
+      },
+      {
+        "title": "Do cleanable surfaces replace hygiene routines?",
+        "desc": "No. Surfaces need appropriate inspection, cleaning and drying. Cleaning products must be used as labelled and compatible with the equipment."
+      }
+    ],
+    "imageAlt": "Infant Indoor Play Area Hygiene Planning — illustrative 3D equipment reference",
+    "captions": [
+      "Illustrative equipment configuration; not a completed venue.",
+      "Soft play and material reference; layout must be reviewed.",
+      "Contained play structure reference; no capacity implied."
+    ],
+    "ui": {
+      "home": "Home",
+      "products": "Products",
+      "design": "Request a 3D Design Discussion",
+      "whatsapp": "Chat on WhatsApp",
+      "compare": "Compare Options",
+      "gallery": "Design References",
+      "relatedTitle": "Related Planning Guides",
+      "faqTitle": "Buyer Questions",
+      "sourcesTitle": "Sources & Scope",
+      "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement recommendations on this page are planning guidance; obtain a project-specific review.",
+      "updated": "Updated December 9, 2026",
+      "author": "NinescapeLand · Commercial Play Planning",
+      "imageNote": "Images are illustrative 3D concept renders of possible configurations, not completed customer projects or compliance evidence.",
+      "inquiryIntro": "Send measured site drawings, intended users, operating model and country for a project-specific equipment discussion."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Commercial Soft Play Equipment"
+      },
+      {
+        "slug": "indoor-playground-maintenance-and-cleaning-guide",
+        "label": "Maintenance and Cleaning Guide"
+      }
+    ],
+    "sources": [
+      {
+        "label": "How To Clean and Disinfect Early Care and Education Settings",
+        "publisher": "Centers for Disease Control and Prevention",
+        "url": "https://cdc.gov/hygiene/about/how-to-clean-and-disinfect-early-care-and-education-settings.html",
+        "note": "Guidance for early-care settings, not approval of a cleaning chemical for a particular equipment material. Follow both product labels and equipment instructions."
+      },
+      {
+        "label": "Public Playground Safety Handbook",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/Playground-Handbook",
+        "note": "US public-playground guidance on intended users, separation and hazards. It is not an infant admission policy or certification of soft contained equipment."
+      },
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://www.astm.org/f1918-21.html",
+        "note": "Standard scope reference, not a claim that the proposed complete installation holds an ASTM certificate. Confirm applicable edition and project documents."
+      }
+    ],
+    "checklistTitle": "Information Needed for a Project Quotation",
+    "checklist": [
+      "Planned infant activities and excluded equipment.",
+      "Crawling surface, caregiver route and shoe-storage layout.",
+      "Component cleaning, drying and inspection requirements.",
+      "Operator cleaning responsibilities and destination country."
+    ]
+  },
+  "safe-indoor-playground-equipment-for-small-spaces": {
+    "slug": "safe-indoor-playground-equipment-for-small-spaces",
+    "title": "Small-Space Indoor Playground Equipment",
+    "metaTitle": "Small-Space Indoor Playground Equipment",
+    "metaDescription": "Compare compact commercial play options using measured ceiling clearance, access, slide exits and local occupancy review before ordering.",
+    "publishedDate": "2026-08-14",
+    "kicker": "Commercial Play · Site-Specific Planning",
+    "intro": "A small commercial site needs a measured equipment brief, not compressed safety space. This guide covers constrained footprints and low ceilings; the jungle-gym guide covers the structure itself and the budget guide covers expenditure planning.",
+    "answerQuestion": "What equipment fits a low-ceiling commercial indoor playground?",
+    "answer": "Measure the lowest obstructions, not just the room height. Start with ground-level or low activities and add raised elements only after the complete drawing is reviewed for access, component clearances, flooring and escape routes. A generic ceiling figure cannot justify two or three levels, and a smaller site does not permit reduced safety space.",
+    "frameworkTitle": "Planning Decisions Before Equipment Selection",
+    "framework": [
+      {
+        "title": "Survey the constrained envelope",
+        "desc": "Record beams, ducts, lights, sprinklers, doors and columns with measured heights. Identify access and service areas before selecting a structure."
+      },
+      {
+        "title": "Reserve non-play space first",
+        "desc": "Keep circulation, inspection access, entry and escape routes in the layout. Do not shrink slide exits or surfacing to make a catalogue product fit."
+      },
+      {
+        "title": "Compare low and raised options",
+        "desc": "Review ground-level soft play, wall activities and contained structures separately. The number of levels depends on the actual assembly and clearances, not a universal minimum ceiling height."
+      },
+      {
+        "title": "Review occupancy separately",
+        "desc": "Equipment recommendations are not a building occupancy approval. Confirm the local building and fire review and the operator supervision plan before setting admission numbers."
+      }
+    ],
+    "equipmentTitle": "Equipment and Layout Brief",
+    "equipment": [
+      {
+        "title": "Ground-level soft play",
+        "desc": "Provides an option to compare where height is limited; intended users and surfacing still need review."
+      },
+      {
+        "title": "Wall activity panels",
+        "desc": "Check fixing, projections, access and nearby circulation. Wall mounting is not automatically free of floor-space requirements."
+      },
+      {
+        "title": "Compact contained structure",
+        "desc": "Specify complete dimensions, exits, adult access and installation scope before deciding on raised levels."
+      },
+      {
+        "title": "Separate younger-user corner",
+        "desc": "Review whether a distinct entry, boundary and caregiver route can fit without compromising circulation."
+      }
+    ],
+    "columns": [
+      "Constraint",
+      "Ground-level option",
+      "Raised structure option",
+      "Decision evidence"
+    ],
+    "rows": [
+      [
+        "Clear height",
+        "Review activity-specific space",
+        "Review every level and roof enclosure",
+        "Measured elevation"
+      ],
+      [
+        "Circulation",
+        "Reserve access around activities",
+        "Reserve entries and staff access",
+        "Layout with escape routes"
+      ],
+      [
+        "Slide exit",
+        "Include if a slide is proposed",
+        "Cannot be shortened to fit",
+        "Component clearance instructions"
+      ],
+      [
+        "Capacity",
+        "Set by reviewed use and local limits",
+        "Not derived from area alone",
+        "Local occupancy and operating review"
+      ]
+    ],
+    "tableTitle": "Buyer Decision Matrix",
+    "tableNote": "No universal floor ratio, ceiling height, capacity, staffing level or return is implied. Confirm drawings, component instructions and local requirements for the actual site.",
+    "faq": [
+      {
+        "title": "Is there a universal minimum ceiling height?",
+        "desc": "No. The proposed activity, assembly and local requirements determine the clearance needed. Submit measured obstructions for review."
+      },
+      {
+        "title": "Can a small venue use smaller safety zones?",
+        "desc": "Not merely because space is limited. Required clearances and surfacing must be retained for the proposed equipment."
+      },
+      {
+        "title": "How many children fit in a small venue?",
+        "desc": "Do not use floor area alone to answer. Building occupancy, configuration, intended users and supervision must be reviewed."
+      },
+      {
+        "title": "Can the layout expand later?",
+        "desc": "Expansion requires the original drawings, component compatibility and a new site review. Do not assume bolt-on additions fit every system."
+      }
+    ],
+    "imageAlt": "Small-Space Indoor Playground Equipment — illustrative 3D equipment reference",
+    "captions": [
+      "Illustrative equipment configuration; not a completed venue.",
+      "Soft play and material reference; layout must be reviewed.",
+      "Contained play structure reference; no capacity implied."
+    ],
+    "ui": {
+      "home": "Home",
+      "products": "Products",
+      "design": "Request a 3D Design Discussion",
+      "whatsapp": "Chat on WhatsApp",
+      "compare": "Compare Options",
+      "gallery": "Design References",
+      "relatedTitle": "Related Planning Guides",
+      "faqTitle": "Buyer Questions",
+      "sourcesTitle": "Sources & Scope",
+      "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement recommendations on this page are planning guidance; obtain a project-specific review.",
+      "updated": "Updated December 9, 2026",
+      "author": "NinescapeLand · Commercial Play Planning",
+      "imageNote": "Images are illustrative 3D concept renders of possible configurations, not completed customer projects or compliance evidence.",
+      "inquiryIntro": "Send measured site drawings, intended users, operating model and country for a project-specific equipment discussion."
+    },
+    "parents": [
+      {
+        "slug": "products/indoor-playground",
+        "label": "Indoor Playground Equipment"
+      },
+      {
+        "slug": "commercial-indoor-jungle-gym-equipment",
+        "label": "Commercial Jungle Gym Selection"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://www.astm.org/f1918-21.html",
+        "note": "Standard scope reference, not a claim that the proposed complete installation holds an ASTM certificate. Confirm applicable edition and project documents."
+      },
+      {
+        "label": "Guide to the ADA Accessibility Standards — Play Areas",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "US accessibility guidance; confirm applicability and local requirements. The Access Board does not certify products."
+      },
+      {
+        "label": "Public Playground Safety Handbook",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/Playground-Handbook",
+        "note": "US public-playground guidance on intended users, separation and hazards. It is not an infant admission policy or certification of soft contained equipment."
+      }
+    ],
+    "checklistTitle": "Information Needed for a Project Quotation",
+    "checklist": [
+      "Measured plan and lowest obstruction heights.",
+      "Doors, columns, escape routes and building constraints.",
+      "Intended activities, users and adult access.",
+      "Current equipment drawings if an extension is proposed."
+    ]
+  },
+  "restaurant-indoor-playground-layout-design": {
+    "slug": "restaurant-indoor-playground-layout-design",
+    "title": "Restaurant Indoor Playground Layout",
+    "metaTitle": "Restaurant Indoor Playground Layout",
+    "metaDescription": "Plan restaurant play equipment around dining sightlines, food-service routes, controlled entries and site-specific access instead of fixed floor ratios.",
+    "publishedDate": "2026-10-15",
+    "kicker": "Commercial Play · Site-Specific Planning",
+    "intro": "A restaurant play area is an equipment and circulation decision inside a working food-service venue. Its scope differs from a ticketed play café: protect meal service and review what space remains for play rather than assuming an increase in spend or visit length.",
+    "answerQuestion": "Where should indoor playground equipment be placed in a restaurant?",
+    "answer": "Compare locations against the actual kitchen-to-table routes, family seating views, entrances and escape paths. Keep play entries and slide exits away from service traffic. A seat count, fixed floor percentage or generic kitchen buffer does not establish a suitable location; review the equipment and food-service layout together.",
+    "frameworkTitle": "Planning Decisions Before Equipment Selection",
+    "framework": [
+      {
+        "title": "Map meal-service routes",
+        "desc": "Mark kitchen doors, serving routes, queues, clearing stations and hot-food movement. Compare the proposed play entry against these paths."
+      },
+      {
+        "title": "Review real seated views",
+        "desc": "Check the entry and active areas from family seating, including columns and furniture. A view from a table does not replace adult supervision."
+      },
+      {
+        "title": "Select restrained activities",
+        "desc": "Compare activities by intended users, exits, access, noise sources and cleaning needs. Avoid placing a fast exit into dining circulation."
+      },
+      {
+        "title": "Coordinate local reviews",
+        "desc": "Review food-service separation, accessible routes, building/fire requirements and equipment instructions with the relevant local professionals before ordering."
+      }
+    ],
+    "equipmentTitle": "Equipment and Layout Brief",
+    "equipment": [
+      {
+        "title": "Contained play unit",
+        "desc": "Compare the entry, exit and staff-access arrangement with the restaurant service plan."
+      },
+      {
+        "title": "Low soft play option",
+        "desc": "Consider where a low configuration preserves seated views; define intended users and supervision."
+      },
+      {
+        "title": "Boundary and gate",
+        "desc": "Control movement between dining and play without blocking escape or accessible circulation."
+      },
+      {
+        "title": "Flooring and care access",
+        "desc": "Specify transitions, cleaning access and how staff isolate a damaged or wet area."
+      }
+    ],
+    "columns": [
+      "Location test",
+      "Potentially workable",
+      "Needs redesign",
+      "Evidence"
+    ],
+    "rows": [
+      [
+        "Service routes",
+        "Play approach separated from service",
+        "Entry crosses meal delivery",
+        "Combined route drawing"
+      ],
+      [
+        "Family view",
+        "Views reviewed from actual seats",
+        "Columns or partitions hide entry",
+        "Seated sightline review"
+      ],
+      [
+        "Exit",
+        "Landing kept outside dining traffic",
+        "Children exit into aisles",
+        "Assembly and exit drawing"
+      ],
+      [
+        "Food handling",
+        "Local separation review completed",
+        "Equipment chosen before service plan",
+        "Food-service and building review"
+      ]
+    ],
+    "tableTitle": "Buyer Decision Matrix",
+    "tableNote": "No universal floor ratio, ceiling height, capacity, staffing level or return is implied. Confirm drawings, component instructions and local requirements for the actual site.",
+    "faq": [
+      {
+        "title": "How much restaurant floor should be allocated to play?",
+        "desc": "There is no universal percentage. Reserve dining, service, accessibility and escape space, then review the remaining equipment envelope."
+      },
+      {
+        "title": "Does a visible play area mean parents can stop supervising?",
+        "desc": "No. The operator must communicate supervision expectations and equipment instructions; sightlines support rather than replace supervision."
+      },
+      {
+        "title": "Can the equipment guarantee higher restaurant revenue?",
+        "desc": "No. Sales depend on the operating model, local demand and costs. Compare the equipment scope without a revenue promise."
+      },
+      {
+        "title": "What should a layout request include?",
+        "desc": "Send the dining and kitchen plan, service routes, columns, clear height, proposed users and local review requirements."
+      }
+    ],
+    "imageAlt": "Restaurant Indoor Playground Layout — illustrative 3D equipment reference",
+    "captions": [
+      "Illustrative equipment configuration; not a completed venue.",
+      "Soft play and material reference; layout must be reviewed.",
+      "Contained play structure reference; no capacity implied."
+    ],
+    "ui": {
+      "home": "Home",
+      "products": "Products",
+      "design": "Request a 3D Design Discussion",
+      "whatsapp": "Chat on WhatsApp",
+      "compare": "Compare Options",
+      "gallery": "Design References",
+      "relatedTitle": "Related Planning Guides",
+      "faqTitle": "Buyer Questions",
+      "sourcesTitle": "Sources & Scope",
+      "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement recommendations on this page are planning guidance; obtain a project-specific review.",
+      "updated": "Updated December 9, 2026",
+      "author": "NinescapeLand · Commercial Play Planning",
+      "imageNote": "Images are illustrative 3D concept renders of possible configurations, not completed customer projects or compliance evidence.",
+      "inquiryIntro": "Send measured site drawings, intended users, operating model and country for a project-specific equipment discussion."
+    },
+    "parents": [
+      {
+        "slug": "products/indoor-playground",
+        "label": "Indoor Playground Equipment"
+      },
+      {
+        "slug": "indoor-playground-cafe-business-model",
+        "label": "Play Café Business Planning"
+      }
+    ],
+    "sources": [
+      {
+        "label": "FDA Food Code",
+        "publisher": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/food/retail-food-protection/fda-food-code",
+        "note": "US model food-service code. Local adoption and the venue food-service plan require separate review."
+      },
+      {
+        "label": "Guide to the ADA Accessibility Standards — Play Areas",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "US accessibility guidance; confirm applicability and local requirements. The Access Board does not certify products."
+      },
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://www.astm.org/f1918-21.html",
+        "note": "Standard scope reference, not a claim that the proposed complete installation holds an ASTM certificate. Confirm applicable edition and project documents."
+      }
+    ],
+    "checklistTitle": "Information Needed for a Project Quotation",
+    "checklist": [
+      "Dining and kitchen floor plan with serving routes.",
+      "Family seating, entry, exits and clear heights.",
+      "Intended users and operator supervision responsibilities.",
+      "Food-service, building and fire review requirements."
+    ]
+  },
+  "indoor-playground-cafe-business-model": {
+    "slug": "indoor-playground-cafe-business-model",
+    "title": "Indoor Playground Café Business Planning",
+    "metaTitle": "Indoor Playground Café Business Planning",
+    "metaDescription": "Compare play café operating models, seating, age focus, cleaning access and itemized equipment scope without assumed margins or floor ratios.",
+    "publishedDate": "2026-10-15",
+    "kicker": "Commercial Play · Site-Specific Planning",
+    "intro": "A play café combines an equipment project with a hospitality operating plan. This guide compares decisions and purchasing scope, not expected revenue. The restaurant guide handles service-route placement; this page focuses on admission, intended users and the balance of operating needs.",
+    "answerQuestion": "How should an investor choose a play café model before buying equipment?",
+    "answer": "Define the intended families and admission model first, then draw play, seating, food service, storage and cleaning access on the measured site plan. Compare equipment and operating costs separately using local inputs. A generic play-to-seating ratio or an assumed party margin is not a business forecast.",
+    "frameworkTitle": "Planning Decisions Before Equipment Selection",
+    "framework": [
+      {
+        "title": "Define users and admission",
+        "desc": "Choose the intended age focus and whether access is timed, separately charged or attached to another service. State caregiver and sibling rules without copying another venue policy."
+      },
+      {
+        "title": "Allocate the whole site",
+        "desc": "Map seating, counter, toilets, storage, play and access together. Check entry queues, strollers and cleaning movement rather than choosing a fixed play percentage."
+      },
+      {
+        "title": "Build a local operating worksheet",
+        "desc": "Separate equipment and installation from rent, payroll, food service, maintenance and other local costs. Test scenarios using your own evidence; do not treat them as promised returns."
+      },
+      {
+        "title": "Compare an itemized scope",
+        "desc": "Request drawings and separate lines for structure, soft play, boundaries, floor, installation and spare parts. Keep hospitality fit-out and local approvals distinct from equipment supply."
+      }
+    ],
+    "equipmentTitle": "Equipment and Layout Brief",
+    "equipment": [
+      {
+        "title": "Younger-user soft play",
+        "desc": "Compare a dedicated low zone with caregiver access and a stated intended-use scope."
+      },
+      {
+        "title": "Contained family play",
+        "desc": "Review the user mix, structure exits and supervision needs before selecting multiple levels."
+      },
+      {
+        "title": "Role-play activities",
+        "desc": "Consider role-play equipment within the space and operating brief; a theme alone does not guarantee longer visits."
+      },
+      {
+        "title": "Boundary, flooring and storage",
+        "desc": "Include these operational items in the equipment scope instead of treating them as later additions."
+      }
+    ],
+    "columns": [
+      "Model",
+      "Planning focus",
+      "Operating inputs",
+      "Equipment question"
+    ],
+    "rows": [
+      [
+        "Timed play plus café",
+        "Admission and seating coordination",
+        "Local prices and session demand",
+        "How do entry queues reach play?"
+      ],
+      [
+        "Hospitality with play",
+        "Service and family views",
+        "Local food-service costs and policy",
+        "Does play avoid serving routes?"
+      ],
+      [
+        "Play with private bookings",
+        "Separate shared and booked access",
+        "Local booking demand and staffing",
+        "Can shared routes remain usable?"
+      ],
+      [
+        "Younger-user focus",
+        "Caregiver access and low activities",
+        "Local family demand and admission rules",
+        "Can younger routes stay separated?"
+      ]
+    ],
+    "tableTitle": "Buyer Decision Matrix",
+    "tableNote": "No universal floor ratio, ceiling height, capacity, staffing level or return is implied. Confirm drawings, component instructions and local requirements for the actual site.",
+    "faq": [
+      {
+        "title": "Is there a standard play-to-seating ratio?",
+        "desc": "No. The site, intended users, admission model, food service and local access requirements determine the allocation."
+      },
+      {
+        "title": "Should a play café offer free entry or timed admission?",
+        "desc": "Compare the local demand, costs and operational capacity for each. This page does not prescribe pricing or guarantee that either model is profitable."
+      },
+      {
+        "title": "Can one parent supervise children in different zones?",
+        "desc": "Do not assume that from a shared sightline. Set operator rules from the equipment use and supervision plan and communicate them before admission."
+      },
+      {
+        "title": "Does the equipment quotation include the entire café opening cost?",
+        "desc": "Not unless the agreed scope explicitly does so. Ask which installation, hospitality fit-out, freight and local approvals are included or excluded."
+      }
+    ],
+    "imageAlt": "Indoor Playground Café Business Planning — illustrative 3D equipment reference",
+    "captions": [
+      "Illustrative equipment configuration; not a completed venue.",
+      "Soft play and material reference; layout must be reviewed.",
+      "Contained play structure reference; no capacity implied."
+    ],
+    "ui": {
+      "home": "Home",
+      "products": "Products",
+      "design": "Request a 3D Design Discussion",
+      "whatsapp": "Chat on WhatsApp",
+      "compare": "Compare Options",
+      "gallery": "Design References",
+      "relatedTitle": "Related Planning Guides",
+      "faqTitle": "Buyer Questions",
+      "sourcesTitle": "Sources & Scope",
+      "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement recommendations on this page are planning guidance; obtain a project-specific review.",
+      "updated": "Updated December 9, 2026",
+      "author": "NinescapeLand · Commercial Play Planning",
+      "imageNote": "Images are illustrative 3D concept renders of possible configurations, not completed customer projects or compliance evidence.",
+      "inquiryIntro": "Send measured site drawings, intended users, operating model and country for a project-specific equipment discussion."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Commercial Soft Play Equipment"
+      },
+      {
+        "slug": "small-indoor-playground-business-on-a-budget",
+        "label": "Small Venue Budget Planning"
+      }
+    ],
+    "sources": [
+      {
+        "label": "FDA Food Code",
+        "publisher": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/food/retail-food-protection/fda-food-code",
+        "note": "US model food-service code. Local adoption and the venue food-service plan require separate review."
+      },
+      {
+        "label": "Guide to the ADA Accessibility Standards — Play Areas",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "US accessibility guidance; confirm applicability and local requirements. The Access Board does not certify products."
+      },
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://www.astm.org/f1918-21.html",
+        "note": "Standard scope reference, not a claim that the proposed complete installation holds an ASTM certificate. Confirm applicable edition and project documents."
+      }
+    ],
+    "checklistTitle": "Information Needed for a Project Quotation",
+    "checklist": [
+      "Measured site plan including hospitality and storage areas.",
+      "Intended age focus, caregiver rules and admission model.",
+      "Local operating-cost inputs kept separate from equipment.",
+      "Itemized supply, installation and local-review scope."
+    ]
+  }
+}

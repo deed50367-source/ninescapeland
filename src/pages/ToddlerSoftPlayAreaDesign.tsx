@@ -1,2 +1,5 @@
-import WeeklyAggregationPageB11 from "./WeeklyAggregationPageB11";
-export default function ToddlerSoftPlayAreaDesign() { return <WeeklyAggregationPageB11 pageKey="toddler" />; }
+import WeeklyAggregationPageB18 from "./WeeklyAggregationPageB18";
+
+export default function ToddlerSoftPlayAreaDesign() {
+  return <WeeklyAggregationPageB18 slug="toddler-soft-play-area-design" />;
+}

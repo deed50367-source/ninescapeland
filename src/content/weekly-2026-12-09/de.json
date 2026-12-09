@@ -1,0 +1,802 @@
+{
+  "toddler-soft-play-area-design": {
+    "slug": "toddler-soft-play-area-design",
+    "title": "Entwurf für Kleinkind-Softplay-Bereiche",
+    "metaTitle": "Entwurf für Kleinkind-Softplay-Bereiche",
+    "metaDescription": "Planen Sie kommerzielle Kleinkind-Softplay-Bereiche mit separaten Zugängen, Sichtlinien für Betreuer, niedrigen Aktivitäten und einer standortspezifischen Ausstattung.",
+    "publishedDate": "2026-10-15",
+    "kicker": "Kommerzielles Spiel · Standortspezifische Planung",
+    "intro": "Kleinkind-Softplay ist eine speziell für jüngere Nutzer konzipierte kommerzielle Zone, kein freier Platz neben einer schnellen Rutsche. Dieser Leitfaden konzentriert sich auf die Auswahl der Ausstattung und die Trennung von Wegen für Familien mit Kindern unterschiedlichen Alters; der Hygieneleitfaden für Säuglinge behandelt Reinigung und den Betrieb von Krabbelbereichen.",
+    "answerQuestion": "Wie sollte ein Veranstaltungsort Kleinkind-Softplay von Attraktionen für ältere Kinder trennen?",
+    "answer": "Geben Sie der Kleinkindzone eine klare Abgrenzung und einen kontrollierten Zugang, und platzieren Sie Rutschenausgänge und schnellere Durchgangsrouten außerhalb. Wählen Sie niedrige Aktivitäten gemäß den Herstellerangaben und sorgen Sie für eine gute Sicht der Betreuer auf Zugänge und Spielflächen. Weder Altersangaben noch eine gepolsterte Oberfläche allein garantieren die Eignung für jedes Kind.",
+    "frameworkTitle": "Planungsentscheidungen vor der Ausstattungsauswahl",
+    "framework": [
+      {
+        "title": "Zielgruppe definieren",
+        "desc": "Halten Sie die Altersspanne und Fähigkeiten fest, die die Zone bedienen soll. Gehen Sie nicht davon aus, dass jedes Kind gleichen Alters dieselbe Ausstattung nutzt; prüfen Sie die Herstellerangaben und die Zutrittspolitik des Betreibers."
+      },
+      {
+        "title": "Wege trennen",
+        "desc": "Zeichnen Sie Bewegungswege für ältere Kinder, Rutschenausgänge und den Kleinkindzugang separat. Vermeiden Sie, die Zone als Abkürzung zwischen größeren Attraktionen oder neben einem ungeschützten Landeplatz zu platzieren."
+      },
+      {
+        "title": "Zugang für Betreuer planen",
+        "desc": "Platzieren Sie Sitzgelegenheiten und einen Erwachsenenzugang mit freier Sicht in die Zone. Eine gemeinsame Sicht ersetzt nicht den Aufsichtsplan des Betreibers oder ermöglicht automatisch die Aufsicht über alle Geschwister durch einen Erwachsenen."
+      },
+      {
+        "title": "Tatsächliche Montage festlegen",
+        "desc": "Stimmen Sie Boden, Abgrenzung, Tore, Polsterung und Aktivitäten gemeinsam ab. Fragen Sie nach Montageanleitungen, Befestigungsdetails und relevanten Dokumenten für die angebotene Konfiguration."
+      }
+    ],
+    "equipmentTitle": "Ausstattungs- und Layout-Briefing",
+    "equipment": [
+      {
+        "title": "Niedrige Softplay-Formen",
+        "desc": "Vergleichen Sie Rampen, Stufen und Blöcke nach Zielgruppe, Stabilität und Reinigungszugang, nicht nur nach Farbe."
+      },
+      {
+        "title": "Bodennahe Aktivitätstafeln",
+        "desc": "Positionieren Sie Aktivitäten dort, wo die Zielgruppe und begleitende Erwachsene sie erreichen können, ohne aktive Wege zu kreuzen."
+      },
+      {
+        "title": "Abgrenzung und Zugang",
+        "desc": "Wählen Sie eine sichtbare Umrandung und Zugangslösung, die den Verkehr älterer Kinder kontrolliert, ohne Fluchtwege oder barrierefreie Bewegungsfreiheit zu behindern."
+      },
+      {
+        "title": "Bodenbelag und Zugänglichkeit",
+        "desc": "Passen Sie den Belag an die Aktivitäten und Montageanleitungen an; reservieren Sie Platz für Erwachsene, um zu helfen, zu inspizieren und zu reinigen."
+      }
+    ],
+    "columns": [
+      "Entscheidung",
+      "Dedizierte Kleinkindzone",
+      "Gemeinsame Mehrgenerationenfläche",
+      "Käuferprüfung"
+    ],
+    "rows": [
+      [
+        "Zugang",
+        "Separater kontrollierter Zugang",
+        "Ältere Kinder passieren die Zone",
+        "Wegeskizze und Tor-Details"
+      ],
+      [
+        "Aktivitäten",
+        "Für jüngere Nutzer ausgewählt",
+        "Unterschiedliche Geschwindigkeiten teilen sich den Raum",
+        "Komponenten-Herstellerangaben"
+      ],
+      [
+        "Sicht für Betreuer",
+        "Sitzplätze mit Blick auf Zone und Zugang",
+        "Sicht kann blockiert sein",
+        "Sichtlinienprüfung von tatsächlichen Sitzplätzen"
+      ],
+      [
+        "Erweiterung",
+        "Mit dem ursprünglichen Komponentensystem abgestimmt",
+        "Zusätzliche Aktivitäten ad hoc hinzugefügt",
+        "Aktualisierte Zeichnung und Montageprüfung"
+      ]
+    ],
+    "tableTitle": "Entscheidungsmatrix für Käufer",
+    "tableNote": "Es wird kein allgemeingültiges Flächenverhältnis, Deckenhöhe, Kapazität, Personalbedarf oder Ertrag impliziert. Bestätigen Sie Zeichnungen, Komponentenanleitungen und lokale Anforderungen für den tatsächlichen Standort.",
+    "faq": [
+      {
+        "title": "Ist eine Kleinkindzone dasselbe wie eine Säuglingszone?",
+        "desc": "Nein. Die Bedürfnisse von Krabbelbereichen und Ausstattung für Kleinkinder können sich unterscheiden. Definieren Sie die Nutzer und Zutrittspolitik, anstatt eine breite Altersangabe als Freigabe zu behandeln."
+      },
+      {
+        "title": "Können Kleinkinder und ältere Geschwister zusammen spielen?",
+        "desc": "Der Betreiber muss die erlaubte Nutzung anhand der Herstellerangaben und des Aufsichtsplans entscheiden. Planen Sie nahe, aber getrennte Wege, anstatt uneingeschränkten Mehrgenerationenzugang zu bewerben."
+      },
+      {
+        "title": "Wie viel Fläche ist erforderlich?",
+        "desc": "Es gibt kein einheitliches Minimum für alle Layouts. Berücksichtigen Sie Ausstattung, Zugang, Bodenbelag, Abgrenzung, Betreuerzirkulation und lokale Fluchtweganforderungen, bevor Sie die Grundfläche festlegen."
+      },
+      {
+        "title": "Was sollte in einem Angebot enthalten sein?",
+        "desc": "Fordern Sie eine maßstabsgetreue Zeichnung, Aktivitätenliste, Abgrenzungs- und Bodenumfang, Montageanleitungen und Dokumente an, die den angebotenen Komponenten entsprechen."
+      }
+    ],
+    "imageAlt": "Entwurf für Kleinkind-Softplay-Bereiche — illustrative 3D-Ausstattungsreferenz",
+    "captions": [
+      "Illustrative Ausstattungskonfiguration; kein fertiger Veranstaltungsort.",
+      "Softplay- und Materialreferenz; Layout muss überprüft werden.",
+      "Referenz für eingegrenzte Spielstruktur; keine Kapazitätsangabe."
+    ],
+    "ui": {
+      "home": "Startseite",
+      "products": "Produkte",
+      "design": "3D-Planungsgespräch anfordern",
+      "whatsapp": "Chat auf WhatsApp",
+      "compare": "Optionen vergleichen",
+      "gallery": "Designreferenzen",
+      "relatedTitle": "Verwandte Planungsleitfäden",
+      "faqTitle": "Käuferfragen",
+      "sourcesTitle": "Quellen & Umfang",
+      "sourcesIntro": "Die verlinkten Quellen erläutern ihren eigenen Ausstattungs- oder Zuständigkeitsbereich. Sie sind keine Produktzertifikate. Die Beschaffungsempfehlungen auf dieser Seite sind Planungshilfen; holen Sie eine projektspezifische Prüfung ein.",
+      "updated": "Aktualisiert am 9. Dezember 2026",
+      "author": "NinescapeLand · Kommerzielle Spielplanung",
+      "imageNote": "Bilder sind illustrative 3D-Konzeptdarstellungen möglicher Konfigurationen, keine fertigen Kundenprojekte oder Compliance-Nachweise.",
+      "inquiryIntro": "Senden Sie maßstabsgetreue Standortzeichnungen, Zielgruppe, Betriebsmodell und Land für eine projektspezifische Ausstattungsdiskussion."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Kommerzielle Softplay-Ausstattung"
+      },
+      {
+        "slug": "indoor-playground-cafe-business-model",
+        "label": "Planung für Spielcafés"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handbuch zur Sicherheit auf öffentlichen Spielplätzen",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/Playground-Handbook",
+        "note": "US-Leitfaden für öffentliche Spielplätze zu Zielgruppen, Trennung und Gefahren. Es ist keine Zutrittspolitik für Säuglinge oder Zertifizierung von Softplay-Ausstattung."
+      },
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://www.astm.org/f1918-21.html",
+        "note": "Standardreferenzumfang, keine Behauptung, dass die vorgeschlagene Installation ein ASTM-Zertifikat besitzt. Bestätigen Sie gültige Ausgabe und Projektdokumente."
+      },
+      {
+        "label": "Leitfaden zu den ADA-Barrierefreiheitsstandards — Spielbereiche",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "US-Leitfaden zur Barrierefreiheit; bestätigen Sie Anwendbarkeit und lokale Anforderungen. Das Access Board zertifiziert keine Produkte."
+      }
+    ],
+    "checklistTitle": "Informationen für ein Projektangebot",
+    "checklist": [
+      "Zielgruppe und vorgeschlagene Zutrittspolitik.",
+      "Standortmaße, Säulen, Türen und benachbarte Rutschenausgänge.",
+      "Sitzplätze für Betreuer, Zugang und Aufsichtspositionen des Personals.",
+      "Aktivitätspräferenzen, Bodenbelagsumfang und Zielland."
+    ]
+  },
+  "hygienic-indoor-playground-for-infants": {
+    "slug": "hygienic-indoor-playground-for-infants",
+    "title": "Hygienische Planung für Indoor-Spielbereiche für Säuglinge",
+    "metaTitle": "Hygiene für Indoor-Spielbereiche für Babys",
+    "metaDescription": "Planen Sie einen kommerziellen Spielbereich für Säuglinge mit reinigungsfreundlichen Oberflächen, geschützten Krabbelrouten und dokumentierten Reinigungsabläufen; vermeiden Sie pauschale Altersfreigaben.",
+    "publishedDate": "2026-08-14",
+    "kicker": "Kommerzielle Spielbereiche · Standortspezifische Planung",
+    "intro": "Eine Planungsvorlage für Säuglingsspielbereiche sollte Reinigung und geschützten Krabbelraum praktisch umsetzen. Dies ist eine Ausstattungs- und Betriebsplanung für Veranstaltungsorte, keine medizinische Beratung oder eine Aussage, dass ein acht Monate altes Kind jede Indoor-Spielanlage nutzen kann.",
+    "answerQuestion": "Ist acht Monate zu jung für einen Indoor-Spielplatz?",
+    "answer": "Das Alter allein kann dies nicht beantworten. Die Zutrittsregeln des Veranstaltungsortes, die bestimmungsgemäße Nutzung der Ausstattung und die Bedürfnisse des Kindes sind entscheidend. Für Käufer ist die praktische Lösung ein geschützter ebenerdiger Bereich mit Betreuerzugang und einem dokumentierten Reinigungsplan, anstatt die Zusage, dass alle Säuglinge gemeinsame Rutschen, Bällebecken oder Kletterstrukturen nutzen können.",
+    "frameworkTitle": "Planungsentscheidungen vor der Ausstattungsauswahl",
+    "framework": [
+      {
+        "title": "Zulassungsbereich definieren",
+        "desc": "Geben Sie an, welche Aktivitäten für Säuglinge angeboten werden und welche ausgeschlossen sind. Fragen zur Eignung für ein bestimmtes Kind bleiben bei den Betreuern und gegebenenfalls einem geeigneten Gesundheitsdienstleister."
+      },
+      {
+        "title": "Krabbelrouten schützen",
+        "desc": "Trennen Sie Krabbelflächen von Schuhen, schnelleren Nutzern und Rutschenausgängen. Planen Sie Betreuerwege, Lagerung und Wickelmöglichkeiten außerhalb der Aktivitätsrouten."
+      },
+      {
+        "title": "Reinigungsfähigkeit pro Komponente prüfen",
+        "desc": "Fragen Sie nach Nähten, abnehmbaren Teilen, Trocknungszeiten und zugelassenen Reinigungsmitteln. Gehen Sie nicht von antimikrobieller Wirkung, Maschinenwaschbarkeit oder Chemikalienverträglichkeit allein aufgrund einer allgemeinen PVC- oder Schaumbeschreibung aus."
+      },
+      {
+        "title": "Reinigungsübergabe dokumentieren",
+        "desc": "Listen Sie Reinigungs-, Desinfektions- und Schließungsaufgaben separat auf, inklusive Produktanweisungen, Einwirkzeiten, Trocknung und Sperrung. Führen Sie Aufzeichnungen und prüfen Sie beschädigte Oberflächen."
+      }
+    ],
+    "equipmentTitle": "Ausstattungs- und Layoutplan",
+    "equipment": [
+      {
+        "title": "Bodenmatten",
+        "desc": "Spezifizieren Sie die Oberfläche, Fugen, Kantenübergänge sowie Zugang für Inspektion und Trocknung."
+      },
+      {
+        "title": "Niedrige Spielgeräte",
+        "desc": "Wählen Sie nur Elemente, deren bestimmungsgemäße Nutzung den geplanten Nutzern entspricht. Entfernen Sie unzureichend reinigbare oder prüfbare Teile."
+      },
+      {
+        "title": "Abgrenzung und Schuhlagerung",
+        "desc": "Platzieren Sie Schuhablage und Gepäck außerhalb der Krabbelrouten, ohne Zugänge oder Fluchtwege zu blockieren."
+      },
+      {
+        "title": "Reinigungs- und Trocknungszugang",
+        "desc": "Sichern Sie Zugang zu abnehmbaren Teilen und Reinigungsmittelaufbewahrung; klären Sie, wie ein Bereich während der Reinigung abgesperrt wird."
+      }
+    ],
+    "columns": [
+      "Thema",
+      "Dokumentierte Komponentenprüfung",
+      "Nicht unterstützte Abkürzung",
+      "Zu beschaffende Unterlagen"
+    ],
+    "rows": [
+      [
+        "Oberfläche",
+        "Material- und Nahtinformationen",
+        "Antimikrobiell durch Aussehen",
+        "Produktspezifikation"
+      ],
+      [
+        "Chemikalien",
+        "Sowohl Etikett als auch Materialanweisungen",
+        "Beliebige Alkohol- oder Chlor-Tücher",
+        "Schriftliche Verträglichkeitsbestätigung"
+      ],
+      [
+        "Waschen",
+        "Genehmigte Entfernungs- und Trocknungsmethode",
+        "Jede Hülle maschinenwaschbar",
+        "Komponentenpflegeanleitung"
+      ],
+      [
+        "Wiedereröffnung",
+        "Etikettierte Einwirkzeit und vollständige Trocknung",
+        "Spielbereich nie schließen",
+        "Betreiber-Checkliste für Wiedereröffnung"
+      ]
+    ],
+    "tableTitle": "Käufer-Entscheidungsmatrix",
+    "tableNote": "Es werden keine pauschalen Flächenverhältnisse, Deckenhöhen, Kapazitäten, Personalstärken oder Renditen impliziert. Bestätigen Sie Pläne, Komponentenanweisungen und lokale Vorschriften für den konkreten Standort.",
+    "faq": [
+      {
+        "title": "Beweist weiche Polsterung die Eignung für Säuglinge?",
+        "desc": "Nein. Aktivität, Nutzungsanweisungen, Zugangsregeln und Betreuung müssen ebenfalls geprüft werden."
+      },
+      {
+        "title": "Kann jede Hülle bei derselben Temperatur gewaschen werden?",
+        "desc": "Nein. Befolgen Sie die Anweisungen für die jeweilige Hülle und Füllung; wenden Sie keine universelle Waschtemperatur an."
+      },
+      {
+        "title": "Kann ein Bällebad als für alle Babys geeignet beworben werden?",
+        "desc": "Nein. Bestätigen Sie vorgesehene Nutzer, Komponentenanweisungen, Inspektions- und Reinigungsmethode vor der Aufnahme in ein Angebot."
+      },
+      {
+        "title": "Ersetzen reinigungsfreundliche Oberflächen Hygienemaßnahmen?",
+        "desc": "Nein. Oberflächen benötigen angemessene Inspektion, Reinigung und Trocknung. Reinigungsmittel müssen etikettengerecht und materialverträglich eingesetzt werden."
+      }
+    ],
+    "imageAlt": "Hygienische Planung für Indoor-Spielbereiche für Säuglinge — illustrative 3D-Ausstattungsreferenz",
+    "captions": [
+      "Illustrative Ausstattungskonfiguration; kein fertiger Veranstaltungsort.",
+      "Softplay- und Materialreferenz; Layout muss geprüft werden.",
+      "Referenz für geschlossene Spielstruktur; keine Kapazitätsangabe."
+    ],
+    "ui": {
+      "home": "Startseite",
+      "products": "Produkte",
+      "design": "3D-Planungsgespräch anfordern",
+      "whatsapp": "WhatsApp-Chat",
+      "compare": "Optionen vergleichen",
+      "gallery": "Designreferenzen",
+      "relatedTitle": "Verwandte Planungsleitfäden",
+      "faqTitle": "Käuferfragen",
+      "sourcesTitle": "Quellen & Geltungsbereich",
+      "sourcesIntro": "Die verlinkten Quellen erläutern ihren eigenen Ausstattungs- oder Rechtsbereich. Sie sind keine Produktzertifikate. Beschaffungsempfehlungen auf dieser Seite sind Planungshilfen; holen Sie eine projektspezifische Prüfung ein.",
+      "updated": "Aktualisiert am 9. Dezember 2026",
+      "author": "NinescapeLand · Kommerzielle Spielplanung",
+      "imageNote": "Bilder sind illustrative 3D-Konzeptdarstellungen möglicher Konfigurationen, keine fertigen Kundenprojekte oder Konformitätsnachweise.",
+      "inquiryIntro": "Senden Sie maßstabsgetreue Standortpläne, vorgesehene Nutzer, Betriebsmodell und Land für eine projektspezifische Ausstattungsberatung."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Kommerzielle Softplay-Ausstattung"
+      },
+      {
+        "slug": "indoor-playground-maintenance-and-cleaning-guide",
+        "label": "Wartungs- und Reinigungsleitfaden"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Reinigung und Desinfektion in Kindertagesstätten",
+        "publisher": "Centers for Disease Control and Prevention",
+        "url": "https://cdc.gov/hygiene/about/how-to-clean-and-disinfect-early-care-and-education-settings.html",
+        "note": "Hinweise für Kindertagesstätten, keine Freigabe eines Reinigungsmittels für ein bestimmtes Material. Befolgen Sie sowohl Produktetiketten als auch Ausstattungsanweisungen."
+      },
+      {
+        "label": "Sicherheitshandbuch für öffentliche Spielplätze",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/Playground-Handbook",
+        "note": "US-Leitfaden für öffentliche Spielplätze zu Nutzern, Trennung und Gefahren. Keine Säuglingszulassungsrichtlinie oder Zertifizierung für Softplay-Ausstattung."
+      },
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://www.astm.org/f1918-21.html",
+        "note": "Standardreferenz, keine Behauptung, dass die geplante Installation ein ASTM-Zertifikat hält. Bestätigen Sie gültige Ausgabe und Projektdokumente."
+      }
+    ],
+    "checklistTitle": "Informationen für ein Projektangebot",
+    "checklist": [
+      "Geplante Säuglingsaktivitäten und ausgeschlossene Ausstattung.",
+      "Krabbelfläche, Betreuerwege und Schuhablage-Layout.",
+      "Komponentenreinigung, Trocknung und Inspektionsanforderungen.",
+      "Betreiberreinigungsverantwortlichkeiten und Zielland."
+    ]
+  },
+  "safe-indoor-playground-equipment-for-small-spaces": {
+    "slug": "safe-indoor-playground-equipment-for-small-spaces",
+    "title": "Indoor-Spielgeräte für kleine Räume",
+    "metaTitle": "Indoor-Spielgeräte für kleine Räume",
+    "metaDescription": "Vergleichen Sie kompakte kommerzielle Spieloptionen unter Berücksichtigung von Deckenhöhe, Zugang, Rutschenausgängen und lokalen Belegungsvorgaben vor der Bestellung.",
+    "publishedDate": "2026-08-14",
+    "kicker": "Kommerzielles Spiel · Standortspezifische Planung",
+    "intro": "Ein kleiner kommerzieller Standort benötigt eine präzise Ausstattungsplanung, keine Kompromisse bei der Sicherheit. Dieser Leitfaden behandelt begrenzte Grundflächen und niedrige Decken; der Klettergerüst-Leitfaden behandelt die Struktur selbst und der Budget-Leitfaden die Kostenplanung.",
+    "answerQuestion": "Welche Ausstattung eignet sich für eine kommerzielle Indoor-Spielanlage mit niedriger Decke?",
+    "answer": "Messen Sie die niedrigsten Hindernisse, nicht nur die Raumhöhe. Beginnen Sie mit bodennahen Aktivitäten und fügen Sie erhöhte Elemente erst hinzu, nachdem der komplette Plan auf Zugänglichkeit, Komponentenabstände, Bodenbelag und Fluchtwege überprüft wurde. Eine pauschale Deckenhöhe rechtfertigt keine zwei oder drei Ebenen, und ein kleinerer Standort erlaubt keine reduzierten Sicherheitsabstände.",
+    "frameworkTitle": "Planungsentscheidungen vor der Ausstattungswahl",
+    "framework": [
+      {
+        "title": "Vermessen Sie den begrenzten Raum",
+        "desc": "Erfassen Sie Träger, Leitungen, Lampen, Sprinkler, Türen und Säulen mit genauen Höhen. Identifizieren Sie Zugangs- und Servicebereiche vor der Auswahl einer Struktur."
+      },
+      {
+        "title": "Reservieren Sie zuerst den Nicht-Spielbereich",
+        "desc": "Halten Sie Verkehrswege, Inspektionszugänge, Eingänge und Fluchtwege im Layout frei. Verkürzen Sie keine Rutschenausgänge oder Bodenbeläge, um ein Katalogprodukt unterzubringen."
+      },
+      {
+        "title": "Vergleichen Sie bodennahe und erhöhte Optionen",
+        "desc": "Prüfen Sie bodennahe Softplay-Elemente, Wandaktivitäten und geschlossene Strukturen separat. Die Anzahl der Ebenen hängt von der tatsächlichen Konstruktion und den Abständen ab, nicht von einer pauschalen Mindestdeckenhöhe."
+      },
+      {
+        "title": "Überprüfen Sie die Belegung separat",
+        "desc": "Ausstattungsempfehlungen sind keine Gebäudebelegungsgenehmigung. Bestätigen Sie die lokalen Bau- und Brandschutzvorgaben sowie den Betreuungsplan, bevor Sie Besucherzahlen festlegen."
+      }
+    ],
+    "equipmentTitle": "Ausstattungs- und Layoutübersicht",
+    "equipment": [
+      {
+        "title": "Bodennahes Softplay",
+        "desc": "Bietet eine Option für begrenzte Höhen; vorgesehene Nutzer und Bodenbelag müssen dennoch geprüft werden."
+      },
+      {
+        "title": "Wandaktivitätspaneele",
+        "desc": "Prüfen Sie Befestigung, Vorsprünge, Zugang und umliegende Verkehrswege. Wandmontage bedeutet nicht automatisch, dass kein Bodenplatz benötigt wird."
+      },
+      {
+        "title": "Kompakte geschlossene Struktur",
+        "desc": "Legen Sie vollständige Maße, Ausgänge, Erwachsenenzugang und Installationsumfang fest, bevor Sie sich für erhöhte Ebenen entscheiden."
+      },
+      {
+        "title": "Separater Bereich für jüngere Nutzer",
+        "desc": "Prüfen Sie, ob ein eigener Eingang, eine Abgrenzung und Betreuerwege ohne Beeinträchtigung der Verkehrswege möglich sind."
+      }
+    ],
+    "columns": [
+      "Einschränkung",
+      "Bodennahe Option",
+      "Erhöhte Strukturoption",
+      "Entscheidungsgrundlage"
+    ],
+    "rows": [
+      [
+        "Freie Höhe",
+        "Prüfen Sie aktivitätsspezifischen Platz",
+        "Prüfen Sie jede Ebene und Dachabdeckung",
+        "Gemessene Höhenangaben"
+      ],
+      [
+        "Verkehrswege",
+        "Freihalten von Zugängen um Aktivitäten",
+        "Freihalten von Eingängen und Personalzugängen",
+        "Layout mit Fluchtwegen"
+      ],
+      [
+        "Rutschenausgang",
+        "Einbeziehen, falls eine Rutsche vorgesehen ist",
+        "Darf nicht verkürzt werden, um Platz zu sparen",
+        "Komponentenabstandsangaben"
+      ],
+      [
+        "Kapazität",
+        "Festlegung durch geprüfte Nutzung und lokale Vorgaben",
+        "Nicht allein aus der Fläche ableitbar",
+        "Lokale Belegungs- und Betriebsprüfung"
+      ]
+    ],
+    "tableTitle": "Käufer-Entscheidungsmatrix",
+    "tableNote": "Es werden keine pauschalen Flächenverhältnisse, Deckenhöhen, Kapazitäten, Personalstärken oder Renditen impliziert. Bestätigen Sie Pläne, Komponentenanleitungen und lokale Vorgaben für den tatsächlichen Standort.",
+    "faq": [
+      {
+        "title": "Gibt es eine pauschale Mindestdeckenhöhe?",
+        "desc": "Nein. Die vorgesehene Aktivität, Konstruktion und lokale Vorgaben bestimmen den benötigten Abstand. Legen Sie gemessene Hindernisse zur Prüfung vor."
+      },
+      {
+        "title": "Können in einem kleinen Standort kleinere Sicherheitszonen verwendet werden?",
+        "desc": "Nicht allein aufgrund begrenzten Platzes. Erforderliche Abstände und Bodenbeläge müssen für die vorgesehene Ausstattung eingehalten werden."
+      },
+      {
+        "title": "Wie viele Kinder passen in einen kleinen Standort?",
+        "desc": "Beantworten Sie dies nicht allein anhand der Fläche. Gebäudebelegung, Konfiguration, vorgesehene Nutzer und Betreuung müssen geprüft werden."
+      },
+      {
+        "title": "Kann das Layout später erweitert werden?",
+        "desc": "Erweiterungen erfordern Originalpläne, Komponentenkompatibilität und eine neue Standortprüfung. Gehen Sie nicht davon aus, dass Nachrüstungen für jedes System passen."
+      }
+    ],
+    "imageAlt": "Indoor-Spielgeräte für kleine Räume — illustrative 3D-Ausstattungsreferenz",
+    "captions": [
+      "Illustrative Ausstattungskonfiguration; kein fertiger Standort.",
+      "Softplay- und Materialreferenz; Layout muss geprüft werden.",
+      "Referenz für geschlossene Spielstruktur; keine Kapazitätsangabe."
+    ],
+    "ui": {
+      "home": "Startseite",
+      "products": "Produkte",
+      "design": "3D-Planungsgespräch anfordern",
+      "whatsapp": "Chat auf WhatsApp",
+      "compare": "Optionen vergleichen",
+      "gallery": "Designreferenzen",
+      "relatedTitle": "Verwandte Planungsleitfäden",
+      "faqTitle": "Käuferfragen",
+      "sourcesTitle": "Quellen & Umfang",
+      "sourcesIntro": "Die verlinkten Quellen erläutern ihren eigenen Ausstattungs- oder Zuständigkeitsbereich. Es handelt sich nicht um Produktzertifikate. Beschaffungsempfehlungen auf dieser Seite sind Planungshilfen; holen Sie eine projektspezifische Prüfung ein.",
+      "updated": "Aktualisiert am 9. Dezember 2026",
+      "author": "NinescapeLand · Kommerzielle Spielplanung",
+      "imageNote": "Bilder sind illustrative 3D-Konzeptdarstellungen möglicher Konfigurationen, keine fertigen Kundenprojekte oder Compliance-Nachweise.",
+      "inquiryIntro": "Senden Sie gemessene Standortpläne, vorgesehene Nutzer, Betriebsmodell und Land für eine projektspezifische Ausstattungsdiskussion."
+    },
+    "parents": [
+      {
+        "slug": "products/indoor-playground",
+        "label": "Indoor-Spielgeräte"
+      },
+      {
+        "slug": "commercial-indoor-jungle-gym-equipment",
+        "label": "Auswahl kommerzieller Klettergerüste"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://www.astm.org/f1918-21.html",
+        "note": "Standardreferenzumfang, keine Bestätigung, dass die vorgeschlagene komplette Installation ein ASTM-Zertifikat besitzt. Bestätigen Sie anwendbare Ausgabe und Projektdokumente."
+      },
+      {
+        "label": "Guide to the ADA Accessibility Standards — Play Areas",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "US-Barrierefreiheitsrichtlinien; bestätigen Sie Anwendbarkeit und lokale Vorgaben. Das Access Board zertifiziert keine Produkte."
+      },
+      {
+        "label": "Public Playground Safety Handbook",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/Playground-Handbook",
+        "note": "US-Richtlinien für öffentliche Spielplätze zu vorgesehenen Nutzern, Trennung und Gefahren. Es handelt sich nicht um eine Kleinkind-Zulassungspolitik oder Zertifizierung von Softplay-Ausstattung."
+      }
+    ],
+    "checklistTitle": "Informationen für ein Projektangebot",
+    "checklist": [
+      "Gemessener Grundriss und niedrigste Hindernishöhen.",
+      "Türen, Säulen, Fluchtwege und Gebäudeeinschränkungen.",
+      "Vorgesehene Aktivitäten, Nutzer und Erwachsenenzugang.",
+      "Aktuelle Ausstattungspläne, falls eine Erweiterung vorgesehen ist."
+    ]
+  },
+  "restaurant-indoor-playground-layout-design": {
+    "slug": "restaurant-indoor-playground-layout-design",
+    "title": "Indoor-Spielbereich im Restaurant planen",
+    "metaTitle": "Indoor-Spielbereich im Restaurant planen",
+    "metaDescription": "Planen Sie Spielgeräte für Restaurants um Sichtlinien der Gäste, Servicewege, kontrollierte Zugänge und standortspezifische Gegebenheiten – nicht nach festen Flächenanteilen.",
+    "publishedDate": "2026-10-15",
+    "kicker": "Kommerzielle Spielplätze · Standortplanung",
+    "intro": "Ein Restaurant-Spielbereich ist eine Entscheidung über Geräte und Verkehrswege innerhalb eines gastronomischen Betriebs. Der Umfang unterscheidet sich von einem Eintritts-Spielcafé: Schützen Sie den Restaurantbetrieb und prüfen Sie, welcher Raum für Spielgeräte übrig bleibt – statt von höheren Ausgaben oder längeren Aufenthalten auszugehen.",
+    "answerQuestion": "Wo sollten Indoor-Spielgeräte in einem Restaurant platziert werden?",
+    "answer": "Vergleichen Sie Standorte mit tatsächlichen Küchenwegen, Sichtlinien von Familiensitzen, Eingängen und Fluchtwegen. Halten Sie Spielzugänge und Rutschenausgänge fern von Servicewegen. Eine Sitzplatzzahl, fester Flächenanteil oder generischer Küchenpuffer bestimmt keinen geeigneten Standort; prüfen Sie Geräte- und Restaurantlayout gemeinsam.",
+    "frameworkTitle": "Planungsentscheidungen vor Geräteauswahl",
+    "framework": [
+      {
+        "title": "Servicewege kartieren",
+        "desc": "Markieren Sie Küchentüren, Servicerouten, Warteschlangen, Abräumstationen und Bewegungen mit heißen Speisen. Vergleichen Sie den geplanten Spielzugang mit diesen Wegen."
+      },
+      {
+        "title": "Echte Sichtlinien prüfen",
+        "desc": "Überprüfen Sie Zugang und Aktionsbereiche von Familiensitzen aus – inklusive Säulen und Einrichtung. Eine Sicht vom Tisch ersetzt keine Aufsicht."
+      },
+      {
+        "title": "Gezielte Aktivitäten wählen",
+        "desc": "Vergleichen Sie Aktivitäten nach Nutzern, Ausgängen, Zugängen, Lärmquellen und Reinigungsbedarf. Vermeiden Sie schnelle Ausgänge in Restaurantverkehr."
+      },
+      {
+        "title": "Lokale Prüfungen koordinieren",
+        "desc": "Klären Sie Abstände zur Gastronomie, barrierefreie Wege, Bau-/Brandschutzanforderungen und Geräteanleitungen mit lokalen Fachleuten vor der Bestellung."
+      }
+    ],
+    "equipmentTitle": "Geräte- und Layout-Briefing",
+    "equipment": [
+      {
+        "title": "Geschlossene Spieleinheit",
+        "desc": "Vergleichen Sie Zugang, Ausgang und Personalzugang mit dem Restaurant-Serviceplan."
+      },
+      {
+        "title": "Niedrige Softplay-Option",
+        "desc": "Prüfen Sie, wo eine niedrige Konfiguration Sichtlinien erhält; definieren Sie Nutzer und Aufsicht."
+      },
+      {
+        "title": "Abgrenzung und Tor",
+        "desc": "Steuern Sie Bewegungen zwischen Gastbereich und Spielzone ohne Fluchtwege oder barrierefreie Zirkulation zu blockieren."
+      },
+      {
+        "title": "Bodenbelag und Wartungszugang",
+        "desc": "Spezifizieren Sie Übergänge, Reinigungszugang und wie Personal beschädigte/nasse Bereiche absperrt."
+      }
+    ],
+    "columns": [
+      "Standorttest",
+      "Potentiell geeignet",
+      "Needs redesign",
+      "Nachweis"
+    ],
+    "rows": [
+      [
+        "Servicewege",
+        "Spielzugang getrennt vom Service",
+        "Eingang kreuzt Speisenausgabe",
+        "Kombinierte Wegezeichnung"
+      ],
+      [
+        "Gastsicht",
+        "Sichtlinien von echten Sitzen geprüft",
+        "Säulen/Trennwände verdecken Zugang",
+        "Sichtlinienprüfung"
+      ],
+      [
+        "Ausgang",
+        "Ausstieg außerhalb von Gastverkehr",
+        "Kinder gelangen in Gänge",
+        "Montage- und Ausstiegsplan"
+      ],
+      [
+        "Lebensmittelhandling",
+        "Lokale Abstandsprüfung erfolgt",
+        "Geräte vor Serviceplan gewählt",
+        "Gastronomie- und Bauprüfung"
+      ]
+    ],
+    "tableTitle": "Käufer-Entscheidungsmatrix",
+    "tableNote": "Kein allgemeingültiger Flächenanteil, Deckenhöhe, Kapazität, Personalaufwand oder ROI impliziert. Prüfen Sie Pläne, Komponentenanleitungen und lokale Vorgaben für den konkreten Standort.",
+    "faq": [
+      {
+        "title": "Wie viel Restaurantfläche sollte für Spielgeräte reserviert werden?",
+        "desc": "Es gibt keinen festen Prozentsatz. Reservieren Sie Gast-, Service-, Barrierefreiheits- und Fluchtflächen, dann prüfen Sie das verbleibende Gerätevolumen."
+      },
+      {
+        "title": "Bedeutet eine einsehbare Spielzone, dass Eltern nicht mehr aufpassen müssen?",
+        "desc": "Nein. Der Betreiber muss Aufsichtspflichten und Gerätehinweise kommunizieren; Sichtlinien unterstützen, ersetzen aber keine Aufsicht."
+      },
+      {
+        "title": "Können die Geräte höhere Restaurantumsätze garantieren?",
+        "desc": "Nein. Verkäufe hängen vom Betriebsmodell, lokaler Nachfrage und Kosten ab. Vergleichen Sie den Geräteumfang ohne Umsatzversprechen."
+      },
+      {
+        "title": "Was sollte ein Layout-Anfrage enthalten?",
+        "desc": "Senden Sie Gastronomieplan, Servicewege, Säulen, lichte Höhe, geplante Nutzer und lokale Prüfanforderungen."
+      }
+    ],
+    "imageAlt": "Restaurant Indoor Spielplatz Layout — illustrative 3D-Gerätereferenz",
+    "captions": [
+      "Illustrative Gerätekonfiguration; kein realisiertes Projekt.",
+      "Softplay- und Materialreferenz; Layout muss geprüft werden.",
+      "Referenz für geschlossene Spieleinheit; keine Kapazitätsangabe."
+    ],
+    "ui": {
+      "home": "Startseite",
+      "products": "Produkte",
+      "design": "3D-Planungsgespräch anfragen",
+      "whatsapp": "WhatsApp-Chat",
+      "compare": "Optionen vergleichen",
+      "gallery": "Designreferenzen",
+      "relatedTitle": "Verwandte Planungsleitfäden",
+      "faqTitle": "Käuferfragen",
+      "sourcesTitle": "Quellen & Umfang",
+      "sourcesIntro": "Die verlinkten Quellen erläutern ihren eigenen Geräte- oder Rechtsumfang. Sie sind keine Produktzertifikate. Beschaffungsempfehlungen auf dieser Seite sind Planungshilfen; holen Sie eine projektspezifische Prüfung ein.",
+      "updated": "Aktualisiert am 9. Dezember 2026",
+      "author": "NinescapeLand · Kommerzielle Spielplatzplanung",
+      "imageNote": "Bilder sind illustrative 3D-Konzeptvisualisierungen möglicher Konfigurationen, keine realisierten Kundenprojekte oder Konformitätsnachweise.",
+      "inquiryIntro": "Senden Sie maßstabsgetreue Grundrisse, geplante Nutzer, Betriebsmodell und Land für eine projektspezifische Geräteberatung."
+    },
+    "parents": [
+      {
+        "slug": "products/indoor-playground",
+        "label": "Indoor-Spielgeräte"
+      },
+      {
+        "slug": "indoor-playground-cafe-business-model",
+        "label": "Spielcafé-Geschäftsplanung"
+      }
+    ],
+    "sources": [
+      {
+        "label": "FDA Food Code",
+        "publisher": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/food/retail-food-protection/fda-food-code",
+        "note": "US-Lebensmittelhygienestandard. Lokale Umsetzung und gastronomischer Betriebsplan erfordern separate Prüfung."
+      },
+      {
+        "label": "Guide to the ADA Accessibility Standards — Play Areas",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "US-Barrierefreiheitsleitfaden; bestätigen Sie Anwendbarkeit und lokale Vorgaben. Das Access Board zertifiziert keine Produkte."
+      },
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://www.astm.org/f1918-21.html",
+        "note": "Normreferenz, keine Bestätigung, dass die geplante Installation ASTM-zertifiziert ist. Prüfen Sie gültige Ausgabe und Projektunterlagen."
+      }
+    ],
+    "checklistTitle": "Informationen für ein Projektangebot",
+    "checklist": [
+      "Gastronomie-Grundriss mit Servicewegen.",
+      "Familiensitze, Eingänge, Ausgänge und lichte Höhen.",
+      "Geplante Nutzer und Aufsichtspflichten des Betreibers.",
+      "Gastronomie-, Bau- und Brandschutzprüfanforderungen."
+    ]
+  },
+  "indoor-playground-cafe-business-model": {
+    "slug": "indoor-playground-cafe-business-model",
+    "title": "Geschäftsplanung für Indoor-Spielplatz-Cafés",
+    "metaTitle": "Geschäftsplanung für Indoor-Spielplatz-Cafés",
+    "metaDescription": "Vergleichen Sie Betriebsmodelle, Sitzplätze, Altersgruppen, Reinigungszugang und detaillierte Ausstattung ohne angenommene Gewinnspannen oder Flächenverhältnisse.",
+    "publishedDate": "2026-10-15",
+    "kicker": "Kommerzielle Spielplätze · Standortspezifische Planung",
+    "intro": "Ein Spielcafé kombiniert ein Ausstattungsprojekt mit einem Gastronomiebetrieb. Dieser Leitfaden vergleicht Entscheidungen und Beschaffungsumfang, nicht erwartete Einnahmen. Der Restaurantleitfaden behandelt die Platzierung von Servicewegen; diese Seite konzentriert sich auf Zutritt, Zielgruppen und das Gleichgewicht der Betriebsanforderungen.",
+    "answerQuestion": "Wie sollte ein Investor ein Spielcafé-Modell wählen, bevor er Ausstattung kauft?",
+    "answer": "Definieren Sie zunächst die Zielgruppen und das Zutrittsmodell, zeichnen Sie dann Spielbereiche, Sitzplätze, Gastronomie, Lager und Reinigungszugänge auf dem gemessenen Grundriss. Vergleichen Sie Ausstattungs- und Betriebskosten separat mit lokalen Daten. Ein generelles Spiel-zu-Sitzplatz-Verhältnis oder eine angenommene Partyrendite ist keine Geschäftsprognose.",
+    "frameworkTitle": "Planungsentscheidungen vor der Ausstattungswahl",
+    "framework": [
+      {
+        "title": "Nutzer und Zutritt definieren",
+        "desc": "Wählen Sie die Zielaltersgruppe und ob der Zugang zeitlich begrenzt, separat berechnet oder an einen Service gebunden ist. Legen Sie Betreuer- und Geschwisterregeln fest, ohne andere Einrichtungen zu kopieren."
+      },
+      {
+        "title": "Gesamtfläche aufteilen",
+        "desc": "Planen Sie Sitzplätze, Theke, Toiletten, Lager, Spielbereiche und Zugänge gemeinsam. Prüfen Sie Warteschlangen, Kinderwagen und Reinigungswege statt eines festen Spielbereichsprozentsatzes."
+      },
+      {
+        "title": "Lokale Betriebskalkulation erstellen",
+        "desc": "Trennen Sie Ausstattung und Installation von Miete, Personal, Gastronomie, Wartung und anderen lokalen Kosten. Testen Sie Szenarien mit eigenen Daten; behandeln Sie diese nicht als garantierte Erträge."
+      },
+      {
+        "title": "Detaillierten Umfang vergleichen",
+        "desc": "Fordern Sie Pläne und separate Positionen für Struktur, Softplay, Abgrenzungen, Boden, Installation und Ersatzteile an. Halten Sie Gastronomieausbau und lokale Genehmigungen getrennt von der Ausstattung."
+      }
+    ],
+    "equipmentTitle": "Ausstattungs- und Layout-Briefing",
+    "equipment": [
+      {
+        "title": "Softplay für jüngere Nutzer",
+        "desc": "Vergleichen Sie eine dedizierte Niedrigzone mit Betreuerzugang und definiertem Nutzungsumfang."
+      },
+      {
+        "title": "Begrenzter Familienbereich",
+        "desc": "Prüfen Sie Nutzermix, Ausgänge und Aufsichtsbedarf vor der Auswahl mehrerer Ebenen."
+      },
+      {
+        "title": "Rollenspiel-Aktivitäten",
+        "desc": "Berücksichtigen Sie Rollenspielausstattung im Raum- und Betriebskonzept; ein Thema allein garantiert keine längeren Besuche."
+      },
+      {
+        "title": "Abgrenzungen, Bodenbelag und Lager",
+        "desc": "Beziehen Sie diese Betriebselemente in den Ausstattungsumfang ein, statt sie als spätere Ergänzungen zu behandeln."
+      }
+    ],
+    "columns": [
+      "Modell",
+      "Planungsschwerpunkt",
+      "Betriebsparameter",
+      "Ausstattungsfrage"
+    ],
+    "rows": [
+      [
+        "Zeitgebundener Spielbetrieb mit Café",
+        "Koordination von Zutritt und Sitzplätzen",
+        "Lokale Preise und Nachfrage nach Sessions",
+        "Wie erreichen Warteschlangen den Spielbereich?"
+      ],
+      [
+        "Gastronomie mit Spielbereich",
+        "Service und Familienblickwinkel",
+        "Lokale Gastronomiekosten und Richtlinien",
+        "Vermeidet der Spielbereich Servicewege?"
+      ],
+      [
+        "Spielbereich mit Privatbuchungen",
+        "Getrennter Zugang für Gruppen und Buchungen",
+        "Lokale Buchungsnachfrage und Personalbedarf",
+        "Bleiben gemeinsame Wege nutzbar?"
+      ],
+      [
+        "Fokus auf jüngere Nutzer",
+        "Betreuerzugang und niedrige Aktivitäten",
+        "Lokale Familiennachfrage und Zutrittsregeln",
+        "Können jüngere Bereiche getrennt bleiben?"
+      ]
+    ],
+    "tableTitle": "Entscheidungsmatrix für Käufer",
+    "tableNote": "Kein universelles Flächenverhältnis, Deckenhöhe, Kapazität, Personalbedarf oder Ertrag ist impliziert. Bestätigen Sie Pläne, Montageanleitungen und lokale Anforderungen für den konkreten Standort.",
+    "faq": [
+      {
+        "title": "Gibt es ein Standardverhältnis von Spiel- zu Sitzfläche?",
+        "desc": "Nein. Standort, Zielgruppen, Zutrittsmodell, Gastronomie und lokale Zugangserfordernisse bestimmen die Aufteilung."
+      },
+      {
+        "title": "Sollte ein Spielcafé freien Eintritt oder zeitgebundenen Zutritt anbieten?",
+        "desc": "Vergleichen Sie lokale Nachfrage, Kosten und Betriebskapazität für beides. Diese Seite gibt keine Preisempfehlung oder garantiert Profitabilität eines Modells."
+      },
+      {
+        "title": "Kann ein Elternteil Kinder in verschiedenen Bereichen beaufsichtigen?",
+        "desc": "Gehen Sie nicht von gemeinsamer Sichtbarkeit aus. Legen Sie Betreiberregeln basierend auf Ausstattungsnutzung und Aufsichtsplan fest und kommunizieren Sie diese vor dem Zutritt."
+      },
+      {
+        "title": "Enthält das Ausstattungsangebot alle Café-Eröffnungskosten?",
+        "desc": "Nur wenn dies explizit vereinbart ist. Fragen Sie, welche Installation, Gastronomieausbau, Transport und lokale Genehmigungen ein- oder ausgeschlossen sind."
+      }
+    ],
+    "imageAlt": "Geschäftsplanung für Indoor-Spielplatz-Cafés — illustrative 3D-Ausstattungsreferenz",
+    "captions": [
+      "Illustrative Ausstattungskonfiguration; kein realisiertes Projekt.",
+      "Softplay- und Materialreferenz; Layout muss überprüft werden.",
+      "Referenz für begrenzte Spielstruktur; keine Kapazitätsangabe."
+    ],
+    "ui": {
+      "home": "Startseite",
+      "products": "Produkte",
+      "design": "3D-Planungsgespräch anfordern",
+      "whatsapp": "Chat über WhatsApp",
+      "compare": "Optionen vergleichen",
+      "gallery": "Designreferenzen",
+      "relatedTitle": "Verwandte Planungsleitfäden",
+      "faqTitle": "Käuferfragen",
+      "sourcesTitle": "Quellen & Umfang",
+      "sourcesIntro": "Die verlinkten Quellen erklären ihren eigenen Ausstattungs- oder Rechtsumfang. Sie sind keine Produktzertifikate. Beschaffungsempfehlungen auf dieser Seite sind Planungshilfen; holen Sie eine projektspezifische Prüfung ein.",
+      "updated": "Aktualisiert am 9. Dezember 2026",
+      "author": "NinescapeLand · Kommerzielle Spielplanung",
+      "imageNote": "Bilder sind illustrative 3D-Konzeptdarstellungen möglicher Konfigurationen, keine realisierten Kundenprojekte oder Compliance-Nachweise.",
+      "inquiryIntro": "Senden Sie gemessene Grundrisse, Zielgruppen, Betriebsmodell und Land für eine projektspezifische Ausstattungsberatung."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Kommerzielle Softplay-Ausstattung"
+      },
+      {
+        "slug": "small-indoor-playground-business-on-a-budget",
+        "label": "Budgetplanung für kleine Einrichtungen"
+      }
+    ],
+    "sources": [
+      {
+        "label": "FDA Food Code",
+        "publisher": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/food/retail-food-protection/fda-food-code",
+        "note": "US-Lebensmittelcode. Lokale Umsetzung und gastronomischer Plan erfordern separate Prüfung."
+      },
+      {
+        "label": "Guide to the ADA Accessibility Standards — Play Areas",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "US-Barrierefreiheitsrichtlinien; bestätigen Sie Anwendbarkeit und lokale Anforderungen. Das Access Board zertifiziert keine Produkte."
+      },
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://www.astm.org/f1918-21.html",
+        "note": "Standardreferenz, keine Bestätigung, dass die komplette Installation ASTM-zertifiziert ist. Bestätigen Sie gültige Edition und Projektdokumente."
+      }
+    ],
+    "checklistTitle": "Informationen für ein Projektangebot",
+    "checklist": [
+      "Gemessener Grundriss inklusive Gastronomie- und Lagerflächen.",
+      "Zielaltersgruppe, Betreuerregeln und Zutrittsmodell.",
+      "Lokale Betriebskosten getrennt von Ausstattung.",
+      "Detaillierter Liefer-, Installations- und Prüfungsumfang."
+    ]
+  }
+}

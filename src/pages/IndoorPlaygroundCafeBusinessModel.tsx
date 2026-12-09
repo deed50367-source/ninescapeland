@@ -1,2 +1,5 @@
-import WeeklyAggregationPageB11 from "./WeeklyAggregationPageB11";
-export default function IndoorPlaygroundCafeBusinessModel() { return <WeeklyAggregationPageB11 pageKey="cafe" />; }
+import WeeklyAggregationPageB18 from "./WeeklyAggregationPageB18";
+
+export default function IndoorPlaygroundCafeBusinessModel() {
+  return <WeeklyAggregationPageB18 slug="indoor-playground-cafe-business-model" />;
+}

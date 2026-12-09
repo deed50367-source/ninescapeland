@@ -1,5 +1,9 @@
 # Roadmap
 
+- [x] December 9: researched five uploaded reports, existing topics and CMS blog metadata against US keyword evidence; standalone report contains three complete blog groups and GEO intent with missing-data limits.
+- [x] December 9: refreshed five existing topics in six languages (30 pages), retained original publication dates, added scoped sources, comparison matrices, FAQ, images and reciprocal links; corrected sitemap discovery without duplicate URLs.
+- [x] December 9: 34 tests/1846 assertions pass; 30 public routes, images, metadata/schema, Spanish parent-to-topic/comparison/FAQ/filled inquiry and 10 EN/AR mobile routes verified, zero runtime errors. No lead submitted. Formal-domain deployment/indexing and independent native proofreading remain unverified; three blogs are keywords only, not published articles.
+
 - [x] December 8 chat safety + readable transcripts: shared local drshare.online indicator checks block AI processing and preserve original messages for review; admin chat/inquiries warn on risky or unverified links. Server guard deployed and live anonymous session check returned blocked=true; seven tests pass. Temporary-account admin transcript is 611px at 1927x1362, 480px on mobile, independently scrollable with no overflow/runtime errors; temporary role and two empty sessions removed. Frontend remains pending production deployment; no antivirus/payload scan or universal threat detection claimed.
 
 - [x] December 8 admin English + visitor analytics: admin UI copy switched to English; Visitors tab (page views, visits, landing pages, channels, referrers, language, device, lead sources/forms/pages/intent); inquiries record form, page, landing page, referrer, UTM and staff-set intent. Insert rules verified; 3 tests pass. Signed-in admin view not browser-checked; live data starts after publish.
