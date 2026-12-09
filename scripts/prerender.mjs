@@ -52,6 +52,11 @@ const CORE_ROUTES = [
   "/blog/playground-equipment-unloading",
   "/blog/playground-theme-licensing",
   "/blog/role-play-equipment-storage",
+  "/blog/toddler-soft-play-equipment",
+  "/blog/infant-indoor-play-area",
+  "/blog/small-indoor-playground-equipment",
+  "/blog/restaurant-playground-equipment",
+  "/blog/indoor-playground-cafe-equipment",
 
   "/ninja-warrior-course-for-kids-indoor-playground",
   "/complete-indoor-play-center-solutions",
