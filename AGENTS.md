@@ -44,3 +44,4 @@
 - Admin copy is English; Visitors = page data (site_page_views); inquiries keep source + staff intent.
 - Hostinger releases ship as one archive unpacked by a single-use token-checked PHP file; per-file FTPS (fallback only) took over an hour.
 - Prerender: steady worker pool, stop on first failure; blog body <h1> renders as <h2> (single-H1 acceptance).
+- Each reviewed blog batch adds a dated content bundle and matrix (slugs, dates, one parent topic) wired into reviewedBlogContent, creditedBlogAuthor and WeeklyBlogLinks, plus prerender, sitemap and a batch test; this keeps author, dates and reciprocal links consistent.
