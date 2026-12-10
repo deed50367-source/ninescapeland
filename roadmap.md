@@ -1,6 +1,6 @@
 # Roadmap
 
-- [ ] December 10 workspace move: restore Lovable Cloud and verify healthy status; reconnect GitHub API in the new workspace (previous connection approval was interrupted).
+- [x] December 10 workspace move: Lovable Cloud recovered (database and auth reachable, blog data readable); GitHub API connected in the new workspace and verified with an account read.
 
 - [x] December 9: researched five uploaded reports, existing topics and CMS blog metadata against US keyword evidence; standalone report contains three complete blog groups and GEO intent with missing-data limits.
 - [x] December 9: refreshed five existing topics in six languages (30 pages), retained original publication dates, added scoped sources, comparison matrices, FAQ, images and reciprocal links; corrected sitemap discovery without duplicate URLs.
