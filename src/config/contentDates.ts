@@ -23,8 +23,8 @@ export const CONTENT_DATES: Record<string, string> = {
   "/indoor-playground-factory-acceptance-checklist": "2026-11-03",
   "/multi-site-indoor-playground-equipment-procurement": "2026-11-03",
 
-  "/private-indoor-playground-party-room-design": "2026-11-11",
-  "/first-birthday-soft-play-equipment-for-venues": "2026-10-30",
+  "/private-indoor-playground-party-room-design": "2026-12-15",
+  "/first-birthday-soft-play-equipment-for-venues": "2026-12-15",
   "/commercial-indoor-playground-tunnels-and-tubes": "2026-10-30",
   "/vacant-mall-unit-indoor-playground-conversion": "2026-10-30",
   "/hotel-resort-indoor-play-amenity-design": "2026-10-30",
@@ -90,7 +90,7 @@ export const CONTENT_DATES: Record<string, string> = {
   "/accessible-indoor-playground-design-for-disabilities": "2026-08-14",
 
   // Weekly aggregation pages (batch 4)
-  "/commercial-indoor-playground-flooring-and-mats": "2026-08-20",
+  "/commercial-indoor-playground-flooring-and-mats": "2026-12-15",
   "/indoor-playground-business-plan": "2026-08-20",
   "/family-entertainment-center-business-plan": "2026-12-01",
   "/inclusive-play-center-design-for-children": "2026-08-28",
@@ -127,7 +127,7 @@ export const CONTENT_DATES: Record<string, string> = {
   "/kids-education-combo-play-center-layout-ideas": "2026-09-23",
   "/gross-motor-play-equipment-for-preschoolers": "2026-10-02",
   "/turnkey-indoor-playground-installation-services": "2026-10-08",
-  "/indoor-playground-maintenance-and-cleaning-guide": "2026-11-18",
+  "/indoor-playground-maintenance-and-cleaning-guide": "2026-12-15",
   "/ninja-warrior-course-for-kids-indoor-playground": "2026-11-11",
   "/indoor-trampoline-park-layout-design": "2026-10-08",
   "/indoor-playground-cafe-business-model": "2026-12-09",
@@ -138,7 +138,7 @@ export const CONTENT_DATES: Record<string, string> = {
   "/cooperative-play-equipment-for-schools": "2026-10-22",
   "/how-indoor-playgrounds-improve-child-coordination": "2026-10-22",
   "/small-indoor-playground-business-on-a-budget": "2026-10-22",
-  "/soft-play-foam-and-material-specifications": "2026-11-18",
+  "/soft-play-foam-and-material-specifications": "2026-12-15",
   "/indoor-playground-equipment-indonesia": "2026-12-01",
   "/how-to-start-an-indoor-playground-business-2026": "2026-10-08",
   "/homeschool-gym-indoor-play-facility": "2026-10-02",

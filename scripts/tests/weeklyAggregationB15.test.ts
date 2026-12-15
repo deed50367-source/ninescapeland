@@ -21,7 +21,7 @@ describe('November 11 existing-topic refresh', () => {
       const content = JSON.parse(readFileSync(new URL(`../../src/content/weekly-2026-11-11/${lang}.json`, import.meta.url), 'utf8'));
       expected.forEach((slug, index) => {
         expect(content[slug].publishedDate).toBe(dates[index]);
-        expect(getContentDate(b15Path(slug as typeof b15Slugs[number], lang))).toBe('2026-11-11');
+        expect(getContentDate(b15Path(slug as typeof b15Slugs[number], lang))).toBe(slug === 'private-indoor-playground-party-room-design' ? '2026-12-15' : '2026-11-11');
       });
     }
   });

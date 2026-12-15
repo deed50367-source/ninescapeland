@@ -15,7 +15,6 @@ import HygienicIndoorPlaygroundForInfants from "./pages/HygienicIndoorPlayground
 import HomePlayroomDesignForToddlers from "./pages/HomePlayroomDesignForToddlers";
 import SafeIndoorPlaygroundEquipmentForSmallSpaces from "./pages/SafeIndoorPlaygroundEquipmentForSmallSpaces";
 import AccessibleIndoorPlaygroundDesign from "./pages/AccessibleIndoorPlaygroundDesign";
-import CommercialIndoorPlaygroundFlooring from "./pages/CommercialIndoorPlaygroundFlooring";
 import IndoorPlaygroundBusinessPlan from "./pages/IndoorPlaygroundBusinessPlan";
 import FamilyEntertainmentCenterBusinessPlan from "./pages/FamilyEntertainmentCenterBusinessPlan";
 import HomeschoolCoopIndoorPlay from "./pages/HomeschoolCoopIndoorPlay";
@@ -71,6 +70,7 @@ import { b14Pages } from "@/config/weeklyAggregationB14Registry";
 import { b15Slugs } from "@/config/weeklyAggregationB15Registry";
 import { b16Slugs } from "@/config/weeklyAggregationB16Registry";
 import { b17Slugs } from "@/config/weeklyAggregationB17Registry";
+import { b19Slugs } from "@/config/weeklyAggregationB19Registry";
 import { b13Pages } from "@/config/weeklyAggregationB13Registry";
 
 // Resilient lazy: if a chunk fails to load (e.g. Hostinger 429), render nothing
@@ -117,6 +117,7 @@ const GamifiedAttractionsManufacturer = lazy(() => import("./pages/GamifiedAttra
 const CustomIndoorPlaygroundCost = lazy(() => import("./pages/CustomIndoorPlaygroundCost"));
 const IAAPAAsia2026 = lazy(() => import("./pages/IAAPAAsia2026"));
 const TAAPE2026 = lazy(() => import("./pages/TAAPE2026"));
+const WeeklyAggregationPageB19 = lazy(() => import("./pages/WeeklyAggregationPageB19"));
 const WeeklyAggregationPageB15 = lazy(() => import("./pages/WeeklyAggregationPageB15"));
 const WeeklyAggregationPageB16 = lazy(() => import("./pages/WeeklyAggregationPageB16"));
 const WeeklyAggregationPageB17 = lazy(() => import("./pages/WeeklyAggregationPageB17"));
@@ -161,9 +162,10 @@ const EnglishRedirect = () => {
 // Shared page routes for reuse
 const pageRoutes = (
   <>
+    {b19Slugs.map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB19 slug={slug} />} />)}
     {b14Pages.map(page => <Route key={page.slug} path={page.slug} element={<WeeklyAggregationPageB14 slug={page.slug} />} />)}
-    {b15Slugs.map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB15 slug={slug} />} />)}
-    {b13Pages.filter(page => !b15Slugs.includes(page.slug as typeof b15Slugs[number])).map(page => <Route key={page.slug} path={page.slug} element={<WeeklyAggregationPageB13 slug={page.slug} />} />)}
+    {b15Slugs.filter(slug => !b19Slugs.includes(slug as typeof b19Slugs[number])).map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB15 slug={slug} />} />)}
+    {b13Pages.filter(page => !b19Slugs.includes(page.slug as typeof b19Slugs[number]) && !b15Slugs.includes(page.slug as typeof b15Slugs[number])).map(page => <Route key={page.slug} path={page.slug} element={<WeeklyAggregationPageB13 slug={page.slug} />} />)}
     <Route index element={<Index />} />
     <Route path="about-us" element={<AboutUs />} />
     <Route path="products" element={<DynamicProducts />} />
@@ -185,7 +187,7 @@ const pageRoutes = (
     <Route path="trampoline-park-fec-solutions" element={<TrampolineParkFEC />} />
     <Route path="gamified-attractions-manufacturer" element={<GamifiedAttractionsManufacturer />} />
     <Route path="custom-indoor-playground-cost-free-3d-design" element={<CustomIndoorPlaygroundCost />} />
-    {b16Slugs.map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB16 slug={slug} />} />)}
+    {b16Slugs.filter(slug => !b19Slugs.includes(slug as typeof b19Slugs[number])).map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB16 slug={slug} />} />)}
     {b17Slugs.map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB17 slug={slug} />} />)}
     <Route path="iaapa-asia-2026-hong-kong" element={<IAAPAAsia2026 />} />
     <Route path="taape-2026-bangkok" element={<TAAPE2026 />} />
@@ -197,7 +199,6 @@ const pageRoutes = (
     <Route path="home-playroom-design-for-toddlers" element={<HomePlayroomDesignForToddlers />} />
     <Route path="safe-indoor-playground-equipment-for-small-spaces" element={<SafeIndoorPlaygroundEquipmentForSmallSpaces />} />
     <Route path="accessible-indoor-playground-design-for-disabilities" element={<AccessibleIndoorPlaygroundDesign />} />
-    <Route path="commercial-indoor-playground-flooring-and-mats" element={<CommercialIndoorPlaygroundFlooring />} />
     <Route path="indoor-playground-business-plan" element={<IndoorPlaygroundBusinessPlan />} />
     <Route path="family-entertainment-center-business-plan" element={<FamilyEntertainmentCenterBusinessPlan />} />
     <Route path="homeschool-coop-indoor-play-solutions" element={<HomeschoolCoopIndoorPlay />} />

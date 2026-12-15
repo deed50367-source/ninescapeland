@@ -118,6 +118,13 @@ Deno.serve(async (req) => {
 
     // ==================== STATIC PAGES ====================
     const staticPages = [
+      // Existing topic refresh; retain the actual content revision, not request time.
+      { path: "/private-indoor-playground-party-room-design", lastmod: "2026-12-15", changefreq: "weekly", priority: "0.8" },
+      { path: "/first-birthday-soft-play-equipment-for-venues", lastmod: "2026-12-15", changefreq: "weekly", priority: "0.8" },
+      { path: "/indoor-playground-maintenance-and-cleaning-guide", lastmod: "2026-12-15", changefreq: "weekly", priority: "0.8" },
+      { path: "/soft-play-foam-and-material-specifications", lastmod: "2026-12-15", changefreq: "weekly", priority: "0.8" },
+      { path: "/commercial-indoor-playground-flooring-and-mats", lastmod: "2026-12-15", changefreq: "weekly", priority: "0.8" },
+
       { path: "/", changefreq: "weekly", priority: "1.0" },
       { path: "/products", changefreq: "weekly", priority: "0.9" },
       { path: "/products/indoor-playground", changefreq: "weekly", priority: "0.9" },
@@ -180,7 +187,7 @@ Deno.serve(async (req) => {
       .join("\n");
 
     const staticUrlEntries = staticPages
-      .map((page) => generateMultiLangUrls(page.path, null, page.changefreq, page.priority))
+      .map((page) => generateMultiLangUrls(page.path, "lastmod" in page ? page.lastmod : null, page.changefreq, page.priority))
       .join("\n\n");
 
     // ==================== DYNAMIC PRODUCT PAGES ====================

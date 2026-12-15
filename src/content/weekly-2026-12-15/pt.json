@@ -1,0 +1,872 @@
+{
+  "private-indoor-playground-party-room-design": {
+    "slug": "private-indoor-playground-party-room-design",
+    "title": "Projeto de Sala de Festas para Playgrounds Internos",
+    "metaTitle": "Salas de festas para playgrounds",
+    "metaDescription": "Planeje salas de festas com limites de reserva, número de convidados, móveis laváveis, rotas de alimentação e requisitos específicos de equipamentos.",
+    "kicker": "Playground Comercial · Design & Aquisição",
+    "intro": "Uma sala de festas privativa não é automaticamente um playground privativo. Este guia ajuda operadores comerciais a relacionar o que foi prometido na reserva à sala, aos equipamentos e às rotas de serviço. Antes de aprovar um layout, diferencie o número de convidados do pacote da lotação aprovada localmente e registre quem fornece alimentos, decorações e móveis.",
+    "answerQuestion": "O que deve ser acordado antes de projetar uma sala de festas para playground?",
+    "answer": "Acorde quais salas e atrações são exclusivas, a composição de convidados infantis e adultos e as posições dos móveis durante o uso. Mapeie chegada, serviço de alimentação e saída sem obstruir as saídas. O número de pessoas de um pacote é uma condição comercial, não um cálculo de capacidade da sala; a equipe do projeto deve revisar a lotação e as rotas acessíveis do local real.",
+    "frameworkTitle": "Construa a Sala e o Briefing de Reserva",
+    "framework": [
+      {
+        "title": "Defina o limite da reserva",
+        "desc": "Registre salas exclusivas, atrações compartilhadas, acompanhantes adultos e acesso de irmãos. Mostre qual porta ou ponto controlado separa o grupo das entradas gerais. Não descreva uma reserva de sala como locação exclusiva do local."
+      },
+      {
+        "title": "Mapeie chegada, atividades e alimentação",
+        "desc": "Planeje check-in, pertences, brincadeiras supervisionadas, refeição, saída e reorganização como tarefas separadas. Identifique o responsável em cada etapa e proteja saídas de móveis, carrinhos de catering e convidados em espera. Verifique requisitos locais de acessibilidade e alimentação. Use uma rota de serviço a partir do ponto de entrada ou preparação do catering até as mesas da festa, depois um ponto de coleta separado para resíduos e pratos usados. Mantenha esses movimentos fora das áreas de jogo ativo, filas de admissão e transferência de grupo; se as rotas precisarem cruzar, documente uma transferência controlada com o operador."
+      },
+      {
+        "title": "Teste o cenário de duas horas",
+        "desc": "Use um exemplo de slot de autoatendimento de duas horas para simular essas tarefas com o operador. Registre acesso para preparação, tempo real de atividade, responsabilidade pelo catering e tratamento de atrasos. Meça necessidades de reorganização antes de definir intervalos; nenhum buffer universal é assumido."
+      },
+      {
+        "title": "Gerencie grupos sobrepostos",
+        "desc": "Planeje a saída do grupo anterior durante o check-in do próximo. Ofereça áreas de espera e limpeza sem rotas que cruzem brincadeiras ativas ou limpeza de alimentos. Envie ao fornecedor dimensões da sala, portas, serviços, faixa etária e o modelo operacional proposto."
+      },
+      {
+        "title": "Registre o briefing de uso da sala",
+        "desc": "Peça ao operador o modelo de reserva, a composição de convidados infantis e adultos, a disposição dos móveis, a entrada do serviço de alimentação e as restrições de decoração. Uma mesa móvel deve ser verificada tanto na posição de uso quanto na posição de armazenamento."
+      },
+      {
+        "title": "Não fixe decorações nos equipamentos",
+        "desc": "Identifique as superfícies onde é permitido expor decorações separadamente de redes de proteção, acolchoamentos, portões e sinalização. Não fixe decorações nos componentes de brincadeiras sem aprovação escrita do fornecedor nem oculte saídas e pontos de inspeção."
+      }
+    ],
+    "equipmentTitle": "Compare Modelos de Reserva e Espaço",
+    "equipment": [
+      {
+        "title": "Sala privativa, brincadeiras compartilhadas",
+        "desc": "Uma sala separada dá ao grupo um ponto de encontro enquanto o playground permanece público. Coordene identificação de convidados e observação por adultos."
+      },
+      {
+        "title": "Zona de festa compartilhada",
+        "desc": "Uma zona flexível requer limites claros de armazenamento e grupo. Teste ruído, acesso para catering e assentos deslocados."
+      },
+      {
+        "title": "Locação total do local",
+        "desc": "Uso exclusivo altera controle de acesso e escopo de pessoal, não a adequação dos equipamentos. Documente quais atrações e serviços estão incluídos."
+      },
+      {
+        "title": "Pacote de autoatendimento",
+        "desc": "Especifique o que os convidados trazem, o que a equipe faz e quem limpa. O fornecimento de equipamentos não inclui catering ou supervisão operacional, a menos que contratado."
+      }
+    ],
+    "columns": [
+      "Modelo",
+      "Limite do espaço",
+      "Tarefa do operador",
+      "Evidência do comprador"
+    ],
+    "rows": [
+      [
+        "Sala privativa",
+        "Apenas a sala; brincadeiras podem ser compartilhadas",
+        "Check-in do grupo e observação",
+        "Rota sala/brincadeiras e pacote por escrito"
+      ],
+      [
+        "Zona compartilhada",
+        "Mesas demarcadas ou área móvel",
+        "Separação e reorganização do grupo",
+        "Teste de móveis/armazenamento"
+      ],
+      [
+        "Locação total",
+        "Áreas definidas do local",
+        "Controle de acesso e pessoal",
+        "Cronograma de atrações incluídas"
+      ],
+      [
+        "Autoatendimento",
+        "Conforme declarado na reserva",
+        "Supervisão e limpeza designadas",
+        "Escopo de serviço tarefa por tarefa"
+      ]
+    ],
+    "faq": [
+      {
+        "title": "Uma sala de festas significa playground privativo?",
+        "desc": "Não. Defina exclusividade da sala, atrações compartilhadas e exclusividade do local separadamente no agendamento e layout."
+      },
+      {
+        "title": "Duas horas é a duração recomendada para festas?",
+        "desc": "É o cenário mencionado no briefing, não um padrão. Defina tempo útil de atividade e intervalos de transferência com base em suas tarefas e registros reais."
+      },
+      {
+        "title": "Autoatendimento significa que a equipe é desnecessária?",
+        "desc": "Não. Alimentos ou decorações fornecidos pelo cliente não eliminam responsabilidades de observação, controle de acesso, emergência ou limpeza."
+      },
+      {
+        "title": "O que o fornecedor de equipamentos deve receber?",
+        "desc": "Um desenho do local com medidas, usuários pretendidos, rotas de convidados, móveis da sala, serviços e o limite por escrito entre equipamentos fornecidos e operações do local."
+      },
+      {
+        "title": "O número de convidados de um pacote de festas estabelece a capacidade da sala?",
+        "desc": "Não. As quantidades incluídas no pacote, o total de pessoas no edifício e os limites de uso dos equipamentos são diferentes. Peça à equipe local do projeto que revise a sala e as rotas reais."
+      }
+    ],
+    "tableTitle": "Compare Modelos de Reserva e Espaço — Matriz de Decisão",
+    "tableNote": "Orientação de planejamento, não um certificado de segurança ou promessa contratual. Verifique dimensões, uso pretendido, requisitos locais e responsabilidades por escrito para seu projeto.",
+    "imageAlt": "Projeto de Sala de Festas para Playground Interno — renderização 3D ilustrativa",
+    "captions": [
+      "Render conceitual de um espaço dedicado para festas.",
+      "Referência de estrutura de brincadeiras para rotas compartilhadas.",
+      "Renderização conceitual de um local temático completo; uma área separada para irmãos menores exige um layout específico do projeto."
+    ],
+    "ui": {
+      "home": "Início",
+      "products": "Produtos",
+      "design": "Solicitar Design 3D Gratuito",
+      "whatsapp": "Conversar no WhatsApp",
+      "compare": "Comparar Opções",
+      "gallery": "Referências de Design",
+      "relatedTitle": "Guias de Planejamento Relacionados",
+      "faqTitle": "Perguntas dos Compradores",
+      "sourcesTitle": "Fontes & Escopo",
+      "sourcesIntro": "As fontes vinculadas explicam seu próprio equipamento ou escopo jurisdicional. Elas não são certificados de produto. Recomendações de aquisição e operação abaixo são orientações de planejamento; obtenha uma revisão específica do projeto.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Planejamento de Playground Comercial",
+      "imageNote": "As renderizações conceituais 3D existentes ilustram equipamentos, não projetos concluídos, amostras de materiais ou construções de piso verificadas.",
+      "inquiryIntro": "Envie seus desenhos do local, país e requisitos de aquisição para uma discussão específica do projeto."
+    },
+    "parents": [
+      {
+        "slug": "products/indoor-playground",
+        "label": "Equipamentos para Playground Interno"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Escopo Completo de Play Center"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F1918 — Equipamentos de recreação contidos",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/standards/f1918",
+        "note": "Escopo 1.1–1.4 trata de equipamentos de soft-contained, não todas as atrações ou requisitos de acessibilidade. Use a edição aplicável e evidências específicas do item."
+      },
+      {
+        "label": "Normas ADA de 2010 para projeto acessível",
+        "publisher": "U.S. Department of Justice",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "note": "Requisitos de acessibilidade dos EUA, incluindo rotas acessíveis e áreas de brincadeiras (seções 240 e 1008). Não é uma aprovação mundial."
+      },
+      {
+        "label": "Exemplos de reservas de festas de aniversário",
+        "publisher": "La Petite Playhouse",
+        "url": "https://lapetiteplay.com/birthday-parties-faqs/",
+        "note": "A política de reservas e montagem publicada por um estabelecimento ilustra decisões do operador; não é uma norma de segurança nem uma promessa de serviço da NinescapeLand."
+      }
+    ],
+    "publishedDate": "2026-10-30",
+    "checklist": [
+      "Planta cotada da sala, portas, colunas, instalações e lotação revisada localmente.",
+      "Limite de reserva por escrito: somente sala, brincadeiras compartilhadas ou local exclusivo.",
+      "Composição de convidados infantis e adultos; layouts dos móveis em uso e armazenados.",
+      "Entrega de alimentos, remoção de resíduos e locais aprovados para decorações."
+    ],
+    "checklistTitle": "Dados para aquisição dos equipamentos da sala de festas"
+  },
+  "first-birthday-soft-play-equipment-for-venues": {
+    "slug": "first-birthday-soft-play-equipment-for-venues",
+    "title": "Playground Macio para Primeiro Aniversário em Locais Comerciais",
+    "metaTitle": "Soft play para o primeiro aniversário",
+    "metaDescription": "Selecione kits de soft play para o primeiro aniversário com uso documentado, acesso de cuidadores, comida separada, inspeção e armazenamento limpo.",
+    "kicker": "Primeiro Aniversário · Acesso para Cuidadores · Configuração de Evento",
+    "intro": "Os equipamentos para eventos de primeiro aniversário precisam de uma montagem repetível para bebês, irmãos e adultos. Este guia trata de kits comerciais para eventos, não de um projeto de área permanente para crianças pequenas nem de uma afirmação geral de que todo bebê pode usar soft play. Coordene as instruções do fornecedor com as políticas do operador sobre alimentos, decoração e convidados.",
+    "answerQuestion": "O que um estabelecimento deve verificar antes de montar soft play para um primeiro aniversário?",
+    "answer": "Confira se cada módulo corresponde aos usuários previstos em sua documentação, organize atividades estáveis no nível do piso com acesso para cuidadores e mantenha alimentos, decorações soltas e brincadeiras mais rápidas fora da área dos bebês. Inspecione o kit após a movimentação e confirme as etapas de limpeza e secagem antes da liberação. Nem completar um ano nem uma capa macia comprovam a adequação a uma criança específica.",
+    "frameworkTitle": "Design para Bebês e Cuidadores",
+    "framework": [
+      {
+        "title": "Comece com a faixa etária declarada",
+        "desc": "Solicite a declaração de uso pretendido pelo fabricante, faixa etária e instruções de supervisão para cada item. Rejeite alegações genéricas de que todos os produtos servem para todas as idades."
+      },
+      {
+        "title": "Separe os irmãos",
+        "desc": "Forneça uma rota ou atividade supervisionada distinta para crianças mais velhas, em vez de enviá-las através de uma área de rastejo."
+      },
+      {
+        "title": "Mantenha os módulos acessíveis",
+        "desc": "Disponha módulos baixos com acesso aberto para cuidadores. Evite rotas fechadas que dificultem a observação ou assistência."
+      },
+      {
+        "title": "Trate cada evento como uma nova configuração",
+        "desc": "Inspecione capas, costuras, fixações e condições do piso após transporte ou movimentação. Mantenha um registro assinado da montagem antes da chegada dos convidados."
+      },
+      {
+        "title": "Separe os artigos de festa dos itens de brincadeira",
+        "desc": "Mantenha alimentos, presentes, balões soltos e fixadores de decoração longe da superfície de engatinhar e dos fechos dos componentes. Obtenha as regras do operador sobre itens permitidos, em vez de tratar acessórios de festa como equipamentos ensaiados."
+      },
+      {
+        "title": "Crie um registro de liberação do kit",
+        "desc": "Identifique cada módulo e registre sua localização, condição da capa, montagem permitida, conclusão da limpeza e liberação pela equipe. Armazene itens que aguardam reparo ou tratamento separadamente do kit do próximo evento."
+      }
+    ],
+    "equipmentTitle": "Monte um Kit de Evento Repetível",
+    "equipment": [
+      {
+        "title": "Formas acolchoadas baixas",
+        "desc": "Especifique módulos estáveis e fechamentos cobertos, com adequação de idade documentada e instruções de limpeza."
+      },
+      {
+        "title": "Superfície aberta para rastejar",
+        "desc": "Escolha uma superfície adequadamente especificada para as atividades pretendidas; o acolchoamento não é prova de desempenho de impacto testado."
+      },
+      {
+        "title": "Assentos para cuidadores",
+        "desc": "Posicione assentos perto da zona do bebê sem bloquear acesso, saídas ou observação da equipe."
+      },
+      {
+        "title": "Armazenamento limpo",
+        "desc": "Separe módulos inspecionados e prontos para uso de itens aguardando limpeza ou reparo; identifique cada kit para rastreabilidade."
+      }
+    ],
+    "columns": [
+      "Item",
+      "Pergunta do comprador",
+      "Evidência a solicitar",
+      "Decisão de configuração"
+    ],
+    "rows": [
+      [
+        "Formas acolchoadas",
+        "Para quais idades e usos são destinadas?",
+        "Instruções específicas do item",
+        "Arranjo estável no nível do chão"
+      ],
+      [
+        "Capas e costuras",
+        "Como as superfícies são limpas?",
+        "Método de limpeza aprovado",
+        "Secar antes do acesso dos convidados"
+      ],
+      [
+        "Superfície do piso",
+        "Quais atividades ele suporta?",
+        "Especificação relevante do produto",
+        "Sem bordas levantadas ou lacunas"
+      ],
+      [
+        "Limite para irmãos",
+        "Como o brincar mais rápido é separado?",
+        "Plano de supervisão do local",
+        "Entrada controlada visível"
+      ]
+    ],
+    "faq": [
+      {
+        "title": "O playground macio é automaticamente seguro para crianças de um ano?",
+        "desc": "Não. A adequação depende do item, idade pretendida, arranjo e supervisão. Peça orientação por escrito e inspecione a configuração real."
+      },
+      {
+        "title": "Os irmãos mais velhos devem usar a mesma zona?",
+        "desc": "Não assuma que sim. Forneça uma atividade separada adequada às suas necessidades e supervisione o limite."
+      },
+      {
+        "title": "O equipamento pode ser movido entre salas de festa?",
+        "desc": "Somente se o fabricante permitir o método de transporte e montagem. Inclua transporte, armazenamento, inspeção e limpeza no fluxo de trabalho do local."
+      },
+      {
+        "title": "Como isso difere de uma área fixa para crianças pequenas?",
+        "desc": "O guia existente para zona de crianças pequenas cobre um layout fixo diário. Esta página foca em kits de evento, acesso para cuidadores e registros de montagem para reservas de primeiro aniversário."
+      },
+      {
+        "title": "As decorações de aniversário podem ser fixadas nos módulos de soft play?",
+        "desc": "Não presuma que sim. Verifique as restrições do fornecedor e os locais de decoração permitidos pelo estabelecimento. Os itens decorativos não devem comprometer capas, fixações, visibilidade ou acesso."
+      }
+    ],
+    "tableTitle": "Monte um Kit de Evento Repetível — Matriz de Decisão",
+    "tableNote": "Orientação de planejamento apenas. Dimensões finais, capacidade, aprovações e adequação do produto requerem revisão específica do projeto.",
+    "imageAlt": "Playground Macio para Primeiro Aniversário em Locais Comerciais — renderização 3D ilustrativa do equipamento",
+    "captions": [
+      "Formato do equipamento para revisão contra a pesquisa real do local.",
+      "Verifique transições, supervisão e acesso de serviço no design montado.",
+      "Inclua espaços de apoio no briefing do equipamento."
+    ],
+    "ui": {
+      "home": "Início",
+      "products": "Produtos",
+      "design": "Solicitar Design 3D Gratuito",
+      "whatsapp": "Conversar no WhatsApp",
+      "compare": "Comparar Opções",
+      "gallery": "Referências de Design",
+      "relatedTitle": "Guias de Planejamento Relacionados",
+      "faqTitle": "Perguntas dos Compradores",
+      "sourcesTitle": "Fontes & Escopo",
+      "sourcesIntro": "Confirme a edição atual do padrão e os requisitos locais de construção, incêndio e acessibilidade com sua equipe de projeto qualificada. Estas referências não são certificados de produto.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Planejamento de Playground Comercial",
+      "imageNote": "As renderizações conceituais 3D existentes ilustram equipamentos, não projetos concluídos, amostras de materiais ou construções de piso verificadas.",
+      "inquiryIntro": "Compartilhe seu país, dimensões do local, idades pretendidas e formato operacional para uma proposta específica do projeto."
+    },
+    "publishedDate": "2026-10-30",
+    "checklist": [
+      "Identificadores dos módulos e instruções sobre usuários previstos.",
+      "Layout aprovado com acesso para cuidadores e espaço separado para alimentos.",
+      "Verificação após transporte ou movimentação, armazenamento limpo e registros de tratamento.",
+      "Operador designado responsável por liberar o kit antes do uso pelos convidados."
+    ],
+    "checklistTitle": "Lista de verificação para entrega do kit de eventos",
+    "parents": [
+      {
+        "slug": "private-indoor-playground-party-room-design",
+        "label": "Projeto de Sala de Festas para Playgrounds Internos"
+      },
+      {
+        "slug": "toddler-soft-play-area-design",
+        "label": "Design de Área de Soft Play para Crianças Pequenas"
+      },
+      {
+        "slug": "hygienic-indoor-playground-for-infants",
+        "label": "Higiene de Áreas de Recreação para Bebês"
+      },
+      {
+        "slug": "soft-play-foam-and-material-specifications",
+        "label": "Especificações de Espuma e Materiais para Soft Play"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rótulos e instruções de desinfetantes",
+        "publisher": "Agência de Proteção Ambiental dos EUA",
+        "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+        "note": "Registro de desinfetantes e instruções de rótulo nos EUA; não certifica materiais de playground ou substitui requisitos locais."
+      },
+      {
+        "label": "Exemplos de reservas de festas de aniversário",
+        "publisher": "La Petite Playhouse",
+        "url": "https://lapetiteplay.com/birthday-parties-faqs/",
+        "note": "A política de reservas e montagem publicada por um estabelecimento ilustra decisões do operador; não é uma norma de segurança nem uma promessa de serviço da NinescapeLand."
+      }
+    ]
+  },
+  "indoor-playground-maintenance-and-cleaning-guide": {
+    "slug": "indoor-playground-maintenance-and-cleaning-guide",
+    "title": "Manutenção e Limpeza de Playgrounds Internos",
+    "metaTitle": "Limpeza e manutenção de playgrounds",
+    "metaDescription": "Planeje a limpeza com acesso às superfícies, registro de defeitos, tratamento conforme o rótulo, inspeção após derramamentos e reabertura documentada.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Playground Comercial · Aquisição & Operações",
+    "intro": "A limpeza de playgrounds comerciais deve alcançar as superfícies reais, não apenas as partes superiores visíveis. Combine o tratamento de superfícies com inspeção, projeto de equipamentos que permita acesso e uma decisão de liberação com responsável designado. Esta atualização se concentra em costuras, faces inferiores, derramamentos e evidências para reabertura; não repete os artigos separados sobre qualidade do ar ou compatibilidade de desinfetantes.",
+    "answerQuestion": "Como um operador pode saber se a rotina de limpeza alcança toda a área de brincadeiras?",
+    "answer": "Mapeie superfícies de contato frequente, costuras, faces inferiores dos colchonetes, interiores das piscinas e percursos fechados e confirme como a equipe acessa cada um conforme as instruções dos equipamentos. Limpe antes de qualquer sanitização ou desinfecção exigida, siga o rótulo do produto e registre as etapas concluídas. Aparência limpa ou cheiro forte de produtos químicos não comprovam o tratamento nem retiram um componente danificado da lista de defeitos.",
+    "frameworkTitle": "Construa a Rotina de Limpeza e Gestão do Ar",
+    "framework": [
+      {
+        "title": "Separe as tarefas e os responsáveis",
+        "desc": "Liste limpeza, sanitização ou desinfecção necessária, inspeção mecânica e revisão do sistema de ar separadamente. Designe um operador para registros, um adulto treinado para aplicação de produtos químicos e um contato qualificado do edifício para ventilação. O fornecimento de equipamentos não inclui automaticamente esses serviços."
+      },
+      {
+        "title": "Defina a frequência com base na tarefa real",
+        "desc": "Use instruções do fabricante, requisitos de saúde locais, tráfego e eventos de contaminação para decidir o cronograma. Registre o que acionou trabalho adicional e quando foi concluído. Um incidente com fluidos corporais ou superfície danificada requer sua própria resposta controlada; não continue o uso enquanto a equipe improvisa um método."
+      },
+      {
+        "title": "Combine o rótulo e o material",
+        "desc": "Identifique a superfície, produto, alegação alvo, método permitido, tempo de contato e qualquer requisito de enxágue ou secagem. Siga o rótulo e as instruções de compatibilidade do fornecedor do equipamento. Crianças não devem aplicar desinfetantes. Nebulização ou pulverização eletrostática não é um método padrão; a EPA exige instruções de rótulo relevantes."
+      },
+      {
+        "title": "Revise o ar e a reabertura separadamente",
+        "desc": "Peça ao operador do edifício para revisar a ventilação conforme os requisitos aplicáveis do local e a ocupação proposta. Mantenha entradas, saídas e acesso ao serviço de ar utilizáveis. Registre a reabertura apenas após a conclusão das etapas de superfície e controles de defeitos necessários; um cheiro químico ou janela aberta não é um teste de fluxo de ar."
+      },
+      {
+        "title": "Inspecione as interfaces ocultas",
+        "desc": "Revise com o fornecedor as capas removíveis, juntas dos colchonetes, superfícies de base e interiores das piscinas. Não desmonte um componente fixo apenas para alcançar a sujeira, a menos que as instruções permitam esse método."
+      },
+      {
+        "title": "Responda a derramamentos sem um prazo universal",
+        "desc": "Restrinja a área afetada, identifique a contaminação e aplique o procedimento documentado apropriado. Registre as etapas exigidas de contato, enxágue e secagem junto com qualquer reparo. Reabra quando as condições forem cumpridas, não após um intervalo genérico de quinze minutos."
+      }
+    ],
+    "equipmentTitle": "Compare as Decisões do Projeto",
+    "equipment": [
+      {
+        "title": "Estofamento e capas",
+        "desc": "Registre o material da capa, costuras e superfícies de limpeza acessíveis. Um rasgo que expõe espuma pertence ao registro de defeitos; limpá-lo não restaura a capa."
+      },
+      {
+        "title": "Bolas, redes e áreas fechadas",
+        "desc": "Documente como a equipe acessa e remove itens, limpa o interior do poço, verifica fixações e seca componentes conforme as instruções. Nenhum calendário único serve para todos os poços ou redes."
+      },
+      {
+        "title": "Escorregadores e superfícies móveis",
+        "desc": "Use o método de cuidado específico do equipamento e inspecione juntas, suportes e interfaces de proteção. Não use um produto químico ou polimento simplesmente porque é adequado para outra superfície."
+      },
+      {
+        "title": "Serviços do edifício",
+        "desc": "Mantenha o contato do serviço de ventilação, registros de manutenção e caminho de escalonamento. Uma inspeção de equipamento ou registro de desinfecção de superfície não pode substituir este arquivo."
+      }
+    ],
+    "columns": [
+      "Tarefa",
+      "Gatilho ou entrada",
+      "Registro",
+      "Função responsável"
+    ],
+    "rows": [
+      [
+        "Cuidado com superfícies",
+        "Uso, contaminação, rótulo e instruções de material",
+        "Produto, método e conclusão",
+        "Equipe de limpeza treinada"
+      ],
+      [
+        "Inspeção mecânica",
+        "Manual do equipamento, dano ou preocupação relatada",
+        "Componente, defeito e restrição",
+        "Líder de manutenção do local"
+      ],
+      [
+        "Revisão do sistema de ar",
+        "Requisitos do edifício e uso proposto",
+        "Revisão do serviço e responsável pela ação",
+        "Operador do edifício / especialista qualificado"
+      ],
+      [
+        "Reabertura",
+        "Tratamento necessário e controles de defeitos concluídos",
+        "Decisão de liberação e restrições não resolvidas",
+        "Gerente do local nomeado"
+      ]
+    ],
+    "tableTitle": "Manutenção e Limpeza de Playgrounds Internos — Matriz de Decisão do Comprador",
+    "tableNote": "Orientação de planejamento, não capacidade universal, conselho médico, regra de licenciamento ou certificado. Registre requisitos específicos do projeto e responsabilidades nomeadas antes da aquisição.",
+    "faq": [
+      {
+        "title": "Com que frequência o equipamento deve ser desinfetado?",
+        "desc": "Não há uma frequência universal nesta página. Use requisitos locais, contaminação real, o rótulo do produto e instruções do equipamento. Limpeza e verificações mecânicas têm gatilhos diferentes."
+      },
+      {
+        "title": "Pulverizar todo o local é suficiente?",
+        "desc": "Não. Um método de aplicação deve ser permitido pelo rótulo do produto, e o tratamento de superfície não substitui a gestão do ar, inspeção de equipamentos ou controles da equipe."
+      },
+      {
+        "title": "Uma capa antimicrobiana elimina a necessidade de limpeza?",
+        "desc": "Não. Obtenha a evidência exata do produto e siga suas instruções de cuidado. Não estenda uma alegação de material para uma garantia de proteção para visitantes."
+      },
+      {
+        "title": "Quando um componente fechado pode reabrir?",
+        "desc": "Após o tratamento documentado e qualquer reparo ou verificação especializada serem concluídos, com a liberação do operador nomeado. Não invente um período de espera universal."
+      },
+      {
+        "title": "Uma limpeza superficial visível comprova que a piscina de bolinhas ou a base dos colchonetes está limpa?",
+        "desc": "Não. A rotina deve identificar superfícies internas e inferiores e uma forma permitida de alcançá-las. Uma verificação visual não confirma as condições microbianas nem a conclusão do tratamento conforme o rótulo."
+      }
+    ],
+    "imageAlt": "Manutenção e Limpeza de Playgrounds Internos — renderização conceitual 3D ilustrativa do local",
+    "captions": [
+      "Referência conceitual de soft-play; nenhum desempenho de limpeza é demonstrado.",
+      "Referência conceitual de estrutura; o acesso real à manutenção requer uma revisão específica do local.",
+      "Referência conceitual de trampolim; as instruções de cuidado devem corresponder ao equipamento real."
+    ],
+    "ui": {
+      "home": "Início",
+      "products": "Produtos",
+      "design": "Conversar sobre um projeto 3D",
+      "whatsapp": "Conversar no WhatsApp",
+      "compare": "Comparar Opções",
+      "gallery": "Referências de Design",
+      "relatedTitle": "Guias de Planejamento Relacionados",
+      "faqTitle": "Perguntas dos Compradores",
+      "sourcesTitle": "Fontes & Escopo",
+      "sourcesIntro": "As fontes vinculadas explicam seu próprio equipamento ou escopo jurisdicional. Elas não são certificados de produto. Recomendações de aquisição e operação abaixo são orientações de planejamento; obtenha uma revisão específica do projeto.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Planejamento de Playground Comercial",
+      "imageNote": "As renderizações conceituais 3D existentes ilustram equipamentos, não projetos concluídos, amostras de materiais ou construções de piso verificadas.",
+      "inquiryIntro": "Envie seus desenhos do local, país e requisitos de aquisição para uma discussão específica do projeto."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Equipamentos de Soft Play"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Responsabilidades do Centro de Play Completo"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rótulos e instruções de desinfetantes",
+        "publisher": "Agência de Proteção Ambiental dos EUA",
+        "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+        "note": "Registro de desinfetantes e instruções de rótulo nos EUA; não certifica materiais de playground ou substitui requisitos locais."
+      },
+      {
+        "label": "Ar mais limpo para prevenção de vírus respiratórios",
+        "publisher": "Centros de Controle e Prevenção de Doenças",
+        "url": "https://cdc.gov/respiratory-viruses/prevention/air-quality.html",
+        "note": "Orientação de saúde pública dos EUA sobre ar mais limpo e redução de risco de exposição; não é um projeto de ventilação de playground ou garantia contra infecção."
+      },
+      {
+        "label": "Métodos de aplicação e rótulos de desinfetantes",
+        "publisher": "Agência de Proteção Ambiental dos EUA",
+        "url": "https://www.epa.gov/coronavirus-and-disinfectants/can-i-use-fogging-fumigation-or-electrostatic-spraying-or-drones-help",
+        "note": "Métodos como nebulização ou pulverização eletrostática precisam de instruções explícitas de rótulo; nenhuma recomendação de pulverização rotineira de todo o local."
+      },
+      {
+        "label": "Desinfetantes e crianças",
+        "publisher": "Agência de Proteção Ambiental dos EUA",
+        "url": "https://www.epa.gov/coronavirus-and-disinfectants/are-disinfectants-harmful-children-can-children-apply-disinfectants",
+        "note": "Crianças não devem aplicar desinfetantes. Produtos requerem armazenamento e uso seguros conforme seus rótulos; isso não é uma admissão ou regra de retorno ao jogo."
+      },
+      {
+        "label": "Manutenção e higienização de áreas de brincadeiras internas",
+        "publisher": "Departamento de Saúde de Minnesota",
+        "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+        "note": "Orientação de um estado dos EUA sobre inspeção e limpeza de áreas de brincadeiras internas; não é um cronograma universal nem um certificado de produto."
+      }
+    ],
+    "checklistTitle": "Registro de acesso às superfícies e liberação",
+    "checklist": [
+      "Mapa de componentes e superfícies, incluindo juntas, faces inferiores e áreas fechadas.",
+      "Método de acesso permitido e equipe responsável por cada tarefa.",
+      "Ocorrência de contaminação, rótulo do produto, tratamento e secagem exigida.",
+      "Defeitos, restrições pendentes e decisão de reabertura com responsável designado."
+    ]
+  },
+  "soft-play-foam-and-material-specifications": {
+    "slug": "soft-play-foam-and-material-specifications",
+    "title": "Especificações de Espuma e Materiais para Soft Play",
+    "metaTitle": "Materiais de soft play: evidências",
+    "metaDescription": "Especifique espumas, capas e costuras com amostras rastreáveis, acesso para reparos e relatórios com escopo correspondente aos componentes cotados.",
+    "publishedDate": "2026-10-22",
+    "kicker": "Playground Comercial · Aquisição & Operações",
+    "intro": "Uma especificação útil de soft play relaciona o conjunto cotado, a amostra física e o relatório de comprovação. Esta atualização se concentra em costuras, fechos, acesso para substituição e rastreabilidade das amostras, em vez de repetir a compatibilidade química geral. Cor, densidade da espuma e um rótulo de fácil limpeza não estabelecem o desempenho do item completo.",
+    "answerQuestion": "Que documentação deve relacionar uma amostra de soft play à cotação dos equipamentos?",
+    "answer": "Use identificadores de item correspondentes, descrições de espuma e capa, detalhes de costuras e fechos e a amostra e o escopo de ensaio do relatório. Registre qualquer alteração entre a amostra e o conjunto fornecido. Documentos EN 1176 e CE e relatórios selecionados de ensaios de reação ao fogo de materiais podem ser fornecidos para os itens cotados pertinentes; um ensaio de material não certifica todo o playground.",
+    "frameworkTitle": "Especifique Materiais por Uso e Evidência",
+    "framework": [
+      {
+        "title": "Defina o componente e o uso",
+        "desc": "Registre se o item é um painel, escorregador, deck, acolchoamento ou módulo móvel. Especifique usuários pretendidos, método de suporte e condições de limpeza esperadas. Não trate um conjunto de brinquedos residencial e uma estrutura comercial como intercambiáveis apenas porque ambos usam madeira ou plástico."
+      },
+      {
+        "title": "Descreva a montagem completa",
+        "desc": "Solicite espécie de madeira ou construção e acabamento da placa, resina plástica e construção moldada, tipo e densidade da espuma, material da capa, costuras, fixações e bordas, conforme relevante. Revise as interfaces juntas; uma amostra favorável de uma camada não verifica o item completo."
+      },
+      {
+        "title": "Confirme a compatibilidade de limpeza",
+        "desc": "Forneça o produto de limpeza real e o método pretendido ao fornecedor. Registre superfícies permitidas, tempo de contato, condições de enxágue/secagem e restrições do fornecedor. O registro da EPA apoia a alegação de desinfetante do rótulo, não a durabilidade de uma capa de playground sob esse tratamento."
+      },
+      {
+        "title": "Combine evidência com o item entregue",
+        "desc": "Compare número do relatório, laboratório, data, identificação do produto, escopo e descrição da amostra com o pedido. Pergunte quais diferenças exigem novas evidências. Use equipamento aplicável e requisitos locais de fogo/químicos; um relatório de brinquedo não estabelece automaticamente a conformidade de toda a estrutura comercial."
+      },
+      {
+        "title": "Revise as costuras e o acesso para substituição",
+        "desc": "Pergunte como costuras, zíperes e fechos são protegidos durante o uso, como as capas podem ser substituídas e como a equipe inspeciona o item subjacente. Compare a amostra montada, não apenas um retalho de tecido solto."
+      },
+      {
+        "title": "Registre o limite do pacote de certificados",
+        "desc": "Solicite com a cotação os documentos EN 1176 ou CE pertinentes e os relatórios de ensaios de reação ao fogo de materiais. Verifique a amostra identificada, o solicitante, o status do relatório e o item fornecido. Uma versão preliminar ou um relatório limitado ao material não deve ser apresentado como certificação final de toda a unidade."
+      }
+    ],
+    "equipmentTitle": "Compare as Decisões do Projeto",
+    "equipment": [
+      {
+        "title": "Componentes de madeira",
+        "desc": "Especifique substrato, acabamento, juntas e acesso para inspeção. Confirme restrições de cuidado e condição das bordas; aparência não é evidência química ou estrutural."
+      },
+      {
+        "title": "Componentes de plástico moldado",
+        "desc": "Especifique resina, construção montada, suportes e instruções de cuidado. Um acrônimo de resina sozinho não estabelece comportamento de impacto ou vida útil."
+      },
+      {
+        "title": "Espuma e capas",
+        "desc": "Registre espuma, capa, costuras e partes substituíveis juntas. Densidade é uma característica, não um substituto para evidência de proteção montada."
+      },
+      {
+        "title": "Estruturas, decks e fixações",
+        "desc": "Solicite dimensões, revestimento, conexões, instruções de instalação e acesso para inspeção. Verifique interfaces de proteção em vez de confiar em partes ocultas em uma renderização."
+      }
+    ],
+    "columns": [
+      "Componente",
+      "Especificação escrita",
+      "Evidência para combinar",
+      "Não inferir"
+    ],
+    "rows": [
+      [
+        "Painel de madeira",
+        "Substrato, acabamento, juntas e cuidado",
+        "Descrição do item e evidência relevante de acabamento/montagem",
+        "Toda madeira é mais inclusiva"
+      ],
+      [
+        "Escorregador de plástico",
+        "Resina, suportes, juntas e cuidado",
+        "Item especificado e escopo de teste aplicável",
+        "Um nome de resina garante segurança"
+      ],
+      [
+        "Módulo acolchoado",
+        "Espuma, capa, costuras e substituição",
+        "Detalhes da montagem e compatibilidade de cuidado",
+        "Densidade sozinha prova proteção"
+      ],
+      [
+        "Estrutura e deck",
+        "Seções, conexões, acabamento e instalação",
+        "Desenhos, manual e avaliação relevante",
+        "Uma amostra de material verifica toda a estrutura"
+      ]
+    ],
+    "tableTitle": "Especificações de Espuma e Materiais para Soft Play — Matriz de Decisão do Comprador",
+    "tableNote": "Orientação de planejamento, não capacidade universal, conselho médico, regra de licenciamento ou certificado. Registre requisitos específicos do projeto e responsabilidades nomeadas antes da aquisição.",
+    "faq": [
+      {
+        "title": "Espuma de alta densidade é sempre a opção mais segura?",
+        "desc": "Não. Avalie a espuma dentro de sua capa, espessura, suporte e uso pretendido. Densidade sozinha não estabelece desempenho de amortecimento ou adequação comercial."
+      },
+      {
+        "title": "Madeira é mais amigável aos sentidos que plástico?",
+        "desc": "Não universalmente. Textura, cheiro, acabamento, som e preferências pessoais importam. Avalie o componente real com os usuários pretendidos em vez de atribuir uma propriedade terapêutica ao seu material."
+      },
+      {
+        "title": "Um teste de material certifica todo o playground?",
+        "desc": "Não. Verifique a amostra, padrão e escopo do relatório. Evidência de componente e avaliação do equipamento montado respondem a perguntas diferentes."
+      },
+      {
+        "title": "E se um desinfetante e a instrução da capa conflitarem?",
+        "desc": "Não improvise uma mistura ou método. Obtenha uma abordagem permitida compatível e esclarecimento por escrito antes do uso; compatibilidade do fornecedor e o rótulo químico são importantes."
+      },
+      {
+        "title": "Um ensaio ASTM de reação ao fogo de material certifica toda a estrutura de brincadeiras?",
+        "desc": "Não. Ele comprova apenas a amostra e o escopo de ensaio declarados. Solicite separadamente os documentos aplicáveis aos equipamentos e não interprete o relatório como certificação ASTM F1918 de toda a unidade."
+      }
+    ],
+    "imageAlt": "Especificações de Espuma e Materiais para Soft Play — renderização conceitual 3D ilustrativa do local",
+    "captions": [
+      "Conceito de soft-play mostrando configurações, não uma amostra verificada de espuma ou capa.",
+      "Conceito de estrutura de brinquedo; construção interna requer especificações escritas.",
+      "Renderização conceitual temática; cores não demonstram conformidade de material ou química."
+    ],
+    "ui": {
+      "home": "Início",
+      "products": "Produtos",
+      "design": "Conversar sobre um projeto 3D",
+      "whatsapp": "Conversar no WhatsApp",
+      "compare": "Comparar Opções",
+      "gallery": "Referências de Design",
+      "relatedTitle": "Guias de Planejamento Relacionados",
+      "faqTitle": "Perguntas dos Compradores",
+      "sourcesTitle": "Fontes & Escopo",
+      "sourcesIntro": "As fontes vinculadas explicam seu próprio equipamento ou escopo jurisdicional. Elas não são certificados de produto. Recomendações de aquisição e operação abaixo são orientações de planejamento; obtenha uma revisão específica do projeto.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Planejamento de Playground Comercial",
+      "imageNote": "As renderizações conceituais 3D existentes ilustram equipamentos, não projetos concluídos, amostras de materiais ou construções de piso verificadas.",
+      "inquiryIntro": "Envie seus desenhos do local, país e requisitos de aquisição para uma discussão específica do projeto."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Equipamentos de Soft Play"
+      },
+      {
+        "slug": "indoor-playground-maintenance-and-cleaning-guide",
+        "label": "Manutenção e Limpeza"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Escopo do Centro de Play Completo"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Rótulos e instruções de desinfetantes",
+        "publisher": "Agência de Proteção Ambiental dos EUA",
+        "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+        "note": "Registro de desinfetantes e instruções de rótulo nos EUA; não certifica materiais de playground ou substitui requisitos locais."
+      },
+      {
+        "label": "ASTM F1918: equipamento de soft-contained play",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/standards/f1918",
+        "note": "O âmbito público da ASTM F1918-21 abrange equipamentos de brincadeira macia contida, do percentil 5 de crianças de dois anos ao percentil 95 de crianças de doze anos. Exclui equipamentos de parques domésticos e públicos e outras categorias indicadas. Verifique cada item; não cobre todas as atrações ou requisitos de acessibilidade."
+      },
+      {
+        "label": "Ambientes acessíveis",
+        "publisher": "National Autistic Society",
+        "url": "https://www.autism.org.uk/learn/knowledge-hub/guides-and-resources/accessible-environments",
+        "note": "Ajustes práticos do Reino Unido para luz, ruído, multidões e filas; necessidades individuais diferem. Não é uma prescrição terapêutica ou certificado de equipamento."
+      }
+    ],
+    "checklistTitle": "Lista de comprovação da amostra ao pedido",
+    "checklist": [
+      "Identificador do componente cotado e descrição completa da amostra.",
+      "Detalhes de espuma, capa, costura, fecho e substituição permitida.",
+      "Número do relatório, solicitante, amostra, escopo do ensaio e status final ou preliminar.",
+      "Revisão por escrito de qualquer alteração de material ou montagem antes do fornecimento."
+    ]
+  },
+  "commercial-indoor-playground-flooring-and-mats": {
+    "slug": "commercial-indoor-playground-flooring-and-mats",
+    "title": "Pisos e colchonetes para playgrounds internos comerciais",
+    "metaTitle": "Pisos e tapetes para playgrounds",
+    "metaDescription": "Compare pisos e colchonetes por atividade, conjunto ensaiado, transições acessíveis, cuidado das juntas e escopo de instalação definido.",
+    "publishedDate": "2026-08-20",
+    "kicker": "Playground comercial · Revestimentos e aquisição",
+    "intro": "Selecione o piso de brincadeiras internas considerando a atividade, o conjunto completo e o procedimento de manutenção. Este guia substitui tabelas genéricas de espessura e altura de queda por uma lista de comprovação específica do projeto. Aparência acolchoada, placa de borracha ou carpete, por si sós, não comprovam o desempenho de impacto; fornecimento do piso, trabalhos na base e aprovação local devem ser acordados separadamente.",
+    "answerQuestion": "Como os compradores devem especificar o piso de um playground interno sem uma tabela genérica de espessura?",
+    "answer": "Mapeie as atividades previstas e as áreas de uso pertinentes e peça documentação correspondente à superfície completa, às camadas de suporte e à instalação. Revise bordas, transições, acessibilidade e acesso para limpeza junto com os requisitos de impacto. A espessura, por si só, não estabelece o desempenho. Confirme o escopo de ensaio aplicável e os requisitos locais com a equipe qualificada do projeto antes de aceitar uma composição de camadas.",
+    "frameworkTitle": "Especifique a superfície como um conjunto",
+    "framework": [
+      {
+        "title": "Mapeie atividades e áreas de uso",
+        "desc": "Identifique separadamente brincadeiras em estruturas macias contidas, atividades no nível do piso, saídas de escorregadores e circulação comum. Registre as instruções dos equipamentos e a avaliação aplicável, em vez de tratar todas as atividades internas como um playground externo."
+      },
+      {
+        "title": "Relacione os ensaios à composição das camadas",
+        "desc": "Pergunte qual superfície, camadas de suporte, base e condições de instalação foram avaliadas. ASTM F1292 aborda a atenuação de impactos de superfícies de playground dentro de seu escopo; não é um certificado para todas as atrações internas nem uma tabela universal de espessura."
+      },
+      {
+        "title": "Revise as transições e o acesso para manutenção",
+        "desc": "Verifique bordas, juntas, soleiras de portas, rotas para cadeiras de rodas e acesso sob colchonetes removíveis. Um relatório de impacto não estabelece, por si só, circulação acessível ou desempenho de limpeza."
+      },
+      {
+        "title": "Atribua a instalação e a liberação",
+        "desc": "Acorde quem prepara a base, fornece cada camada, instala a superfície e verifica o trabalho concluído. Registre os requisitos de umidade ou nivelamento das instruções do sistema selecionado, não uma tolerância genérica copiada de outro produto."
+      }
+    ],
+    "equipmentTitle": "Decisões sobre pisos para a cotação",
+    "equipment": [
+      {
+        "title": "Colchonetes de espuma com capa",
+        "desc": "Solicite a especificação de espuma, capa, costura e superfície de apoio para a atividade prevista. Confirme os procedimentos permitidos de remoção, limpeza e substituição."
+      },
+      {
+        "title": "Opções de superfícies de borracha",
+        "desc": "Quando propostas pela equipe do projeto, compare o conjunto real e a avaliação aplicável. Não presuma que todos os produtos de borracha tenham o mesmo desempenho de impacto ou de reação ao fogo."
+      },
+      {
+        "title": "Pisos de circulação e serviço",
+        "desc": "Revise limpeza, condições de escorregamento e transições acessíveis separadamente do amortecimento das superfícies de brincadeiras. Os trabalhos locais de adequação podem estar fora do pedido de equipamentos."
+      },
+      {
+        "title": "Juntas e detalhes de bordas",
+        "desc": "Mostre conexões, soleiras e pontos de inspeção na planta. Mantenha bordas danificadas ou levantadas no registro de defeitos e liberação."
+      }
+    ],
+    "columns": [
+      "Decisão",
+      "Evidência a solicitar",
+      "Verificação no local",
+      "Não presuma"
+    ],
+    "rows": [
+      [
+        "Superfície de brincadeiras",
+        "Conjunto completo e escopo de ensaio aplicável",
+        "Correspondência com a atividade e a instalação previstas",
+        "A espessura comprova proteção"
+      ],
+      [
+        "Base",
+        "Instruções de preparação do sistema selecionado",
+        "Instalador designado e condição real",
+        "Uma tolerância serve para todos os sistemas"
+      ],
+      [
+        "Transições",
+        "Detalhe de borda e revisão de acessibilidade",
+        "Portas, rotas e móveis em uso",
+        "A classificação de impacto comprova acessibilidade"
+      ],
+      [
+        "Cuidados e reparos",
+        "Método permitido de limpeza e substituição",
+        "Costuras, faces inferiores e bordas danificadas",
+        "Uma passada visível alcança todas as superfícies"
+      ]
+    ],
+    "tableTitle": "Matriz de decisões para aquisição de pisos",
+    "tableNote": "Não se estabelece espessura, cobertura de altura de queda, tolerância de laje ou vida útil universal. Confirme o conjunto selecionado, a instalação e a revisão local para o projeto real.",
+    "faq": [
+      {
+        "title": "Existe uma espessura padrão de colchonete para todos os playgrounds internos?",
+        "desc": "Não. Solicite o conjunto selecionado, o uso previsto e a comprovação de desempenho aplicável. Um valor de espessura sem esses detalhes não é um critério de aceitação."
+      },
+      {
+        "title": "Carpete ou espuma EVA podem substituir automaticamente uma superfície de brincadeiras ensaiada?",
+        "desc": "Não. O nome de um material não estabelece sua adequação. Revise a atividade real, o conjunto e a avaliação pertinente com o fornecedor de equipamentos e a equipe do projeto."
+      },
+      {
+        "title": "Um relatório de impacto também comprova rotas acessíveis?",
+        "desc": "Não. O desempenho de impacto e os requisitos de rotas acessíveis respondem a questões diferentes. Revise separadamente as transições, portas e condições reais da superfície."
+      },
+      {
+        "title": "O que uma cotação de piso deve incluir?",
+        "desc": "Descrições de componentes e camadas, escopo de instalação, responsabilidades pela base, documentação aplicável, instruções de cuidados e detalhes de substituição. Confirme quais itens são fornecidos e quais correspondem a trabalhos locais de adequação."
+      }
+    ],
+    "imageAlt": "Configuração 3D ilustrativa de equipamentos de brincadeiras internas; a construção do piso não é mostrada nem verificada",
+    "captions": [
+      "Referência conceitual de equipamentos; não é um detalhe verificado das camadas do piso.",
+      "Referência de soft play; o conjunto real de colchonetes precisa de uma especificação por escrito.",
+      "Referência de estrutura; revise as transições do piso com a planta cotada."
+    ],
+    "ui": {
+      "home": "Início",
+      "products": "Produtos",
+      "design": "Conversar sobre um projeto 3D",
+      "whatsapp": "Conversar no WhatsApp",
+      "compare": "Comparar Opções",
+      "gallery": "Referências de Design",
+      "relatedTitle": "Guias de Planejamento Relacionados",
+      "faqTitle": "Perguntas dos Compradores",
+      "sourcesTitle": "Fontes & Escopo",
+      "sourcesIntro": "As fontes vinculadas explicam seu próprio equipamento ou escopo jurisdicional. Elas não são certificados de produto. Recomendações de aquisição e operação abaixo são orientações de planejamento; obtenha uma revisão específica do projeto.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Planejamento de Playground Comercial",
+      "imageNote": "As renderizações conceituais 3D existentes ilustram equipamentos, não projetos concluídos, amostras de materiais ou construções de piso verificadas.",
+      "inquiryIntro": "Envie seus desenhos do local, país e requisitos de aquisição para uma discussão específica do projeto."
+    },
+    "parents": [
+      {
+        "slug": "products/indoor-playground",
+        "label": "Equipamentos para Playground Interno"
+      },
+      {
+        "slug": "products/soft-play",
+        "label": "Equipamentos de Soft Play"
+      },
+      {
+        "slug": "indoor-playground-maintenance-and-cleaning-guide",
+        "label": "Manutenção e Limpeza"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F1292: atenuação de impactos de superfícies",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1292-26.html",
+        "note": "Referência apenas para ensaios de impacto de superfícies; confirme o escopo aplicável e o conjunto avaliado, não um certificado da atração inteira."
+      },
+      {
+        "label": "Normas ADA de 2010 para projeto acessível",
+        "publisher": "U.S. Department of Justice",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "note": "Requisitos de acessibilidade dos EUA; os requisitos locais variam. A comprovação de impacto é separada da revisão de rotas acessíveis."
+      },
+      {
+        "label": "Manutenção e higienização de áreas de brincadeiras internas",
+        "publisher": "Departamento de Saúde de Minnesota",
+        "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+        "note": "Orientação sobre manutenção de brincadeiras internas e cuidados de superfícies em uma jurisdição dos EUA; não é uma especificação de instalação."
+      }
+    ],
+    "checklistTitle": "Briefing do piso antes da cotação",
+    "checklist": [
+      "Planta cotada das atividades e instruções pertinentes dos equipamentos.",
+      "Identificação do conjunto e comprovação de desempenho aplicável.",
+      "Responsabilidades pela base, instalação e trabalhos locais.",
+      "Detalhes de bordas, transições, limpeza e substituição."
+    ]
+  }
+}

@@ -21,7 +21,7 @@
 - Blog collection schemas use the page's localized URL/language and the detail page's credited-author resolver; a pure shared builder keeps list and article identities consistent and testable.
 - Localized links and language switching derive locale from registered pathname prefixes rather than optional route params; one pure path helper prevents English fallbacks and nested language prefixes on literal routes.
 - Exhibition banners, contact-page image overrides and inquiry prefills share an expiry hook so all temporary presentation restores together, including pages left open at expiry.
-- Existing-topic refresh bundles (B18) override only their registered legacy routes, preserve original publication dates and update modification dates; shared reciprocal links keep established URLs discoverable.
+- Existing-topic refresh bundles override only registered legacy routes, retain original publication dates and share the B18 renderer via batch data; reciprocal links and both sitemap outputs preserve discovery without duplicate pages.
 - Stable solution refreshes may supply localized section labels, source scope and original publication dates; route-specific content bundles keep factual revisions isolated while shared rendering retains citation and modification metadata.
 - Reviewed safety scopes and procurement answers are shared by existing safety/Indonesia routes, homepage and FAQ schemas; standards and testing-provider references never imply possession of a manufacturer certificate, and original content dates remain separate from revision dates.
 - Certification claims on the site stay within the uploaded certificate package scope (EN 1176, CE, trampoline, material fire tests); no ISO, TÜV or ASTM F1918 whole-unit claims without a matching document.
