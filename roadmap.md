@@ -1,5 +1,7 @@
 # Roadmap
 
+- [x] December 15 blogs: five uploaded party-policy drafts (guest count, outside food, decoration rules, cancellation, lost property) rewritten without unsupported figures, credited to Gerry, dated 2026-12-08 to 2026-12-12; 10 new 3D concept images; six languages (30 records) saved with the sales account and read back. 30 public pages (H1, author, table, images, canonical, description, lang), parent links EN/ES, click-through, blog list, AR mobile and admin list verified, zero page errors; 8 tests pass. Formal-domain check and native proofreading not done.
+
 - [x] December 15: validated six reports, US keyword data, current CMS titles/keywords and scoped public sources; refreshed five existing party/cleaning/material/flooring topics in six languages without duplicate URLs, retaining original publication dates.
 - [x] December 15: delivered five distinct blog keyword groups (guest counts, outside food, decoration rules, cancellation/rescheduling, lost property), GEO intent, evidence limits and standalone Chinese report; blogs are keywords only, not published.
 - [x] December 15: 30 localized routes, all Spanish declared parent links, 10 EN/AR mobile routes and unsubmitted Spanish inquiry flow checked; images, FAQ, metadata/schema/dates verified, zero page errors. 21 tests/1651 assertions and build passed; live sitemap updated and 30 relevant URL/date entries checked. Formal-domain publication/indexing and independent native proofreading remain unverified.

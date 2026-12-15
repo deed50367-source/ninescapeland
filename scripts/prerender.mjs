@@ -57,6 +57,11 @@ const CORE_ROUTES = [
   "/blog/small-indoor-playground-equipment",
   "/blog/restaurant-playground-equipment",
   "/blog/indoor-playground-cafe-equipment",
+  "/blog/indoor-playground-party-guest-count",
+  "/blog/indoor-playground-outside-food-policy",
+  "/blog/indoor-playground-party-decoration-rules",
+  "/blog/indoor-playground-party-cancellation-policy",
+  "/blog/indoor-playground-lost-property-policy",
 
   "/ninja-warrior-course-for-kids-indoor-playground",
   "/complete-indoor-play-center-solutions",
