@@ -92,7 +92,7 @@ export const HeroSection = () => {
             transition={{ duration: 0.6, delay: 0.25 }}
             className="text-xs sm:text-sm md:text-base text-muted-foreground mb-6 sm:mb-8 max-w-2xl leading-relaxed"
           >
-            <strong className="text-foreground font-semibold">Custom indoor playground equipment manufacturer</strong> serving 50+ countries since 2008 — <strong className="text-foreground font-semibold">ASTM &amp; TUV certified</strong> commercial-grade play structures, trampoline parks, ninja courses and soft play systems shipped worldwide.
+            <strong className="text-foreground font-semibold">Custom indoor playground equipment manufacturer</strong> serving 50+ countries since 2008 — <strong className="text-foreground font-semibold">EN 1176 &amp; CE certified</strong> commercial-grade play structures, trampoline parks, ninja courses and soft play systems shipped worldwide.
           </motion.p>
 
           {/* Benefits */}
@@ -143,7 +143,7 @@ export const HeroSection = () => {
           >
             <p className="text-muted-foreground text-xs sm:text-sm mb-3 sm:mb-4">{t("hero.trustedCertifications")}</p>
             <div className="flex flex-wrap items-center gap-2 sm:gap-4 lg:gap-6">
-              {["ISO 9001", "CE", "TUV", "ASTM", "IAAPA Member"].map((cert, index) => (
+              {["EN 1176", "CE", "ASTM Material Tests", "IAAPA Member"].map((cert, index) => (
                 <span
                   key={index}
                   className="px-2.5 py-1.5 sm:px-4 sm:py-2 bg-muted rounded-md text-foreground font-semibold text-xs sm:text-sm"

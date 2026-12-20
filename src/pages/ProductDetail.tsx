@@ -73,7 +73,7 @@ const products = {
       { labelKey: "productDetail.specs.materials", value: "Steel, PVC, Foam" },
       { labelKey: "productDetail.specs.warranty", value: "3 years" },
       { labelKey: "productDetail.specs.installation", value: "10-20 days" },
-      { labelKey: "productDetail.specs.certification", value: "ASTM, EN1176, TUV" },
+      { labelKey: "productDetail.specs.certification", value: "EN 1176, CE" },
       { labelKey: "productDetail.specs.leadTime", value: "30-45 days" },
     ],
     priceRange: "$200 - $400 per m²",

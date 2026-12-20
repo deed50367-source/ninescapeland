@@ -102,7 +102,7 @@ Main Products:
 
 Service Advantages:
 - Free 3D Design Service
-- ASTM and TUV Safety Certified
+- EN 1176 and CE certificates; material flame-test reports provided with quotation
 - 3-Year Warranty
 - Shipping to 50+ Countries
 - 24/7 Customer Support
@@ -152,7 +152,7 @@ Main Products:
 
 Service Advantages:
 - Free 3D Design
-- ASTM and TUV Safety Certified
+- EN 1176 and CE certificates; material flame-test reports provided with quotation
 - 3-Year Warranty
 - Shipping to 50+ Countries
 - 24/7 Support
@@ -177,7 +177,7 @@ Main Products:
 
 Service Advantages:
 - Free 3D Design Service
-- ASTM and TUV Safety Certified
+- EN 1176 and CE certificates; material flame-test reports provided with quotation
 - 3-Year Warranty
 - Shipping to 50+ Countries
 - 24/7 Customer Support

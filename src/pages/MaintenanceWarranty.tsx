@@ -184,7 +184,7 @@ const MaintenanceWarranty = () => {
           heading="Plan, Certify and Operate"
           intro="Resources that pair with our warranty and after-sales programme."
           items={[
-            { title: "Safety Standards & Certifications", desc: "ASTM, EN 1176, TÜV documentation behind the warranty.", href: "/safety-certifications" },
+            { title: "Safety Standards & Certifications", desc: "EN 1176 and CE documentation behind the warranty.", href: "/safety-certifications" },
             { title: "Manufacturing & QC Process", desc: "How our 5-stage QC keeps warranty claims rare.", href: "/process" },
             { title: "Maintenance & Cleaning Guide", desc: "Daily, weekly and monthly cleaning and inspection routines.", href: "/indoor-playground-maintenance-and-cleaning-guide" },
             { title: "Project Case Studies", desc: "Long-running installations — operational data 3+ years post-launch.", href: "/case-studies" },

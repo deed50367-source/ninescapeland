@@ -109,7 +109,7 @@
     "products": {
       "title": "Solutions",
       "titleHighlight": "d'Aires de Jeux Premium",
-      "description": "Des parcs de trampolines passionnants aux aires de jeux intérieures créatives, parcours ninja aux espaces de jeux souples sécurisés - découvrez notre gamme complète d'équipements commerciaux certifiés ASTM et TUV."
+      "description": "Des parcs de trampolines passionnants aux aires de jeux intérieures créatives, parcours ninja aux espaces de jeux souples sécurisés - découvrez notre gamme complète d'équipements commerciaux certifiés EN 1176 et CE."
     },
     "process": {
       "title": "Votre Chemin vers",
@@ -141,7 +141,7 @@
     "badge": "🏭 Fabricant Leader d'Aires de Jeux Intérieures depuis 2008 | Plus de 2 000 Projets Mondiaux",
     "title": "Créez des Expériences de Jeu",
     "titleHighlight": "Inoubliables",
-    "description": "NinescapeLand est un fabricant et fournisseur professionnel d'équipements d'aires de jeux intérieures avec plus de 15 ans d'expérience dans l'industrie. Nous sommes spécialisés dans la conception, la fabrication et l'installation de solutions clés en main complètes pour les aires de jeux intérieures commerciales, parcs de trampolines, parcours ninja warrior, espaces de jeux souples et centres de divertissement familial. Notre usine ultramoderne de 50 000 m² utilise des matériaux premium et une technologie de production avancée pour livrer des équipements certifiés ASTM et TUV répondant aux normes internationales de sécurité les plus élevées.",
+    "description": "NinescapeLand est un fabricant et fournisseur professionnel d'équipements d'aires de jeux intérieures avec plus de 15 ans d'expérience dans l'industrie. Nous sommes spécialisés dans la conception, la fabrication et l'installation de solutions clés en main complètes pour les aires de jeux intérieures commerciales, parcs de trampolines, parcours ninja warrior, espaces de jeux souples et centres de divertissement familial. Notre usine ultramoderne de 50 000 m² utilise des matériaux premium et une technologie de production avancée pour livrer des équipements certifiés EN 1176 et CE répondant aux normes internationales de sécurité les plus élevées.",
     "benefits": {
       "customDesign": "Design 3D Gratuit Personnalisé",
       "certified": "Testé EN 1176 · CE · ASTM",
@@ -221,7 +221,7 @@
       },
       "safetyCertified": {
         "title": "Certifié Sécurité",
-        "description": "Tous les produits respectent les normes ASTM, TUV, CE et internationales de sécurité. La sécurité de vos visiteurs est notre priorité."
+        "description": "Nos équipements de jeu disposent des certificats EN 1176 et CE, et certains matériaux font l'objet de rapports d'essais de résistance au feu réalisés par des laboratoires tiers. Les copies des rapports sont fournies avec votre devis."
       },
       "globalShipping": {
         "title": "Expédition Mondiale",
@@ -404,7 +404,7 @@
     },
     "milestone3": {
       "title": "Obtention des Certifications",
-      "description": "Obtention des certifications internationales de sécurité ISO, CE, TUV et autres"
+      "description": "Obtention des certificats EN 1176 et CE et de rapports d'essais tiers sur les matériaux"
     },
     "milestone4": {
       "title": "Activité Mondiale",
@@ -432,7 +432,7 @@
       },
       "safety": {
         "question": "Quelles certifications de sécurité vos produits possèdent-ils ?",
-        "answer": "Tous nos produits sont conformes aux normes internationales de sécurité incluant ASTM F1918 (USA), EN 1176 (Europe), AS 4685 (Australie), et plus. Nous détenons les certifications ISO 9001, ISO 14001, ISO 45001, et sommes membres de l'IAAPA. Des certificats TUV et CE sont fournis avec chaque projet."
+        "answer": "Nos équipements de jeu disposent des certificats EN 1176 et CE, et nos équipements de trampoline de certificats selon les normes européennes et américaines. Certains matériaux font l'objet de rapports d'essais de résistance au feu réalisés par des laboratoires tiers. Les copies des rapports sont fournies avec votre devis ; indiquez-nous votre marché de destination afin que nous confirmions les documents applicables. Nous sommes également membres de l'IAAPA."
       },
       "warranty": {
         "question": "Quelle garantie offrez-vous ?",
@@ -786,7 +786,7 @@
     },
     "safetyCertified": {
       "title": "Certifié Sécurité",
-      "description": "Équipements certifiés ASTM, TÜV, EN, CE pour votre tranquillité d'esprit"
+      "description": "Équipements certifiés EN 1176 et CE pour votre tranquillité d'esprit"
     },
     "globalShipping": {
       "title": "Expédition Mondiale",
@@ -836,7 +836,7 @@
     "indoorPlayground": {
       "title": "Équipements",
       "titleHighlight": "d'Aire de Jeux Intérieure",
-      "description": "Structures de jeux multi-niveaux avec toboggans, piscines à balles, filets d'escalade et éléments interactifs pour enfants de tous âges. Thèmes personnalisés et certifiés ASTM & TUV pour une sécurité maximale.",
+      "description": "Structures de jeux multi-niveaux avec toboggans, piscines à balles, filets d'escalade et éléments interactifs pour enfants de tous âges. Thèmes personnalisés, avec certificats EN 1176 et CE.",
       "featuresLabel": "Caractéristiques Principales",
       "featuresTitle": "Pourquoi Choisir Nos",
       "featuresTitleHighlight": "Aires de Jeux Intérieures",
@@ -847,7 +847,7 @@
         },
         "safety": {
           "title": "Certifié Sécurité",
-          "description": "Tous les équipements répondent aux normes ASTM, TUV, CE et internationales pour un jeu sans souci."
+          "description": "Équipements certifiés EN 1176 et CE, avec essais feu par des tiers sur certains matériaux."
         },
         "allAges": {
           "title": "Tous Âges",
@@ -1049,7 +1049,7 @@
     },
     "manufacturing": {
       "title": "Fabrication de Précision",
-      "description": "La production commence dans notre usine ultramoderne de 50 000 m² avec certification ISO 9001.",
+      "description": "La production commence dans notre usine ultramoderne de 50 000 m².",
       "feature1": "Matériaux premium écologiques",
       "feature2": "Systèmes d'inspection qualité automatisés",
       "feature3": "Mises à jour de production en temps réel avec photos",
@@ -1308,7 +1308,7 @@
         },
         "q2": {
           "question": "Quelles certifications de sécurité vos équipements possèdent-ils ?",
-          "answer": "Tous nos produits sont conformes aux normes ASTM F1918, EN 1176, TUV, CE et autres normes internationales."
+          "answer": "Nos équipements de jeu disposent des certificats EN 1176 et CE, et certains matériaux font l'objet de rapports d'essais tiers."
         }
       }
     },
@@ -1404,7 +1404,7 @@
     },
     "customPlaygroundCost": {
       "title": "Coût aire de jeux intérieure & design 3D gratuit 2026",
-      "description": "Coût équipement aire de jeux : 30 000–650 000 $. 6 facteurs de coût, rendu 3D gratuit en 10 jours. Fabricant certifié ASTM/TÜV.",
+      "description": "Coût équipement aire de jeux : 30 000–650 000 $. 6 facteurs de coût, rendu 3D gratuit en 10 jours. Fabricant certifié EN 1176 et CE.",
       "keywords": "coût aire de jeux intérieure, prix équipement jeux, design 3D gratuit, devis aire de jeux, budget aire de jeux"
     },
     "themedPlaygroundDesign": {
@@ -1413,9 +1413,9 @@
       "keywords": "aire de jeux thématique, design aire de jeux, aire de jeux multi-niveaux, petite aire de jeux intérieure, design 3D aire de jeux"
     },
     "safetyCertifications": {
-      "title": "Équipement de jeu certifié ASTM TÜV | Normes de sécurité",
-      "description": "ASTM F1918 vs TÜV vs EN 1176 vs AS/NZS — comparatif complet, matériaux certifiés et docs de conformité. Fabricant ISO 9001 depuis 2008.",
-      "keywords": "équipement jeu certifié ASTM TÜV, normes sécurité aire de jeux, ASTM F1918, EN 1176, TÜV aire de jeux, sécurité soft play"
+      "title": "Normes de sécurité aires de jeux : EN 1176, CE, ASTM",
+      "description": "EN 1176, CE et ASTM comparées, avec les certificats et rapports d'essais feu des matériaux fournis avec chaque devis. Fabricant depuis 2008.",
+      "keywords": "normes sécurité aire de jeux, équipement jeu certifié EN 1176, aire de jeux CE, ASTM F1918, CSA Z614, sécurité soft play"
     },
     "investmentOpportunity": {
       "title": "Investissement aire de jeux intérieure & guide ROI 2026",
@@ -1914,7 +1914,7 @@
       "q3": "Proposez-vous des services de design 3D ?",
       "a3": "Oui ! Design 3D et plans CAD gratuits avec révisions illimitées.",
       "q4": "Quelles certifications de sécurité vos produits respectent-ils ?",
-      "a4": "ASTM F1918, EN1176, AS4685, CSA Z614, plus certifications TUV et SGS.",
+      "a4": "Nos équipements de jeu disposent des certificats EN 1176 et CE, et certains matériaux font l'objet de rapports d'essais de résistance au feu réalisés par des laboratoires tiers. Les copies des rapports sont fournies avec votre devis.",
       "q5": "Pouvez-vous expédier dans mon pays ?",
       "a5": "Nous expédions dans plus de 80 pays avec livraison porte-à-porte et assurance complète.",
       "q6": "Proposez-vous des services d'installation ?",
@@ -1965,7 +1965,7 @@
         "features": {
           "f1": "Augmentez la valorisation de 10-15% avec des aires de jeux premium",
           "f2": "Designs thématiques personnalisés complétant votre vision architecturale",
-          "f3": "Équipements certifiés ASTM et TUV aux normes internationales de sécurité",
+          "f3": "Équipements certifiés EN 1176 et CE",
           "f4": "Créez des aménagements phares qui génèrent du trafic vers les espaces commerciaux"
         }
       },
@@ -2032,8 +2032,8 @@
           "label": "Satisfaction des Parents"
         },
         "s4": {
-          "value": "ISO 9001",
-          "label": "Certification Qualité"
+          "value": "EN 1176",
+          "label": "Équipements certifiés"
         }
       },
       "section1": {
@@ -2057,7 +2057,7 @@
           "f1": "Conformité aux protocoles de contrôle des infections",
           "f2": "Matériaux certifiés ignifuges et non toxiques",
           "f3": "Designs modulaires pour un nettoyage en profondeur facile",
-          "f4": "Certifications ASTM F1918, EN 1176 et TÜV SÜD"
+          "f4": "Certifications EN 1176 et CE"
         },
         "cta": "Demander une Consultation Santé"
       },
@@ -2322,7 +2322,7 @@
     "legal": {
       "seo": {
         "title": "Solutions d'Aires de Jeux pour Cabinets d'Avocats",
-        "description": "Solutions premium d'aires de jeux pour halls de cabinets juridiques. Aires de jeux sûres et professionnelles. Certification ASTM et TUV.",
+        "description": "Solutions premium d'aires de jeux pour halls de cabinets juridiques. Aires de jeux sûres et professionnelles. Certification EN 1176 et CE.",
         "keywords": "aire de jeux cabinet avocats, espace enfants bureau juridique"
       },
       "breadcrumb": "Solutions Secteur Juridique",
@@ -2371,7 +2371,7 @@
         "content": "Nous comprenons que les professionnels du droit exigent les plus hauts standards. Chaque installation respecte les certifications internationales.",
         "features": {
           "f1": "Documentation complète pour responsabilité et assurance",
-          "f2": "Équipements certifiés ASTM F1918 et EN 1176",
+          "f2": "Équipements certifiés EN 1176 et CE",
           "f3": "Matériaux professionnels avec propriétés antimicrobiennes",
           "f4": "Protocoles complets de maintenance et d'inspection"
         },
@@ -2390,7 +2390,7 @@
         "titleHighlight": "Fréquentes",
         "q1": {
           "question": "Quelle documentation de responsabilité fournissez-vous ?",
-          "answer": "Documentation complète : certificats de sécurité (ASTM, TUV, EN 1176), fiches de données de sécurité, registres de conformité et directives d'assurance."
+          "answer": "Documentation complète : certificats de sécurité (EN 1176, CE et rapports d'essais feu des matériaux), fiches de données de sécurité, registres de conformité et directives d'assurance."
         },
         "q2": {
           "question": "Combien d'espace faut-il dans un cabinet juridique ?",
@@ -2529,7 +2529,7 @@
         "content": "Nos solutions corporate respectent les plus hauts standards de sécurité pour les environnements de travail.",
         "features": {
           "f1": "Documentation complète de conformité RH",
-          "f2": "Certifications de sécurité compatibles assurance (ASTM, TUV)",
+          "f2": "Certificats de sécurité compatibles assurance (EN 1176, CE)",
           "f3": "Designs à faible bruit adaptés aux bureaux",
           "f4": "Matériaux hypoallergéniques faciles à nettoyer"
         },
@@ -2638,7 +2638,7 @@
     "manufacturing": {
       "seo": {
         "title": "Aires de Jeux pour Usines et Sites de Production",
-        "description": "Solutions sécuritaires d'aires de jeux pour usines et sites industriels. Équipements durables aux normes de sécurité industrielle. Certification ASTM et TUV.",
+        "description": "Solutions sûres d'aires de jeux pour usines et sites industriels. Équipements durables aux normes de sécurité industrielle. Certification EN 1176 et CE.",
         "keywords": "aire de jeux usine, site de production aire de jeux, installation industrielle espace enfants"
       },
       "breadcrumb": "Solutions Industrie",
@@ -2664,8 +2664,8 @@
           "label": "Satisfaction des Travailleurs"
         },
         "s4": {
-          "value": "ISO 9001",
-          "label": "Certification Qualité"
+          "value": "EN 1176",
+          "label": "Équipements certifiés"
         }
       },
       "section1": {
@@ -2689,7 +2689,7 @@
           "f1": "Audits de sécurité tiers et documentation de certification",
           "f2": "Recommandations de protocole d'inspection trimestriel",
           "f3": "Traçabilité des matériaux et fiches de données de sécurité",
-          "f4": "Certifications ASTM F1918, EN 1176 et ISO 9001"
+          "f4": "Certifications EN 1176 et CE"
         },
         "cta": "Demander une Consultation Usine"
       },
@@ -2762,7 +2762,7 @@
   "eeat": {
     "role": "Responsable Design Senior · NinescapeLand",
     "updated": "Août 2026",
-    "bio": "Plus de 16 ans (depuis 2008) à la tête de plus de 2 000 projets commerciaux d'aires de jeux intérieures, de parcs de trampolines et de FEC dans plus de 50 pays. Certifié ASTM F1918 et EN 1176.",
+    "bio": "Plus de 16 ans (depuis 2008) à la tête de plus de 2 000 projets commerciaux d'aires de jeux intérieures, de parcs de trampolines et de FEC dans plus de 50 pays. Équipements certifiés EN 1176 et CE.",
     "story": "Sur notre dernier FEC de 1 200 m² à Dubaï, j'ai personnellement contrôlé deux fois chaque ancrage de fosse à mousse et chaque tapis d'amortissement avant la réception — c'est la marge avec laquelle nos clients B2B travaillent.",
     "storyContext": "Sur notre dernier projet de {{context}}, j'ai contrôlé deux fois chaque ancrage de fosse à mousse et chaque tapis d'amortissement avant la réception — c'est la marge avec laquelle nos clients B2B travaillent.",
     "sectionLabel": "Signature et expérience du concepteur",
@@ -2781,7 +2781,7 @@
       },
       "standards": {
         "q": "Quelles normes de sécurité l'équipement commercial doit-il respecter ?",
-        "a": "Les équipements à usage public sont fabriqués selon ASTM F1487 (États-Unis) et EN 1176 (Europe) ; les parcs de trampolines suivent ASTM F2970. La mousse est CMHR ignifugée, l'acier est galvanisé et thermolaqué, et les tissus soft play sont sans phtalates. Les rapports TÜV et SGS sont émis par commande."
+        "a": "Les équipements à usage public sont fabriqués selon ASTM F1487 (États-Unis) et EN 1176 (Europe) ; les parcs de trampolines suivent ASTM F2970. La mousse est CMHR ignifugée, l'acier est galvanisé et thermolaqué, et les tissus soft play sont sans phtalates. Les copies des certificats et rapports d'essais sont fournies avec votre devis."
       },
       "space": {
         "q": "Quelle surface faut-il pour une aire de jeux intérieure ou un parc de trampolines ?",

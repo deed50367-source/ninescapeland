@@ -161,7 +161,7 @@ const TermsOfService = () => (
         intro="The documents and pages most buyers review alongside these terms."
         items={[
           { title: "Privacy Policy", desc: "How we handle the contact and project data you send us.", href: "/privacy" },
-          { title: "Safety Certifications", desc: "ASTM, EN 1176, TÜV and SGS reports available per order.", href: "/safety-certifications" },
+          { title: "Safety Certifications", desc: "EN 1176 and CE certificates, with material test reports on request.", href: "/safety-certifications" },
           { title: "Maintenance & Warranty", desc: "Warranty matrix, exclusions and spare-part guarantee.", href: "/maintenance-warranty" },
           { title: "Manufacturing Process", desc: "Our 5-stage quality gate from raw material to sign-off.", href: "/process" },
           { title: "Request a Quote", desc: "Free 3D design and quotation within 24 hours.", href: "/contact" },

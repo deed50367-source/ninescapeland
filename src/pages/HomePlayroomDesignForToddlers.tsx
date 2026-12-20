@@ -57,7 +57,7 @@ const HomePlayroomDesignForToddlers = () => (
       { title: "What ceiling height do I need for a home playroom?", desc: "2.2 m of clear height supports a single-level platform at 60–90 cm with a slide. Below 2.2 m we keep everything at floor level and shift play value into wall panels and a balance circuit." },
       { title: "How small can a toddler playroom be?", desc: "12 m² is workable if you keep the centre of the room clear and mount activity panels on walls. Below that, a play corner in a living room usually works better than a dedicated room." },
       { title: "Can commercial equipment be delivered into a house?", desc: "Yes. We size every module to pass through a standard 800 mm doorway and assemble on site, so no panel needs to be larger than the entry route." },
-      { title: "Is commercial-grade equipment overkill at home?", desc: "It costs more upfront but survives a decade rather than a season, and it carries ASTM and TUV test documentation — which matters if you ever childmind or rent the space out." },
+      { title: "Is commercial-grade equipment overkill at home?", desc: "It costs more upfront but survives a decade rather than a season, and it comes with EN 1176 and CE documentation — which matters if you ever childmind or rent the space out." },
       { title: "Do you provide the layout drawing before I commit?", desc: "Yes. Send room dimensions and photos and we return a free 3D layout with an equipment list and price, so you approve the design before any manufacturing starts." },
     ]}
   />

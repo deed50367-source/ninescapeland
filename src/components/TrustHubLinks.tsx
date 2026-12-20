@@ -16,7 +16,7 @@ export const TrustHubLinks = () => {
     {
       icon: ShieldCheck,
       title: t("trustHub.safety.title", "Safety & Certifications"),
-      desc: t("trustHub.safety.desc", "ASTM F1918, EN 1176, TÜV, ISO 9001 — full compliance documentation."),
+      desc: t("trustHub.safety.desc", "EN 1176 and CE certificates, plus material flame-test reports provided with your quotation."),
       href: localizedPath("/safety-certifications"),
       cta: t("trustHub.safety.cta", "View standards"),
     },

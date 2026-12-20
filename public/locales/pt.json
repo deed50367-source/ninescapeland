@@ -103,7 +103,7 @@
     "products": {
       "title": "Soluções",
       "titleHighlight": "Premium de Playground",
-      "description": "De emocionantes parques de trampolins a criativos playgrounds indoor, cursos ninja a áreas de brinquedo macio seguras - descubra nossa linha completa de equipamentos comerciais certificados ASTM e TUV."
+      "description": "De emocionantes parques de trampolins a criativos playgrounds indoor, cursos ninja a áreas de brinquedo macio seguras - descubra nossa linha completa de equipamentos comerciais certificados EN 1176 e CE."
     },
     "process": {
       "title": "Sua Jornada até a",
@@ -135,7 +135,7 @@
     "badge": "🏭 Fabricante Líder de Playgrounds desde 2008 | Mais de 2.000 Projetos Globais",
     "title": "Crie Experiências de Diversão",
     "titleHighlight": "Inesquecíveis",
-    "description": "NinescapeLand é um fabricante e fornecedor profissional de equipamentos de playground com mais de 15 anos de experiência no setor. Somos especializados em projetar, fabricar e instalar soluções completas para playgrounds comerciais indoor, parques de trampolins, cursos ninja warrior, áreas de brinquedo macio e centros de entretenimento familiar. Nossa fábrica de última geração de 50.000 m² utiliza materiais premium e tecnologia de produção avançada para entregar equipamentos certificados ASTM e TUV que atendem aos mais altos padrões internacionais de segurança. Da consulta inicial e design 3D gratuito à fabricação profissional, envio global e suporte de instalação, cuidamos de cada aspecto do seu projeto. Com instalações bem-sucedidas em mais de 50 países, ajudamos milhares de empreendedores a criar ambientes de diversão rentáveis e seguros.",
+    "description": "NinescapeLand é um fabricante e fornecedor profissional de equipamentos de playground com mais de 15 anos de experiência no setor. Somos especializados em projetar, fabricar e instalar soluções completas para playgrounds comerciais indoor, parques de trampolins, cursos ninja warrior, áreas de brinquedo macio e centros de entretenimento familiar. Nossa fábrica de última geração de 50.000 m² utiliza materiais premium e tecnologia de produção avançada para entregar equipamentos certificados EN 1176 e CE que atendem aos mais altos padrões internacionais de segurança. Da consulta inicial e design 3D gratuito à fabricação profissional, envio global e suporte de instalação, cuidamos de cada aspecto do seu projeto. Com instalações bem-sucedidas em mais de 50 países, ajudamos milhares de empreendedores a criar ambientes de diversão rentáveis e seguros.",
     "benefits": {
       "customDesign": "Design 3D Gratuito",
       "certified": "Testado EN 1176 · CE · ASTM",
@@ -215,7 +215,7 @@
       },
       "safetyCertified": {
         "title": "Certificado de Segurança",
-        "description": "Todos os produtos atendem aos padrões ASTM, TUV, CE e internacionais de segurança. A segurança dos seus visitantes é nossa prioridade."
+        "description": "Nossos equipamentos de playground possuem certificados EN 1176 e CE, e materiais selecionados contam com relatórios de teste de retardância de chama emitidos por terceiros. Cópias dos relatórios são fornecidas junto com a sua cotação."
       },
       "globalShipping": {
         "title": "Envio Global",
@@ -398,7 +398,7 @@
     },
     "milestone3": {
       "title": "Certificações Obtidas",
-      "description": "Obtivemos certificações de segurança internacionais ISO, CE, TUV"
+      "description": "Obtivemos certificados EN 1176 e CE e relatórios de teste de materiais emitidos por terceiros"
     },
     "milestone4": {
       "title": "Negócio Global",
@@ -426,7 +426,7 @@
       },
       "safety": {
         "question": "Quais certificações de segurança seus produtos têm?",
-        "answer": "Todos os nossos produtos cumprem os padrões de segurança internacionais incluindo ASTM F1918 (EUA), EN 1176 (Europa), AS 4685 (Austrália) e mais. Temos certificações ISO 9001, ISO 14001, ISO 45001 e somos membros da IAAPA. Certificados TUV e CE são fornecidos com cada projeto."
+        "answer": "Nossos equipamentos de playground possuem certificados EN 1176 e CE, e nossos equipamentos de trampolim possuem certificados conforme normas europeias e americanas. Materiais selecionados contam com relatórios de teste de retardância de chama emitidos por terceiros. Cópias dos relatórios são fornecidas junto com a sua cotação; informe-nos o mercado de destino para confirmarmos quais documentos se aplicam. Também somos membros da IAAPA."
       },
       "warranty": {
         "question": "Qual garantia vocês oferecem?",
@@ -711,7 +711,7 @@
     "indoorPlayground": {
       "title": "Equipamentos de",
       "titleHighlight": "Playground Indoor",
-      "description": "Estruturas de jogo multinível com escorregadores, piscinas de bolinhas, redes de escalada e elementos interativos para crianças de todas as idades. Temas personalizados e certificados ASTM e TUV para máxima segurança.",
+      "description": "Estruturas de jogo multinível com escorregadores, piscinas de bolinhas, redes de escalada e elementos interativos para crianças de todas as idades. Temas personalizados, com certificados EN 1176 e CE.",
       "featuresLabel": "Características Principais",
       "featuresTitle": "Por Que Escolher Nossos",
       "featuresTitleHighlight": "Playgrounds Indoor",
@@ -722,7 +722,7 @@
         },
         "safety": {
           "title": "Certificado de Segurança",
-          "description": "Todos os equipamentos atendem aos padrões de segurança ASTM, TUV, CE e internacionais."
+          "description": "Os equipamentos possuem certificados EN 1176 e CE, com testes de chama de terceiros em materiais selecionados."
         },
         "allAges": {
           "title": "Todas as Idades",
@@ -788,7 +788,7 @@
       "advantages": {
         "certified": {
           "title": "Certificado Internacional",
-          "description": "Todos os produtos atendem aos padrões de segurança ASTM, TUV, CE, EN 1176 com documentação de certificação completa."
+          "description": "Certificados EN 1176 e CE e relatórios de teste de chama dos materiais são fornecidos junto com a sua cotação."
         },
         "fastDelivery": {
           "title": "Produção Rápida",
@@ -914,12 +914,12 @@
       "safetyCertified": "100% Certificado",
       "safety": {
         "astm": {
-          "title": "ASTM F1918",
-          "description": "Padrão americano de segurança para playgrounds."
+          "title": "Testes de chama dos materiais",
+          "description": "Relatórios de teste de retardância de chama emitidos por terceiros para materiais selecionados."
         },
         "tuv": {
-          "title": "Certificado TUV",
-          "description": "Marca alemã de qualidade e segurança."
+          "title": "Cópias dos relatórios",
+          "description": "Cópias dos certificados e relatórios de teste são fornecidas junto com a sua cotação."
         },
         "ce": {
           "title": "Marcação CE",
@@ -994,7 +994,7 @@
       "advantages": {
         "certified": {
           "title": "Certificado Internacionalmente",
-          "description": "Equipamentos certificados ASTM, TUV, CE que atendem aos padrões de segurança globais."
+          "description": "Os equipamentos de trampolim possuem certificados conforme normas europeias e americanas."
         },
         "production": {
           "title": "Produção Rápida",
@@ -1090,7 +1090,7 @@
         },
         "certification": {
           "title": "Certificações Internacionais",
-          "description": "Todos os equipamentos atendem aos padrões ASTM F2970, TUV, CE e EN."
+          "description": "Os equipamentos de trampolim possuem certificados conforme normas europeias e americanas; as cópias são fornecidas junto com a sua cotação."
         },
         "materials": {
           "title": "Materiais Comerciais",
@@ -1240,7 +1240,7 @@
       "advantages": {
         "certified": {
           "title": "Certificação Internacional",
-          "description": "Equipamentos certificados ASTM, TUV, CE que atendem aos padrões de segurança globais."
+          "description": "Equipamentos certificados EN 1176 e CE, com relatórios de teste de chama dos materiais."
         },
         "production": {
           "title": "Produção Rápida",
@@ -1368,7 +1368,7 @@
         },
         "certification": {
           "title": "Certificado Internacional",
-          "description": "Todos os equipamentos atendem aos padrões ASTM, TUV, CE e EN."
+          "description": "Certificados EN 1176 e CE e relatórios de teste de chama dos materiais são fornecidos junto com a sua cotação."
         }
       },
       "ageGroups": {
@@ -1541,7 +1541,7 @@
       "safety": {
         "standards": {
           "title": "Certificações Internacionais",
-          "description": "Todos os produtos atendem ASTM F1487, EN 1176 e TÜV para equipamentos comerciais."
+          "description": "Os equipamentos de brinquedo macio possuem certificados EN 1176 e CE, com relatórios de teste de impacto e de chama emitidos por terceiros para os materiais de acolchoamento."
         },
         "materials": {
           "title": "Materiais Não Tóxicos",
@@ -1558,7 +1558,7 @@
       "advantages": {
         "certified": {
           "title": "Certificado em Segurança",
-          "description": "Todos os produtos atendem padrões ASTM, EN e TÜV internacionais."
+          "description": "Certificados EN 1176 e CE, com relatórios de teste de materiais emitidos por terceiros."
         },
         "fast": {
           "title": "Produção Rápida",
@@ -1646,7 +1646,7 @@
     },
     "manufacturing": {
       "title": "Fabricação de Precisão",
-      "description": "A produção começa em nossa instalação de 50.000 m² com certificação ISO 9001. Cada componente é fabricado usando materiais premium, máquinas CNC avançadas e rigorosos processos de controle de qualidade.",
+      "description": "A produção começa em nossa instalação de 50.000 m². Cada componente é fabricado usando materiais premium, máquinas CNC avançadas e rigorosos processos de controle de qualidade.",
       "feature1": "Materiais premium ecológicos",
       "feature2": "Sistemas de inspeção de qualidade automatizados",
       "feature3": "Atualizações de produção em tempo real com fotos",
@@ -1997,7 +1997,7 @@
         },
         "q3": {
           "question": "Quais certificações de segurança seus playgrounds indoor atendem?",
-          "answer": "Todos os nossos equipamentos de playground indoor são certificados de acordo com ASTM F1918 (EUA), TUV, CE e EN 1176 (europeu). Usamos apenas materiais premium, livres de chumbo e não tóxicos que passaram por rigorosos testes de segurança para equipamentos infantis."
+          "answer": "Nossos equipamentos de playground indoor possuem certificados EN 1176 e CE, e materiais selecionados contam com relatórios de teste de retardância de chama emitidos por terceiros. Cópias dos relatórios são fornecidas junto com a sua cotação."
         },
         "q4": {
           "question": "Vocês podem criar playgrounds indoor temáticos personalizados?",
@@ -2029,7 +2029,7 @@
         },
         "q3": {
           "question": "Quais recursos de segurança estão incluídos com equipamentos de parque de trampolins?",
-          "answer": "Segurança é primordial. Nossos trampolins apresentam coberturas de estrutura acolchoadas, redes de segurança, zonas de aterrissagem absorventes de impacto e molas de grau comercial para uso intensivo. Todos os equipamentos atendem aos padrões ASTM F2970 para parques de trampolins, certificação TUV e requisitos internacionais de segurança."
+          "answer": "Segurança é primordial. Nossos trampolins apresentam coberturas de estrutura acolchoadas, redes de segurança, zonas de aterrissagem absorventes de impacto e molas de grau comercial para uso intensivo. Nossos equipamentos de trampolim possuem certificados conforme normas europeias e americanas; as cópias são fornecidas junto com a sua cotação."
         },
         "q4": {
           "question": "Com que frequência os componentes do parque de trampolins precisam de substituição?",
@@ -2165,20 +2165,20 @@
     "title": "Certificado Globalmente, Confiável Localmente",
     "certifications": {
       "iso": {
-        "name": "ISO 9001:2015",
-        "description": "Sistema de Gestão de Qualidade"
+        "name": "CE",
+        "description": "Certificado de conformidade"
       },
       "astm": {
-        "name": "ASTM F1918",
-        "description": "Padrões de Segurança dos EUA"
+        "name": "Testes de chama dos materiais",
+        "description": "Relatórios de teste de terceiros"
       },
       "en": {
         "name": "EN 1176 & 1177",
         "description": "Segurança de Playgrounds Europeus"
       },
       "tuv": {
-        "name": "Certificado TÜV",
-        "description": "Garantia de Qualidade Alemã"
+        "name": "Certificados de trampolim",
+        "description": "Normas europeias e americanas"
       }
     },
     "clients": [
@@ -2210,7 +2210,7 @@
     },
     "safetyCertified": {
       "title": "Certificado de Segurança",
-      "description": "Equipamento certificado ASTM, TÜV, EN, CE"
+      "description": "Equipamento certificado EN 1176 e CE"
     },
     "globalShipping": {
       "title": "Envio Global",
@@ -2253,16 +2253,16 @@
     "whatsappCTA": "Converse no WhatsApp para resposta mais rápida"
   },
   "seo": {
-    "defaultKeywords": "fabricante de equipamentos de playground indoor, equipamentos de playground indoor à venda, equipamentos de playground comercial à venda, fornecedor de equipamentos de parque de trampolins, parque de trampolins à venda, fabricante de playground comercial China, estruturas de diversão indoor, equipamentos de curso ninja warrior, fabricante de equipamentos de brinquedo macio, equipamentos de centro de entretenimento familiar FEC, playground certificado ASTM TUV, comprar equipamentos de playground, equipamentos de playground atacado",
+    "defaultKeywords": "fabricante de equipamentos de playground indoor, equipamentos de playground indoor à venda, equipamentos de playground comercial à venda, fornecedor de equipamentos de parque de trampolins, parque de trampolins à venda, fabricante de playground comercial China, estruturas de diversão indoor, equipamentos de curso ninja warrior, fabricante de equipamentos de brinquedo macio, equipamentos de centro de entretenimento familiar FEC, playground certificado EN 1176, comprar equipamentos de playground, equipamentos de playground atacado",
     "home": {
       "title": "Fabricante de Playgrounds Indoor | NinescapeLand",
       "description": "Playgrounds comerciais, trampolins, circuitos ninja e soft play sob medida. Envie as dimensões e solicite design 3D grátis e orçamento.",
-      "keywords": "fabricante de equipamentos de playground indoor, equipamentos de playground indoor à venda, comprar equipamentos de playground, fornecedor de playground comercial, fabricante de parque de trampolins, parque de trampolins comercial à venda, fornecedor de parque de trampolins, fábrica de equipamentos de diversão indoor, fornecedor de curso ninja warrior, equipamentos ninja à venda, fabricante de equipamentos de brinquedo macio, equipamentos de brinquedo macio à venda, fornecedor de equipamentos FEC, playground certificado ASTM TUV, preço de equipamentos de playground, equipamentos de playground atacado"
+      "keywords": "fabricante de equipamentos de playground indoor, equipamentos de playground indoor à venda, comprar equipamentos de playground, fornecedor de playground comercial, fabricante de parque de trampolins, parque de trampolins comercial à venda, fornecedor de parque de trampolins, fábrica de equipamentos de diversão indoor, fornecedor de curso ninja warrior, equipamentos ninja à venda, fabricante de equipamentos de brinquedo macio, equipamentos de brinquedo macio à venda, fornecedor de equipamentos FEC, playground certificado EN 1176, preço de equipamentos de playground, equipamentos de playground atacado"
     },
     "aboutUs": {
       "title": "Sobre a NinescapeLand | Fabricante de Playgrounds Desde 2008",
-      "description": "NinescapeLand: 15+ anos fabricando playgrounds premium. Fábrica de 50.000 m², 200+ especialistas, 2.000+ projetos em 50+ países. Certificado ISO, ASTM e TUV.",
-      "keywords": "história da empresa NinescapeLand, fabricante de playground indoor sobre nós, fábrica de equipamentos de playground China, empresa de playground comercial, fabricante de playground 15 anos experiência, fábrica de playground certificada ISO"
+      "description": "NinescapeLand: 15+ anos fabricando playgrounds premium. Fábrica de 50.000 m², 200+ especialistas, 2.000+ projetos em 50+ países. Certificado EN 1176 e CE.",
+      "keywords": "história da empresa NinescapeLand, fabricante de playground indoor sobre nós, fábrica de equipamentos de playground China, empresa de playground comercial, fabricante de playground 15 anos experiência, fábrica de playground certificada EN 1176"
     },
     "products": {
       "title": "Catálogo de Equipamentos de Lazer | NinescapeLand",
@@ -2306,7 +2306,7 @@
     },
     "faq": {
       "title": "FAQ | Perguntas sobre Equipamentos de Playground Indoor | Informações de Preços, Envio e Garantia",
-      "description": "Respostas sobre preços, produção (25-35 dias), envio para 50+ países, garantia de 3 anos e certificações ASTM/TUV.",
+      "description": "Respostas sobre preços, produção (25-35 dias), envio para 50+ países, garantia de 3 anos e certificados EN 1176/CE.",
       "keywords": "FAQ de playground indoor, preços de equipamentos de playground, tempo de envio de playground, garantia de playground, perguntas de instalação de playground, estimativas de custo FEC, FAQ de parque de trampolins"
     },
     "blog": {
@@ -2326,7 +2326,7 @@
     },
     "customPlaygroundCost": {
       "title": "Custo playground indoor & design 3D gratuito 2026",
-      "description": "Custo equipamento playground: $30k–$650k. 6 fatores de custo, renderização 3D grátis em 10 dias. Fabricante certificado ASTM/TÜV.",
+      "description": "Custo equipamento playground: $30k–$650k. 6 fatores de custo, renderização 3D grátis em 10 dias. Fabricante certificado EN 1176 e CE.",
       "keywords": "custo playground indoor, preço equipamento playground, design 3D gratuito, orçamento playground, playground 2026"
     },
     "themedPlaygroundDesign": {
@@ -2335,9 +2335,9 @@
       "keywords": "playground temático, design playground, playground multinível, playground pequeno indoor, design 3D playground"
     },
     "safetyCertifications": {
-      "title": "Equipamento de playground certificado ASTM TÜV",
-      "description": "ASTM F1918 vs TÜV vs EN 1176 vs AS/NZS — comparativo completo, materiais certificados e documentos de conformidade. Fabricante ISO 9001.",
-      "keywords": "equipamento playground ASTM TÜV, normas segurança playground, ASTM F1918, EN 1176, TÜV playground, segurança soft play"
+      "title": "Normas de segurança de playground: EN 1176, CE e ASTM",
+      "description": "EN 1176, CE e ASTM comparados, mais os certificados e relatórios de teste de chama de materiais enviados com cada cotação. Fabricante desde 2008.",
+      "keywords": "normas segurança playground, equipamento playground certificado EN 1176, equipamento playground CE, ASTM F1918, CSA Z614, segurança soft play"
     },
     "investmentOpportunity": {
       "title": "Investimento em playground indoor & guia ROI 2026",
@@ -2911,7 +2911,7 @@
       "q3": "Vocês oferecem serviços de design 3D?",
       "a3": "Sim! Design 3D e layout CAD gratuitos com revisões ilimitadas.",
       "q4": "Quais certificações de segurança seus produtos atendem?",
-      "a4": "ASTM F1918, EN1176, AS4685, CSA Z614, além de certificações TUV e SGS.",
+      "a4": "Certificados EN 1176 e CE, além de relatórios de teste de retardância de chama de terceiros para materiais selecionados.",
       "q5": "Vocês podem enviar para o meu país?",
       "a5": "Enviamos para mais de 80 países com entrega porta a porta e seguro completo.",
       "q6": "Vocês oferecem serviços de instalação?",
@@ -2962,7 +2962,7 @@
         "features": {
           "f1": "Aumente a valorização em 10-15% com amenidades de lazer premium",
           "f2": "Designs temáticos que complementam sua visão arquitetônica",
-          "f3": "Equipamentos certificados ASTM e TUV com padrões internacionais",
+          "f3": "Equipamentos certificados EN 1176 e CE",
           "f4": "Crie amenidades âncora que direcionem tráfego para espaços comerciais"
         }
       },
@@ -3029,8 +3029,8 @@
           "label": "Satisfação dos Pais"
         },
         "s4": {
-          "value": "ISO 9001",
-          "label": "Certificação de Qualidade"
+          "value": "EN 1176",
+          "label": "Equipamentos certificados"
         }
       },
       "section1": {
@@ -3054,7 +3054,7 @@
           "f1": "Conformidade com protocolos de controle de infecção hospitalar",
           "f2": "Materiais certificados retardantes de chama e não tóxicos",
           "f3": "Designs modulares para acesso fácil à limpeza profunda",
-          "f4": "Certificados ASTM F1918, EN 1176 e TÜV SÜD"
+          "f4": "Certificados EN 1176 e CE"
         },
         "cta": "Solicitar Consultoria Médica"
       },
@@ -3319,7 +3319,7 @@
     "legal": {
       "seo": {
         "title": "Soluções de Playground Indoor para Escritórios de Advocacia",
-        "description": "Soluções premium de playground indoor para lobbies de escritórios de advocacia. Áreas de lazer seguras e profissionais. Certificação ASTM e TUV.",
+        "description": "Soluções premium de playground indoor para lobbies de escritórios de advocacia. Áreas de lazer seguras e profissionais. Certificação EN 1176 e CE.",
         "keywords": "playground escritório advocacia, área de lazer escritório jurídico, espaço infantil escritório legal"
       },
       "breadcrumb": "Soluções Setor Jurídico",
@@ -3368,7 +3368,7 @@
         "content": "Entendemos que profissionais jurídicos exigem os mais altos padrões. Cada playground atende ou supera certificações internacionais de segurança.",
         "features": {
           "f1": "Pacote completo de documentação para responsabilidade e seguros",
-          "f2": "Equipamentos certificados ASTM F1918 e EN 1176",
+          "f2": "Equipamentos certificados EN 1176 e CE",
           "f3": "Materiais de grau profissional com propriedades antimicrobianas",
           "f4": "Protocolos abrangentes de manutenção e inspeção"
         },
@@ -3387,7 +3387,7 @@
         "titleHighlight": "Frequentes",
         "q1": {
           "question": "Que documentação de responsabilidade vocês fornecem?",
-          "answer": "Fornecemos documentação abrangente incluindo certificados de segurança (ASTM, TUV, EN 1176), fichas de dados de segurança de materiais, registros de conformidade de instalação e diretrizes de seguro."
+          "answer": "Fornecemos documentação abrangente incluindo certificados de segurança (EN 1176, CE e relatórios de teste de chama dos materiais), fichas de dados de segurança de materiais, registros de conformidade de instalação e diretrizes de seguro."
         },
         "q2": {
           "question": "Quanto espaço é necessário para uma área de lazer em escritório jurídico?",
@@ -3526,7 +3526,7 @@
         "content": "Nossas soluções de playground corporativo atendem os mais altos padrões de segurança para ambientes de trabalho. Cada instalação inclui documentação completa para conformidade de RH e seguros.",
         "features": {
           "f1": "Pacote completo de documentação de conformidade RH",
-          "f2": "Certificações de segurança compatíveis com seguros (ASTM, TUV)",
+          "f2": "Certificados de segurança compatíveis com seguros (EN 1176, CE)",
           "f3": "Designs de baixo ruído adequados para ambientes de escritório",
           "f4": "Materiais hipoalergênicos e fáceis de limpar"
         },
@@ -3635,7 +3635,7 @@
     "manufacturing": {
       "seo": {
         "title": "Playground Indoor para Fábricas e Instalações de Manufatura",
-        "description": "Soluções de playground com segurança prioritária para fábricas e instalações de manufatura. Equipamentos duráveis que atendem padrões de segurança industrial. Certificação ASTM e TUV.",
+        "description": "Playgrounds com segurança prioritária para fábricas e instalações industriais. Equipamentos duráveis e certificação EN 1176 e CE.",
         "keywords": "playground fábrica indoor, playground planta manufatura, área de lazer instalação industrial, creche fábrica"
       },
       "breadcrumb": "Soluções de Manufatura",
@@ -3661,8 +3661,8 @@
           "label": "Satisfação do Trabalhador"
         },
         "s4": {
-          "value": "ISO 9001",
-          "label": "Certificação de Qualidade"
+          "value": "EN 1176",
+          "label": "Equipamentos certificados"
         }
       },
       "section1": {
@@ -3686,7 +3686,7 @@
           "f1": "Auditorias de segurança de terceiros e documentação de certificação",
           "f2": "Recomendações de protocolo de inspeção trimestral",
           "f3": "Rastreabilidade de materiais e fichas de dados de segurança",
-          "f4": "Certificados ASTM F1918, EN 1176 e ISO 9001"
+          "f4": "Certificados EN 1176 e CE"
         },
         "cta": "Solicitar Consultoria de Fábrica"
       },
@@ -3759,7 +3759,7 @@
   "eeat": {
     "role": "Líder Sênior de Design · NinescapeLand",
     "updated": "Agosto de 2026",
-    "bio": "Mais de 16 anos (desde 2008) liderando mais de 2.000 projetos comerciais de playgrounds indoor, parques de trampolim e FECs em mais de 50 países. Certificado ASTM F1918 e EN 1176.",
+    "bio": "Mais de 16 anos (desde 2008) liderando mais de 2.000 projetos comerciais de playgrounds indoor, parques de trampolim e FECs em mais de 50 países. Equipamentos certificados EN 1176 e CE.",
     "story": "No nosso último FEC de 1.200 m² em Dubai, verifiquei pessoalmente cada ancoragem do fosso de espuma e cada placa de amortecimento duas vezes antes da entrega — é essa a margem com que os nossos clientes B2B trabalham.",
     "storyContext": "No nosso último projeto de {{context}}, verifiquei cada ancoragem do fosso de espuma e cada placa de amortecimento duas vezes antes da entrega — é essa a margem com que os nossos clientes B2B trabalham.",
     "sectionLabel": "Assinatura e experiência do designer",
@@ -3778,7 +3778,7 @@
       },
       "standards": {
         "q": "Quais normas de segurança o equipamento comercial deve cumprir?",
-        "a": "Equipamentos de uso público são fabricados conforme ASTM F1487 (EUA) e EN 1176 (Europa); parques de trampolim seguem a ASTM F2970. A espuma é CMHR retardante de chama, o aço é galvanizado e pintado a pó, e os tecidos são livres de ftalatos. Relatórios TÜV e SGS são emitidos por pedido."
+        "a": "Equipamentos de uso público são fabricados conforme ASTM F1487 (EUA) e EN 1176 (Europa); parques de trampolim seguem a ASTM F2970. A espuma é CMHR retardante de chama, o aço é galvanizado e pintado a pó, e os tecidos são livres de ftalatos. Cópias dos certificados e relatórios de teste são fornecidas junto com a sua cotação."
       },
       "space": {
         "q": "Quanto espaço é necessário para um playground indoor ou parque de trampolim?",
