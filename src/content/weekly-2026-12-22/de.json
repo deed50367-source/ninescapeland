@@ -1,0 +1,882 @@
+{
+ "preschool-playground-equipment-and-soft-play-design": {
+  "slug": "preschool-playground-equipment-and-soft-play-design",
+  "title": "Spielgeräte und Soft-Play-Planung für Vorschulkinder",
+  "metaTitle": "Spielgeräte für Vorschulkinder: 3–5 Jahre",
+  "metaDescription": "Vorschulbereich für 3- bis 5-Jährige planen: Altersangaben, Trennung von Kleinkindern und Älteren, Sichtlinien für Begleitpersonen, Lieferantennachweise.",
+  "publishedDate": "2026-08-28",
+  "kicker": "3–5 Jahre · Bereichsbriefing · Geräteauswahl",
+  "intro": "Drei- bis Fünfjährige klettern, rennen und rutschen mit deutlich mehr Energie als Kleinkinder, sind den Höhen, dem Tempo und dem Gedränge einer Anlage für Schulkinder aber noch nicht gewachsen. Dieser Leitfaden unterstützt Betreiber und Einkäufer dabei, einen Vorschulbereich nach vorgesehener Altersgruppe, Abgrenzung und Einsehbarkeit zu beschreiben. Er ersetzt frühere feste Angaben zu Höhen, Betreuungsschlüsseln und Aufenthaltsdauern, die eine projektspezifische Grundlage brauchen.",
+  "answerQuestion": "Was gehört in einen Indoor-Spielbereich für 3- bis 5-Jährige?",
+  "answer": "Vorschulkinder erhalten einen eigenen Bereich mit Geräten, die der Hersteller für diese Altersgruppe ausweist: niedrige Kletterwege, kurze Rutschen, Kriech- und Balancierangebote sowie freie Bodenfläche zum Rennen. Der Bereich wird baulich vom Kleinkind- und vom Schulkinderbereich getrennt, Begleitpersonen müssen die Kinder sehen und erreichen können, und vom Lieferanten sind für jedes Element die Altersangabe und die Montageanleitung anzufordern. Höhen und Kapazitäten hängen von den gewählten Geräten und den örtlichen Vorschriften ab.",
+  "frameworkTitle": "Den Vorschulbereich in vier Entscheidungen festlegen",
+  "framework": [
+   {
+    "title": "Für jedes Element die vorgesehene Altersgruppe angeben",
+    "desc": "Der Lieferant sollte die vorgesehene Nutzeraltersgruppe in der Zeichnung und auf den Geräteschildern ausweisen. Die Bezeichnung „Vorschulbereich“ sagt wenig aus, wenn einzelne Elemente für ältere Kinder ausgelegt sind."
+   },
+   {
+    "title": "Mit Abgrenzung trennen, nicht mit Schildern",
+    "desc": "Zwischen Vorschulbereich, Kleinkindbereich und den schnelleren Angeboten für Schulkinder sind eine bauliche Abgrenzung und ein kontrollierter Durchgang einzuplanen. Die Zeichnung zeigt, wo eine Begleitperson mit einem jüngeren Geschwisterkind hineingelangt."
+   },
+   {
+    "title": "Das Angebot auf den Bewegungsdrang abstimmen",
+    "desc": "Vierjährige suchen Möglichkeiten zum Klettern, Rutschen und Rennen. Gefragt sind Wege, die sich wiederholen lassen, ohne dass sich an einer einzigen Leiter eine Schlange bildet, und Bodenfläche, die nicht mit Geräten zugestellt ist."
+   },
+   {
+    "title": "Kinder in Sicht- und Reichweite der Begleitpersonen halten",
+    "desc": "Von den Sitzplätzen und vom Eingang aus ist zu prüfen, welche Teile des Bereichs verdeckt sind. Es ist festzulegen, ob Erwachsene die Anlage betreten dürfen, und zu klären, ob die Geräteanleitung dies zulässt."
+   },
+   {
+    "title": "Vereinbaren, was der Lieferant dokumentiert",
+    "desc": "Anzufordern sind die Stückliste, die vorgesehenen Altersgruppen, die Montage- und Inspektionsanleitungen sowie der Geltungsumfang etwaiger Prüfberichte. Ein Materialprüfbericht ist kein Nachweis für eine gesamte Anlage."
+   },
+   {
+    "title": "Regeln und Betreuungsschlüssel dem Betreiber überlassen",
+    "desc": "Zutrittsalter, Aufsichtsregelungen und Aufenthaltsdauern sind betriebliche Entscheidungen, die sich nach den örtlichen Anforderungen und der Geräteanleitung richten. Eine Layoutzeichnung legt sie nicht fest."
+   }
+  ],
+  "equipmentTitle": "Geräteformate im Vergleich",
+  "equipment": [
+   {
+    "title": "Niedrige geschlossene Spielanlage",
+    "desc": "Ein kompaktes, umschlossenes Gerüst mit kurzen Aufstiegen, Kriechwegen und einer Rutsche. Zu klären sind die vorgesehene Altersspanne, die Einstiege und der Weg, auf dem ein Erwachsener ein Kind im Inneren erreicht."
+   },
+   {
+    "title": "Bodennahes Soft-Play",
+    "desc": "Bezogene Schaumstoffelemente, Stufen und Rampen zum freien Bauen und Balancieren. Lagerung, Inspektion und die Frage, welche Teile das Personal umstellen darf, sind zu vereinbaren."
+   },
+   {
+    "title": "Rutschen und Kletterwege",
+    "desc": "Zu vergleichen sind Auslaufbereich, Landefläche und die Frage, ob zwei Kinder den Weg nutzen können, ohne an einer einzigen Leiter zu warten."
+   },
+   {
+    "title": "Rollenspiel- und Ruheecken",
+    "desc": "Miniaturwelten und Rollenspielelemente bieten neben den Bewegungsgeräten eine ruhigere Alternative. Die Lagerung der Requisiten und das tägliche Aufräumen gehören ins Briefing."
+   }
+  ],
+  "columns": [
+   "Bereich",
+   "Typische Nutzer",
+   "Inhalt des Briefings",
+   "Nicht voraussetzen"
+  ],
+  "rows": [
+   [
+    "Kleinkindbereich",
+    "Krabbelkinder und Laufanfänger mit Begleitperson",
+    "Bodennahe Elemente, Zugang für Begleitpersonen, eigener Eingang",
+    "Vorschulkinder können ihn bei starkem Andrang mitnutzen"
+   ],
+   [
+    "Vorschulbereich",
+    "Kinder von etwa 3–5 Jahren",
+    "Niedrige Aufstiege, kurze Rutschen, wiederholbare Wege, freie Sichtlinien",
+    "Die Kennzeichnung „für Kinder“ belegt die Eignung für dieses Alter"
+   ],
+   [
+    "Anlage für Schulkinder",
+    "Ältere, schnellere Kinder",
+    "Eigener Eingang und eigene Wegeführung",
+    "Jüngere Geschwister können gefahrlos folgen"
+   ],
+   [
+    "Gemeinsamer Familienbereich",
+    "Gemischte Altersgruppen mit Erwachsenen",
+    "Lage der Sitzplätze, Einsehbarkeit und Laufwege",
+    "Die Anordnung der Sitzplätze hat keinen Einfluss auf die Aufsicht"
+   ]
+  ],
+  "tableTitle": "Der Vorschulbereich im Vergleich mit den angrenzenden Altersbereichen",
+  "tableNote": "Altersspannen sind Planungsbezeichnungen. Maßgeblich sind die Altersangabe zu jedem gewählten Element und die örtlichen Anforderungen; eine allgemeingültige Podesthöhe, Kapazität oder ein Betreuungsschlüssel wird hier nicht genannt.",
+  "faq": [
+   {
+    "title": "Ist ein Indoor-Spielplatz für ein vierjähriges Kind geeignet?",
+    "desc": "In der Regel ja, sofern die Einrichtung Geräte für dieses Alter anbietet und sie vom schnelleren Spiel älterer Kinder trennt. Entscheidend sind die ausgehängten Altersangaben der einzelnen Bereiche, nicht der Name der Einrichtung."
+   },
+   {
+    "title": "Wie hoch sollten Geräte für Vorschulkinder sein?",
+    "desc": "Einen einzelnen Wert, der für jedes Produkt passt, gibt es nicht. Vor der Freigabe einer Zeichnung sind beim Lieferanten die vorgesehene Altersspanne und die Montageanleitung der gewählten Anlage anzufordern und die örtlichen Anforderungen zu klären."
+   },
+   {
+    "title": "Können Zwei- und Fünfjährige denselben Bereich nutzen?",
+    "desc": "Die gemischte Nutzung ist eine betriebliche Entscheidung. Lässt die Einrichtung sie zu, sollte das Layout den Jüngsten dennoch eine geschützte bodennahe Fläche bieten und Begleitpersonen ermöglichen, in der Nähe zu bleiben."
+   },
+   {
+    "title": "Brauchen Vorschulbereiche einen anderen Bodenbelag?",
+    "desc": "Der Belag richtet sich nach der Aktivität und dem gesamten Bodenaufbau, nicht allein nach der Altersbezeichnung. Er ist zusammen mit der Gerätezeichnung und der Bodenspezifikation zu prüfen."
+   },
+   {
+    "title": "Welche Angaben werden für ein Angebot zu einem Vorschulbereich benötigt?",
+    "desc": "Ein vermaßter Grundriss mit Deckenhöhe, die zugelassenen Altersgruppen, die erwarteten Gruppengrößen, die Angabe, ob Erwachsene die Geräte betreten, und das Aufstellungsland."
+   }
+  ],
+  "imageAlt": "Beispielhaftes 3D-Konzept für Soft-Play-Geräte in einem Bereich für Vorschulkinder",
+  "captions": [
+   "Referenz für ein Soft-Play-Format; die vorgesehenen Altersgruppen sind Element für Element zu bestätigen.",
+   "Referenz für eine geschlossene Anlage; Einstiege und Zugang für Erwachsene sind in der Zeichnung zu prüfen.",
+   "Nur Detailreferenz; kein für eine Altersgruppe freigegebenes Layout."
+  ],
+  "parents": [
+   {
+    "slug": "toddler-soft-play-area-design",
+    "label": "Planung von Soft-Play-Bereichen für Kleinkinder"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Soft-Play-Geräte"
+   },
+   {
+    "slug": "gross-motor-play-equipment-for-preschoolers",
+    "label": "Grobmotorisches Spiel für Vorschulkinder"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Handbuch zur Sicherheit öffentlicher Spielplätze (Public Playground Safety Handbook)",
+    "publisher": "US-Verbraucherschutzbehörde CPSC",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Freiwillige US-Leitlinie für öffentliche Spielplatzgeräte, die Nutzer in Kleinkinder, Vorschulkinder und Schulkinder einteilt. Geschlossene Soft-Play-Anlagen liegen nach Angabe des Handbuchs außerhalb seines Anwendungsbereichs; es dient hier ausschließlich als Referenz für die Alterseinteilung."
+   },
+   {
+    "label": "ASTM F1918: geschlossene Soft-Play-Spielanlagen",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Norm für geschlossene Soft-Play-Spielanlagen. Sie wird genannt, um zu zeigen, nach welcher Norm Einkäufer fragen können; sie ist kein Zertifikat, das für ein Produkt auf dieser Seite vorliegt."
+   },
+   {
+    "label": "ADA-Standards für barrierefreie Gestaltung von 2010",
+    "publisher": "US-Justizministerium",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "US-Anforderungen an die Barrierefreiheit, auch für Spielbereiche. In anderen Ländern gelten andere Regelungen; vor Ort klären."
+   }
+  ],
+  "checklistTitle": "Briefing für den Vorschulbereich vor der Angebotsanfrage",
+  "checklist": [
+   "Für den Bereich zugelassene Altersgruppen und Umgang mit Geschwistern anderen Alters.",
+   "Vermaßter Grundriss, Deckenhöhe sowie Lage von Sitzplätzen und Eingang.",
+   "Angabe, ob Erwachsene die Geräte betreten dürfen.",
+   "Erforderliche Unterlagen: Stückliste, vorgesehene Altersgruppen, Anleitungen und Geltungsumfang der Prüfberichte."
+  ],
+  "ui": {
+   "home": "Startseite",
+   "products": "Produkte",
+   "design": "3D-Planungsgespräch anfragen",
+   "whatsapp": "Per WhatsApp chatten",
+   "compare": "Optionen vergleichen",
+   "gallery": "Planungsreferenzen",
+   "relatedTitle": "Weitere Planungsleitfäden",
+   "faqTitle": "Fragen von Einkäufern",
+   "sourcesTitle": "Quellen & Geltungsbereich",
+   "sourcesIntro": "Die verlinkten Quellen erläutern jeweils selbst, für welche Geräte oder Rechtsräume sie gelten. Sie sind keine Produktzertifikate. Die nachstehenden Empfehlungen zu Beschaffung und Betrieb sind Planungshinweise; eine projektspezifische Prüfung ist einzuholen.",
+   "updated": "Aktualisiert am 22. Dezember 2026",
+   "author": "NinescapeLand · Planung gewerblicher Spielanlagen",
+   "imageNote": "Die vorhandenen 3D-Konzeptvisualisierungen zeigen Geräteformate, keine realisierten Projekte, altersgeprüften Layouts oder zertifizierten Entwürfe.",
+   "inquiryIntro": "Grundrisse des Standorts, Land, vorgesehene Altersgruppen und Betriebsform einsenden – als Grundlage für ein projektspezifisches Gespräch."
+  }
+ },
+ "safe-indoor-play-areas-for-6-year-olds": {
+  "slug": "safe-indoor-play-areas-for-6-year-olds",
+  "title": "Sichere Indoor-Spielbereiche für Sechsjährige",
+  "metaTitle": "Indoor-Spielbereiche für 6-Jährige planen",
+  "metaDescription": "Indoor-Spielbereich für 5- bis 8-Jährige planen: aktive Herausforderung, eigener Zugang, Wegeführung und die je Attraktion anzufordernden Nachweise.",
+  "publishedDate": "2026-08-28",
+  "kicker": "5–8 Jahre · Aktive Herausforderung · Bereichstrennung",
+  "intro": "Kinder zwischen fünf und acht Jahren wollen Tempo, Höhe und Wettbewerb und verlieren an Geräten für Vorschulkinder schnell das Interesse. Dieser Leitfaden unterstützt Betreiber dabei, einen Aktivbereich für Schulkinder zu beschreiben und zu entscheiden, welche Attraktionen hineingehören. Frühere Angaben zu Fallhöhen, Öffnungen und Gangbreiten wurden entfernt: Diese Werte ergeben sich aus der anwendbaren Norm und dem gewählten Produkt, nicht aus einem allgemeinen Leitfaden.",
+  "answerQuestion": "Wie wird ein Indoor-Spielbereich für Sechsjährige geplant?",
+  "answer": "Gefragt ist echte körperliche Herausforderung in einem eigenen Bereich: eine mehrstöckige geschlossene Spielanlage, Kletter- und Hinderniselemente und, sofern der Standort es zulässt, Trampolin- oder Ninja-Angebote, die nach ihren jeweils eigenen Normen bewertet werden. Der Bereich erhält einen vom Kleinkind- und Vorschulbereich getrennten Zugang, die Wege verlaufen in einer Richtung, die Rutschenausläufe bleiben frei, und für jede Attraktion sind die Altersangabe und die einschlägigen Nachweise anzufordern.",
+  "frameworkTitle": "Den Aktivbereich für Schulkinder planen",
+  "framework": [
+   {
+    "title": "Herausforderungen wählen, die sich wiederholen lassen",
+    "desc": "Kletterwege, Hindernisstrecken und Rutschen fesseln diese Altersgruppe, wenn es mehr als einen Weg hindurch gibt. Zu klären ist, wie viele Kinder eine Strecke durchlaufen können, ohne an einer Stelle zu warten."
+   },
+   {
+    "title": "Von jüngeren Kindern trennen",
+    "desc": "Unterschiedliche Laufgeschwindigkeiten auf derselben Fläche führen zu Zusammenstößen. Eine bauliche Abgrenzung und ein eigener Zugang verhindern, dass jüngere Geschwister den älteren in die Anlage folgen."
+   },
+   {
+    "title": "Jede Attraktionsart gesondert betrachten",
+    "desc": "Geschlossene Spielanlagen, Trampoline und Ninja-Hindernisse werden nach unterschiedlichen Normen und Anleitungen bewertet. Anzufordern sind Nachweise für die gelieferte Attraktion, nicht eine pauschale Erklärung für die gesamte Einrichtung."
+   },
+   {
+    "title": "Die Wegeführung planen",
+    "desc": "Zugänge, Einbahnwege, Rutschenausläufe und Warteflächen sind in der Zeichnung zu markieren. Ausläufe bleiben frei von Laufwegen und Sitzbereichen."
+   },
+   {
+    "title": "Gruppen einplanen",
+    "desc": "Schulkinder kommen häufig als Geburtstagsgruppe oder Klasse. Im Briefing ist festzulegen, wo sich eine Gruppe sammelt, ihre Sachen ablegt und den Bereich wieder betritt."
+   },
+   {
+    "title": "Maße an das Produkt binden",
+    "desc": "Fallschutz, Öffnungen und Freiräume werden durch die anwendbare Norm und die Herstellerzeichnung bestimmt. Werte, die von einem anderen Produkt oder aus einem anderen Land übernommen wurden, sind nicht zu akzeptieren."
+   }
+  ],
+  "equipmentTitle": "Attraktionen für 5- bis 8-Jährige",
+  "equipment": [
+   {
+    "title": "Mehrstöckige geschlossene Spielanlage",
+    "desc": "Ebenen, Netzaufstiege, Tunnel und Rutschen in einem umschlossenen Gerüst. Zu klären sind die vorgesehenen Altersgruppen, die Zugangswege für das Personal und die Inspektionspunkte."
+   },
+   {
+    "title": "Ninja- und Hinderniselemente",
+    "desc": "Balancier-, Hangel- und Kletteraufgaben in kindgerechtem Maßstab. Landeflächen, Abstände und Aufsicht sind anhand der Anleitung des Lieferanten zu prüfen."
+   },
+   {
+    "title": "Trampolinbereich",
+    "desc": "Sofern vorgesehen, wird er als eigenes Feld mit eigenen Regeln, eigener Polsterung und den einschlägigen Nachweisen geplant, nicht als Teil der Spielanlage."
+   },
+   {
+    "title": "Interaktive Spiele und Zielspiele",
+    "desc": "Angebote mit Zeitmessung oder Punktewertung bringen Wettbewerb ohne zusätzliche Höhe. Zu prüfen sind Stromversorgung, Wartungszugang und die Lärmbelastung für angrenzende Bereiche."
+   }
+  ],
+  "columns": [
+   "Attraktion",
+   "Warum sie zu 5- bis 8-Jährigen passt",
+   "Anzufordernde Nachweise",
+   "Nicht voraussetzen"
+  ],
+  "rows": [
+   [
+    "Geschlossene Spielanlage",
+    "Höhe, Wege und Rutschen in einem umschlossenen Gerüst",
+    "Vorgesehene Altersgruppen, Zeichnung und Anleitungen",
+    "Die Maße des Kleinkindbereichs gelten auch hier"
+   ],
+   [
+    "Ninja-Hindernisse",
+    "Kurze, wiederholbare körperliche Herausforderung",
+    "Produktanleitung und Angaben zum Bodenbelag",
+    "Abstände eines Erwachsenenparcours passen für Kinder"
+   ],
+   [
+    "Trampolinfeld",
+    "Hoher Energieeinsatz auf klar begrenzter Fläche",
+    "Anwendungsbereich der einschlägigen Trampolinnorm",
+    "Ein Prüfbericht für die Spielanlage deckt es mit ab"
+   ],
+   [
+    "Interaktive Spiele",
+    "Wettbewerb und Abwechseln",
+    "Angaben zu Elektrik und Wartung",
+    "Aufsicht ist nicht erforderlich"
+   ]
+  ],
+  "tableTitle": "Attraktionen für Schulkinder und die jeweils erforderlichen Nachweise",
+  "tableNote": "Eine allgemeingültige Fallhöhe, Öffnungsgröße oder Gangbreite wird nicht genannt. Für das konkrete Projekt sind die anwendbare Norm, die Herstellerzeichnung und die örtlichen Anforderungen zu klären.",
+  "faq": [
+   {
+    "title": "Ist ein sechsjähriges Kind zu alt für Soft-Play?",
+    "desc": "Nicht unbedingt. Viele geschlossene Anlagen sind für eine breite Altersspanne vorgesehen, Sechsjährige wünschen sich aber meist mehr Höhe und Herausforderung, als ein Kleinkindbereich bietet. Maßgeblich sind die für jeden Bereich ausgehängten Altersangaben."
+   },
+   {
+    "title": "Sollten Sechsjährige und Kleinkinder dieselbe Anlage nutzen?",
+    "desc": "Getrennte Bereiche sind die klarere Lösung. Wo sich Altersgruppen mischen, legt der Betreiber die Regel fest, und das Layout sollte den Jüngsten weiterhin eine geschützte bodennahe Fläche vorbehalten."
+   },
+   {
+    "title": "An welchen Geräten powert sich diese Altersgruppe am meisten aus?",
+    "desc": "An Angeboten, die Klettern, Rennen und Wiederholung verbinden, etwa mehrstöckigen Anlagen, Hindernisstrecken und Trampolinen. Die Eignung hängt von der vorgesehenen Altersgruppe des Produkts und den Regeln der Einrichtung ab."
+   },
+   {
+    "title": "Gelten für Ninja-Parcours und Trampoline dieselben Regeln wie für Soft-Play?",
+    "desc": "Nein. Es handelt sich um unterschiedliche Attraktionsarten mit eigenen Normen, Anleitungen und Betriebsregeln. Anzufordern sind Unterlagen, die zur jeweiligen Attraktion passen."
+   },
+   {
+    "title": "Welche Angaben werden für ein Angebot benötigt?",
+    "desc": "Ein vermaßter Grundriss mit lichter Höhe, die zugelassenen Altersgruppen, die erwartete Spitzen- und Gruppenauslastung, die gewünschten Attraktionsarten und das Aufstellungsland."
+   }
+  ],
+  "imageAlt": "Beispielhaftes 3D-Konzept einer Indoor-Spielanlage mit Hindernisparcours für Schulkinder",
+  "captions": [
+   "Referenz für eine geschlossene Anlage; die vorgesehenen Altersgruppen sind in der Zeichnung zu bestätigen.",
+   "Referenz für einen Hindernisparcours; Abstände und Bodenbelag richten sich nach der Produktanleitung.",
+   "Nur Detailreferenz; kein geprüftes Layout für Schulkinder."
+  ],
+  "parents": [
+   {
+    "slug": "products/indoor-playground",
+    "label": "Indoor-Spielplatzgeräte"
+   },
+   {
+    "slug": "products/ninja-course",
+    "label": "Ninja-Parcours-Ausstattung"
+   },
+   {
+    "slug": "preschool-playground-equipment-and-soft-play-design",
+    "label": "Planung des Vorschulbereichs"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Handbuch zur Sicherheit öffentlicher Spielplätze (Public Playground Safety Handbook)",
+    "publisher": "US-Verbraucherschutzbehörde CPSC",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Freiwillige US-Leitlinie für öffentliche Spielplatzgeräte, die Nutzer in Kleinkinder, Vorschulkinder und Schulkinder einteilt. Geschlossene Soft-Play-Anlagen liegen nach Angabe des Handbuchs außerhalb seines Anwendungsbereichs; es dient hier ausschließlich als Referenz für die Alterseinteilung."
+   },
+   {
+    "label": "ASTM F1918: geschlossene Soft-Play-Spielanlagen",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Norm für geschlossene Soft-Play-Spielanlagen. Sie wird genannt, um zu zeigen, nach welcher Norm Einkäufer fragen können; sie ist kein Zertifikat, das für ein Produkt auf dieser Seite vorliegt."
+   },
+   {
+    "label": "ASTM F2970: Trampolinanlagen",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f2970-22.html",
+    "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Norm für Trampolinanlagen. Sie ist aufgeführt, um zu zeigen, dass Trampolinbereiche getrennt von geschlossenen Spielanlagen bewertet werden; kein Zertifikat."
+   }
+  ],
+  "checklistTitle": "Briefing für den Aktivbereich vor der Angebotsanfrage",
+  "checklist": [
+   "Zugelassene Altersgruppen und Art der Trennung von den Bereichen für Jüngere.",
+   "Vermaßter Grundriss mit lichter Höhe, Stützen und Ausgängen.",
+   "Gewünschte Attraktionsarten und erwartete Nutzung durch Gruppen oder Geburtstagsfeiern.",
+   "Erforderliche Unterlagen für jede Attraktionsart."
+  ],
+  "ui": {
+   "home": "Startseite",
+   "products": "Produkte",
+   "design": "3D-Planungsgespräch anfragen",
+   "whatsapp": "Per WhatsApp chatten",
+   "compare": "Optionen vergleichen",
+   "gallery": "Planungsreferenzen",
+   "relatedTitle": "Weitere Planungsleitfäden",
+   "faqTitle": "Fragen von Einkäufern",
+   "sourcesTitle": "Quellen & Geltungsbereich",
+   "sourcesIntro": "Die verlinkten Quellen erläutern jeweils selbst, für welche Geräte oder Rechtsräume sie gelten. Sie sind keine Produktzertifikate. Die nachstehenden Empfehlungen zu Beschaffung und Betrieb sind Planungshinweise; eine projektspezifische Prüfung ist einzuholen.",
+   "updated": "Aktualisiert am 22. Dezember 2026",
+   "author": "NinescapeLand · Planung gewerblicher Spielanlagen",
+   "imageNote": "Die vorhandenen 3D-Konzeptvisualisierungen zeigen Geräteformate, keine realisierten Projekte, altersgeprüften Layouts oder zertifizierten Entwürfe.",
+   "inquiryIntro": "Grundrisse des Standorts, Land, vorgesehene Altersgruppen und Betriebsform einsenden – als Grundlage für ein projektspezifisches Gespräch."
+  }
+ },
+ "soft-play-equipment-shopping-mall-solutions": {
+  "slug": "soft-play-equipment-shopping-mall-solutions",
+  "title": "Soft-Play-Geräte für Einkaufszentren",
+  "metaTitle": "Soft-Play & Spielbereiche im Einkaufszentrum",
+  "metaDescription": "Spielbereich im Einkaufszentrum planen: frei oder mit Ticket, Vermieter- und Bauprüfung, Warte- und Kinderwagenflächen, Reinigungszugang, Lieferumfang.",
+  "publishedDate": "2026-07-16",
+  "kicker": "Einkaufszentren · Mietflächen · Spielen auf Allgemeinflächen",
+  "intro": "Ein Spielbereich im Einkaufszentrum entsteht in einem fremden Gebäude: Vermieter, Brandschutzkonzept und Öffnungszeiten prägen die Geräte stärker als das Thema. Dieser Leitfaden unterstützt Centereigentümer und Mieter dabei, einen Soft-Play-Bereich nach Betriebsmodell und Genehmigungsweg abzugrenzen. Frühere Angaben zu Besucherfrequenz, Amortisation und Montagezeit wurden entfernt, weil sie nicht durch Projektnachweise gestützt waren.",
+  "answerQuestion": "Wie wird ein Indoor-Spielbereich in einem Einkaufszentrum geplant?",
+  "answer": "Zuerst ist zu entscheiden, ob es sich um ein kostenloses Angebot auf der Allgemeinfläche oder um eine Mietfläche mit Eintritt handelt, denn davon hängen Aufsicht, Zugangskontrolle und Reinigung ab. Danach sind die Ausbauvorgaben des Vermieters und die örtliche bau- und brandschutzrechtliche Prüfung für eine Spielanlage an diesem Standort zu klären, Warte-, Kinderwagen- und Sitzflächen außerhalb der Laufzone einzuplanen und Geräte vorzugeben, die sich innerhalb der Betriebszeiten des Centers inspizieren und reinigen lassen.",
+  "frameworkTitle": "Den Spielbereich im Einkaufszentrum abgrenzen",
+  "framework": [
+   {
+    "title": "Das Betriebsmodell wählen",
+    "desc": "Ein kostenloses Angebot, eine Mietfläche mit Eintritt und eine Spielecke in einem Restaurant oder Café unterscheiden sich bei Personal, Zugang und Haftungsregelung. Das Modell ist zu benennen, bevor ein Entwurf angefragt wird."
+   },
+   {
+    "title": "Den Genehmigungsweg früh einleiten",
+    "desc": "Beim Vermieter sind Ausbauvorgaben, Lieferzeiten sowie statische und haustechnische Grenzen zu erfragen. Die bau- und brandschutzrechtlichen Anforderungen an Spielanlagen unterscheiden sich je nach Rechtsraum und Lage im Center; die örtliche Behörde entscheidet."
+   },
+   {
+    "title": "Die Laufzone freihalten",
+    "desc": "Warteschlange, Kinderwagenstellplätze, Schuhablage und Sitzplätze für Begleitpersonen gehören in die Mietfläche oder auf eine vereinbarte Fläche, nicht in den Verkehrsweg des Centers."
+   },
+   {
+    "title": "Für gemischte, kurze Besuche planen",
+    "desc": "Centerbesucher kommen in gemischten Altersgruppen und bleiben unterschiedlich lange. Vorzusehen sind ein geschützter Bereich für jüngere Kinder und sichtbare Grenzen, die Begleitpersonen auf einen Blick erfassen."
+   },
+   {
+    "title": "Zugang für Reinigung und Inspektion planen",
+    "desc": "Zu vereinbaren ist, wann Reinigung, Inspektion und Reparaturen stattfinden können, wo Geräte und Reinigungsmittel gelagert werden und wie gesperrte Elemente gekennzeichnet sind."
+   },
+   {
+    "title": "Gerätelieferung und Ausbau trennen",
+    "desc": "Aufzulisten ist, welche Positionen der Hersteller liefert und montiert und welche in den Bereich örtlicher Gewerke fallen: Bodenunterbau, Stromversorgung, Sprinkler, Beschilderung und Ladenfront."
+   }
+  ],
+  "equipmentTitle": "Geräteformate für Standorte im Einkaufszentrum",
+  "equipment": [
+   {
+    "title": "Offene Soft-Play-Insel",
+    "desc": "Niedrige, bodennahe bezogene Schaumstoffelemente für eine Allgemeinfläche. Zu prüfen sind Kanten, Begrenzungen und die Art, wie die Fläche zur Reinigung gesperrt wird."
+   },
+   {
+    "title": "Geschlossene Anlage in einer Mietfläche",
+    "desc": "Ein mehrstöckiges Gerüst hinter einem kontrollierten Eingang. Deckeninstallationen, Sprinklerabdeckung und Ausgänge sind mit dem Projektteam abzustimmen."
+   },
+   {
+    "title": "Kleinkindecke",
+    "desc": "Eine abgetrennte bodennahe Fläche mit Sitzplätzen für Begleitpersonen am Rand und eigenem Zugang."
+   },
+   {
+    "title": "Spielecke für Gastronomiemieter",
+    "desc": "Eine kompakte Fläche neben dem Gastraum. Zu prüfen sind die Regeln für Speisen und Getränke, die Zuständigkeit für die Reinigung und die Sichtlinien von den Tischen."
+   }
+  ],
+  "columns": [
+   "Modell",
+   "Zugang",
+   "Wer beaufsichtigt",
+   "Schwerpunkt im Layout"
+  ],
+  "rows": [
+   [
+    "Kostenloses Angebot auf der Allgemeinfläche",
+    "Während der Centeröffnungszeiten offen",
+    "Begleitpersonen; das Center legt Regeln und Inspektion fest",
+    "Niedrige Geräte, klare Begrenzungen, Schutz der Laufzone"
+   ],
+   [
+    "Mietfläche mit Eintritt",
+    "Kontrollierter Eingang",
+    "Personal des Betreibers und Begleitpersonen nach den Regeln der Einrichtung",
+    "Check-in, Ablage, Alterszonen und Ausgänge"
+   ],
+   [
+    "Spielecke eines Gastronomiemieters",
+    "Gäste des Mieters",
+    "Begleitpersonen an den Tischen; der Mieter inspiziert",
+    "Sichtlinien und Trennung von den Servicewegen"
+   ],
+   [
+    "Temporärer oder saisonaler Aufbau",
+    "Veranstaltungsbezogen",
+    "Veranstalter, wie mit dem Center vereinbart",
+    "Versetzbare Elemente, Lagerung und wiederholte Inspektion"
+   ]
+  ],
+  "tableTitle": "Betriebsmodelle für Spielbereiche im Einkaufszentrum",
+  "tableNote": "Nur Planungshinweise. Eine Wirkung auf Besucherfrequenz, Verweildauer, Umsatz oder Amortisation wird nicht genannt; Genehmigungen, Kapazität und Maße erfordern eine projektspezifische Prüfung.",
+  "faq": [
+   {
+    "title": "Steigert ein Spielbereich die Besucherfrequenz im Einkaufszentrum?",
+    "desc": "Er kann ein familienorientiertes Angebot unterstützen, eine Steigerung ist jedoch nicht garantiert. Die Bewertung sollte auf den eigenen Besucherdaten des Centers, den Betriebskosten und dem Mietermix beruhen, nicht auf einem pauschalen Prozentwert."
+   },
+   {
+    "title": "Brauchen Spielanlagen in Einkaufszentren eine Baugenehmigung?",
+    "desc": "Häufig ja. In vielen Rechtsräumen gibt es Vorschriften für Spielanlagen in Gebäuden und auf Allgemeinflächen von Einkaufszentren, und der Vermieter hat eigene Vorgaben. Vor der Bestellung ist dies mit der örtlichen Behörde und dem technischen Team des Centers zu klären."
+   },
+   {
+    "title": "Sollte ein Spielbereich im Einkaufszentrum kostenlos sein oder Eintritt kosten?",
+    "desc": "Das hängt davon ab, wer ihn betreibt und welchem Zweck er dient. Kostenlose Angebote brauchen einfache, niedrige Geräte und eine klare Inspektionsroutine; Flächen mit Eintritt brauchen Einlasskontrolle, Personal und ein größeres Spielangebot."
+   },
+   {
+    "title": "Wie lange dauert die Montage?",
+    "desc": "Das hängt von der Größe der Anlage, den Anlieferungsmöglichkeiten und den zulässigen Arbeitszeiten ab. Anzufordern ist ein Terminplan auf Grundlage der bestätigten Zeichnung und der Ausbauvorgaben des Vermieters."
+   },
+   {
+    "title": "Welche Unterlagen werden für ein Angebot benötigt?",
+    "desc": "Der Mietflächenplan mit Maßen und lichter Höhe, die Ausbaurichtlinien des Vermieters, das Betriebsmodell, die zugelassenen Altersgruppen und das Aufstellungsland."
+   }
+  ],
+  "imageAlt": "Beispielhaftes 3D-Konzept eines Soft-Play-Bereichs in einer Ladenfläche",
+  "captions": [
+   "Konzeptvisualisierung einer Ladenfläche; kein realisiertes Centerprojekt.",
+   "Referenz für ein Soft-Play-Format; Begrenzungen und Zugänge hängen vom Mietflächenplan ab.",
+   "Referenz für eine geschlossene Anlage; Deckeninstallationen sind vor Ort zu prüfen."
+  ],
+  "parents": [
+   {
+    "slug": "vacant-mall-unit-indoor-playground-conversion",
+    "label": "Umnutzung leer stehender Centerflächen"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Soft-Play-Geräte"
+   },
+   {
+    "slug": "safe-indoor-playground-equipment-for-small-spaces",
+    "label": "Geräte für kleine Flächen"
+   }
+  ],
+  "sources": [
+   {
+    "label": "International Building Code 2021, Kapitel 4 (Abschnitte 402 und 424)",
+    "publisher": "International Code Council",
+    "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+    "note": "Text eines Musterregelwerks für überdachte Einkaufszentren und für Kinderspielanlagen in Gebäuden. Er gilt nur dort und nur in der Form, in der er übernommen wurde; die örtliche Behörde entscheidet."
+   },
+   {
+    "label": "ADA-Standards für barrierefreie Gestaltung von 2010",
+    "publisher": "US-Justizministerium",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "US-Anforderungen an die Barrierefreiheit, auch für Spielbereiche. In anderen Ländern gelten andere Regelungen; vor Ort klären."
+   },
+   {
+    "label": "Wartung und Hygiene von Indoor-Spielbereichen",
+    "publisher": "Gesundheitsministerium des US-Bundesstaats Minnesota",
+    "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+    "note": "Wartungs- und Hygienehinweise eines einzelnen US-Bundesstaats für Indoor-Spielbereiche in Gastronomiebetrieben; keine allgemeingültige Regel."
+   }
+  ],
+  "checklistTitle": "Briefing für den Spielbereich im Einkaufszentrum vor der Angebotsanfrage",
+  "checklist": [
+   "Betriebsmodell: kostenloses Angebot, Mietfläche mit Eintritt oder Spielecke eines Gastronomiemieters.",
+   "Mietflächenplan, lichte Höhe sowie Ausbau- und Liefervorgaben des Vermieters.",
+   "Stand der örtlichen bau- und brandschutzrechtlichen Prüfung.",
+   "Abgrenzung zwischen Gerätelieferung und örtlichen Ausbauarbeiten."
+  ],
+  "ui": {
+   "home": "Startseite",
+   "products": "Produkte",
+   "design": "3D-Planungsgespräch anfragen",
+   "whatsapp": "Per WhatsApp chatten",
+   "compare": "Optionen vergleichen",
+   "gallery": "Planungsreferenzen",
+   "relatedTitle": "Weitere Planungsleitfäden",
+   "faqTitle": "Fragen von Einkäufern",
+   "sourcesTitle": "Quellen & Geltungsbereich",
+   "sourcesIntro": "Die verlinkten Quellen erläutern jeweils selbst, für welche Geräte oder Rechtsräume sie gelten. Sie sind keine Produktzertifikate. Die nachstehenden Empfehlungen zu Beschaffung und Betrieb sind Planungshinweise; eine projektspezifische Prüfung ist einzuholen.",
+   "updated": "Aktualisiert am 22. Dezember 2026",
+   "author": "NinescapeLand · Planung gewerblicher Spielanlagen",
+   "imageNote": "Die vorhandenen 3D-Konzeptvisualisierungen zeigen Geräteformate, keine realisierten Projekte, altersgeprüften Layouts oder zertifizierten Entwürfe.",
+   "inquiryIntro": "Grundrisse des Standorts, Land, vorgesehene Altersgruppen und Betriebsform einsenden – als Grundlage für ein projektspezifisches Gespräch."
+  }
+ },
+ "hotel-resort-indoor-play-amenity-design": {
+  "slug": "hotel-resort-indoor-play-amenity-design",
+  "title": "Indoor-Spielangebote für Hotels und Resorts",
+  "metaTitle": "Hotel-Spielbereich & Resort-Kids-Club planen",
+  "metaDescription": "Hotel-Spielbereich oder Resort-Kids-Club planen: Aufsicht, Gästezugang, Alterszonen für kurze Aufenthalte, Raumumstellung zwischen Einheiten, Geräteumfang.",
+  "publishedDate": "2026-10-30",
+  "kicker": "Hotels · Resorts · Kids Clubs · Gästezugang",
+  "intro": "Hotelgäste nutzen ein Spielzimmer anders als Besucher eines Spielplatzes mit Eintritt: Die Aufenthalte sind kurz, die Altersgruppen wechseln jede Woche, und derselbe Raum dient mitunter als Ausweichfläche für das Frühstück oder für eine Abendveranstaltung. Diese Aktualisierung ergänzt das Briefing für einen betreuten Kids Club im Vergleich zu einem unbetreuten Spielzimmer, für Schlechtwetterspitzen und für die Raumumstellung. Eine Zusage zu Auslastung oder Umsatz enthält sie weiterhin nicht.",
+  "answerQuestion": "Was muss ein Hotel oder Resort für einen Indoor-Spielbereich einplanen?",
+  "answer": "Zunächst ist zu entscheiden, ob der Raum ein unbetreutes Spielzimmer ist, das mit Begleitpersonen genutzt wird, oder ein betreuter Kids Club, denn Vorschriften zur Kinderbetreuung, Zugangskontrolle und Geräte unterscheiden sich. Danach werden der Gästezugang, Zonen für die Altersgruppen, die das Haus tatsächlich empfängt, Reinigung und Umstellung zwischen den Einheiten sowie die akustische Trennung von den Gästezimmern festgelegt. Die örtlichen Anforderungen an Kinderbetreuung, Bau und Brandschutz sind für das jeweilige Haus zu klären.",
+  "frameworkTitle": "Mit dem Betriebsmodell beginnen",
+  "framework": [
+   {
+    "title": "Festlegen, wer beaufsichtigt",
+    "desc": "Anzugeben ist, ob Begleitpersonen bei den Kindern bleiben oder ob Personal die Aufsicht übernimmt. Betreute Programme können unter Vorschriften zur Kinderbetreuung fallen; dies ist mit Beratern vor Ort zu prüfen."
+   },
+   {
+    "title": "Den Gästezugang regeln",
+    "desc": "Zu entscheiden ist, wie Hausgäste, Tagesbesucher und Veranstaltungsgruppen hineingelangen und wie der Raum außerhalb der betreuten oder zugelassenen Zeiten verschlossen wird."
+   },
+   {
+    "title": "Für die tatsächlich anreisenden Altersgruppen planen",
+    "desc": "Die Zusammensetzung der Familien ändert sich mit der Saison. Vorzusehen sind eine geschützte bodennahe Fläche und ein getrennter Aktivbereich statt einer einzigen Anlage für alle Altersgruppen."
+   },
+   {
+    "title": "Auf Schlechtwetterspitzen vorbereiten",
+    "desc": "An Regentagen oder sehr heißen Tagen bündelt sich die Nutzung. Im Briefing ist festzuhalten, für wie viele Kinder die gewählten Geräte vorgesehen sind und wie mit Wartezeiten umgegangen wird."
+   },
+   {
+    "title": "Die Raumumstellung planen",
+    "desc": "Reinigung, Inspektion und Lagerung zwischen den Einheiten und vor einem Nutzungswechsel des Raums sind zu vereinbaren; das Housekeeping ist von Anfang an einzubeziehen."
+   },
+   {
+    "title": "Ruhige Nachbarräume schützen",
+    "desc": "Gästezimmer, Spa und Tagungsräume neben oder unter dem Raum sind zu erfassen, und es ist akustische Fachberatung einzuholen. Weiche Geräte sind keine akustische Maßnahme."
+   }
+  ],
+  "equipmentTitle": "Geräte und Schnittstellen zum Hotelbetrieb",
+  "equipment": [
+   {
+    "title": "Kompakte geschlossene Spielanlage",
+    "desc": "Eine gut einsehbare Anlage, wo Deckenhöhe, Haustechnik und Ausgänge es zulassen. Zu klären sind die vorgesehenen Altersgruppen und der Zugang für Erwachsene."
+   },
+   {
+    "title": "Bodennaher Bereich für jüngere Kinder",
+    "desc": "Abgetrenntes Soft-Play mit Sitzplätzen für Begleitpersonen am Rand; die vorgesehenen Altersgruppen sind Element für Element anzugeben."
+   },
+   {
+    "title": "Aktivitäts- und Rollenspielecken",
+    "desc": "Ruhigere Angebote, die zu betreuten Einheiten und gemischten Altersgruppen passen. Lagerung der Requisiten und tägliches Aufräumen sind einzuplanen."
+   },
+   {
+    "title": "Versetzbare Elemente",
+    "desc": "Nur einsetzen, wo die Anleitung ein Umstellen zulässt, und die Inspektion nach jedem Umstellen dokumentieren."
+   }
+  ],
+  "columns": [
+   "Betriebsmodell",
+   "Zugang",
+   "Frage zum Personal",
+   "Schwerpunkt im Layout"
+  ],
+  "rows": [
+   [
+    "Unbetreutes Spielzimmer",
+    "Hausgäste nach ausgehängten Regeln",
+    "Wer kontrolliert Zugang und Zustand, und wann?",
+    "Sitzplätze für Begleitpersonen, Einsehbarkeit, einfache Geräte"
+   ],
+   [
+    "Betreuter Kids Club",
+    "Mit Buchung und Anmeldung",
+    "Welche Betreuungsvorschriften und -schlüssel gelten vor Ort?",
+    "Check-in, Abholung, Toiletten und Sichtlinien für das Personal"
+   ],
+   [
+    "Hotel- und Tagesgäste",
+    "Getrennte Zugangsberechtigung",
+    "Wie werden die Besucherzahlen gesteuert?",
+    "Kontrollierter Eingang und Wartefläche"
+   ],
+   [
+    "Flexibler Saisonraum",
+    "Je nach Programm",
+    "Wer inspiziert nach jedem Umbau?",
+    "Lagerung und wiederholbarer Aufbau"
+   ]
+  ],
+  "tableTitle": "Betriebsmodelle für Spielangebote im Hotel",
+  "tableNote": "Nur Planungshinweise. Endgültige Maße, Kapazität, Genehmigungen und Produkteignung erfordern eine projektspezifische Prüfung; eine Wirkung auf Auslastung oder Umsatz wird nicht genannt.",
+  "faq": [
+   {
+    "title": "Kann ein Hotel-Spielbereich ohne Betreuungspersonal betrieben werden?",
+    "desc": "Das hängt vom Betriebsmodell und den örtlichen Vorschriften ab. Als beaufsichtigte Kinderbetreuung sollte er nur bezeichnet werden, wenn Personalausstattung und Genehmigungen diese Aussage tragen."
+   },
+   {
+    "title": "Worin unterscheiden sich Kids Club und Spielzimmer?",
+    "desc": "Ein Spielzimmer wird in der Regel von Kindern in Anwesenheit ihrer Begleitpersonen genutzt. Ein Kids Club übernimmt die Kinder für eine Einheit in seine Obhut, was meist Anmeldung, Personal und Anforderungen an die Kinderbetreuung mit sich bringt."
+   },
+   {
+    "title": "Erhöht ein Indoor-Spielangebot die Zimmerauslastung?",
+    "desc": "Es kann ein familienorientiertes Angebot unterstützen, eine Steigerung ist jedoch nicht garantiert. Auszuwerten sind Gästefeedback, Betriebskosten und die Nachfrage vor Ort."
+   },
+   {
+    "title": "Wie lässt sich der Lärm für benachbarte Zimmer verringern?",
+    "desc": "Lage des Raums, Boden- und Wandaufbau, Türen und Haustechnik sind mit einer Fachperson für Akustik zu prüfen. Gepolsterte Geräte allein sind keine akustische Spezifikation."
+   },
+   {
+    "title": "Welche Unterlagen sind für ein Angebot einzureichen?",
+    "desc": "Der Raumplan mit lichter Höhe, das Betriebsmodell, das erwartete Alter der Gäste, die Nutzung der Nachbarräume und das Aufstellungsland."
+   }
+  ],
+  "imageAlt": "Beispielhaftes 3D-Konzept eines Indoor-Spielangebots für ein Hotel",
+  "captions": [
+   "Konzeptvisualisierung; kein realisiertes Hotelprojekt.",
+   "Referenz für ein Soft-Play-Format; die vorgesehenen Altersgruppen sind Element für Element zu bestätigen.",
+   "Nur Detailreferenz; Zugang und Lagerung sind im Raumplan zu prüfen."
+  ],
+  "parents": [
+   {
+    "slug": "products/indoor-playground",
+    "label": "Indoor-Spielplatzgeräte"
+   },
+   {
+    "slug": "toddler-soft-play-area-design",
+    "label": "Planung von Soft-Play-Bereichen für Kleinkinder"
+   },
+   {
+    "slug": "inclusive-play-center-design-for-children",
+    "label": "Planung inklusiver Spielzentren"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918: geschlossene Soft-Play-Spielanlagen",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Norm für geschlossene Soft-Play-Spielanlagen. Sie wird genannt, um zu zeigen, nach welcher Norm Einkäufer fragen können; sie ist kein Zertifikat, das für ein Produkt auf dieser Seite vorliegt."
+   },
+   {
+    "label": "ADA-Standards für barrierefreie Gestaltung von 2010",
+    "publisher": "US-Justizministerium",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "US-Anforderungen an die Barrierefreiheit, auch für Spielbereiche. In anderen Ländern gelten andere Regelungen; vor Ort klären."
+   },
+   {
+    "label": "Wartung und Hygiene von Indoor-Spielbereichen",
+    "publisher": "Gesundheitsministerium des US-Bundesstaats Minnesota",
+    "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+    "note": "Wartungs- und Hygienehinweise eines einzelnen US-Bundesstaats für Indoor-Spielbereiche in Gastronomiebetrieben; keine allgemeingültige Regel."
+   }
+  ],
+  "checklistTitle": "Briefing für das Hotel-Spielangebot vor der Angebotsanfrage",
+  "checklist": [
+   "Betriebsmodell und Zuständigkeit für die Aufsicht.",
+   "Raumplan, lichte Höhe und Nutzung der Nachbarräume.",
+   "Erwartetes Alter der Gäste und Szenario für die Spitzenauslastung.",
+   "Zuständigkeiten für Reinigung, Lagerung und Raumumstellung."
+  ],
+  "ui": {
+   "home": "Startseite",
+   "products": "Produkte",
+   "design": "3D-Planungsgespräch anfragen",
+   "whatsapp": "Per WhatsApp chatten",
+   "compare": "Optionen vergleichen",
+   "gallery": "Planungsreferenzen",
+   "relatedTitle": "Weitere Planungsleitfäden",
+   "faqTitle": "Fragen von Einkäufern",
+   "sourcesTitle": "Quellen & Geltungsbereich",
+   "sourcesIntro": "Die verlinkten Quellen erläutern jeweils selbst, für welche Geräte oder Rechtsräume sie gelten. Sie sind keine Produktzertifikate. Die nachstehenden Empfehlungen zu Beschaffung und Betrieb sind Planungshinweise; eine projektspezifische Prüfung ist einzuholen.",
+   "updated": "Aktualisiert am 22. Dezember 2026",
+   "author": "NinescapeLand · Planung gewerblicher Spielanlagen",
+   "imageNote": "Die vorhandenen 3D-Konzeptvisualisierungen zeigen Geräteformate, keine realisierten Projekte, altersgeprüften Layouts oder zertifizierten Entwürfe.",
+   "inquiryIntro": "Grundrisse des Standorts, Land, vorgesehene Altersgruppen und Betriebsform einsenden – als Grundlage für ein projektspezifisches Gespräch."
+  }
+ },
+ "inclusive-play-center-design-for-children": {
+  "slug": "inclusive-play-center-design-for-children",
+  "title": "Planung inklusiver Spielzentren für Kinder",
+  "metaTitle": "Inklusive & reizarme Spielbereiche planen",
+  "metaDescription": "Inklusives, reizarmes Indoor-Spielzentrum planen: barrierefreie Wege und Zugänge, Ruheraum, regelbares Licht und regelbarer Ton sowie die Geräteauswahl.",
+  "publishedDate": "2026-08-28",
+  "kicker": "Inklusive Layouts · Reizarme Ausstattung · Zugänglichkeit",
+  "intro": "Familien von Kindern mit sensorischen oder motorischen Einschränkungen stellen an ein Indoor-Spielzentrum zwei Fragen: Kommt mein Kind hinein und kann es mitmachen, und gibt es einen ruhigen Ort zum Erholen? Dieser Leitfaden unterstützt Betreiber dabei, Wege, Zugänge, einen Ruheraum sowie regelbares Licht und regelbaren Ton zu beschreiben. Frühere Angaben zu Gangbreiten, Stückzahlen von Nischen und Prozentwerten wurden entfernt; Maße zur Barrierefreiheit ergeben sich aus den örtlich geltenden Regelungen.",
+  "answerQuestion": "Was macht ein Indoor-Spielzentrum inklusiv und reizarm?",
+  "answer": "Einzuplanen sind barrierefreie Wege zu den Spielgeräten und in sie hinein, mehr als eine Möglichkeit, an jeder Aktivität teilzunehmen, und ein Ruheraum abseits der lautesten Bereiche. Licht und Ton sollten regelbar sein, damit der Betreiber reizärmere Zeiten anbieten kann. Die Anforderungen an die Barrierefreiheit unterscheiden sich von Land zu Land und sind daher mit dem Projektteam zu klären; Geräte können eine Einrichtung nicht für jedes Kind geeignet machen, und sie sind keine Therapie.",
+  "frameworkTitle": "Inklusion schon in der Layoutphase vorgeben",
+  "framework": [
+   {
+    "title": "Den Weg hinein darstellen",
+    "desc": "Darzustellen ist der barrierefreie Weg vom Eingang zu Empfang, Toiletten, Sitzbereichen und Spielzonen. Schwellen, Tore und Belagswechsel sind in der Zeichnung zu prüfen."
+   },
+   {
+    "title": "Zugänge zu den Geräten planen",
+    "desc": "Zu klären ist, welche Einstiege einer geschlossenen Anlage an einem barrierefreien Weg liegen und wie eine Begleitperson ein Kind ins Innere begleitet. Die Anforderungen hängen von den anwendbaren Regelungen ab."
+   },
+   {
+    "title": "Mehr als eine Möglichkeit zum Mitmachen bieten",
+    "desc": "Bodennahe Aktivitäten, breite oder nebeneinander nutzbare Elemente und leichtere Wege gehören neben die Hauptattraktion, damit eine Gruppe zusammenbleibt."
+   },
+   {
+    "title": "Einen Ruheraum vorsehen",
+    "desc": "Geeignet ist ein abgeschlossener, ruhiger Raum abseits von Lautsprechern, Partyräumen und Rutschenausläufen, für Begleitpersonen einsehbar und einfach zu reinigen."
+   },
+   {
+    "title": "Licht und Ton regelbar machen",
+    "desc": "Vorzugeben sind dimmbare Beleuchtung, abschaltbare Effekte und Musikzonen, damit reizärmere Zeiten möglich sind. Das ist Abstimmung zwischen Gebäude und Geräten, kein Zusatz."
+   },
+   {
+    "title": "Familien sagen, was sie erwartet",
+    "desc": "Betreiber können einen Plan, Fotos jeder Zone und die Zeiten ruhigerer Angebote veröffentlichen. Das Layout sollte dafür sorgen, dass diese Beschreibung zutrifft."
+   }
+  ],
+  "equipmentTitle": "Geräteauswahl, die Inklusion unterstützt",
+  "equipment": [
+   {
+    "title": "Bodennahe Spielelemente",
+    "desc": "Spielwände, Rollenspiel- und Soft-Elemente, die ohne Klettern erreichbar sind. Greifbereich, Anfahrfläche und Höhe sind anhand der anwendbaren Regelungen zur Barrierefreiheit zu prüfen."
+   },
+   {
+    "title": "Breite und nebeneinander nutzbare Elemente",
+    "desc": "Rutschen und Wege, die zwei Kinder oder ein Kind und eine Begleitperson gemeinsam nutzen können, sofern das Produkt dies zulässt."
+   },
+   {
+    "title": "Ausstattung des Ruheraums",
+    "desc": "Weiche Sitzgelegenheiten, gedämpftes Licht und einige ruhige Aktivitäten. Der Raum sollte nicht mit Geräten überfüllt werden."
+   },
+   {
+    "title": "Sensorikwände und Beleuchtung",
+    "desc": "Taktile, visuelle und akustische Elemente mit Bedienung, über die das Personal sie abschalten kann. Stromversorgung, Wartung und Reinigung sind zu klären."
+   }
+  ],
+  "columns": [
+   "Bedarf",
+   "Antwort im Layout",
+   "Antwort bei den Geräten",
+   "Entscheidung des Betreibers"
+  ],
+  "rows": [
+   [
+    "Zugang bei eingeschränkter Mobilität",
+    "Barrierefreier Weg zu den Zonen und in sie hinein",
+    "Einstiege am Weg, bodennahe Elemente",
+    "Regeln für Assistenz und den Zutritt von Begleitpersonen"
+   ],
+   [
+    "Geräuschempfindlichkeit",
+    "Ruheraum abseits lauter Zonen",
+    "Abschaltbare Soundeffekte",
+    "Zeiten für ruhigere Angebote"
+   ],
+   [
+    "Visuelle Empfindlichkeit",
+    "Zonen mit ruhigerer Beleuchtung",
+    "Dimmbare und abschaltbare Lichteffekte",
+    "Lichteinstellungen je Zeitfenster"
+   ],
+   [
+    "Bei der Gruppe bleiben",
+    "Leichtere Wege neben der Hauptattraktion",
+    "Nebeneinander nutzbare und breite Elemente",
+    "Regelungen für Gruppen und Feiern"
+   ]
+  ],
+  "tableTitle": "Bedarfe und Antworten im inklusiven Design",
+  "tableNote": "Eine allgemeingültige Gangbreite, Ruheraumgröße oder ein Anteil barrierefreier Elemente wird nicht genannt. Zu klären sind die für das Projekt geltenden Regelungen zur Barrierefreiheit und die Anleitungen der gewählten Geräte.",
+  "faq": [
+   {
+    "title": "Was ist ein reizarmer Indoor-Spielplatz?",
+    "desc": "Eine Einrichtung oder ein Zeitfenster mit weniger Lärm, ruhigerer Beleuchtung und weniger Besuchern sowie einem ruhigen Rückzugsraum. Layout und Gebäudetechnik müssen diese Anpassungen ermöglichen."
+   },
+   {
+    "title": "Braucht ein Indoor-Spielzentrum einen Ruheraum?",
+    "desc": "Vorgeschrieben ist er nicht überall, Familien suchen aber häufig danach. Die örtlichen Anforderungen sind zu prüfen und die Entscheidung in der Layoutphase zu treffen, denn ein ruhiger Standort lässt sich später nur schwer ergänzen."
+   },
+   {
+    "title": "Müssen Soft-Play-Anlagen für Rollstuhlfahrer zugänglich sein?",
+    "desc": "Die Regelungen zur Barrierefreiheit von Spielbereichen unterscheiden sich von Land zu Land. In den USA beispielsweise behandeln die ADA-Standards barrierefreie Wege und Einstiege für geschlossene Soft-Play-Anlagen. Zu klären ist, was vor Ort gilt."
+   },
+   {
+    "title": "Sind Sensorikgeräte eine Form der Therapie?",
+    "desc": "Nein. Spielgeräte können sensorische Erfahrungen bieten, sind aber keine Medizinprodukte und keine therapeutischen Geräte. Was für ein einzelnes Kind passt, entscheiden Familien und Fachleute."
+   },
+   {
+    "title": "Welche Unterlagen werden für die Prüfung eines inklusiven Layouts benötigt?",
+    "desc": "Der vermaßte Grundriss, die Lage von Eingang und Toiletten, die zugelassenen Altersgruppen, bereits ermittelte Anforderungen an die Barrierefreiheit und das Aufstellungsland."
+   }
+  ],
+  "imageAlt": "Beispielhaftes 3D-Konzept einer Indoor-Spielhalle als Grundlage für die Besprechung eines inklusiven Layouts",
+  "captions": [
+   "Referenz für ein Hallenkonzept; barrierefreie Wege sind weder dargestellt noch geprüft.",
+   "Referenz für ein Soft-Play-Format; die Zugänge sind anhand der örtlichen Regelungen zu prüfen.",
+   "Nur Detailreferenz; kein zertifizierter barrierefreier Entwurf."
+  ],
+  "parents": [
+   {
+    "slug": "accessible-indoor-playground-design-for-disabilities",
+    "label": "Planung barrierefreier Indoor-Spielplätze"
+   },
+   {
+    "slug": "sensory-inclusive-play-equipment",
+    "label": "Sensorisch inklusive Spielgeräte"
+   },
+   {
+    "slug": "products/indoor-playground",
+    "label": "Indoor-Spielplatzgeräte"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Leitfaden zu den ADA-Standards, Kapitel 10: Spielbereiche",
+    "publisher": "U.S. Access Board (US-Behörde für Barrierefreiheit)",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "Erläuternder US-Leitfaden zu barrierefreien Wegen, Spielelementen und Zugängen zu geschlossenen Soft-Play-Anlagen. Keine Planungsfreigabe."
+   },
+   {
+    "label": "ADA-Standards für barrierefreie Gestaltung von 2010",
+    "publisher": "US-Justizministerium",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "US-Anforderungen an die Barrierefreiheit, auch für Spielbereiche. In anderen Ländern gelten andere Regelungen; vor Ort klären."
+   },
+   {
+    "label": "ASTM F1918: geschlossene Soft-Play-Spielanlagen",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Norm für geschlossene Soft-Play-Spielanlagen. Sie wird genannt, um zu zeigen, nach welcher Norm Einkäufer fragen können; sie ist kein Zertifikat, das für ein Produkt auf dieser Seite vorliegt."
+   }
+  ],
+  "checklistTitle": "Briefing für das inklusive Layout vor der Angebotsanfrage",
+  "checklist": [
+   "Vermaßter Grundriss mit Eingang, Toiletten und Niveauwechseln.",
+   "Für den Projektstandort ermittelte Regelungen zur Barrierefreiheit.",
+   "Lage des Ruheraums und Nutzung der Nachbarräume.",
+   "Licht- und Tonsteuerung, die mit dem Gebäude abzustimmen ist."
+  ],
+  "ui": {
+   "home": "Startseite",
+   "products": "Produkte",
+   "design": "3D-Planungsgespräch anfragen",
+   "whatsapp": "Per WhatsApp chatten",
+   "compare": "Optionen vergleichen",
+   "gallery": "Planungsreferenzen",
+   "relatedTitle": "Weitere Planungsleitfäden",
+   "faqTitle": "Fragen von Einkäufern",
+   "sourcesTitle": "Quellen & Geltungsbereich",
+   "sourcesIntro": "Die verlinkten Quellen erläutern jeweils selbst, für welche Geräte oder Rechtsräume sie gelten. Sie sind keine Produktzertifikate. Die nachstehenden Empfehlungen zu Beschaffung und Betrieb sind Planungshinweise; eine projektspezifische Prüfung ist einzuholen.",
+   "updated": "Aktualisiert am 22. Dezember 2026",
+   "author": "NinescapeLand · Planung gewerblicher Spielanlagen",
+   "imageNote": "Die vorhandenen 3D-Konzeptvisualisierungen zeigen Geräteformate, keine realisierten Projekte, altersgeprüften Layouts oder zertifizierten Entwürfe.",
+   "inquiryIntro": "Grundrisse des Standorts, Land, vorgesehene Altersgruppen und Betriebsform einsenden – als Grundlage für ein projektspezifisches Gespräch."
+  }
+ }
+}

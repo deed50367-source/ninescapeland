@@ -27,7 +27,7 @@ export const CONTENT_DATES: Record<string, string> = {
   "/first-birthday-soft-play-equipment-for-venues": "2026-12-15",
   "/commercial-indoor-playground-tunnels-and-tubes": "2026-10-30",
   "/vacant-mall-unit-indoor-playground-conversion": "2026-10-30",
-  "/hotel-resort-indoor-play-amenity-design": "2026-10-30",
+  "/hotel-resort-indoor-play-amenity-design": "2026-12-22",
   "/": "2026-12-01",
   "/products": "2026-11-03",
   "/products/indoor-playground": "2026-11-03",
@@ -53,7 +53,7 @@ export const CONTENT_DATES: Record<string, string> = {
   "/trampoline-park-fec-solutions": "2026-07-16",
   "/indoorplaygroundsolution-office-wellness-solutions": "2026-07-16",
   "/sensory-inclusive-play-solutions": "2026-07-16",
-  "/soft-play-mall-solutions": "2026-07-16",
+  "/soft-play-equipment-shopping-mall-solutions": "2026-12-22",
   "/gamified-attractions-manufacturer": "2026-07-16",
   "/active-play-running-solutions": "2026-07-16",
 
@@ -93,10 +93,10 @@ export const CONTENT_DATES: Record<string, string> = {
   "/commercial-indoor-playground-flooring-and-mats": "2026-12-15",
   "/indoor-playground-business-plan": "2026-08-20",
   "/family-entertainment-center-business-plan": "2026-12-01",
-  "/inclusive-play-center-design-for-children": "2026-08-28",
-  "/preschool-playground-equipment-and-soft-play-design": "2026-08-28",
+  "/inclusive-play-center-design-for-children": "2026-12-22",
+  "/preschool-playground-equipment-and-soft-play-design": "2026-12-22",
   "/tuv-certified-playground-equipment-supplier": "2026-08-28",
-  "/safe-indoor-play-areas-for-6-year-olds": "2026-08-28",
+  "/safe-indoor-play-areas-for-6-year-olds": "2026-12-22",
 
   // Weekly aggregation pages (batch 5)
   "/how-to-design-an-educational-indoor-play-area": "2026-09-04",

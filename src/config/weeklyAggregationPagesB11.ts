@@ -479,7 +479,7 @@ export const weeklyAggregationPagesB11: Record<string, StableSolutionPageProps> 
       cluster.franchise,
       { label: "Hygienic indoor playground for infants", href: "/hygienic-indoor-playground-for-infants" },
       { label: "Gross motor equipment for preschoolers", href: "/gross-motor-play-equipment-for-preschoolers" },
-      { label: "Soft play mall solutions", href: "/soft-play-mall-solutions" },
+      { label: "Soft play mall solutions", href: "/soft-play-equipment-shopping-mall-solutions" },
     ],
     faq: [
       { title: "How big should a toddler area be?", desc: "Usually 10–20% of the total play floor, from about 20 m² in a small café to 200 m² in a large family entertainment centre." },
