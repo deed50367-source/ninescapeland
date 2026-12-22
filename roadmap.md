@@ -1,3 +1,7 @@
+- [x] December 22: verify seven uploaded reports with Semrush; refresh five existing topics (preschool, six-year-olds, mall, hotel, inclusive) in six languages on original URLs; deliver three blog keyword groups
+- [x] December 22: browser-verify 30 pages, parent backlinks and mobile layout; live sitemap output refreshed
+- [ ] Deploy December 22 topic refresh to the formal domain and verify page by page; requires the user's release request
+
 # Roadmap
 
 - [x] December 15 blogs: five uploaded party-policy drafts (guest count, outside food, decoration rules, cancellation, lost property) rewritten without unsupported figures, credited to Gerry, dated 2026-12-08 to 2026-12-12; 10 new 3D concept images; six languages (30 records) saved with the sales account and read back. 30 public pages (H1, author, table, images, canonical, description, lang), parent links EN/ES, click-through, blog list, AR mobile and admin list verified, zero page errors; 8 tests pass. Formal-domain check and native proofreading not done.
