@@ -150,6 +150,19 @@ html, body {
     --shadow-medium: 0 12px 28px -12px hsl(var(--foreground) / 0.18);
     --shadow-glow: 0 6px 16px -8px hsl(var(--accent) / 0.3);
 
+    /* Storybook footer: deliberately light in both themes. */
+    --footer-surface: 42 75% 97%;
+    --footer-foreground: 258 27% 24%;
+    --footer-muted: 258 16% 37%;
+    --footer-border: 260 24% 85%;
+    --footer-lilac: 263 62% 94%;
+    --footer-mint: 157 40% 90%;
+    --footer-peach: 22 85% 91%;
+    --footer-rose: 335 65% 93%;
+    --footer-action: 260.6 45.1% 45.7%;
+    --footer-action-foreground: 0 0% 100%;
+    --footer-field: 0 0% 100%;
+
     /* Status Colors */
     --success: 142 71% 45%;
     --success-foreground: 0 0% 100%;
@@ -240,6 +253,41 @@ html, body {
 }
 
 @layer components {
+  .storybook-footer {
+    background: hsl(var(--footer-surface));
+    color: hsl(var(--footer-foreground));
+    border-top: 6px solid hsl(var(--footer-mint));
+    border-image: linear-gradient(90deg, hsl(var(--footer-lilac)) 0% 25%, hsl(var(--footer-mint)) 25% 50%, hsl(var(--footer-peach)) 50% 75%, hsl(var(--footer-rose)) 75%) 1;
+  }
+  .storybook-footer h4 {
+    color: hsl(var(--footer-action));
+  }
+  .storybook-footer a:focus-visible,
+  .storybook-newsletter :focus-visible {
+    outline: 2px solid hsl(var(--footer-action));
+    outline-offset: 4px;
+  }
+  .storybook-footer ::selection,
+  .storybook-newsletter ::selection {
+    background: hsl(var(--footer-mint));
+    color: hsl(var(--footer-foreground));
+  }
+  .storybook-newsletter {
+    background: hsl(var(--footer-lilac));
+    color: hsl(var(--footer-foreground));
+  }
+  .storybook-newsletter::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 18px;
+    background: radial-gradient(ellipse at 50% 100%, hsl(var(--footer-surface)) 65%, transparent 67%) 0 0 / 64px 28px repeat-x;
+    pointer-events: none;
+  }
+  .storybook-footer-social:nth-child(3n + 1) { background: hsl(var(--footer-lilac)); }
+  .storybook-footer-social:nth-child(3n + 2) { background: hsl(var(--footer-mint)); }
+  .storybook-footer-social:nth-child(3n) { background: hsl(var(--footer-peach)); }
+  .storybook-footer-social:hover { background: hsl(var(--footer-rose)); }
   .hero-gradient {
     background: var(--gradient-hero);
   }
