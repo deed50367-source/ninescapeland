@@ -195,8 +195,8 @@
     "slug": "indoor-playground-quiet-hours",
     "title": "Heures calmes dans les aires de jeux intérieures : un audit sensoriel sur place",
     "seo_title": "Créneaux de jeu calmes | NinescapeLand",
-    "seo_description": "Auditez lumière, sons, odeurs, files d'attente et options de retrait. Décrivez les ajustements réels des séances calmes sans promesses universelles.",
-    "excerpt": "Auditez lumière, sons, odeurs, files d'attente et options de retrait. Décrivez les ajustements réels des séances calmes sans promesses universelles.",
+    "seo_description": "Auditez lumière, sons, odeurs et files d’attente, puis publiez une fiche pré-visite indiquant les ajustements des heures calmes et les conditions restantes.",
+    "excerpt": "Auditez lumière, sons, odeurs et files d’attente, puis publiez une fiche pré-visite indiquant les ajustements des heures calmes et les conditions restantes.",
     "keywords": [
       "guides",
       "heures calmes aires de jeux intérieures",
@@ -206,7 +206,8 @@
     "author": "Gerry",
     "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/adaf5265-c979-48b7-b4c1-808e1e4b87b8/1768294592888-x69bgi.jpg",
     "parents": [
-      "sensory-inclusive-play-equipment"
+      "sensory-inclusive-play-equipment",
+      "inclusive-play-center-design-for-children"
     ],
     "sections": [
       {
@@ -235,9 +236,14 @@
         "html": "<p>Enregistrez les réglages réellement utilisés, les sources de bruit restantes, les files d'attente, l'organisation du personnel, les interruptions et les retours. Attribuez un responsable à chaque ajustement proposé. Si les conditions diffèrent de l'offre annoncée, communiquez-le rapidement plutôt que de maintenir une promesse générique d'adaptation sensorielle.</p><p>Évaluez la participation et l'utilisation des ressources avec les données réelles du site si vous analysez la viabilité commerciale. Ce guide ne garantit aucune fréquentation, rentabilité ou mise en œuvre sans coût. Les retours individuels et une exploitation sûre restent nécessaires même si une session est un succès commercial.</p>"
       },
       {
+        "id": "pre-visit-sheet",
+        "title": "Publiez une fiche d’information pré-visite",
+        "html": "<p>Les familles qui se demandent si elles vont participer à des heures adaptées aux sensibilités sensorielles posent deux questions : ce qui est réellement modifié, et ce qui reste inchangé. Répondez aux deux sur une seule page, remplie d’après le déroulement réel de la session, et mettez-la à jour chaque fois que la session change.</p><table><thead><tr><th>Rubrique de la fiche</th><th>Ce qu’il faut indiquer, d’après l’exploitation réelle</th><th>À éviter</th></tr></thead><tbody><tr><td>Ajustements effectués</td><td>Quels éclairages, musiques, annonces et éléments motorisés sont modifiés pendant la session</td><td>« Silencieux » ou « calme pour tous ».</td></tr><tr><td>Ce qui reste inchangé</td><td>Les sons et les conditions qui demeurent, tels que la ventilation, les autres enfants, les sèche-mains, les alarmes et l’éclairage de sécurité</td><td>Un niveau sonore annoncé qui n’a pas été mesuré.</td></tr><tr><td>Réservation et effectifs</td><td>Si la session doit être réservée et si moins de places sont vendues, selon la pratique réelle</td><td>Un nombre réduit qui n’est pas appliqué le jour même.</td></tr><tr><td>Adultes accompagnants et frères et sœurs</td><td>Qui peut venir avec l’enfant et tout formulaire d’entrée nécessaire</td><td>Demander un diagnostic comme condition d’entrée.</td></tr><tr><td>Sortir et revenir</td><td>Si une famille peut sortir un moment et revenir, et où se trouve l’espace plus calme</td><td>Laisser entendre que l’espace plus calme est encadré par du personnel alors qu’il ne l’est pas.</td></tr><tr><td>Contact</td><td>La fonction à contacter avant la visite et le jour même</td><td>Une boîte de réception générale que personne ne consulte avant la session.</td></tr></tbody></table><p>Affichez la date de la dernière vérification de la fiche. Si une session s’est déroulée différemment de ce qu’indique la fiche, corrigez la fiche.</p>"
+      },
+      {
         "id": "review",
         "title": "Reliez l'audit à la discussion sur les équipements",
-        "html": "<p>Conservez l'audit avec le plan de session de l'opérateur et révisez-le après des changements d'équipement, de configuration ou de besoins utilisateurs. <a href=\"https://www.access-board.gov/ada/guides/chapter-10-play-areas/\" target=\"_blank\" rel=\"noopener noreferrer\">Le guide du US Access Board sur les aires de jeu</a> traite de l'accessibilité dans son contexte américain ; une mention d'heures calmes n'est pas une preuve qu'un site satisfait à toutes les exigences d'accessibilité applicables.</p><p>Le sujet lié sur les équipements inclusifs couvre les choix d'achat. Utilisez cet audit d'exploitation pour partager des observations spécifiques avec NinescapeLand, tandis que des experts qualifiés traitent séparément les aspects acoustiques, d'accessibilité et de conformité du site.</p>"
+        "html": "<p>Conservez l'audit avec le plan de session de l'opérateur et révisez-le après des changements d'équipement, de configuration ou de besoins utilisateurs. <a href=\"https://www.access-board.gov/ada/guides/chapter-10-play-areas/\" target=\"_blank\" rel=\"noopener noreferrer\">Le guide du US Access Board sur les aires de jeu</a> traite de l'accessibilité dans son contexte américain ; une mention d'heures calmes n'est pas une preuve qu'un site satisfait à toutes les exigences d'accessibilité applicables.</p><p>Le sujet lié sur les équipements inclusifs couvre les choix d'achat. Utilisez cet audit d'exploitation pour partager des observations spécifiques avec NinescapeLand, tandis que des experts qualifiés traitent séparément les aspects acoustiques, d'accessibilité et de conformité du site.</p><p>Les décisions d’aménagement et d’équipement pour ces sessions sont traitées dans <a href=\"/inclusive-play-center-design-for-children\">Conception d’un centre de jeux inclusif pour enfants</a>. Les modalités de réservation des sessions ordinaires figurent dans <a href=\"/blog/soft-play-booking\">Réservation en aire de jeux en mousse : réservations, entrées sans réservation et retards</a>.</p>"
       }
     ],
     "faq": [
@@ -252,6 +258,14 @@
       {
         "q": "Une modélisation 3D peut-elle prouver un environnement plus calme ?",
         "a": "Non. C'est une illustration de coordination, pas un test acoustique ou une garantie de résultat sensoriel."
+      },
+      {
+        "q": "Que changent réellement les heures calmes d’une aire de jeux intérieure ?",
+        "a": "Uniquement ce que le site indique, par exemple quels éclairages, musiques, annonces ou éléments motorisés sont ajustés. Demandez cette liste ainsi que ce qui reste inchangé, comme le bruit de la ventilation et les autres enfants."
+      },
+      {
+        "q": "Que doit confirmer une famille avant de réserver une session adaptée aux sensibilités sensorielles ?",
+        "a": "Quels ajustements sont effectués, quels sons et quelles lumières demeurent, si moins de places sont vendues, qui peut accompagner l’enfant, s’il est possible de sortir et de revenir, et qui contacter le jour même."
       }
     ],
     "sources": [
@@ -271,13 +285,14 @@
         "caption": "Illustration conceptuelle 3D du site, pas un site en exploitation ou une preuve de mesures d'air, de performance acoustique, de compatibilité au nettoyage ou de conformité."
       },
       {
-        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/dcbc5ed3-1863-4db6-bacf-59919b3abec6/1768294400190-bx9gha.jpg",
-        "alt": "Rendu 3D d'un concept d'équipement de jeu commercial",
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fquiet-hours-calm-corner.jpg",
+        "alt": "Illustration conceptuelle d’un coin calme semi-ouvert à côté de l’aire de jeux principale",
         "caption": "Illustration conceptuelle 3D du site, pas un site en exploitation ou une preuve de mesures d'air, de performance acoustique, de compatibilité au nettoyage ou de conformité."
       }
     ],
     "relatedLabels": [
-      "Équipements de jeu inclusifs pour les sensibilités sensorielles"
+      "Équipements de jeu inclusifs pour les sensibilités sensorielles",
+      "Conception d’un centre de jeux inclusif pour enfants"
     ],
     "ui": {
       "relatedTitle": "Guides de planification associés",

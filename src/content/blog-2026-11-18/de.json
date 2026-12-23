@@ -195,8 +195,8 @@
     "slug": "indoor-playground-quiet-hours",
     "title": "Ruhezeiten in Indoor-Spielplätzen: Eine Vor-Ort-Sensorische Prüfung",
     "seo_title": "Ruhige Spielzeiten prüfen | NinescapeLand",
-    "seo_description": "Prüfung von Licht, Geräuschen, Gerüchen, Warteschlangen und Rückzugsmöglichkeiten. Beschreiben Sie tatsächliche Anpassungen während der Ruhezeiten und.",
-    "excerpt": "Prüfung von Licht, Geräuschen, Gerüchen, Warteschlangen und Rückzugsmöglichkeiten. Beschreiben Sie tatsächliche Anpassungen während der Ruhezeiten und.",
+    "seo_description": "Licht, Geräusche, Gerüche und Warteschlangen prüfen und ein Infoblatt veröffentlichen: welche Anpassungen in Ruhezeiten erfolgen, was unverändert bleibt.",
+    "excerpt": "Licht, Geräusche, Gerüche und Warteschlangen prüfen und ein Infoblatt veröffentlichen: welche Anpassungen in Ruhezeiten erfolgen, was unverändert bleibt.",
     "keywords": [
       "guides",
       "Ruhezeiten in Indoor-Spielplätzen",
@@ -206,7 +206,8 @@
     "author": "Gerry",
     "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/adaf5265-c979-48b7-b4c1-808e1e4b87b8/1768294592888-x69bgi.jpg",
     "parents": [
-      "sensory-inclusive-play-equipment"
+      "sensory-inclusive-play-equipment",
+      "inclusive-play-center-design-for-children"
     ],
     "sections": [
       {
@@ -235,9 +236,14 @@
         "html": "<p>Dokumentieren Sie die tatsächlich verwendeten Einstellungen, verbleibende Geräuschquellen, Warteschlangen, Personalanordnungen, Unterbrechungen und Feedback. Weisen Sie jedem vorgeschlagenen Anpassung einen Verantwortlichen zu. Wenn die Bedingungen vom beworbenen Angebot abweichen, kommunizieren Sie dies umgehend, anstatt ein pauschales sensorisch freundliches Versprechen aufrechtzuerhalten.</p><p>Überprüfen Sie Teilnahme und Ressourcennutzung mit tatsächlichen Veranstaltungsaufzeichnungen, wenn Sie die Geschäftsgrundlage bewerten. Dieser Leitfaden bietet keine garantierte Teilnahme, Rendite oder kostenlose Umsetzung. Individuelles Feedback und sicherer Betrieb bleiben auch bei kommerziellem Erfolg einer Sitzung notwendig.</p>"
       },
       {
+        "id": "pre-visit-sheet",
+        "title": "Veröffentlichen Sie ein Informationsblatt für die Besuchsvorbereitung",
+        "html": "<p>Familien, die überlegen, ob sie an sensorisch freundlichen Stunden teilnehmen, fragen zweierlei: was tatsächlich geändert wird und was gleich bleibt. Beantworten Sie beides auf einer Seite, ausgefüllt danach, wie die Sitzung wirklich abläuft, und aktualisieren Sie sie, sobald sich die Sitzung ändert.</p><table><thead><tr><th>Punkt auf dem Blatt</th><th>Was anzugeben ist, ausgehend vom tatsächlichen Betrieb</th><th>Vermeiden</th></tr></thead><tbody><tr><td>Vorgenommene Anpassungen</td><td>Welche Lichter, Musik, Durchsagen und elektrisch betriebenen Funktionen während der Sitzung geändert werden</td><td>„Still“ oder „ruhig für alle“.</td></tr><tr><td>Was gleich bleibt</td><td>Geräusche und Bedingungen, die bestehen bleiben, etwa Lüftung, andere Kinder, Händetrockner, Alarme und Sicherheitsbeleuchtung</td><td>Einen angegebenen Schallpegel, der nicht gemessen wurde.</td></tr><tr><td>Buchung und Besucherzahl</td><td>Ob die Sitzung gebucht werden muss und ob weniger Plätze verkauft werden, so wie es tatsächlich gehandhabt wird</td><td>Eine reduzierte Zahl, die am Tag selbst nicht eingehalten wird.</td></tr><tr><td>Begleitende Erwachsene und Geschwister</td><td>Wer mit dem Kind teilnehmen darf und welches Einlassformular gegebenenfalls nötig ist</td><td>Eine Diagnose als Bedingung für den Einlass zu verlangen.</td></tr><tr><td>Verlassen und Zurückkehren</td><td>Ob eine Familie hinausgehen und wiederkommen kann und wo sich der ruhigere Bereich befindet</td><td>Den Eindruck zu erwecken, der ruhigere Bereich sei mit Personal besetzt, wenn er es nicht ist.</td></tr><tr><td>Kontakt</td><td>Die Funktion, an die man sich vor dem Besuch und am Tag selbst wenden kann</td><td>Ein allgemeines Postfach, das vor der Sitzung niemand prüft.</td></tr></tbody></table><p>Geben Sie das Datum an, an dem das Blatt zuletzt geprüft wurde. Wenn eine Sitzung anders ablief als auf dem Blatt beschrieben, korrigieren Sie das Blatt.</p>"
+      },
+      {
         "id": "review",
         "title": "Verbinden Sie die Prüfung mit der Ausrüstungsdiskussion",
-        "html": "<p>Bewahren Sie die Prüfung mit dem Sitzungsplan des Betreibers auf und aktualisieren Sie sie nach Änderungen an Ausrüstung, Einstellungen oder Nutzerbedürfnissen. <a href=\"https://www.access-board.gov/ada/guides/chapter-10-play-areas/\" target=\"_blank\" rel=\"noopener noreferrer\">Die US Access Board-Leitlinien zu Spielbereichen</a> behandeln Barrierefreiheit in ihrem US-Rahmen; ein Ruhezeiten-Label ist kein Nachweis, dass ein Veranstaltungsort alle geltenden Zugangsanforderungen erfüllt.</p><p>Das verlinkte Thema zu sensorisch inklusiver Ausrüstung behandelt Beschaffungsentscheidungen. Verwenden Sie diese Betriebsprüfung, um spezifische Beobachtungen an NinescapeLand zu bringen, während qualifizierte Gutachter akustische, barrierefreie und standortspezifische Anforderungen separat behandeln.</p>"
+        "html": "<p>Bewahren Sie die Prüfung mit dem Sitzungsplan des Betreibers auf und aktualisieren Sie sie nach Änderungen an Ausrüstung, Einstellungen oder Nutzerbedürfnissen. <a href=\"https://www.access-board.gov/ada/guides/chapter-10-play-areas/\" target=\"_blank\" rel=\"noopener noreferrer\">Die US Access Board-Leitlinien zu Spielbereichen</a> behandeln Barrierefreiheit in ihrem US-Rahmen; ein Ruhezeiten-Label ist kein Nachweis, dass ein Veranstaltungsort alle geltenden Zugangsanforderungen erfüllt.</p><p>Das verlinkte Thema zu sensorisch inklusiver Ausrüstung behandelt Beschaffungsentscheidungen. Verwenden Sie diese Betriebsprüfung, um spezifische Beobachtungen an NinescapeLand zu bringen, während qualifizierte Gutachter akustische, barrierefreie und standortspezifische Anforderungen separat behandeln.</p><p>Layout- und Ausrüstungsentscheidungen für diese Sitzungen werden in <a href=\"/inclusive-play-center-design-for-children\">Planung inklusiver Spielzentren für Kinder</a> behandelt. Buchungsregelungen für reguläre Sitzungen finden Sie in <a href=\"/blog/soft-play-booking\">Soft-Play-Buchung: Reservierungen, Spontanbesuche und verspätete Ankunft</a>.</p>"
       }
     ],
     "faq": [
@@ -252,6 +258,14 @@
       {
         "q": "Kann ein 3D-Modell eine leisere Umgebung nachweisen?",
         "a": "Nein. Es ist eine Koordinationsillustration, kein akustischer Test oder eine Garantie für ein sensorisches Ergebnis."
+      },
+      {
+        "q": "Was ändern Ruhezeiten in Indoor-Spielplätzen tatsächlich?",
+        "a": "Nur das, was die Anlage angibt, zum Beispiel welche Lichter, Musik, Durchsagen oder elektrisch betriebenen Funktionen angepasst werden. Fragen Sie nach dieser Liste und danach, was gleich bleibt, etwa Lüftungsgeräusche und andere Kinder."
+      },
+      {
+        "q": "Was sollte eine Familie klären, bevor sie eine sensorisch freundliche Sitzung bucht?",
+        "a": "Welche Anpassungen vorgenommen werden, welche Geräusche und Lichter bestehen bleiben, ob weniger Plätze verkauft werden, wer das Kind begleiten darf, ob man hinausgehen und zurückkehren kann und an wen man sich am Tag selbst wendet."
       }
     ],
     "sources": [
@@ -271,13 +285,14 @@
         "caption": "3D-Konzeptillustration des Standorts, kein Betriebsort oder Nachweis gemessener Luft-, akustischer Leistung, Reinigungskompatibilität oder Compliance."
       },
       {
-        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/dcbc5ed3-1863-4db6-bacf-59919b3abec6/1768294400190-bx9gha.jpg",
-        "alt": "Perspektivische Darstellung eines kommerziellen Spielgerätekonzepts",
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fquiet-hours-calm-corner.jpg",
+        "alt": "Konzeptdarstellung einer halboffenen Ruheecke neben dem Hauptspielbereich",
         "caption": "3D-Konzeptillustration des Standorts, kein Betriebsort oder Nachweis gemessener Luft-, akustischer Leistung, Reinigungskompatibilität oder Compliance."
       }
     ],
     "relatedLabels": [
-      "Sensorisch inklusive Spielausrüstung"
+      "Sensorisch inklusive Spielausrüstung",
+      "Planung inklusiver Spielzentren für Kinder"
     ],
     "ui": {
       "relatedTitle": "Verwandte Planungsleitfäden",

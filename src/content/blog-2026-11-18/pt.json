@@ -195,8 +195,8 @@
     "slug": "indoor-playground-quiet-hours",
     "title": "Horários de Silêncio em Playgrounds Cobertos: Uma Auditoria Sensorial no Local",
     "seo_title": "Horários de brincadeira tranquilos | NinescapeLand",
-    "seo_description": "Audite luz, som, odores, filas e opções de saída. Descreva ajustes reais das sessões silenciosas e condições remanescentes sem promessas universais.",
-    "excerpt": "Audite luz, som, odores, filas e opções de saída. Descreva ajustes reais das sessões silenciosas e condições remanescentes sem promessas universais.",
+    "seo_description": "Audite luz, som, odores e filas e publique uma ficha pré-visita informando quais ajustes do horário silencioso são feitos e quais condições permanecem.",
+    "excerpt": "Audite luz, som, odores e filas e publique uma ficha pré-visita informando quais ajustes do horário silencioso são feitos e quais condições permanecem.",
     "keywords": [
       "guides",
       "horários silenciosos em playgrounds cobertos",
@@ -206,7 +206,8 @@
     "author": "Gerry",
     "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/adaf5265-c979-48b7-b4c1-808e1e4b87b8/1768294592888-x69bgi.jpg",
     "parents": [
-      "sensory-inclusive-play-equipment"
+      "sensory-inclusive-play-equipment",
+      "inclusive-play-center-design-for-children"
     ],
     "sections": [
       {
@@ -235,9 +236,14 @@
         "html": "<p>Registre as configurações realmente usadas, fontes de ruído remanescentes, filas, arranjos de pessoal, interrupções e feedback. Atribua um responsável a cada ajuste proposto. Se as condições diferirem da oferta anunciada, comunique isso prontamente em vez de manter uma promessa genérica de ambiente sensorial.</p><p>Revise participação e uso de recursos com registros reais do local se avaliando o caso de negócios. Este guia não oferece garantia de comparecimento, retorno sobre investimento ou implementação sem custos. Feedback individual e operação segura permanecem necessários mesmo quando uma sessão é comercialmente bem-sucedida.</p>"
       },
       {
+        "id": "pre-visit-sheet",
+        "title": "Publique uma ficha informativa pré-visita",
+        "html": "<p>As famílias que avaliam se vão participar dos horários sensoriais perguntam duas coisas: o que de fato é alterado e o que permanece igual. Responda a ambas em uma única página, preenchida a partir de como a sessão realmente funciona, e atualize-a sempre que a sessão mudar.</p><table><thead><tr><th>Item da ficha</th><th>O que informar, com base na operação real</th><th>Evite</th></tr></thead><tbody><tr><td>Ajustes realizados</td><td>Quais luzes, músicas, anúncios e recursos motorizados são alterados durante a sessão</td><td>“Silencioso” ou “calmo para todos”.</td></tr><tr><td>O que permanece igual</td><td>Sons e condições que permanecem, como ventilação, outras crianças, secadores de mãos, alarmes e iluminação de segurança</td><td>Um nível sonoro declarado que não foi medido.</td></tr><tr><td>Reserva e número de vagas</td><td>Se a sessão precisa ser reservada e se são vendidas menos vagas, conforme a operação real</td><td>Um número reduzido que não é aplicado no dia.</td></tr><tr><td>Adultos acompanhantes e irmãos</td><td>Quem pode participar com a criança e qualquer formulário de entrada necessário</td><td>Pedir um diagnóstico como condição de entrada.</td></tr><tr><td>Sair e voltar</td><td>Se a família pode sair e retornar, e onde fica o espaço mais silencioso</td><td>Dar a entender que o espaço mais silencioso conta com equipe quando não conta.</td></tr><tr><td>Contato</td><td>A função a contatar antes da visita e no dia</td><td>Uma caixa de entrada geral que ninguém verifica antes da sessão.</td></tr></tbody></table><p>Mostre a data em que a ficha foi verificada pela última vez. Se uma sessão ocorreu de forma diferente da ficha, corrija a ficha.</p>"
+      },
+      {
         "id": "review",
         "title": "Conecte a auditoria com a discussão sobre equipamentos",
-        "html": "<p>Mantenha a auditoria com o plano de sessão do operador e revise-a após mudanças em equipamentos, configurações ou necessidades dos usuários. <a href=\"https://www.access-board.gov/ada/guides/chapter-10-play-areas/\" target=\"_blank\" rel=\"noopener noreferrer\">O guia da US Access Board sobre áreas de brincadeiras</a> aborda acessibilidade em seu escopo dos EUA; um rótulo de horário silencioso não é evidência de que um local atende a todos os requisitos de acesso aplicáveis.</p><p>O tópico vinculado sobre equipamentos sensoriais inclusivos cobre escolhas de aquisição. Use esta auditoria operacional para trazer observações específicas à NinescapeLand, enquanto revisores qualificados abordam requisitos acústicos, de acessibilidade e do local separadamente.</p>"
+        "html": "<p>Mantenha a auditoria com o plano de sessão do operador e revise-a após mudanças em equipamentos, configurações ou necessidades dos usuários. <a href=\"https://www.access-board.gov/ada/guides/chapter-10-play-areas/\" target=\"_blank\" rel=\"noopener noreferrer\">O guia da US Access Board sobre áreas de brincadeiras</a> aborda acessibilidade em seu escopo dos EUA; um rótulo de horário silencioso não é evidência de que um local atende a todos os requisitos de acesso aplicáveis.</p><p>O tópico vinculado sobre equipamentos sensoriais inclusivos cobre escolhas de aquisição. Use esta auditoria operacional para trazer observações específicas à NinescapeLand, enquanto revisores qualificados abordam requisitos acústicos, de acessibilidade e do local separadamente.</p><p>As decisões de layout e de equipamentos para essas sessões são abordadas em <a href=\"/inclusive-play-center-design-for-children\">Projeto de centro de recreação inclusivo para crianças</a>. As regras de reserva das sessões comuns estão em <a href=\"/blog/soft-play-booking\">Reservas em playground macio: agendamentos, entradas sem reserva e chegadas com atraso</a>.</p>"
       }
     ],
     "faq": [
@@ -252,6 +258,14 @@
       {
         "q": "Uma renderização 3D prova um ambiente mais silencioso?",
         "a": "Não. É uma ilustração de coordenação, não um teste acústico ou garantia de resultado sensorial."
+      },
+      {
+        "q": "O que os horários silenciosos em playgrounds cobertos realmente alteram?",
+        "a": "Somente o que o local declara, por exemplo quais luzes, músicas, anúncios ou recursos motorizados são ajustados. Peça essa lista e também o que permanece igual, como o ruído da ventilação e outras crianças."
+      },
+      {
+        "q": "O que a família deve confirmar antes de reservar uma sessão sensorial?",
+        "a": "Quais ajustes são feitos, quais sons e luzes permanecem, se são vendidas menos vagas, quem pode acompanhar a criança, se é possível sair e voltar e quem contatar no dia."
       }
     ],
     "sources": [
@@ -271,13 +285,14 @@
         "caption": "Ilustração conceitual 3D do local, não um local operacional ou evidência de desempenho acústico, compatibilidade de limpeza ou conformidade medidos."
       },
       {
-        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/dcbc5ed3-1863-4db6-bacf-59919b3abec6/1768294400190-bx9gha.jpg",
-        "alt": "Renderização em perspectiva de um conceito de equipamento de playground comercial",
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fquiet-hours-calm-corner.jpg",
+        "alt": "Ilustração conceitual de um canto tranquilo semiaberto ao lado da área principal de brincadeiras",
         "caption": "Ilustração conceitual 3D do local, não um local operacional ou evidência de desempenho acústico, compatibilidade de limpeza ou conformidade medidos."
       }
     ],
     "relatedLabels": [
-      "Equipamentos de Brincadeiras Sensoriais Inclusivos"
+      "Equipamentos de Brincadeiras Sensoriais Inclusivos",
+      "Projeto de centro de recreação inclusivo para crianças"
     ],
     "ui": {
       "relatedTitle": "Guias de planejamento relacionados",
