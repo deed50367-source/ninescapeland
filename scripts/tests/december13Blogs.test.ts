@@ -8,8 +8,8 @@ describe("December 13 approved blogs", () => {
     expect(december13BlogSlugs).toHaveLength(4);
     for (const slug of december13BlogSlugs) expect(creditedBlogAuthor(slug)).toBe("Gerry");
   });
-  test("publication dates run one per day from December 13", () => {
-    expect(december13BlogSlugs.map(slug => december13BlogDates[slug])).toEqual(["2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16"]);
+  test("approved display dates run one per day December 20–23", () => {
+    expect(december13BlogSlugs.map(slug => december13BlogDates[slug])).toEqual(["2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23"]);
   });
   test("six complete language records share cover, figures and SEO limits", () => {
     const english = JSON.parse(readFileSync("src/content/blog-2026-12-13/en.json", "utf8"));

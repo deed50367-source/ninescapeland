@@ -144,3 +144,5 @@
 
 - [x] December 23 blogs: four new policy articles (rules, membership, waiver, booking) plus quiet-hours refresh, six languages, Gerry, cover and inline figures; 36 pages browser-checked; December 8 batch inline figures restored
 - [ ] Deploy the December 13 blog batch and sitemap to the formal domain; native-speaker review of the five translations not done
+
+- [x] Correct four policy blogs to approved December 20–23 display dates in all 24 language records; preserve quiet-hours original November 18 date.

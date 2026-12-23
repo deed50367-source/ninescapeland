@@ -5,12 +5,12 @@ export const december13BlogSlugs = [
   "soft-play-booking",
 ] as const;
 
-/** One article per day, continuing the editorial calendar after 2026-12-12. */
+/** User-approved display dates, one per day December 20–23; not first-publication evidence. */
 export const december13BlogDates: Record<string, string> = {
-  "indoor-playground-rules": "2026-12-13",
-  "indoor-playground-membership": "2026-12-14",
-  "indoor-playground-waiver": "2026-12-15",
-  "soft-play-booking": "2026-12-16",
+  "indoor-playground-rules": "2026-12-20",
+  "indoor-playground-membership": "2026-12-21",
+  "indoor-playground-waiver": "2026-12-22",
+  "soft-play-booking": "2026-12-23",
 };
 
 export const december13BlogParents: Record<string, readonly string[]> = {
