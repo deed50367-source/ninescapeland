@@ -62,6 +62,10 @@ const CORE_ROUTES = [
   "/blog/indoor-playground-party-decoration-rules",
   "/blog/indoor-playground-party-cancellation-policy",
   "/blog/indoor-playground-lost-property-policy",
+  "/blog/indoor-playground-rules",
+  "/blog/indoor-playground-membership",
+  "/blog/indoor-playground-waiver",
+  "/blog/soft-play-booking",
 
   "/ninja-warrior-course-for-kids-indoor-playground",
   "/complete-indoor-play-center-solutions",

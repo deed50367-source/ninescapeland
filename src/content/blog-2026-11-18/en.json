@@ -195,8 +195,8 @@
     "slug": "indoor-playground-quiet-hours",
     "title": "Indoor Playground Quiet Hours: An On-Site Sensory Audit",
     "seo_title": "Indoor Playground Quiet Hours | NinescapeLand",
-    "seo_description": "Audit light, sound, smells, queues and withdrawal choices. Describe actual quiet-session adjustments and remaining conditions without universal promises.",
-    "excerpt": "Audit light, sound, smells, queues and withdrawal choices. Describe actual quiet-session adjustments and remaining conditions without universal promises.",
+    "seo_description": "Audit light, sound, smells and queues, then publish a pre-visit sheet stating which quiet-hour adjustments are made and which conditions remain.",
+    "excerpt": "Audit light, sound, smells and queues, then publish a pre-visit sheet stating which quiet-hour adjustments are made and which conditions remain.",
     "keywords": [
       "guides",
       "indoor playground quiet hours",
@@ -206,7 +206,8 @@
     "author": "Gerry",
     "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/adaf5265-c979-48b7-b4c1-808e1e4b87b8/1768294592888-x69bgi.jpg",
     "parents": [
-      "sensory-inclusive-play-equipment"
+      "sensory-inclusive-play-equipment",
+      "inclusive-play-center-design-for-children"
     ],
     "sections": [
       {
@@ -235,9 +236,14 @@
         "html": "<p>Record the settings actually used, remaining noise sources, queues, staffing arrangements, interruptions and feedback. Assign an owner to each proposed adjustment. If conditions differ from the advertised offer, communicate that promptly rather than keeping a blanket sensory-friendly promise.</p><p>Review participation and resource use with actual venue records if assessing the business case. This guide offers no guaranteed attendance, return on investment or zero-cost implementation. Individual feedback and safe operation remain necessary even when a session is commercially successful.</p>"
       },
       {
+        "id": "pre-visit-sheet",
+        "title": "Publish a pre-visit information sheet",
+        "html": "<p>Families deciding whether to attend sensory friendly hours ask two things: what is actually changed, and what stays the same. Answer both on one page, filled in from how the session really runs, and update it whenever the session changes.</p><table><thead><tr><th>Item on the sheet</th><th>What to state, from actual operation</th><th>Avoid</th></tr></thead><tbody><tr><td>Adjustments made</td><td>Which lights, music, announcements and powered features are changed during the session</td><td>“Silent” or “calm for everyone”.</td></tr><tr><td>What stays the same</td><td>Sounds and conditions that remain, such as ventilation, other children, hand dryers, alarms and safety lighting</td><td>A stated sound level that has not been measured.</td></tr><tr><td>Booking and numbers</td><td>Whether the session must be booked and whether fewer places are sold, as actually operated</td><td>A reduced number that is not applied on the day.</td></tr><tr><td>Accompanying adults and siblings</td><td>Who may attend with the child and any entry form needed</td><td>Asking for a diagnosis as a condition of entry.</td></tr><tr><td>Leaving and returning</td><td>Whether a family can step out and come back, and where the quieter space is</td><td>Implying the quieter space is staffed when it is not.</td></tr><tr><td>Contact</td><td>The role to contact before the visit and on the day</td><td>A general inbox nobody checks before the session.</td></tr></tbody></table><p>Show the date the sheet was last checked. If a session ran differently from the sheet, correct the sheet.</p>"
+      },
+      {
         "id": "review",
         "title": "Connect the audit with the equipment discussion",
-        "html": "<p>Keep the audit with the operator’s session plan and revise it after changes to equipment, setting or user needs. <a href=\"https://www.access-board.gov/ada/guides/chapter-10-play-areas/\" target=\"_blank\" rel=\"noopener noreferrer\">US Access Board play-area guidance</a> addresses accessibility in its US scope; a quiet-hour label is not evidence that a venue satisfies all applicable access requirements.</p><p>The linked sensory-inclusive equipment topic covers procurement choices. Use this operating audit to bring specific observations to NinescapeLand, while qualified reviewers address acoustic, accessibility and site requirements separately.</p>"
+        "html": "<p>Keep the audit with the operator’s session plan and revise it after changes to equipment, setting or user needs. <a href=\"https://www.access-board.gov/ada/guides/chapter-10-play-areas/\" target=\"_blank\" rel=\"noopener noreferrer\">US Access Board play-area guidance</a> addresses accessibility in its US scope; a quiet-hour label is not evidence that a venue satisfies all applicable access requirements.</p><p>The linked sensory-inclusive equipment topic covers procurement choices. Use this operating audit to bring specific observations to NinescapeLand, while qualified reviewers address acoustic, accessibility and site requirements separately.</p><p>Layout and equipment decisions for these sessions are covered in <a href=\"/inclusive-play-center-design-for-children\">Inclusive Play Center Design for Children</a>. Booking arrangements for ordinary sessions are in <a href=\"/blog/soft-play-booking\">Soft Play Booking: Reservations, Walk-Ins and Late Arrivals</a>.</p>"
       }
     ],
     "faq": [
@@ -252,6 +258,14 @@
       {
         "q": "Can a 3D render prove a quieter environment?",
         "a": "No. It is a coordination illustration, not an acoustic test or a guarantee of a sensory outcome."
+      },
+      {
+        "q": "What do indoor playground quiet hours actually change?",
+        "a": "Only what the venue states, for example which lights, music, announcements or powered features are adjusted. Ask for that list and for what stays the same, such as ventilation noise and other children."
+      },
+      {
+        "q": "What should a family confirm before booking a sensory friendly session?",
+        "a": "Which adjustments are made, which sounds and lights remain, whether fewer places are sold, who may accompany the child, whether they can leave and return, and who to contact on the day."
       }
     ],
     "sources": [
@@ -271,13 +285,14 @@
         "caption": "Site 3D concept illustration, not an operating venue or evidence of measured air, acoustic performance, cleaning compatibility or compliance."
       },
       {
-        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/dcbc5ed3-1863-4db6-bacf-59919b3abec6/1768294400190-bx9gha.jpg",
-        "alt": "Perspective render of a commercial play equipment concept",
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fquiet-hours-calm-corner.jpg",
+        "alt": "Concept illustration of a semi-open calm corner beside the main play area",
         "caption": "Site 3D concept illustration, not an operating venue or evidence of measured air, acoustic performance, cleaning compatibility or compliance."
       }
     ],
     "relatedLabels": [
-      "Sensory-Inclusive Play Equipment"
+      "Sensory-Inclusive Play Equipment",
+      "Inclusive Play Center Design for Children"
     ],
     "ui": {
       "relatedTitle": "Related planning guides",
