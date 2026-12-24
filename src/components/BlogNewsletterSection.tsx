@@ -29,7 +29,7 @@ export const BlogNewsletterSection = () => {
       <div className="container-wide relative z-10">
         <div className="max-w-3xl mx-auto text-center">
           <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
+            initial={false}
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             className="inline-flex items-center gap-2 px-4 py-2 bg-footer-field/70 rounded-full text-footer-foreground text-sm font-medium mb-6"
@@ -39,7 +39,7 @@ export const BlogNewsletterSection = () => {
           </motion.div>
 
           <motion.h2
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.1 }}
@@ -49,7 +49,7 @@ export const BlogNewsletterSection = () => {
           </motion.h2>
 
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
@@ -60,7 +60,7 @@ export const BlogNewsletterSection = () => {
 
           {isSubmitted ? (
             <motion.div
-              initial={{ opacity: 0, scale: 0.9 }}
+              initial={false}
               animate={{ opacity: 1, scale: 1 }}
               className="flex items-center justify-center gap-3 bg-footer-field/70 rounded-lg p-6"
             >
@@ -71,7 +71,7 @@ export const BlogNewsletterSection = () => {
             </motion.div>
           ) : (
             <motion.form
-              initial={{ opacity: 0, y: 20 }}
+              initial={false}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: 0.3 }}
@@ -102,7 +102,7 @@ export const BlogNewsletterSection = () => {
           )}
 
           <motion.p
-            initial={{ opacity: 0 }}
+            initial={false}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.4 }}
