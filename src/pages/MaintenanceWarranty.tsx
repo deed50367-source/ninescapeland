@@ -47,8 +47,6 @@ const MaintenanceWarranty = () => {
     <div className="min-h-screen">
       <SEOHead
         pageKey="maintenanceWarranty"
-        dynamicTitle="Indoor Playground Maintenance, Warranty & Spare Parts"
-        dynamicDescription="NinescapeLand indoor playground warranty: 3-year structural, 1-year soft-play & components, 10-year spare-part guarantee, EN 1176-7 maintenance checklist."
         dynamicKeywords="indoor playground maintenance services, indoor playground warranty, soft play spare parts, EN 1176 inspection"
         ogImage="/og-maintenance-warranty.jpg"
       />

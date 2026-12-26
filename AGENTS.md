@@ -1,4 +1,5 @@
 # Architecture rules
+- Metadata uniqueness is checked on emitted prerender values across indexable routes; localized product and country metadata must keep page identity within the shared title budget to prevent fallback and truncation collisions.
 - Shared SEO metadata limits include the brand suffix and trim at word boundaries; edit localized purchasing copy selectively rather than duplicating landing-page intent.
 - Customer-service identity displays share a component using the complete stored session ID and existing IP metadata; retain administrator-only IP visibility and never infer authenticity from an address.
 - Weekly aggregation batches use localized content registries, page-specific primary sources, shared planning components and explicit reciprocal parent links; register every translated route in prerendering and the sitemap to keep content discoverable without duplicating intent.

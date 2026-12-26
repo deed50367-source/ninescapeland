@@ -1,4 +1,8 @@
 {
+  "taape": {
+    "metaTitle": "TAAPE 2026 Bangkok · Puesto H33",
+    "metaDesc": "Información de TAAPE 2026 en Bangkok: IMPACT, 29–31 de octubre, puesto H33. Diseño de parques infantiles, trampolines y centros FEC."
+  },
   "nav": {
     "home": "Inicio",
     "aboutUs": "Sobre Nosotros",
@@ -2253,6 +2257,94 @@
     "whatsappCTA": "Chatea por WhatsApp para respuesta más rápida"
   },
   "seo": {
+    "accessible-indoor-playground-design-for-disabilities": {
+      "title": "Diseño de parques interiores accesibles",
+      "description": "Planifica juegos accesibles: rutas sin escalones, puntos de transferencia, actividades a nivel de suelo y opciones para distintas necesidades de acceso."
+    },
+    "after-school-program-indoor-play-equipment": {
+      "title": "Equipos de juego extraescolar",
+      "description": "Planifica equipos extraescolares: zonas por edades, rotación de actividades, visibilidad para el personal y almacenamiento en recintos compartidos."
+    },
+    "home-playroom-design-for-toddlers": {
+      "title": "Sala de juegos infantil en casa",
+      "description": "Planifica una sala para niños pequeños: mide habitación, puertas y techo, separa actividades y revisa equipos y visibilidad para los cuidadores."
+    },
+    "homeschool-coop-indoor-play-solutions": {
+      "title": "Juego interior para grupos homeschool",
+      "description": "Revisa juegos modulares para grupos homeschool: espacios compartidos, supervisión de padres, actividades por edades, montaje y almacenamiento."
+    },
+    "how-to-design-an-educational-indoor-play-area": {
+      "title": "Diseño de áreas de juego educativo",
+      "description": "Diseña un área de juego educativo: asigna un objetivo a cada zona, planifica circulación y visibilidad, y después selecciona los equipos."
+    },
+    "indoor-pe-equipment-for-schools": {
+      "title": "Equipos de educación física interior",
+      "description": "Planifica equipos de educación física escolar: estaciones de movimiento, niveles de reto, circulación supervisada, cambios de clase y almacenamiento."
+    },
+    "indoor-playground-business-plan": {
+      "title": "Plan de negocio de un parque interior",
+      "description": "Prepara un plan de negocio: revisa demanda local, equipos, adecuación del local, entradas, fiestas, personal y supuestos de operación."
+    },
+    "indoor-playground-equipment-for-early-childhood-centers": {
+      "title": "Equipos de juego para primera infancia",
+      "description": "Define equipos para primera infancia: edades, documentos de materiales, limpieza, inspecciones, alcance de garantía y piezas de recambio."
+    },
+    "indoor-playground-total-cost-of-ownership": {
+      "title": "Coste total de un parque interior",
+      "description": "Compara el coste total: compra, piezas de desgaste, pavimentos, inspecciones, renovaciones, inactividad y mantenimiento del parque."
+    },
+    "indoor-summer-camp-playground-ideas": {
+      "title": "Juegos interiores para campamentos",
+      "description": "Planifica juegos para campamentos de verano: espacios para lluvia, rotación de actividades, retos temáticos, circulación de grupos y puesta a punto."
+    },
+    "interactive-play-equipment-for-learning-centers": {
+      "title": "Juegos interactivos para aprendizaje",
+      "description": "Define juegos interactivos para centros educativos: proyección, sensores, luz ambiental, espacio, alimentación eléctrica y licencias de contenido."
+    },
+    "montessori-indoor-playground-design": {
+      "title": "Diseño de juegos interiores Montessori",
+      "description": "Planifica juegos Montessori: circulación autónoma, retos graduados, colores naturales, actividades tranquilas y requisitos de limpieza."
+    },
+    "screen-free-play-alternatives-for-kids": {
+      "title": "Juegos sin pantallas para niños",
+      "description": "Planifica juegos sin pantallas: retos físicos, actividades cooperativas, señales claras de progreso y distribución de equipos en recintos interiores."
+    },
+    "tuv-certified-playground-equipment-supplier": {
+      "title": "Verificar certificados del proveedor",
+      "description": "Revisa documentos del proveedor: alcance del certificado, modelos incluidos, referencias de ensayos, fabricante y registros de entrega del proyecto."
+    },
+    "trampolineParkFEC": {
+      "title": "Equipos de trampolines para FEC",
+      "description": "Explora equipos de trampolines para centros de entretenimiento familiar. Revisa zonas, distribución, documentos de inspección y alcance del presupuesto."
+    },
+    "officeWellness": {
+      "title": "Estructuras de juego para oficinas",
+      "description": "Explora estructuras de juego para áreas recreativas de oficinas. Revisa espacio, opciones de equipos y requisitos del proyecto con NinescapeLand."
+    },
+    "activePlayRunning": {
+      "title": "Equipos de juego activo y ninja",
+      "description": "Explora equipos de juego activo y circuitos ninja. Revisa zonas de actividad, limitaciones del recinto y diseño personalizado con NinescapeLand."
+    },
+    "maintenanceWarranty": {
+      "title": "Mantenimiento, garantía y repuestos",
+      "description": "Consulta mantenimiento, inspecciones, alcance de garantía y repuestos para parques infantiles. Confirma las condiciones de tu proyecto en la oferta."
+    },
+    "customerTestimonials": {
+      "title": "Opiniones de clientes de parques",
+      "description": "Lee opiniones sobre diseño, equipos y apoyo a proyectos de parques infantiles. Consulta referencias pertinentes para tu recinto con NinescapeLand."
+    },
+    "gamifiedAttractions": {
+      "title": "Equipos interactivos para FEC",
+      "description": "Explora escalada interactiva, juegos con proyección y atracciones con sensores para FEC. Revisa distribución, integración y requisitos del proyecto."
+    },
+    "terms": {
+      "title": "Condiciones del servicio",
+      "description": "Consulta las condiciones de uso, ofertas, pagos, entrega y garantía de NinescapeLand. Confirma las condiciones aplicables a tu proyecto."
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "description": "Consulta cómo NinescapeLand trata los datos de contacto enviados mediante solicitudes de presupuesto, WhatsApp y el sitio web."
+    },
     "defaultKeywords": "fabricante de equipos de parque infantil interior, equipos de parque infantil en venta, equipos de parque comercial en venta, proveedor de equipos de parque de trampolines, parque de trampolines en venta, fabricante de parques comerciales China, estructuras de juego interior, equipos de curso ninja warrior, fabricante de equipos de juego suave, equipos de centro de entretenimiento familiar FEC, parque certificado EN 1176, comprar equipos de parque, equipos de parque al por mayor",
     "home": {
       "title": "Fabricante de Parques Infantiles | NinescapeLand",
@@ -2923,8 +3015,8 @@
   "industryPages": {
     "realEstate": {
       "seo": {
-        "title": "Soluciones de Parques Infantiles para Desarrolladores Inmobiliarios",
-        "description": "Aumente el valor de su propiedad con áreas de juego infantil premium. Espacios de juego personalizados para complejos residenciales, desarrollos de uso mixto y proyectos hoteleros. Certificación ASTM.",
+        "title": "Zonas de juego en proyectos inmobiliarios",
+        "description": "Planifica zonas de juego para proyectos residenciales y de uso mixto. Revisa distribución, requisitos del local, documentos y alcance del presupuesto.",
         "keywords": "parque infantil inmobiliario, equipos de juego residencial, amenidades de propiedad parque infantil, área de juego comercial, desarrollo de uso mixto"
       },
       "breadcrumb": "Soluciones Inmobiliarias",
@@ -3081,8 +3173,8 @@
     },
     "education": {
       "seo": {
-        "title": "Soluciones de Parques Infantiles para Escuelas y Preescolares",
-        "description": "Mejore el desarrollo físico con equipos de juego educativos. Diseños apropiados para escuelas, preescolares y guarderías. Certificación ASTM y EN 1176.",
+        "title": "Equipos de juego para escuelas",
+        "description": "Planifica zonas de juego en escuelas y preescolares. Revisa edades, equipos, visibilidad para cuidadores y documentos del proyecto.",
         "keywords": "parque infantil escolar, equipos de juego preescolar, equipos de juego educativo, parque infantil guardería, gimnasio escolar"
       },
       "breadcrumb": "Soluciones Educativas",
@@ -3318,8 +3410,8 @@
     },
     "legal": {
       "seo": {
-        "title": "Soluciones de Parques Infantiles para Bufetes de Abogados",
-        "description": "Soluciones premium de parques infantiles para lobbies de bufetes y oficinas legales. Áreas de juego seguras y profesionales que mejoran la experiencia del cliente. Certificación EN 1176 y CE.",
+        "title": "Zonas de juego en despachos de abogados",
+        "description": "Planifica una zona de espera infantil en un despacho de abogados. Revisa espacio, visibilidad, equipos y requisitos de instalación.",
         "keywords": "parque infantil bufete de abogados, área de juego oficina legal, área infantil despacho jurídico, parque infantil profesional lobby"
       },
       "breadcrumb": "Soluciones Sector Legal",
@@ -3753,8 +3845,8 @@
     "finalSub": "Sólo 12 espacios privados de 45 minutos al día. Reserva ahora y te enviaremos la invitación de calendario con tu anfitrión asignado.",
     "finalCta": "Reservar mi cupo",
     "whatsappMsg": "¡Hola NinescapeLand! Quiero reservar una reunión en IAAPA Asia 2026 — Stand 2328.",
-    "metaTitle": "IAAPA Asia 2026 Hong Kong · Stand 2328 | NinescapeLand",
-    "metaDesc": "Visítanos en IAAPA Asia 2026, Hong Kong, 10-12 jun, Stand 2328. Demos en vivo de parques infantiles, trampolines y atracciones gamificadas."
+    "metaTitle": "IAAPA Asia 2026 Hong Kong · Puesto 2328",
+    "metaDesc": "Información de IAAPA Asia 2026 en Hong Kong: 10–12 de junio, puesto 2328. Equipos de parques infantiles, trampolines y FEC interactivos."
   },
   "eeat": {
     "role": "Director de Diseño Sénior · NinescapeLand",

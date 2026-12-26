@@ -20,7 +20,7 @@ import { createServer } from "http";
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
 import { join, extname, dirname } from "path";
 import { fileURLToPath } from "url";
-import { routeHeadReady } from "./lib/prerenderHead.mjs";
+import { routeHeadReady, metadataCollisions } from "./lib/prerenderHead.mjs";
 import { browserRouteReady } from "./lib/prerenderReady.mjs";
 import { normalizePrerenderDocument } from "./lib/prerenderDocument.mjs";
 import { cmsPublicRoutes, productionFallbackRules } from "./lib/productionRouting.mjs";
@@ -32,6 +32,7 @@ const DIST_DIR = join(__dirname, "..", "dist");
 // and written once to dist/assets/prerender-styles.css so each static HTML stays small.
 const EXTRACTED_CSS = new Set();
 const FAILED_ROUTES = [];
+const CAPTURED_METADATA = new Map();
 const PORT = 4173;
 const BASE_URL = `http://localhost:${PORT}`;
 
@@ -435,6 +436,7 @@ async function prerenderRoute(browser, route, attempt = 1) {
       title: document.title,
       description: document.querySelector('meta[name="description"]')?.getAttribute("content") || "",
       language: document.documentElement.lang,
+      robots: document.querySelector('meta[name="robots"]')?.getAttribute("content") || "",
     }));
     if (!routeHeadReady(head, route)) throw new Error(`Wrong route/language metadata: ${route}`);
 
@@ -539,6 +541,7 @@ async function prerenderRoute(browser, route, attempt = 1) {
     }
 
     // Determine output path
+    CAPTURED_METADATA.set(route, { route, ...head });
     const outputPath =
       route === "/"
         ? join(DIST_DIR, "index.html")
@@ -628,6 +631,12 @@ async function main() {
   }
   if (FAILED_ROUTES.length > 0) {
     throw new Error(`Prerender failed for ${FAILED_ROUTES.length} routes; refusing production upload.`);
+  }
+
+  const collisions = metadataCollisions([...CAPTURED_METADATA.values()]);
+  if (collisions.length) {
+    for (const issue of collisions) console.error(`Duplicate ${issue.field}: ${issue.routes.join(", ")} — ${issue.value}`);
+    throw new Error(`Duplicate metadata in ${collisions.length} groups; refusing production upload.`);
   }
 
   console.log(`\n✨ Prerendering complete! ${routes.length} static HTML files generated.`);

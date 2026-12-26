@@ -15,8 +15,6 @@ const PrivacyPolicy = () => (
   <div className="min-h-screen">
     <SEOHead
       pageKey="privacy"
-      dynamicTitle="Privacy Policy"
-      dynamicDescription="How NinescapeLand collects, uses, stores and protects the business contact data you submit through quote requests, WhatsApp and our website."
       serviceSchema={false}
     />
     <BreadcrumbSchema items={breadcrumbItems} />

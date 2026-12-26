@@ -1,3 +1,5 @@
+- [x] December 26: audit formal-domain metadata; repair country/industry/legacy-topic/exhibition/product metadata and 17 confirmed CMS records without changing URLs or publication dates. Browser-verify 958 distinct pages with zero emitted metadata collisions/length violations; all 1,330 published blog records have no truncated metadata duplicates. 137 tests pass; build OK. Native proofreading and old-body translation not claimed.
+- [ ] December 26: formal-domain static HTML correction and webmaster rescan await a production release and the original duplicate-URL export; do not equate preview changes with cleared external warnings.
 - [x] December 22: verify seven uploaded reports with Semrush; refresh five existing topics (preschool, six-year-olds, mall, hotel, inclusive) in six languages on original URLs; deliver three blog keyword groups
 - [x] December 22: browser-verify 30 pages, parent backlinks and mobile layout; live sitemap output refreshed
 - [ ] Deploy December 22 topic refresh to the formal domain and verify page by page; requires the user's release request

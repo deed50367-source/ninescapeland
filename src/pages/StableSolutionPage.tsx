@@ -132,7 +132,9 @@ export const StableSolutionPage = ({
   const language = pathname.match(/^\/(ar|de|es|pt|fr)(?:\/|$)/)?.[1] || "en";
   const prefix = language === "en" ? "" : `/${language}`;
   const canonicalUrl = `${baseUrl}${pathname.replace(/\/$/, "")}`;
-  const { title: pageTitle, description: pageDescription } = boundedSiteMetadata(metaTitle ?? title, metaDescription ?? description);
+  // Only registered per-topic metadata overrides legacy English props.
+  const localizedMetadata = t(`seo.${slug}`, { returnObjects: true }) as { title?: string; description?: string };
+  const { title: pageTitle, description: pageDescription } = boundedSiteMetadata(localizedMetadata?.title ?? metaTitle ?? title, localizedMetadata?.description ?? metaDescription ?? description);
   const shareImage = ogImage
     ? (ogImage.startsWith("http") ? ogImage : `${baseUrl}${ogImage.startsWith("/") ? "" : "/"}${ogImage}`)
     : defaultOgImage;

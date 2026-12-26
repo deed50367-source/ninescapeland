@@ -1,4 +1,12 @@
 {
+  "iaapa": {
+    "metaTitle": "IAAPA Asia 2026 Hong Kong · Estande 2328",
+    "metaDesc": "Informações da IAAPA Asia 2026 em Hong Kong: 10–12 de junho, estande 2328. Equipamentos de playgrounds, trampolins e FEC interativos."
+  },
+  "taape": {
+    "metaTitle": "TAAPE 2026 Bangkok · Estande H33",
+    "metaDesc": "Informações da TAAPE 2026 em Bangkok: IMPACT, 29–31 de outubro, estande H33. Design de playgrounds, trampolins e centros FEC."
+  },
   "nav": {
     "home": "Início",
     "aboutUs": "Sobre Nós",
@@ -2296,6 +2304,82 @@
     "whatsappCTA": "Converse no WhatsApp para resposta mais rápida"
   },
   "seo": {
+    "accessible-indoor-playground-design-for-disabilities": {
+      "title": "Design de playgrounds acessíveis",
+      "description": "Planeje jogos acessíveis: rotas sem degraus, pontos de transferência, atividades no chão e opções para diferentes necessidades de acesso."
+    },
+    "after-school-program-indoor-play-equipment": {
+      "title": "Equipamentos para atividades pós-escola",
+      "description": "Planeje equipamentos pós-escola: zonas por idade, rodízio de atividades, visibilidade para a equipe e armazenamento em espaços compartilhados."
+    },
+    "home-playroom-design-for-toddlers": {
+      "title": "Sala de brincar infantil em casa",
+      "description": "Planeje uma sala para crianças pequenas: meça o cômodo, portas e teto, separe atividades e confira equipamentos e visibilidade para responsáveis."
+    },
+    "homeschool-coop-indoor-play-solutions": {
+      "title": "Brincar interno para grupos homeschool",
+      "description": "Confira jogos modulares para grupos homeschool: espaços compartilhados, supervisão dos pais, atividades por idade, montagem e armazenamento."
+    },
+    "how-to-design-an-educational-indoor-play-area": {
+      "title": "Design de áreas de brincar educativas",
+      "description": "Projete uma área educativa: associe cada zona a um objetivo de aprendizagem, planeje circulação e visibilidade e depois escolha os equipamentos."
+    },
+    "indoor-pe-equipment-for-schools": {
+      "title": "Equipamentos de educação física interna",
+      "description": "Planeje equipamentos escolares de educação física: estações, níveis de desafio, circulação supervisionada, transições de aula e armazenamento."
+    },
+    "indoor-playground-business-plan": {
+      "title": "Plano de negócio de playground interno",
+      "description": "Prepare um plano de negócio: analise demanda local, equipamentos, obras, ingressos, festas, equipe e premissas de operação."
+    },
+    "indoor-playground-equipment-for-early-childhood-centers": {
+      "title": "Equipamentos para primeira infância",
+      "description": "Especifique equipamentos para primeira infância: idades, documentos de materiais, limpeza, inspeções, cobertura de garantia e peças."
+    },
+    "indoor-playground-total-cost-of-ownership": {
+      "title": "Custo total de um playground interno",
+      "description": "Compare o custo total: compra, peças de desgaste, pisos, inspeções, renovação, paradas e manutenção do playground."
+    },
+    "indoor-summer-camp-playground-ideas": {
+      "title": "Brincadeiras internas para colônias",
+      "description": "Planeje atividades internas de férias: layouts para chuva, rodízio, desafios temáticos, circulação de grupos e organização diária."
+    },
+    "interactive-play-equipment-for-learning-centers": {
+      "title": "Jogos interativos para aprendizagem",
+      "description": "Especifique jogos interativos para centros educativos: projeção, sensores, luz ambiente, espaço, energia e licenças de conteúdo."
+    },
+    "montessori-indoor-playground-design": {
+      "title": "Design de playground Montessori",
+      "description": "Planeje jogos Montessori: circulação autônoma, desafios graduados, cores naturais, atividades tranquilas e requisitos práticos de limpeza."
+    },
+    "screen-free-play-alternatives-for-kids": {
+      "title": "Brincadeiras sem telas para crianças",
+      "description": "Planeje brincadeiras sem telas: desafios físicos, jogos cooperativos, sinais claros de progresso e layout dos equipamentos internos."
+    },
+    "tuv-certified-playground-equipment-supplier": {
+      "title": "Verificar certificados do fornecedor",
+      "description": "Confira documentos do fornecedor: escopo do certificado, modelos, referências de ensaio, fabricante e registros de entrega do projeto."
+    },
+    "maintenanceWarranty": {
+      "title": "Manutenção, garantia e peças",
+      "description": "Consulte manutenção, inspeções, cobertura de garantia e peças para playgrounds internos. Confirme os termos do projeto na proposta de equipamentos."
+    },
+    "customerTestimonials": {
+      "title": "Avaliações de clientes de playgrounds",
+      "description": "Leia avaliações sobre design, equipamentos e suporte a projetos de playgrounds. Consulte referências relevantes para o seu espaço com a NinescapeLand."
+    },
+    "gamifiedAttractions": {
+      "title": "Equipamentos interativos para FEC",
+      "description": "Explore escalada interativa, jogos com projeção e atrações com sensores para FEC. Analise layout, integração e requisitos do projeto."
+    },
+    "terms": {
+      "title": "Termos de serviço",
+      "description": "Consulte os termos de uso, propostas, pagamentos, entrega e garantia da NinescapeLand. Confirme as condições aplicáveis ao seu projeto."
+    },
+    "privacy": {
+      "title": "Política de privacidade",
+      "description": "Saiba como a NinescapeLand trata dados de contato enviados por pedidos de orçamento, WhatsApp e pelo site."
+    },
     "defaultKeywords": "fabricante de equipamentos de playground indoor, equipamentos de playground indoor à venda, equipamentos de playground comercial à venda, fornecedor de equipamentos de parque de trampolins, parque de trampolins à venda, fabricante de playground comercial China, estruturas de diversão indoor, equipamentos de curso ninja warrior, fabricante de equipamentos de brinquedo macio, equipamentos de centro de entretenimento familiar FEC, playground certificado EN 1176, comprar equipamentos de playground, equipamentos de playground atacado",
     "home": {
       "title": "Fabricante de Playgrounds Indoor | NinescapeLand",
@@ -2363,13 +2447,13 @@
       "keywords": "estudos de caso de playground, histórias de sucesso FEC, exemplos de playground indoor, galeria de projetos de parques de trampolins, fotos de antes e depois de playground, exemplos de ROI de playground, depoimentos de clientes"
     },
     "activePlayRunning": {
-      "title": "Equipamentos de Jogo Ativo para Instalações",
-      "description": "Equipamentos de parque de aventura e curso ninja para instalações de alta energia. Duráveis, seguros e personalizados. Consultoria de design grátis!",
+      "title": "Equipamentos de jogo ativo e ninja",
+      "description": "Explore equipamentos de jogo ativo e percursos ninja. Analise zonas de atividade, restrições do espaço e layouts personalizados com a NinescapeLand.",
       "keywords": "jogo ativo, parque aventura, curso ninja"
     },
     "officeWellness": {
-      "title": "Espaços de Jogo Corporativo | NinescapeLand",
-      "description": "Transforme seu escritório com estruturas de jogo para bem-estar corporativo. Reduza o estresse e aumente a criatividade com zonas de jogo profissionais.",
+      "title": "Estruturas de brincar para escritórios",
+      "description": "Explore estruturas de brincar para áreas de recreação em escritórios. Confira espaço, opções de equipamentos e requisitos do projeto.",
       "keywords": "bem-estar corporativo, jogo no escritório"
     },
     "softPlayMallSolutions": {
@@ -2378,8 +2462,8 @@
       "keywords": "soft play shopping centers"
     },
     "trampolineParkFEC": {
-      "title": "Trampolins para Centros de Entretenimento",
-      "description": "Soluções turnkey de trampolim para Centros de Entretenimento Familiar. Equipamentos de alto desempenho com 12+ zonas para ROI máximo."
+      "title": "Equipamentos de trampolim para FEC",
+      "description": "Explore equipamentos de trampolim para centros de entretenimento familiar. Confira zonas, layout, documentos de inspeção e escopo do orçamento."
     },
     "roiUK": {
       "title": "ROI Playground Indoor Reino Unido | Análise",
@@ -2715,8 +2799,8 @@
   "industryPages": {
     "realEstate": {
       "seo": {
-        "title": "Soluções de Playground Indoor para Incorporadoras Imobiliárias",
-        "description": "Aumente o valor do imóvel com playgrounds indoor premium. Espaços de diversão personalizados para condomínios, empreendimentos de uso misto e projetos hoteleiros. Certificação ASTM.",
+        "title": "Áreas de brincar em empreendimentos",
+        "description": "Planeje áreas de brincar em empreendimentos residenciais e de uso misto. Confira layout, requisitos do local, documentos e escopo do orçamento.",
         "keywords": "playground indoor imobiliário, equipamentos residenciais, playground amenidade, área de lazer comercial"
       },
       "breadcrumb": "Soluções Imobiliárias",
@@ -2873,8 +2957,8 @@
     },
     "education": {
       "seo": {
-        "title": "Soluções de Playground Indoor para Escolas e Pré-escolas",
-        "description": "Melhore o desenvolvimento físico com equipamentos de playground educacionais. Designs apropriados para escolas, pré-escolas e creches. Certificação ASTM e EN 1176.",
+        "title": "Playgrounds internos para escolas",
+        "description": "Planeje áreas internas de brincar em escolas e pré-escolas. Confira idades, equipamentos, visibilidade e documentos específicos do projeto.",
         "keywords": "playground escolar indoor, equipamentos pré-escola, equipamentos educacionais, playground creche"
       },
       "breadcrumb": "Soluções Educacionais",
@@ -3110,8 +3194,8 @@
     },
     "legal": {
       "seo": {
-        "title": "Soluções de Playground Indoor para Escritórios de Advocacia",
-        "description": "Soluções premium de playground indoor para lobbies de escritórios de advocacia. Áreas de lazer seguras e profissionais. Certificação EN 1176 e CE.",
+        "title": "Áreas de brincar em escritórios jurídicos",
+        "description": "Planeje uma área de espera infantil em escritório jurídico. Confira espaço, visibilidade para responsáveis, equipamentos e instalação.",
         "keywords": "playground escritório advocacia, área de lazer escritório jurídico, espaço infantil escritório legal"
       },
       "breadcrumb": "Soluções Setor Jurídico",

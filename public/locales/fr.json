@@ -1,4 +1,8 @@
 {
+  "taape": {
+    "metaTitle": "TAAPE 2026 à Bangkok · Stand H33",
+    "metaDesc": "Informations TAAPE 2026 à Bangkok : IMPACT, 29–31 octobre, stand H33. Conception d’aires de jeux, de trampolines et de centres FEC."
+  },
   "nav": {
     "home": "Accueil",
     "aboutUs": "À Propos",
@@ -1368,6 +1372,102 @@
     "extendedChallengeElements": "Éléments de Défi Étendus"
   },
   "seo": {
+    "accessible-indoor-playground-design-for-disabilities": {
+      "title": "Conception de jeux intérieurs accessibles",
+      "description": "Prévoyez des jeux accessibles : parcours sans marches, points de transfert, activités au sol et équipements pour différents besoins d’accès."
+    },
+    "after-school-program-indoor-play-equipment": {
+      "title": "Équipements de jeux périscolaires",
+      "description": "Prévoyez les jeux périscolaires : zones par âge, rotations, visibilité pour le personnel et rangement dans des locaux partagés."
+    },
+    "home-playroom-design-for-toddlers": {
+      "title": "Salle de jeux à domicile pour petits",
+      "description": "Aménagez une salle pour petits : mesurez pièce, portes et plafond, séparez les activités et vérifiez équipements et visibilité pour les adultes."
+    },
+    "homeschool-coop-indoor-play-solutions": {
+      "title": "Jeux pour groupes d’instruction à domicile",
+      "description": "Étudiez les jeux modulaires : locaux partagés, surveillance des parents, activités par âge, montage et rangement pour groupes à domicile."
+    },
+    "how-to-design-an-educational-indoor-play-area": {
+      "title": "Conception d’espaces de jeux éducatifs",
+      "description": "Concevez un espace éducatif : fixez un objectif par zone, organisez circulation et visibilité, puis sélectionnez les équipements."
+    },
+    "indoor-pe-equipment-for-schools": {
+      "title": "Équipements de sport intérieur scolaire",
+      "description": "Prévoyez les équipements sportifs scolaires : ateliers, niveaux de difficulté, circulation surveillée, transitions et rangement."
+    },
+    "indoor-playground-business-plan": {
+      "title": "Plan d’affaires pour une aire de jeux",
+      "description": "Préparez un plan d’affaires : demande locale, équipements, travaux, entrées, fêtes, personnel et hypothèses d’exploitation."
+    },
+    "indoor-playground-equipment-for-early-childhood-centers": {
+      "title": "Équipements de jeux pour petite enfance",
+      "description": "Précisez les jeux de petite enfance : âges, documents sur les matériaux, nettoyage, contrôles, portée de la garantie et pièces de rechange."
+    },
+    "indoor-playground-total-cost-of-ownership": {
+      "title": "Coût global d’une aire de jeux intérieure",
+      "description": "Comparez le coût global : achat, pièces d’usure, sols, contrôles, renouvellement, arrêts et entretien de l’aire de jeux."
+    },
+    "indoor-summer-camp-playground-ideas": {
+      "title": "Jeux intérieurs pour camps d’été",
+      "description": "Prévoyez les jeux des camps d’été : espaces pour pluie, rotations, défis thématiques, circulation des groupes et remise en place quotidienne."
+    },
+    "interactive-play-equipment-for-learning-centers": {
+      "title": "Jeux interactifs pour centres éducatifs",
+      "description": "Précisez les jeux interactifs : projection, capteurs, lumière ambiante, espace, alimentation et licences de contenu."
+    },
+    "montessori-indoor-playground-design": {
+      "title": "Conception de jeux intérieurs Montessori",
+      "description": "Prévoyez des jeux Montessori : circulation autonome, défis gradués, couleurs naturelles, activités calmes et exigences de nettoyage."
+    },
+    "screen-free-play-alternatives-for-kids": {
+      "title": "Jeux sans écran pour enfants",
+      "description": "Prévoyez des jeux sans écran : défis physiques, coopération, retours clairs sur les activités et agencement des équipements intérieurs."
+    },
+    "tuv-certified-playground-equipment-supplier": {
+      "title": "Vérifier les certificats du fournisseur",
+      "description": "Vérifiez les documents : portée du certificat, modèles couverts, références des essais, fabricant et dossier de remise du projet."
+    },
+    "projects": {
+      "title": "Projets d’aires de jeux intérieures",
+      "description": "Parcourez les projets d’aires de jeux, de trampolines et de parcours ninja. Comparez les thèmes et les agencements pour préparer votre projet."
+    },
+    "process": {
+      "title": "De la conception 3D à l’installation",
+      "description": "Découvrez les étapes de conception, fabrication, contrôle, transport et installation. Confirmez le périmètre des prestations pour votre projet."
+    },
+    "caseStudies": {
+      "title": "Études de cas et projets de jeux",
+      "description": "Découvrez les études de cas et les galeries de projets d’aires de jeux et de centres de loisirs. Examinez les aménagements adaptés à votre établissement."
+    },
+    "trampolineParkFEC": {
+      "title": "Équipements de trampolines pour FEC",
+      "description": "Explorez les équipements de trampolines pour centres de loisirs familiaux. Étudiez les zones, l’agencement, les documents de contrôle et le devis."
+    },
+    "officeWellness": {
+      "title": "Structures de jeux pour bureaux",
+      "description": "Explorez les structures de jeux pour les espaces de détente au travail. Étudiez l’espace, les équipements et les besoins du projet."
+    },
+    "maintenanceWarranty": {
+      "title": "Entretien, garantie et pièces",
+      "description": "Consultez l’entretien, les contrôles, la portée de la garantie et les pièces pour aires de jeux. Confirmez les conditions du projet dans le devis."
+    },
+    "customerTestimonials": {
+      "title": "Avis clients sur les aires de jeux",
+      "description": "Lisez les avis sur la conception, les équipements et le suivi des projets. Demandez à NinescapeLand des références adaptées à votre établissement."
+    },
+    "gamifiedAttractions": {
+      "title": "Équipements interactifs pour FEC",
+      "description": "Explorez l’escalade interactive, les jeux projetés et les attractions à capteurs pour FEC. Étudiez l’agencement et les besoins d’intégration."
+    },
+    "terms": {
+      "title": "Conditions de service",
+      "description": "Consultez les conditions NinescapeLand relatives au site, aux devis, aux paiements, à la livraison et à la garantie. Confirmez celles de votre projet."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "description": "Découvrez comment NinescapeLand traite les coordonnées professionnelles transmises par devis, WhatsApp et le site."
+    },
     "defaultKeywords": "fabricant d'équipements d'aires de jeux intérieures, équipements d'aires de jeux intérieures à vendre, équipements de jeux commerciaux, fournisseur d'équipements de parcs de trampolines, fabricant d'aires de jeux Chine, parcours ninja warrior, équipements de jeux souples, centre de divertissement familial FEC",
     "home": {
       "title": "Fabricant de Jeux Intérieurs | NinescapeLand",
@@ -1394,8 +1494,8 @@
       "description": "Trouvez les réponses aux questions fréquentes sur les prix, délais, expédition et installation."
     },
     "activePlayRunning": {
-      "title": "Meilleurs Équipements de Jeu Actif pour Installations de Course | NinescapeLand",
-      "description": "Découvrez les meilleurs équipements de parc d'aventure pour les environnements de course à haute énergie."
+      "title": "Jeux actifs et équipements ninja",
+      "description": "Explorez les jeux actifs et parcours ninja. Étudiez les zones d’activité, les contraintes du site et l’agencement personnalisé avec NinescapeLand."
     },
     "sensoryInclusivePlay": {
       "title": "Équipement de jeu inclusif sensoriel & adapté à l'autisme",
@@ -1926,8 +2026,8 @@
   "industryPages": {
     "realEstate": {
       "seo": {
-        "title": "Solutions d'Aires de Jeux Intérieures pour Promoteurs Immobiliers",
-        "description": "Augmentez la valeur immobilière avec des aires de jeux intérieures premium. Espaces de jeux personnalisés pour résidences, projets mixtes et hôteliers. Certification ASTM.",
+        "title": "Aires de jeux pour projets immobiliers",
+        "description": "Prévoyez des aires de jeux pour projets résidentiels et mixtes. Étudiez l’agencement, les besoins du site, les documents et le périmètre du devis.",
         "keywords": "aire de jeux intérieure immobilier, équipement de jeux résidentiel, aménagement immobilier aire de jeux"
       },
       "breadcrumb": "Solutions Immobilières",
@@ -2084,8 +2184,8 @@
     },
     "education": {
       "seo": {
-        "title": "Solutions d'Aires de Jeux pour Écoles et Maternelles",
-        "description": "Améliorez le développement physique avec des équipements éducatifs. Designs adaptés pour écoles, maternelles et crèches. Certification ASTM et EN 1176.",
+        "title": "Équipements de jeux pour écoles",
+        "description": "Prévoyez des jeux intérieurs en écoles et maternelles. Étudiez les âges, les équipements, la visibilité pour les adultes et les documents du projet.",
         "keywords": "aire de jeux scolaire, équipement maternelle, équipement éducatif, aire de jeux crèche"
       },
       "breadcrumb": "Solutions Éducation",
@@ -2321,8 +2421,8 @@
     },
     "legal": {
       "seo": {
-        "title": "Solutions d'Aires de Jeux pour Cabinets d'Avocats",
-        "description": "Solutions premium d'aires de jeux pour halls de cabinets juridiques. Aires de jeux sûres et professionnelles. Certification EN 1176 et CE.",
+        "title": "Aires de jeux pour cabinets d’avocats",
+        "description": "Prévoyez un espace d’attente pour enfants en cabinet d’avocats. Étudiez la place, la visibilité, les équipements et l’installation.",
         "keywords": "aire de jeux cabinet avocats, espace enfants bureau juridique"
       },
       "breadcrumb": "Solutions Secteur Juridique",
@@ -2756,8 +2856,8 @@
     "finalSub": "Seulement 12 créneaux privés de 45 minutes par jour. Réservez maintenant, nous enverrons l'invitation calendrier avec votre interlocuteur.",
     "finalCta": "Réserver mon créneau",
     "whatsappMsg": "Bonjour NinescapeLand ! Je souhaite réserver un rendez-vous à l'IAAPA Asia 2026 — Stand 2328.",
-    "metaTitle": "IAAPA Asia 2026 Hong Kong · Stand 2328 | NinescapeLand",
-    "metaDesc": "Retrouvez-nous à l'IAAPA Asia 2026, Hong Kong, 10-12 juin, Stand 2328. Démos live d'aires de jeux et de FEC gamifiés."
+    "metaTitle": "IAAPA Asie 2026 Hong Kong · Stand 2328",
+    "metaDesc": "Informations IAAPA Asie 2026 à Hong Kong : 10–12 juin, stand 2328. Aires de jeux, trampolines et équipements FEC interactifs."
   },
   "eeat": {
     "role": "Responsable Design Senior · NinescapeLand",

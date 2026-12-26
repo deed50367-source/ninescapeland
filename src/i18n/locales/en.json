@@ -1,4 +1,8 @@
 {
+  "taape": {
+    "metaTitle": "TAAPE 2026 Bangkok · Booth H33",
+    "metaDesc": "TAAPE 2026 Bangkok exhibition information: IMPACT, October 29–31, booth H33. Indoor playground, trampoline and FEC design discussions."
+  },
   "nav": {
     "home": "Home",
     "aboutUs": "About Us",
@@ -2390,6 +2394,82 @@
     "whatsappCTA": "Chat on WhatsApp for faster response"
   },
   "seo": {
+    "accessible-indoor-playground-design-for-disabilities": {
+      "title": "Accessible Indoor Playground Design",
+      "description": "Plan accessible indoor play: step-free routes, transfer points, ground-level activities and equipment options for children with different access needs."
+    },
+    "after-school-program-indoor-play-equipment": {
+      "title": "After-School Indoor Play Equipment",
+      "description": "Plan after-school play equipment: mixed-age zones, activity rotations, staff sightlines and storage for shared indoor venues."
+    },
+    "home-playroom-design-for-toddlers": {
+      "title": "Toddler Playroom Design at Home",
+      "description": "Plan a toddler playroom: measure the room, doors and ceiling, separate activities and review equipment choices and supervision sightlines."
+    },
+    "homeschool-coop-indoor-play-solutions": {
+      "title": "Indoor Play for Homeschool Co-ops",
+      "description": "Review modular indoor play for homeschool co-ops: shared-space layouts, parent supervision, mixed-age activities, setup and storage."
+    },
+    "how-to-design-an-educational-indoor-play-area": {
+      "title": "Educational Indoor Play Area Design",
+      "description": "Design an educational indoor play area: connect each zone to a learning objective, plan circulation and sightlines, then select equipment."
+    },
+    "indoor-pe-equipment-for-schools": {
+      "title": "Indoor PE Equipment for Schools",
+      "description": "Plan indoor PE equipment for schools: movement stations, challenge levels, supervised circulation, lesson transitions and storage."
+    },
+    "indoor-playground-business-plan": {
+      "title": "Indoor Playground Business Planning",
+      "description": "Build an indoor playground business plan: review local demand, equipment and fit-out costs, admissions, parties, staffing and operating assumptions."
+    },
+    "indoor-playground-equipment-for-early-childhood-centers": {
+      "title": "Early Childhood Indoor Play Equipment",
+      "description": "Specify play equipment for early childhood centres: intended ages, material documents, cleaning, inspections, warranty scope and replacement parts."
+    },
+    "indoor-playground-total-cost-of-ownership": {
+      "title": "Indoor Playground Ownership Costs",
+      "description": "Compare indoor playground ownership costs: purchase, wear parts, surfacing, inspections, refresh cycles, downtime and maintenance."
+    },
+    "indoor-summer-camp-playground-ideas": {
+      "title": "Indoor Summer Camp Play Ideas",
+      "description": "Plan indoor summer camp play: rain-day layouts, activity rotations, themed challenges, group circulation and daily reset."
+    },
+    "interactive-play-equipment-for-learning-centers": {
+      "title": "Interactive Play for Learning Centres",
+      "description": "Specify interactive play for learning centres: projection, sensors, ambient light, equipment space, power and content licences."
+    },
+    "montessori-indoor-playground-design": {
+      "title": "Montessori Indoor Play Design",
+      "description": "Plan Montessori indoor play: child-led circulation, scaled challenges, natural colours, quiet activities and practical cleaning requirements."
+    },
+    "screen-free-play-alternatives-for-kids": {
+      "title": "Screen-Free Play for Children",
+      "description": "Plan screen-free play for children: physical challenges, cooperative games, clear activity feedback and equipment layouts for indoor venues."
+    },
+    "tuv-certified-playground-equipment-supplier": {
+      "title": "Playground Supplier Certificate Checks",
+      "description": "Check playground supplier documents: certificate scope, model coverage, test report references, manufacturing entity and project handover records."
+    },
+    "maintenanceWarranty": {
+      "title": "Maintenance, Warranty & Spare Parts",
+      "description": "Review indoor playground maintenance, warranty scope, inspections and spare-parts support. Confirm project-specific terms with your equipment quotation."
+    },
+    "customerTestimonials": {
+      "title": "Playground Client Reviews",
+      "description": "Read client feedback on indoor playground design, equipment and project support. Discuss references relevant to your venue with NinescapeLand."
+    },
+    "gamifiedAttractions": {
+      "title": "Interactive FEC Equipment",
+      "description": "Explore interactive climbing, projection play and sensor-based attractions for FECs. Review layout, integration and project requirements with NinescapeLand."
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "description": "Read NinescapeLand website, quotation, payment, delivery and warranty terms for equipment buyers. Confirm the terms applicable to your project."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Read how NinescapeLand handles business contact information submitted through quotation requests, WhatsApp and the website."
+    },
     "defaultKeywords": "indoor playground equipment manufacturer, indoor playground equipment for sale, commercial playground equipment for sale, trampoline park equipment supplier, trampoline park for sale, commercial playground manufacturer China, indoor play structures, ninja warrior course equipment, soft play equipment manufacturer, family entertainment center FEC equipment, children playground equipment factory, EN 1176 certified playground, custom playground design, playground installation worldwide, buy playground equipment online, playground equipment wholesale",
     "home": {
       "title": "Indoor Playground Manufacturer | NinescapeLand",
@@ -2457,13 +2537,13 @@
       "keywords": "indoor playground project gallery, FEC business success stories, playground case studies, trampoline park projects, global playground installations, playground ROI examples, indoor play center gallery, commercial playground portfolio"
     },
     "activePlayRunning": {
-      "title": "Active Play Equipment for Running Facilities",
-      "description": "Adventure park & ninja course equipment for high-energy running facilities. Durable, safe & custom-designed. Get your free layout design consultation!",
+      "title": "Active Play & Ninja Equipment",
+      "description": "Explore active play and ninja-course equipment for high-energy venues. Review activity zoning, site constraints and custom layouts with NinescapeLand.",
       "keywords": "soft play equipment USA, ninja warrior course, adventure park equipment, active play equipment, running facility equipment, indoor playground solution"
     },
     "officeWellness": {
-      "title": "Workplace Play & Custom Structures | NinescapeLand",
-      "description": "Transform your office with custom play structures for corporate wellness. Reduce stress, boost creativity & morale with safe, professional indoor play zones.",
+      "title": "Workplace Play Structures",
+      "description": "Explore custom play structures for workplace recreation areas. Review space, equipment options and project requirements with NinescapeLand.",
       "keywords": "custom play structures, office playground, corporate wellness, indoor playground equipment, workplace play area, office play structures"
     },
     "softPlayMallSolutions": {
@@ -2472,8 +2552,8 @@
       "keywords": "soft play equipment shopping mall, mall play area, commercial soft play, indoor playground shopping center"
     },
     "trampolineParkFEC": {
-      "title": "Trampoline Park Solutions for FECs",
-      "description": "Turnkey trampoline park solutions for Family Entertainment Centers. High-performance, safety-certified equipment with 12+ activity zones for maximum ROI.",
+      "title": "Trampoline Park Equipment for FECs",
+      "description": "Explore trampoline park equipment for family entertainment centres. Review activity zones, layout, inspection documents and quotation scope.",
       "keywords": "trampoline park FEC, family entertainment center trampoline, commercial trampoline park, FEC attractions"
     },
     "roiUK": {
@@ -3024,8 +3104,8 @@
   "industryPages": {
     "realEstate": {
       "seo": {
-        "title": "Indoor Playground Solutions for Real Estate Developers",
-        "description": "Boost property value with premium indoor playground amenities. Custom play spaces for residential complexes, mixed-use developments & hospitality projects. ASTM certified.",
+        "title": "Real Estate Indoor Play Areas",
+        "description": "Plan indoor play areas for residential and mixed-use developments. Review layouts, site requirements, equipment documents and quotation scope.",
         "keywords": "indoor playground real estate, residential playground equipment, property amenity playground, commercial real estate play area, mixed-use development playground"
       },
       "breadcrumb": "Real Estate Solutions",
@@ -3182,8 +3262,8 @@
     },
     "education": {
       "seo": {
-        "title": "Indoor Playground Solutions for Schools & Preschools",
-        "description": "Enhance physical development with educational indoor playground equipment. Age-appropriate designs for schools, preschools & daycare centers. ASTM & EN 1176 certified.",
+        "title": "School Indoor Play Equipment",
+        "description": "Plan school and preschool indoor play areas. Review intended ages, equipment choices, supervision sightlines and project-specific documents.",
         "keywords": "school indoor playground, preschool playground equipment, educational play equipment, daycare playground, school gym playground"
       },
       "breadcrumb": "Education Solutions",
@@ -3419,8 +3499,8 @@
     },
     "legal": {
       "seo": {
-        "title": "Indoor Playground Solutions for Law Firms & Legal Offices",
-        "description": "Premium indoor playground solutions for law firm lobbies and legal offices. Professional, safe play areas that enhance client experience. EN 1176 & CE certified.",
+        "title": "Play Areas for Legal Offices",
+        "description": "Plan a children’s waiting area for a law office. Review space, supervision sightlines, equipment choices and installation requirements.",
         "keywords": "law firm playground, legal office play area, attorney office children area, professional lobby playground, law firm client amenity"
       },
       "breadcrumb": "Legal Industry Solutions",
@@ -3854,8 +3934,8 @@
     "finalSub": "Only 12 private 45-minute consultation slots per day. Reserve yours now and we'll send a calendar invite with your assigned host.",
     "finalCta": "Reserve My Slot",
     "whatsappMsg": "Hi NinescapeLand! I'd like to book a meeting at IAAPA Asia 2026 — Booth 2328.",
-    "metaTitle": "IAAPA Asia 2026 Hong Kong · Booth 2328 | NinescapeLand",
-    "metaDesc": "Visit NinescapeLand at IAAPA Asia 2026 in Hong Kong, Jun 10-12, Booth 2328. Live demos of indoor playgrounds, trampoline parks & gamified attractions."
+    "metaTitle": "IAAPA Asia 2026 Hong Kong · Booth 2328",
+    "metaDesc": "IAAPA Asia 2026 Hong Kong exhibition information: June 10–12, booth 2328. Indoor playground, trampoline and interactive FEC equipment."
   },
   "eeat": {
     "role": "Senior Design Lead · NinescapeLand",

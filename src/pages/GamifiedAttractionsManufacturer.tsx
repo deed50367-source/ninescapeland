@@ -152,8 +152,6 @@ const GamifiedAttractionsManufacturer = () => {
     <div className="min-h-screen">
       <SEOHead
         pageKey="gamifiedAttractions"
-        dynamicTitle="Gamified Attractions Manufacturer | Interactive FEC Equipment"
-        dynamicDescription="B2B manufacturer of gamified attractions: interactive climbing, projection-mapped trampolines, sensor ninja courses & AR play. ASTM, EN1176, CE certified. 120+ FEC zones shipped."
         ogType="website"
       />
       <BreadcrumbSchema items={breadcrumbItems} />

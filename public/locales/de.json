@@ -1,4 +1,8 @@
 {
+  "taape": {
+    "metaTitle": "TAAPE 2026 in Bangkok · Stand H33",
+    "metaDesc": "Informationen zur TAAPE 2026 in Bangkok: IMPACT, 29.–31. Oktober, Stand H33. Planung von Indoor-Spielplätzen, Trampolinen und FECs."
+  },
   "nav": {
     "home": "Startseite",
     "aboutUs": "Über Uns",
@@ -2253,6 +2257,94 @@
     "whatsappCTA": "Per WhatsApp chatten für schnellere Antwort"
   },
   "seo": {
+    "accessible-indoor-playground-design-for-disabilities": {
+      "title": "Barrierefreie Indoor-Spielplatzplanung",
+      "description": "Planen Sie barrierefreies Spielen: stufenlose Wege, Transferpunkte, bodennahe Aktivitäten und Geräte für unterschiedliche Zugangsbedürfnisse."
+    },
+    "after-school-program-indoor-play-equipment": {
+      "title": "Spielgeräte für die Nachmittagsbetreuung",
+      "description": "Planen Sie Spielgeräte für die Betreuung: Alterszonen, Aktivitätswechsel, Sichtlinien der Aufsicht und Lagerung in gemeinsam genutzten Räumen."
+    },
+    "home-playroom-design-for-toddlers": {
+      "title": "Kleinkind-Spielzimmer zu Hause",
+      "description": "Planen Sie ein Kleinkind-Spielzimmer: Raum, Türen und Decke messen, Aktivitäten trennen, Gerätewahl und Sichtlinien der Aufsicht prüfen."
+    },
+    "homeschool-coop-indoor-play-solutions": {
+      "title": "Indoor-Spiel für Homeschool-Gruppen",
+      "description": "Prüfen Sie modulare Spiele für Homeschool-Gruppen: gemeinsame Räume, Elternaufsicht, Altersgruppen, Aufbau und Lagerung."
+    },
+    "how-to-design-an-educational-indoor-play-area": {
+      "title": "Pädagogische Indoor-Spielbereiche",
+      "description": "Planen Sie pädagogische Spielbereiche: Lernziel je Zone, Wege und Sichtlinien festlegen und danach die Geräte auswählen."
+    },
+    "indoor-pe-equipment-for-schools": {
+      "title": "Indoor-Sportgeräte für Schulen",
+      "description": "Planen Sie Schulsportgeräte: Bewegungsstationen, Schwierigkeitsstufen, beaufsichtigte Wege, Unterrichtswechsel und Lagerung."
+    },
+    "indoor-playground-business-plan": {
+      "title": "Businessplan für Indoor-Spielplätze",
+      "description": "Erstellen Sie einen Businessplan: lokale Nachfrage, Geräte, Ausbau, Eintritt, Feiern, Personal und Betriebsannahmen prüfen."
+    },
+    "indoor-playground-equipment-for-early-childhood-centers": {
+      "title": "Spielgeräte für frühkindliche Zentren",
+      "description": "Spezifizieren Sie Spielgeräte für frühkindliche Zentren: Alter, Materialunterlagen, Reinigung, Prüfungen, Garantieumfang und Ersatzteile."
+    },
+    "indoor-playground-total-cost-of-ownership": {
+      "title": "Gesamtkosten eines Indoor-Spielplatzes",
+      "description": "Vergleichen Sie Gesamtkosten: Kauf, Verschleißteile, Bodenbeläge, Prüfungen, Erneuerung, Ausfallzeiten und Wartung."
+    },
+    "indoor-summer-camp-playground-ideas": {
+      "title": "Indoor-Spielideen für Feriencamps",
+      "description": "Planen Sie Indoor-Ferienspiele: Schlechtwetter-Layouts, Aktivitätswechsel, Themenaufgaben, Gruppenwege und tägliches Zurücksetzen."
+    },
+    "interactive-play-equipment-for-learning-centers": {
+      "title": "Interaktive Spiele für Lernzentren",
+      "description": "Spezifizieren Sie interaktive Spiele: Projektion, Sensoren, Umgebungslicht, Platzbedarf, Stromversorgung und Inhaltslizenzen."
+    },
+    "montessori-indoor-playground-design": {
+      "title": "Montessori-Indoor-Spielplatzplanung",
+      "description": "Planen Sie Montessori-Spiele: selbstbestimmte Wege, abgestufte Herausforderungen, natürliche Farben, ruhige Aktivitäten und Reinigung."
+    },
+    "screen-free-play-alternatives-for-kids": {
+      "title": "Bildschirmfreie Spiele für Kinder",
+      "description": "Planen Sie bildschirmfreie Spiele: körperliche Aufgaben, kooperative Aktivitäten, klare Rückmeldung und Geräteanordnung im Innenraum."
+    },
+    "tuv-certified-playground-equipment-supplier": {
+      "title": "Lieferantenzertifikate für Spielgeräte",
+      "description": "Prüfen Sie Lieferantenunterlagen: Zertifikatsumfang, Modelle, Prüfberichtreferenzen, Hersteller und Übergabedokumente des Projekts."
+    },
+    "trampolineParkFEC": {
+      "title": "Trampolinpark-Geräte für FECs",
+      "description": "Entdecken Sie Trampolinpark-Geräte für Familienfreizeitzentren. Prüfen Sie Zonen, Layout, Prüfdokumente und Angebotsumfang."
+    },
+    "officeWellness": {
+      "title": "Spielstrukturen für Büro-Freizeitbereiche",
+      "description": "Entdecken Sie Spielstrukturen für Freizeitbereiche am Arbeitsplatz. Klären Sie Platzbedarf, Geräteauswahl und Projektanforderungen."
+    },
+    "activePlayRunning": {
+      "title": "Aktivspiel- und Ninja-Geräte",
+      "description": "Entdecken Sie Aktivspielgeräte und Ninja-Parcours. Besprechen Sie Aktivitätszonen, Standortgrenzen und individuelle Planung mit NinescapeLand."
+    },
+    "maintenanceWarranty": {
+      "title": "Wartung, Garantie und Ersatzteile",
+      "description": "Informationen zu Wartung, Prüfungen, Garantieumfang und Ersatzteilen für Indoor-Spielplätze. Projektspezifische Bedingungen im Angebot klären."
+    },
+    "customerTestimonials": {
+      "title": "Kundenstimmen zu Indoor-Spielplätzen",
+      "description": "Lesen Sie Kundenstimmen zu Planung, Geräten und Projektbetreuung. Besprechen Sie passende Referenzen für Ihren Standort mit NinescapeLand."
+    },
+    "gamifiedAttractions": {
+      "title": "Interaktive Geräte für FECs",
+      "description": "Entdecken Sie interaktives Klettern, Projektionsspiele und sensorbasierte FEC-Attraktionen. Klären Sie Layout, Integration und Projektanforderungen."
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "description": "Lesen Sie die NinescapeLand-Bedingungen zu Website, Angeboten, Zahlung, Lieferung und Garantie. Klären Sie die Bedingungen für Ihr Projekt."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "description": "Erfahren Sie, wie NinescapeLand geschäftliche Kontaktdaten aus Angebotsanfragen, WhatsApp und der Website verarbeitet."
+    },
     "defaultKeywords": "Indoor-Spielplatz-Ausrüstung Hersteller, Indoor-Spielplatz-Ausrüstung kaufen, kommerzielle Spielplatz-Ausrüstung zu verkaufen, kommerzieller Spielplatz-Lieferant, Trampolinpark-Ausrüstung Hersteller, Trampolinpark zu verkaufen, Indoor-Spielstrukturen, Ninja-Warrior-Parcours-Ausrüstung, Soft-Play-Ausrüstung Hersteller, Familienunterhaltungszentrum FEC Ausrüstung, EN 1176 zertifizierter Spielplatz, Spielplatz-Ausrüstung Großhandel, Spielplatz-Ausrüstung online kaufen",
     "home": {
       "title": "Indoor-Spielplatz-Hersteller | NinescapeLand",
@@ -2923,8 +3015,8 @@
   "industryPages": {
     "realEstate": {
       "seo": {
-        "title": "Indoor-Spielplatz-Lösungen für Immobilienentwickler",
-        "description": "Steigern Sie den Immobilienwert mit Premium-Indoor-Spielplätzen. Maßgeschneiderte Spielbereiche für Wohnanlagen, Mischnutzungsprojekte und Hotelprojekte. ASTM-zertifiziert.",
+        "title": "Spielbereiche für Immobilienprojekte",
+        "description": "Planen Sie Spielbereiche für Wohn- und Mischbauprojekte. Prüfen Sie Layout, Standortanforderungen, Gerätedokumente und Angebotsumfang.",
         "keywords": "Indoor-Spielplatz Immobilien, Wohnanlage Spielplatz, Immobilien-Amenität Spielplatz, gewerblicher Spielbereich"
       },
       "breadcrumb": "Immobilienlösungen",
@@ -3081,8 +3173,8 @@
     },
     "education": {
       "seo": {
-        "title": "Indoor-Spielplatz-Lösungen für Schulen und Kindergärten",
-        "description": "Fördern Sie die körperliche Entwicklung mit pädagogischen Indoor-Spielgeräten. Altersgerechte Designs für Schulen, Kindergärten und Kindertagesstätten. ASTM & EN 1176 zertifiziert.",
+        "title": "Indoor-Spielgeräte für Schulen",
+        "description": "Planen Sie Indoor-Spielbereiche für Schulen und Kindergärten. Prüfen Sie Alterseignung, Gerätewahl, Sichtlinien und Projektdokumente.",
         "keywords": "Schulspielplatz Indoor, Kindergarten Spielgeräte, pädagogische Spielgeräte, Kindertagesstätte Spielplatz"
       },
       "breadcrumb": "Bildungslösungen",
@@ -3318,8 +3410,8 @@
     },
     "legal": {
       "seo": {
-        "title": "Indoor-Spielplatz-Lösungen für Anwaltskanzleien",
-        "description": "Premium Indoor-Spielplatz-Lösungen für Kanzlei-Lobbys und Rechtsanwaltsbüros. Professionelle, sichere Spielbereiche für verbesserte Kundenerfahrung. EN 1176 & CE zertifiziert.",
+        "title": "Spielbereiche für Anwaltskanzleien",
+        "description": "Planen Sie einen Kinderwartebereich für Anwaltskanzleien. Prüfen Sie Platz, Sichtlinien für die Aufsicht, Gerätewahl und Installation.",
         "keywords": "Anwaltskanzlei Spielplatz, Rechtsanwaltsbüro Spielbereich, Kanzlei Kinderbereich, professioneller Lobby-Spielplatz"
       },
       "breadcrumb": "Rechtsbranche-Lösungen",
@@ -3753,8 +3845,8 @@
     "finalSub": "Nur 12 private 45-Minuten-Slots pro Tag. Jetzt reservieren — Sie erhalten eine Kalendereinladung mit Ihrem Ansprechpartner.",
     "finalCta": "Slot reservieren",
     "whatsappMsg": "Hallo NinescapeLand! Ich möchte einen Termin auf der IAAPA Asia 2026 — Stand 2328 vereinbaren.",
-    "metaTitle": "IAAPA Asia 2026 Hongkong · Stand 2328 | NinescapeLand",
-    "metaDesc": "Besuchen Sie uns auf der IAAPA Asia 2026 in Hongkong, 10.–12. Juni, Stand 2328. Live-Demos von Indoor-Spielplätzen und FEC-Lösungen."
+    "metaTitle": "IAAPA Asia 2026 Hongkong · Stand 2328",
+    "metaDesc": "Informationen zur IAAPA Asia 2026 in Hongkong: 10.–12. Juni, Stand 2328. Indoor-Spielgeräte, Trampoline und interaktive FEC-Ausstattung."
   },
   "eeat": {
     "role": "Senior Design Lead · NinescapeLand",

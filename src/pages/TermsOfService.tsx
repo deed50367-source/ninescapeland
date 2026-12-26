@@ -15,8 +15,6 @@ const TermsOfService = () => (
   <div className="min-h-screen">
     <SEOHead
       pageKey="terms"
-      dynamicTitle="Terms of Service"
-      dynamicDescription="NinescapeLand terms of service: website use, quotation validity, order and payment terms, delivery, warranty scope and limits of liability for equipment buyers."
       serviceSchema={false}
     />
     <BreadcrumbSchema items={breadcrumbItems} />
