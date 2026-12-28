@@ -28,7 +28,7 @@ export const EEATSignature = ({ context, lastUpdated }: EEATSignatureProps) => {
   const updated = lastUpdated || t("eeat.updated", "May 2026");
   const bio = t(
     "eeat.bio",
-    "16+ years (since 2008) leading 2,000+ commercial indoor playground, trampoline park and FEC builds across 50+ countries. ASTM F1918 & EN 1176 certified.",
+    "16+ years (since 2008) leading 2,000+ commercial indoor playground, trampoline park and FEC builds across 50+ countries. EN 1176 & CE certified equipment.",
   );
   const story = context
     ? t(
@@ -54,8 +54,8 @@ export const EEATSignature = ({ context, lastUpdated }: EEATSignatureProps) => {
     knowsAbout: [
       "Indoor Playground Design",
       "Trampoline Park Engineering",
-      "ASTM F1918",
       "EN 1176",
+      "CE Marking",
       "Soft Play Manufacturing",
     ],
     description: bio,
@@ -113,11 +113,11 @@ export const EEATSignature = ({ context, lastUpdated }: EEATSignatureProps) => {
               <div className="mt-4 flex flex-wrap items-center gap-2 sm:gap-3 text-xs sm:text-sm">
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/10 text-primary font-medium">
                   <ShieldCheck className="w-3.5 h-3.5" />
-                  ASTM F1918
+                  EN 1176
                 </span>
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/10 text-primary font-medium">
                   <Award className="w-3.5 h-3.5" />
-                  EN 1176 / TUV
+                  CE
                 </span>
                 <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-muted text-muted-foreground font-medium">
                   <CalendarClock className="w-3.5 h-3.5" />

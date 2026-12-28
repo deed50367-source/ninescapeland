@@ -1,5 +1,6 @@
 import { heroImages } from "@/config/galleryImages";
 import { useParams, Navigate } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import { MapPin, CheckCircle, ArrowRight, Phone, Globe, Shield, Award, Factory, Truck, HelpCircle } from "lucide-react";
 import { Header } from "@/components/Header";
@@ -16,6 +17,7 @@ import { Button } from "@/components/ui/button";
 import { useLocalizedPath } from "@/hooks/useLocalizedPath";
 import { useWhatsAppTracking } from "@/hooks/useWhatsAppTracking";
 import { getLocationBySlug } from "@/config/locationPages";
+import { locationMetadata } from "@/config/locationMetadata";
 import { GeoAnswerBlock } from "@/components/GeoAnswerBlock";
 import { EEATSignature } from "@/components/EEATSignature";
 
@@ -30,6 +32,7 @@ const processSteps = [
 
 const LocationPage = () => {
   const { slug } = useParams<{ slug: string }>();
+  const { i18n } = useTranslation();
   const { localizedPath } = useLocalizedPath();
   const { openWhatsApp } = useWhatsAppTracking();
 
@@ -38,6 +41,8 @@ const LocationPage = () => {
   if (!location) {
     return <Navigate to="/404" replace />;
   }
+
+  const metadata = locationMetadata(location, i18n.language.split("-")[0]);
 
   const breadcrumbItems = [
     { name: "Home", url: "https://indoorplaygroundsolution.com" },
@@ -48,8 +53,8 @@ const LocationPage = () => {
     <div className="min-h-screen">
       <SEOHead
         pageKey="home"
-        dynamicTitle={location.metaTitle}
-        dynamicDescription={location.metaDescription}
+        dynamicTitle={metadata?.title || location.metaTitle}
+        dynamicDescription={metadata?.description || location.metaDescription}
         dynamicKeywords={location.metaKeywords}
       />
       <BreadcrumbSchema items={breadcrumbItems} />

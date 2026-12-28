@@ -1,4 +1,8 @@
 {
+  "taape": {
+    "metaTitle": "TAAPE 2026 Bangkok · Puesto H33",
+    "metaDesc": "Información de TAAPE 2026 en Bangkok: IMPACT, 29–31 de octubre, puesto H33. Diseño de parques infantiles, trampolines y centros FEC."
+  },
   "nav": {
     "home": "Inicio",
     "aboutUs": "Sobre Nosotros",
@@ -103,7 +107,7 @@
     "products": {
       "title": "Soluciones de",
       "titleHighlight": "Parques Premium",
-      "description": "Desde emocionantes parques de trampolines hasta creativos parques infantiles, cursos ninja hasta áreas de juego suave seguras - descubre nuestra gama completa de equipos comerciales certificados ASTM y TUV."
+      "description": "Desde emocionantes parques de trampolines hasta creativos parques infantiles, cursos ninja hasta áreas de juego suave seguras - descubre nuestra gama completa de equipos comerciales certificados EN 1176 y CE."
     },
     "process": {
       "title": "Tu Camino a la",
@@ -135,7 +139,7 @@
     "badge": "🏭 Fabricante Líder de Parques Infantiles desde 2008 | Más de 2,000 Proyectos Globales",
     "title": "Crea Experiencias de Juego",
     "titleHighlight": "Inolvidables",
-    "description": "NinescapeLand es un fabricante y proveedor profesional de equipos de parques infantiles con más de 15 años de experiencia en la industria. Nos especializamos en diseñar, fabricar e instalar soluciones llave en mano completas para parques infantiles comerciales, parques de trampolines, cursos ninja warrior, áreas de juego suave y centros de entretenimiento familiar. Nuestra fábrica de última generación de 50,000 m² utiliza materiales premium y tecnología de producción avanzada para entregar equipos certificados ASTM y TUV que cumplen con los más altos estándares internacionales de seguridad. Desde la consulta inicial y el diseño 3D gratuito hasta la fabricación profesional, envío global y soporte de instalación, manejamos cada aspecto de tu proyecto. Con instalaciones exitosas en más de 50 países, hemos ayudado a miles de empresarios a crear entornos de juego rentables y seguros.",
+    "description": "NinescapeLand es un fabricante y proveedor profesional de equipos de parques infantiles con más de 15 años de experiencia en la industria. Nos especializamos en diseñar, fabricar e instalar soluciones llave en mano completas para parques infantiles comerciales, parques de trampolines, cursos ninja warrior, áreas de juego suave y centros de entretenimiento familiar. Nuestra fábrica de última generación de 50,000 m² utiliza materiales premium y tecnología de producción avanzada para entregar equipos con certificados EN 1176 y CE que cumplen con los más altos estándares internacionales de seguridad. Desde la consulta inicial y el diseño 3D gratuito hasta la fabricación profesional, envío global y soporte de instalación, manejamos cada aspecto de tu proyecto. Con instalaciones exitosas en más de 50 países, hemos ayudado a miles de empresarios a crear entornos de juego rentables y seguros.",
     "benefits": {
       "customDesign": "Diseño 3D Gratuito",
       "certified": "Probado EN 1176 · CE · ASTM",
@@ -215,7 +219,7 @@
       },
       "safetyCertified": {
         "title": "Certificado de Seguridad",
-        "description": "Todos los productos cumplen con los estándares ASTM, TUV, CE e internacionales de seguridad. La seguridad de tus visitantes es nuestra prioridad."
+        "description": "Nuestros equipos de juego cuentan con certificados EN 1176 y CE, y determinados materiales disponen de informes de ensayo de ignifugación emitidos por terceros. Entregamos copias de los informes junto con su presupuesto."
       },
       "globalShipping": {
         "title": "Envío Global",
@@ -398,7 +402,7 @@
     },
     "milestone3": {
       "title": "Certificaciones Obtenidas",
-      "description": "Obtuvimos certificaciones de seguridad internacionales ISO, CE, TUV"
+      "description": "Obtuvimos los certificados EN 1176 y CE e informes de ensayo de materiales emitidos por terceros"
     },
     "milestone4": {
       "title": "Negocio Global",
@@ -426,7 +430,7 @@
       },
       "safety": {
         "question": "¿Qué certificaciones de seguridad tienen sus productos?",
-        "answer": "Todos nuestros productos cumplen con los estándares de seguridad internacionales incluyendo ASTM F1918 (EE.UU.), EN 1176 (Europa), AS 4685 (Australia) y más. Tenemos certificaciones ISO 9001, ISO 14001, ISO 45001 y somos miembros de IAAPA. Se proporcionan certificados TUV y CE con cada proyecto."
+        "answer": "Nuestros equipos de juego cuentan con certificados EN 1176 y CE, y nuestros equipos de trampolines disponen de certificados conforme a normas europeas y estadounidenses. Determinados materiales tienen informes de ensayo de ignifugación emitidos por terceros. Entregamos copias de los informes junto con su presupuesto; indíquenos su mercado de destino para confirmar qué documentos aplican. También somos miembros de IAAPA."
       },
       "warranty": {
         "question": "¿Qué garantía ofrecen?",
@@ -711,7 +715,7 @@
     "indoorPlayground": {
       "title": "Equipos de Parque",
       "titleHighlight": "Interior",
-      "description": "Estructuras de juego multinivel con toboganes, piscinas de bolas, redes de escalada y elementos interactivos para niños de todas las edades. Temas personalizados y certificados ASTM y TUV para máxima seguridad.",
+      "description": "Estructuras de juego multinivel con toboganes, piscinas de bolas, redes de escalada y elementos interactivos para niños de todas las edades. Temas personalizados, con certificados EN 1176 y CE.",
       "featuresLabel": "Características Clave",
       "featuresTitle": "Por Qué Elegir Nuestros",
       "featuresTitleHighlight": "Parques Interiores",
@@ -722,7 +726,7 @@
         },
         "safety": {
           "title": "Certificado de Seguridad",
-          "description": "Todos los equipos cumplen con los estándares de seguridad ASTM, TUV, CE e internacionales."
+          "description": "Los equipos cuentan con certificados EN 1176 y CE, con ensayos de ignifugación por terceros en determinados materiales."
         },
         "allAges": {
           "title": "Todas las Edades",
@@ -788,7 +792,7 @@
       "advantages": {
         "certified": {
           "title": "Certificado Internacional",
-          "description": "Todos los productos cumplen con los estándares de seguridad ASTM, TUV, CE, EN 1176 con documentación de certificación completa."
+          "description": "Con su presupuesto entregamos los certificados EN 1176 y CE y los informes de ensayo de ignifugación de los materiales."
         },
         "fastDelivery": {
           "title": "Producción Rápida",
@@ -914,12 +918,12 @@
       "safetyCertified": "100% Certificado",
       "safety": {
         "astm": {
-          "title": "ASTM F1918",
-          "description": "Estándar estadounidense para seguridad de parques."
+          "title": "Ensayos de ignifugación de materiales",
+          "description": "Informes de ensayo de ignifugación emitidos por terceros para determinados materiales."
         },
         "tuv": {
-          "title": "Certificado TUV",
-          "description": "Marca alemana de calidad y seguridad."
+          "title": "Copias de informes",
+          "description": "Entregamos copias de los certificados e informes de ensayo junto con su presupuesto."
         },
         "ce": {
           "title": "Marcado CE",
@@ -994,7 +998,7 @@
       "advantages": {
         "certified": {
           "title": "Certificado Internacionalmente",
-          "description": "Equipos certificados ASTM, TUV, CE que cumplen con los estándares de seguridad globales."
+          "description": "Los equipos de trampolines cuentan con certificados conforme a normas europeas y estadounidenses."
         },
         "production": {
           "title": "Producción Rápida",
@@ -1090,7 +1094,7 @@
         },
         "certification": {
           "title": "Certificaciones Internacionales",
-          "description": "Todos los equipos cumplen con ASTM F2970, TUV, CE y estándares EN."
+          "description": "Los equipos de trampolines cuentan con certificados conforme a normas europeas y estadounidenses; entregamos copias junto con su presupuesto."
         },
         "materials": {
           "title": "Materiales Comerciales",
@@ -1240,7 +1244,7 @@
       "advantages": {
         "certified": {
           "title": "Certificación Internacional",
-          "description": "Equipos certificados ASTM, TUV, CE que cumplen estándares de seguridad globales."
+          "description": "Equipos con certificados EN 1176 y CE, con informes de ensayo de ignifugación de los materiales."
         },
         "production": {
           "title": "Producción Rápida",
@@ -1368,7 +1372,7 @@
         },
         "certification": {
           "title": "Certificado Internacional",
-          "description": "Todos los equipos cumplen estándares ASTM, TUV, CE y EN."
+          "description": "Con su presupuesto entregamos los certificados EN 1176 y CE y los informes de ensayo de ignifugación de los materiales."
         }
       },
       "ageGroups": {
@@ -1541,7 +1545,7 @@
       "safety": {
         "standards": {
           "title": "Certificaciones Internacionales",
-          "description": "Todos los productos cumplen ASTM F1487, EN 1176 y TÜV para equipos comerciales."
+          "description": "Los equipos de juego blando cuentan con certificados EN 1176 y CE, con informes de ensayos de impacto e ignifugación emitidos por terceros para los materiales de acolchado."
         },
         "materials": {
           "title": "Materiales No Tóxicos",
@@ -1558,7 +1562,7 @@
       "advantages": {
         "certified": {
           "title": "Certificado en Seguridad",
-          "description": "Todos los productos cumplen estándares ASTM, EN y TÜV internacionales."
+          "description": "Certificados EN 1176 y CE, con informes de ensayo de materiales emitidos por terceros."
         },
         "fast": {
           "title": "Producción Rápida",
@@ -1646,7 +1650,7 @@
     },
     "manufacturing": {
       "title": "Fabricación de Precisión",
-      "description": "La producción comienza en nuestra instalación de 50,000 m² con certificación ISO 9001. Cada componente se fabrica usando materiales premium, maquinaria CNC avanzada y rigurosos procesos de control de calidad.",
+      "description": "La producción comienza en nuestra instalación de 50,000 m². Cada componente se fabrica usando materiales premium, maquinaria CNC avanzada y rigurosos procesos de control de calidad.",
       "feature1": "Materiales premium ecológicos",
       "feature2": "Sistemas de inspección de calidad automatizados",
       "feature3": "Actualizaciones de producción en tiempo real con fotos",
@@ -1997,7 +2001,7 @@
         },
         "q3": {
           "question": "¿Qué certificaciones de seguridad cumplen sus parques infantiles interiores?",
-          "answer": "Todos nuestros equipos de parques infantiles interiores están certificados según ASTM F1918 (EE.UU.), TUV, CE y EN 1176 (europeo). Utilizamos únicamente materiales premium, libres de plomo y no tóxicos que han pasado pruebas de seguridad rigurosas para equipos infantiles."
+          "answer": "Nuestros equipos de parques infantiles interiores cuentan con certificados EN 1176 y CE, y determinados materiales disponen de informes de ensayo de ignifugación emitidos por terceros. Entregamos copias de los informes junto con su presupuesto."
         },
         "q4": {
           "question": "¿Pueden crear parques infantiles interiores temáticos personalizados?",
@@ -2029,7 +2033,7 @@
         },
         "q3": {
           "question": "¿Qué características de seguridad están incluidas con el equipo del parque de trampolines?",
-          "answer": "La seguridad es primordial. Nuestros trampolines cuentan con cubiertas de marco acolchadas, redes de seguridad, zonas de aterrizaje absorbentes de impacto y resortes de grado comercial diseñados para uso intensivo. Todos los equipos cumplen con los estándares ASTM F2970 para parques de trampolines, certificación TUV y requisitos de seguridad internacionales."
+          "answer": "La seguridad es primordial. Nuestros trampolines cuentan con cubiertas de marco acolchadas, redes de seguridad, zonas de aterrizaje absorbentes de impacto y resortes de grado comercial diseñados para uso intensivo. Nuestros equipos de trampolines cuentan con certificados conforme a normas europeas y estadounidenses; entregamos copias junto con su presupuesto."
         },
         "q4": {
           "question": "¿Con qué frecuencia necesitan reemplazo los componentes del parque de trampolines?",
@@ -2165,20 +2169,20 @@
     "title": "Certificado Globalmente, Confiable Localmente",
     "certifications": {
       "iso": {
-        "name": "ISO 9001:2015",
-        "description": "Sistema de Gestión de Calidad"
+        "name": "CE",
+        "description": "Certificado de conformidad"
       },
       "astm": {
-        "name": "ASTM F1918",
-        "description": "Estándares de Seguridad de EE.UU."
+        "name": "Ensayos de ignifugación de materiales",
+        "description": "Informes de ensayo de terceros"
       },
       "en": {
         "name": "EN 1176 & 1177",
         "description": "Seguridad de Parques Infantiles Europeos"
       },
       "tuv": {
-        "name": "Certificado TÜV",
-        "description": "Garantía de Calidad Alemana"
+        "name": "Certificados de trampolines",
+        "description": "Normas europeas y estadounidenses"
       }
     },
     "clients": [
@@ -2210,7 +2214,7 @@
     },
     "safetyCertified": {
       "title": "Certificado de Seguridad",
-      "description": "Equipo certificado ASTM, TÜV, EN, CE"
+      "description": "Equipo certificado EN 1176 y CE"
     },
     "globalShipping": {
       "title": "Envío Global",
@@ -2253,16 +2257,104 @@
     "whatsappCTA": "Chatea por WhatsApp para respuesta más rápida"
   },
   "seo": {
-    "defaultKeywords": "fabricante de equipos de parque infantil interior, equipos de parque infantil en venta, equipos de parque comercial en venta, proveedor de equipos de parque de trampolines, parque de trampolines en venta, fabricante de parques comerciales China, estructuras de juego interior, equipos de curso ninja warrior, fabricante de equipos de juego suave, equipos de centro de entretenimiento familiar FEC, parque certificado ASTM TUV, comprar equipos de parque, equipos de parque al por mayor",
+    "accessible-indoor-playground-design-for-disabilities": {
+      "title": "Diseño de parques interiores accesibles",
+      "description": "Planifica juegos accesibles: rutas sin escalones, puntos de transferencia, actividades a nivel de suelo y opciones para distintas necesidades de acceso."
+    },
+    "after-school-program-indoor-play-equipment": {
+      "title": "Equipos de juego extraescolar",
+      "description": "Planifica equipos extraescolares: zonas por edades, rotación de actividades, visibilidad para el personal y almacenamiento en recintos compartidos."
+    },
+    "home-playroom-design-for-toddlers": {
+      "title": "Sala de juegos infantil en casa",
+      "description": "Planifica una sala para niños pequeños: mide habitación, puertas y techo, separa actividades y revisa equipos y visibilidad para los cuidadores."
+    },
+    "homeschool-coop-indoor-play-solutions": {
+      "title": "Juego interior para grupos homeschool",
+      "description": "Revisa juegos modulares para grupos homeschool: espacios compartidos, supervisión de padres, actividades por edades, montaje y almacenamiento."
+    },
+    "how-to-design-an-educational-indoor-play-area": {
+      "title": "Diseño de áreas de juego educativo",
+      "description": "Diseña un área de juego educativo: asigna un objetivo a cada zona, planifica circulación y visibilidad, y después selecciona los equipos."
+    },
+    "indoor-pe-equipment-for-schools": {
+      "title": "Equipos de educación física interior",
+      "description": "Planifica equipos de educación física escolar: estaciones de movimiento, niveles de reto, circulación supervisada, cambios de clase y almacenamiento."
+    },
+    "indoor-playground-business-plan": {
+      "title": "Plan de negocio de un parque interior",
+      "description": "Prepara un plan de negocio: revisa demanda local, equipos, adecuación del local, entradas, fiestas, personal y supuestos de operación."
+    },
+    "indoor-playground-equipment-for-early-childhood-centers": {
+      "title": "Equipos de juego para primera infancia",
+      "description": "Define equipos para primera infancia: edades, documentos de materiales, limpieza, inspecciones, alcance de garantía y piezas de recambio."
+    },
+    "indoor-playground-total-cost-of-ownership": {
+      "title": "Coste total de un parque interior",
+      "description": "Compara el coste total: compra, piezas de desgaste, pavimentos, inspecciones, renovaciones, inactividad y mantenimiento del parque."
+    },
+    "indoor-summer-camp-playground-ideas": {
+      "title": "Juegos interiores para campamentos",
+      "description": "Planifica juegos para campamentos de verano: espacios para lluvia, rotación de actividades, retos temáticos, circulación de grupos y puesta a punto."
+    },
+    "interactive-play-equipment-for-learning-centers": {
+      "title": "Juegos interactivos para aprendizaje",
+      "description": "Define juegos interactivos para centros educativos: proyección, sensores, luz ambiental, espacio, alimentación eléctrica y licencias de contenido."
+    },
+    "montessori-indoor-playground-design": {
+      "title": "Diseño de juegos interiores Montessori",
+      "description": "Planifica juegos Montessori: circulación autónoma, retos graduados, colores naturales, actividades tranquilas y requisitos de limpieza."
+    },
+    "screen-free-play-alternatives-for-kids": {
+      "title": "Juegos sin pantallas para niños",
+      "description": "Planifica juegos sin pantallas: retos físicos, actividades cooperativas, señales claras de progreso y distribución de equipos en recintos interiores."
+    },
+    "tuv-certified-playground-equipment-supplier": {
+      "title": "Verificar certificados del proveedor",
+      "description": "Revisa documentos del proveedor: alcance del certificado, modelos incluidos, referencias de ensayos, fabricante y registros de entrega del proyecto."
+    },
+    "trampolineParkFEC": {
+      "title": "Equipos de trampolines para FEC",
+      "description": "Explora equipos de trampolines para centros de entretenimiento familiar. Revisa zonas, distribución, documentos de inspección y alcance del presupuesto."
+    },
+    "officeWellness": {
+      "title": "Estructuras de juego para oficinas",
+      "description": "Explora estructuras de juego para áreas recreativas de oficinas. Revisa espacio, opciones de equipos y requisitos del proyecto con NinescapeLand."
+    },
+    "activePlayRunning": {
+      "title": "Equipos de juego activo y ninja",
+      "description": "Explora equipos de juego activo y circuitos ninja. Revisa zonas de actividad, limitaciones del recinto y diseño personalizado con NinescapeLand."
+    },
+    "maintenanceWarranty": {
+      "title": "Mantenimiento, garantía y repuestos",
+      "description": "Consulta mantenimiento, inspecciones, alcance de garantía y repuestos para parques infantiles. Confirma las condiciones de tu proyecto en la oferta."
+    },
+    "customerTestimonials": {
+      "title": "Opiniones de clientes de parques",
+      "description": "Lee opiniones sobre diseño, equipos y apoyo a proyectos de parques infantiles. Consulta referencias pertinentes para tu recinto con NinescapeLand."
+    },
+    "gamifiedAttractions": {
+      "title": "Equipos interactivos para FEC",
+      "description": "Explora escalada interactiva, juegos con proyección y atracciones con sensores para FEC. Revisa distribución, integración y requisitos del proyecto."
+    },
+    "terms": {
+      "title": "Condiciones del servicio",
+      "description": "Consulta las condiciones de uso, ofertas, pagos, entrega y garantía de NinescapeLand. Confirma las condiciones aplicables a tu proyecto."
+    },
+    "privacy": {
+      "title": "Política de privacidad",
+      "description": "Consulta cómo NinescapeLand trata los datos de contacto enviados mediante solicitudes de presupuesto, WhatsApp y el sitio web."
+    },
+    "defaultKeywords": "fabricante de equipos de parque infantil interior, equipos de parque infantil en venta, equipos de parque comercial en venta, proveedor de equipos de parque de trampolines, parque de trampolines en venta, fabricante de parques comerciales China, estructuras de juego interior, equipos de curso ninja warrior, fabricante de equipos de juego suave, equipos de centro de entretenimiento familiar FEC, parque certificado EN 1176, comprar equipos de parque, equipos de parque al por mayor",
     "home": {
       "title": "Fabricante de Parques Infantiles | NinescapeLand",
       "description": "Parques infantiles comerciales, trampolines, circuitos ninja y juego suave a medida. Envíe las medidas y solicite diseño 3D gratis y presupuesto.",
-      "keywords": "fabricante de equipos de parque infantil interior, equipos de parque infantil en venta, comprar equipos de parque, proveedor de parques comerciales, fabricante de parques de trampolines, parque de trampolines comercial en venta, proveedor de parques de trampolines, fábrica de equipos de juego interior, proveedor de cursos ninja warrior, equipos ninja en venta, fabricante de equipos de juego suave, equipos de juego suave en venta, proveedor de equipos FEC, parque certificado ASTM TUV, precio de equipos de parque, equipos de parque al por mayor"
+      "keywords": "fabricante de equipos de parque infantil interior, equipos de parque infantil en venta, comprar equipos de parque, proveedor de parques comerciales, fabricante de parques de trampolines, parque de trampolines comercial en venta, proveedor de parques de trampolines, fábrica de equipos de juego interior, proveedor de cursos ninja warrior, equipos ninja en venta, fabricante de equipos de juego suave, equipos de juego suave en venta, proveedor de equipos FEC, parque certificado EN 1176, precio de equipos de parque, equipos de parque al por mayor"
     },
     "aboutUs": {
       "title": "Sobre NinescapeLand | Fabricante de Parques Infantiles Desde 2008",
-      "description": "NinescapeLand: 15+ años fabricando parques premium. Fábrica de 50.000 m², 200+ expertos, 2.000+ proyectos en 50+ países. Certificado ISO, ASTM y TUV.",
-      "keywords": "historia de la empresa NinescapeLand, fabricante de parques infantiles interiores sobre nosotros, fábrica de equipos de parques China, empresa de parques comerciales, fabricante de parques 15 años experiencia, fábrica de parques certificada ISO"
+      "description": "NinescapeLand: 15+ años fabricando parques premium. Fábrica de 50.000 m², 200+ expertos, 2.000+ proyectos en 50+ países. Certificados EN 1176 y CE.",
+      "keywords": "historia de la empresa NinescapeLand, fabricante de parques infantiles interiores sobre nosotros, fábrica de equipos de parques China, empresa de parques comerciales, fabricante de parques 15 años experiencia, fábrica de parques certificada EN 1176"
     },
     "products": {
       "title": "Catálogo de Equipos de Juego | NinescapeLand",
@@ -2306,7 +2398,7 @@
     },
     "faq": {
       "title": "FAQ | Preguntas sobre Equipos de Parque Infantil Interior | Información de Precios, Envío y Garantía",
-      "description": "Respuestas sobre precios, producción (25-35 días), envío a 50+ países, garantía de 3 años y certificaciones ASTM/TUV.",
+      "description": "Respuestas sobre precios, producción (25-35 días), envío a 50+ países, garantía de 3 años y certificados EN 1176/CE.",
       "keywords": "FAQ de parque infantil interior, precios de equipos de parque, tiempo de envío de parques, garantía de parques, preguntas de instalación de parques, estimaciones de costo FEC, FAQ de parque de trampolines"
     },
     "blog": {
@@ -2326,7 +2418,7 @@
     },
     "customPlaygroundCost": {
       "title": "Coste parque infantil interior & diseño 3D gratis 2026",
-      "description": "Coste equipos parque infantil: 30.000–650.000 $. 6 factores de coste, renderizado 3D gratis en 10 días. Fabricante ASTM/TÜV certificado.",
+      "description": "Coste equipos parque infantil: 30.000–650.000 $. 6 factores de coste, renderizado 3D gratis en 10 días. Fabricante certificado EN 1176 y CE.",
       "keywords": "coste parque infantil interior, precio equipamiento parque, diseño 3D gratis, presupuesto parque infantil, parque infantil 2026"
     },
     "themedPlaygroundDesign": {
@@ -2335,9 +2427,9 @@
       "keywords": "parque infantil temático, diseño parque infantil, parque multinivel, parque pequeño interior, diseño 3D parque infantil"
     },
     "safetyCertifications": {
-      "title": "Equipamiento parque infantil certificado ASTM TÜV",
-      "description": "ASTM F1918 vs TÜV vs EN 1176 vs AS/NZS — comparativa completa, materiales certificados y documentos de cumplimiento. Fabricante ISO 9001.",
-      "keywords": "equipamiento parque infantil ASTM TÜV, normas seguridad parque infantil, ASTM F1918, EN 1176, TÜV parque infantil, seguridad soft play"
+      "title": "Normas de seguridad en parques: EN 1176, CE y ASTM",
+      "description": "Comparativa de normas EN 1176, CE y ASTM, con los certificados e informes de ignifugación que entregamos en cada presupuesto. Fabricante desde 2008.",
+      "keywords": "normas seguridad parque infantil, equipamiento parque infantil certificado EN 1176, equipamiento parque infantil CE, ASTM F1918, CSA Z614, seguridad soft play"
     },
     "investmentOpportunity": {
       "title": "Inversión parque infantil & guía ROI 2026",
@@ -2911,7 +3003,7 @@
       "q3": "¿Proporcionan servicios de diseño 3D?",
       "a3": "¡Sí! Ofrecemos servicios gratuitos de diseño 3D y planos CAD con revisiones ilimitadas.",
       "q4": "¿Qué certificaciones de seguridad cumplen sus productos?",
-      "a4": "ASTM F1918 (EE.UU.), EN1176 (Europa), AS4685 (Australia) y CSA Z614 (Canadá). También contamos con certificaciones TUV y SGS.",
+      "a4": "Nuestros equipos de juego cuentan con certificados EN 1176 y CE, y determinados materiales disponen de informes de ensayo de ignifugación emitidos por terceros. Entregamos copias de los informes junto con su presupuesto.",
       "q5": "¿Pueden enviar a mi país?",
       "a5": "¡Por supuesto! Enviamos a más de 80 países con entrega puerta a puerta incluida cobertura de seguro completa.",
       "q6": "¿Ofrecen servicios de instalación?",
@@ -2923,8 +3015,8 @@
   "industryPages": {
     "realEstate": {
       "seo": {
-        "title": "Soluciones de Parques Infantiles para Desarrolladores Inmobiliarios",
-        "description": "Aumente el valor de su propiedad con áreas de juego infantil premium. Espacios de juego personalizados para complejos residenciales, desarrollos de uso mixto y proyectos hoteleros. Certificación ASTM.",
+        "title": "Zonas de juego en proyectos inmobiliarios",
+        "description": "Planifica zonas de juego para proyectos residenciales y de uso mixto. Revisa distribución, requisitos del local, documentos y alcance del presupuesto.",
         "keywords": "parque infantil inmobiliario, equipos de juego residencial, amenidades de propiedad parque infantil, área de juego comercial, desarrollo de uso mixto"
       },
       "breadcrumb": "Soluciones Inmobiliarias",
@@ -2962,7 +3054,7 @@
         "features": {
           "f1": "Aumente la valoración de propiedades un 10-15% con amenidades de juego premium",
           "f2": "Diseños temáticos personalizados que complementan su visión arquitectónica",
-          "f3": "Equipos certificados ASTM y TUV que cumplen estándares internacionales de seguridad",
+          "f3": "Equipos certificados EN 1176 y CE",
           "f4": "Cree amenidades ancla que impulsen el tráfico hacia espacios comerciales"
         }
       },
@@ -3029,8 +3121,8 @@
           "label": "Satisfacción de Padres"
         },
         "s4": {
-          "value": "ISO 9001",
-          "label": "Certificación de Calidad"
+          "value": "EN 1176",
+          "label": "Equipos certificados"
         }
       },
       "section1": {
@@ -3054,7 +3146,7 @@
           "f1": "Cumplimiento con protocolos de control de infecciones hospitalarias",
           "f2": "Materiales certificados ignífugos y no tóxicos",
           "f3": "Diseños modulares para acceso fácil a limpieza profunda",
-          "f4": "Certificados ASTM F1918, EN 1176 y TUV SÜD"
+          "f4": "Certificados EN 1176 y CE"
         },
         "cta": "Solicitar Consulta Médica"
       },
@@ -3081,8 +3173,8 @@
     },
     "education": {
       "seo": {
-        "title": "Soluciones de Parques Infantiles para Escuelas y Preescolares",
-        "description": "Mejore el desarrollo físico con equipos de juego educativos. Diseños apropiados para escuelas, preescolares y guarderías. Certificación ASTM y EN 1176.",
+        "title": "Equipos de juego para escuelas",
+        "description": "Planifica zonas de juego en escuelas y preescolares. Revisa edades, equipos, visibilidad para cuidadores y documentos del proyecto.",
         "keywords": "parque infantil escolar, equipos de juego preescolar, equipos de juego educativo, parque infantil guardería, gimnasio escolar"
       },
       "breadcrumb": "Soluciones Educativas",
@@ -3318,8 +3410,8 @@
     },
     "legal": {
       "seo": {
-        "title": "Soluciones de Parques Infantiles para Bufetes de Abogados",
-        "description": "Soluciones premium de parques infantiles para lobbies de bufetes y oficinas legales. Áreas de juego seguras y profesionales que mejoran la experiencia del cliente. Certificación ASTM y TUV.",
+        "title": "Zonas de juego en despachos de abogados",
+        "description": "Planifica una zona de espera infantil en un despacho de abogados. Revisa espacio, visibilidad, equipos y requisitos de instalación.",
         "keywords": "parque infantil bufete de abogados, área de juego oficina legal, área infantil despacho jurídico, parque infantil profesional lobby"
       },
       "breadcrumb": "Soluciones Sector Legal",
@@ -3368,7 +3460,7 @@
         "content": "Entendemos que los profesionales legales exigen los más altos estándares. Cada parque infantil que construimos cumple o supera las certificaciones internacionales de seguridad.",
         "features": {
           "f1": "Paquete de documentación completo para responsabilidad y seguros",
-          "f2": "Equipos certificados ASTM F1918 y EN 1176",
+          "f2": "Equipos certificados EN 1176 y CE",
           "f3": "Materiales de grado profesional con propiedades antimicrobianas",
           "f4": "Protocolos integrales de mantenimiento e inspección"
         },
@@ -3387,7 +3479,7 @@
         "titleHighlight": "Frecuentes",
         "q1": {
           "question": "¿Qué documentación de responsabilidad proporcionan?",
-          "answer": "Proporcionamos documentación integral que incluye certificados de seguridad (ASTM, TUV, EN 1176), hojas de datos de seguridad de materiales, registros de cumplimiento de instalación y directrices de seguros recomendadas."
+          "answer": "Proporcionamos documentación integral que incluye certificados de seguridad (EN 1176, CE e informes de ensayo de ignifugación de materiales), hojas de datos de seguridad de materiales, registros de cumplimiento de instalación y directrices de seguros recomendadas."
         },
         "q2": {
           "question": "¿Cuánto espacio se necesita para un área de juego en oficina legal?",
@@ -3526,7 +3618,7 @@
         "content": "Nuestras soluciones de parques corporativos cumplen los más altos estándares de seguridad requeridos para entornos laborales. Cada instalación incluye documentación completa para cumplimiento de HR y requisitos de seguros.",
         "features": {
           "f1": "Paquete completo de documentación de cumplimiento HR",
-          "f2": "Certificaciones de seguridad compatibles con seguros (ASTM, TUV)",
+          "f2": "Certificados de seguridad compatibles con seguros (EN 1176, CE)",
           "f3": "Diseños de bajo ruido adecuados para entornos de oficina",
           "f4": "Materiales hipoalergénicos y fáciles de limpiar"
         },
@@ -3635,7 +3727,7 @@
     "manufacturing": {
       "seo": {
         "title": "Parques Infantiles para Plantas de Manufactura",
-        "description": "Soluciones de parques infantiles con seguridad primero para plantas de manufactura y fábricas. Equipos duraderos que cumplen estándares de seguridad industrial. Certificación ASTM y TUV.",
+        "description": "Soluciones de parques infantiles con seguridad primero para plantas de manufactura y fábricas. Equipos duraderos que cumplen estándares de seguridad industrial. Certificación EN 1176 y CE.",
         "keywords": "parque infantil fábrica, parque infantil planta manufactura, área de juego instalación industrial, guardería fábrica"
       },
       "breadcrumb": "Soluciones de Manufactura",
@@ -3661,8 +3753,8 @@
           "label": "Satisfacción del Trabajador"
         },
         "s4": {
-          "value": "ISO 9001",
-          "label": "Certificación de Calidad"
+          "value": "EN 1176",
+          "label": "Equipos certificados"
         }
       },
       "section1": {
@@ -3686,7 +3778,7 @@
           "f1": "Auditorías de seguridad de terceros y documentación de certificación",
           "f2": "Recomendaciones de protocolo de inspección trimestral",
           "f3": "Trazabilidad de materiales y hojas de datos de seguridad",
-          "f4": "Certificados ASTM F1918, EN 1176 e ISO 9001"
+          "f4": "Certificados EN 1176 y CE"
         },
         "cta": "Solicitar Consulta de Fábrica"
       },
@@ -3753,13 +3845,13 @@
     "finalSub": "Sólo 12 espacios privados de 45 minutos al día. Reserva ahora y te enviaremos la invitación de calendario con tu anfitrión asignado.",
     "finalCta": "Reservar mi cupo",
     "whatsappMsg": "¡Hola NinescapeLand! Quiero reservar una reunión en IAAPA Asia 2026 — Stand 2328.",
-    "metaTitle": "IAAPA Asia 2026 Hong Kong · Stand 2328 | NinescapeLand",
-    "metaDesc": "Visítanos en IAAPA Asia 2026, Hong Kong, 10-12 jun, Stand 2328. Demos en vivo de parques infantiles, trampolines y atracciones gamificadas."
+    "metaTitle": "IAAPA Asia 2026 Hong Kong · Puesto 2328",
+    "metaDesc": "Información de IAAPA Asia 2026 en Hong Kong: 10–12 de junio, puesto 2328. Equipos de parques infantiles, trampolines y FEC interactivos."
   },
   "eeat": {
     "role": "Director de Diseño Sénior · NinescapeLand",
     "updated": "Agosto de 2026",
-    "bio": "Más de 16 años (desde 2008) dirigiendo más de 2.000 proyectos comerciales de parques infantiles de interior, parques de trampolines y FEC en más de 50 países. Certificado ASTM F1918 y EN 1176.",
+    "bio": "Más de 16 años (desde 2008) dirigiendo más de 2.000 proyectos comerciales de parques infantiles de interior, parques de trampolines y FEC en más de 50 países. Equipos certificados EN 1176 y CE.",
     "story": "En nuestro último FEC de 1.200 m² en Dubái, revisé personalmente cada anclaje del foso de espuma y cada colchoneta de amortiguación dos veces antes de la entrega: ese es el margen con el que trabajan nuestros clientes B2B.",
     "storyContext": "En nuestro último proyecto de {{context}}, revisé cada anclaje del foso de espuma y cada colchoneta de amortiguación dos veces antes de la entrega: ese es el margen con el que trabajan nuestros clientes B2B.",
     "sectionLabel": "Firma y experiencia del diseñador",
@@ -3778,7 +3870,7 @@
       },
       "standards": {
         "q": "¿Qué normas de seguridad debe cumplir el equipamiento comercial?",
-        "a": "El equipamiento de uso público se fabrica conforme a ASTM F1487 (EE. UU.) y EN 1176 (Europa); los parques de trampolines siguen ASTM F2970. La espuma es CMHR ignífuga, el acero está galvanizado y con pintura en polvo, y los tejidos no contienen ftalatos. Emitimos informes TÜV y SGS por pedido."
+        "a": "El equipamiento de uso público se fabrica conforme a ASTM F1487 (EE. UU.) y EN 1176 (Europa); los parques de trampolines siguen ASTM F2970. La espuma es CMHR ignífuga, el acero está galvanizado y con pintura en polvo, y los tejidos no contienen ftalatos. Entregamos copias de los certificados e informes de ensayo junto con su presupuesto."
       },
       "space": {
         "q": "¿Cuánto espacio se necesita para un parque infantil o de trampolines?",

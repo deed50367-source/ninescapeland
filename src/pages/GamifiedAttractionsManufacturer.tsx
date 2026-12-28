@@ -67,9 +67,9 @@ const GamifiedAttractionsManufacturer = () => {
         "Gamified zones cost USD $850–$2,400 per m² installed, vs. $350–$700 for static soft-play. Operators we work with report 2.1×–2.8× per-cap spend and a 38–60% repeat-visit rate within 90 days, hitting payback in 14–22 months for a 600–1,200 m² footprint.",
     },
     {
-      question: "Do you handle CE / ASTM / TUV certification for the electronics?",
+      question: "What certification documents come with the electronics and structure?",
       answer:
-        "Yes. All controllers, LED drivers and low-voltage cabling ship with CE LVD, EMC, RoHS, FCC Part 15 and (on request) UL 60950 / IEC 62368-1 documentation. The mechanical structure carries ASTM F1918, EN 1176-1/-10/-11 and TUV certificates as standard.",
+        "Yes. All controllers, LED drivers and low-voltage cabling ship with CE LVD, EMC, RoHS, FCC Part 15 and (on request) UL 60950 / IEC 62368-1 documentation. The play structure is covered by our EN 1176 and CE certificates; copies are provided with your quotation.",
     },
     {
       question: "What's the lead time for a turnkey gamified attraction?",
@@ -113,7 +113,7 @@ const GamifiedAttractionsManufacturer = () => {
     {
       icon: Layers,
       title: "Steel + Soft + Tech",
-      desc: "We weld the frame, sew the foam padding and write the firmware in one ISO-9001 factory in Wenzhou — single point of accountability for the whole stack.",
+      desc: "We weld the frame, sew the foam padding and write the firmware in one factory in Wenzhou — single point of accountability for the whole stack.",
     },
     {
       icon: Flame,
@@ -152,8 +152,6 @@ const GamifiedAttractionsManufacturer = () => {
     <div className="min-h-screen">
       <SEOHead
         pageKey="gamifiedAttractions"
-        dynamicTitle="Gamified Attractions Manufacturer | Interactive FEC Equipment"
-        dynamicDescription="B2B manufacturer of gamified attractions: interactive climbing, projection-mapped trampolines, sensor ninja courses & AR play. ASTM, EN1176, CE certified. 120+ FEC zones shipped."
         ogType="website"
       />
       <BreadcrumbSchema items={breadcrumbItems} />
@@ -190,8 +188,8 @@ const GamifiedAttractionsManufacturer = () => {
                 Steel, soft-play and sensor logic engineered in one factory.
                 We design interactive climbing walls, projection-mapped
                 trampolines, AR slide races and timed ninja courses that turn
-                a single visit into a leaderboard habit — backed by ASTM,
-                EN&nbsp;1176, TUV and CE documentation.
+                a single visit into a leaderboard habit — backed by
+                EN&nbsp;1176 and CE documentation.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <Button size="lg" variant="hero" asChild>

@@ -36,7 +36,7 @@ export const ProductFAQSection = ({ productName }: Props) => {
     },
     {
       q: t("dynamicProduct.faq.q4", "What safety certifications do your products meet?"),
-      a: t("dynamicProduct.faq.a4", "All our products comply with international safety standards including ASTM F1918 (USA), EN1176 (Europe), AS4685 (Australia), and CSA Z614 (Canada). We also hold TUV and SGS certifications. Safety documentation is provided with every order."),
+      a: t("dynamicProduct.faq.a4", "Our play equipment holds EN 1176 and CE certificates, and selected materials have third-party flame-retardancy test reports. Report copies are provided with your quotation."),
     },
     {
       q: t("dynamicProduct.faq.q5", "Can you ship to my country?"),

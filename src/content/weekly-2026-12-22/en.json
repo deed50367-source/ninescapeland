@@ -1,0 +1,882 @@
+{
+ "preschool-playground-equipment-and-soft-play-design": {
+  "slug": "preschool-playground-equipment-and-soft-play-design",
+  "title": "Preschool Playground Equipment and Soft Play Design",
+  "metaTitle": "Preschool Playground Equipment: Ages 3–5",
+  "metaDescription": "Brief a preschool indoor play zone for ages 3–5: intended-age labels, separation from toddlers and older children, caregiver sightlines and supplier evidence.",
+  "publishedDate": "2026-08-28",
+  "kicker": "Ages 3–5 · Zone Brief · Equipment Selection",
+  "intro": "Three- to five-year-olds climb, run and slide with far more energy than toddlers, yet they are not ready for the heights, speeds and crowding of a school-age structure. This guide helps operators and buyers brief a preschool zone by intended age, separation and visibility. It replaces earlier fixed heights, staff ratios and session lengths, which need a project-specific basis.",
+  "answerQuestion": "What should an indoor play zone for 3- to 5-year-olds include?",
+  "answer": "Give preschoolers their own zone with equipment the manufacturer identifies for that age group: low climbing routes, short slides, crawl and balance activities and open floor for running. Separate it physically from toddler and school-age areas, keep caregivers able to see and reach children, and ask the supplier for the intended-age statement and installation instructions for each item. Heights and capacities depend on the selected equipment and local rules.",
+  "frameworkTitle": "Brief the Preschool Zone in Four Decisions",
+  "framework": [
+   {
+    "title": "State the intended age for each item",
+    "desc": "Ask the supplier to mark the intended user age on the drawing and on the equipment labels. A zone named “preschool” means little if individual items are designed for older children."
+   },
+   {
+    "title": "Separate by barrier, not by sign",
+    "desc": "Plan a physical boundary and a controlled opening between the preschool zone, the toddler area and faster school-age activities. Show where a caregiver enters with a younger sibling."
+   },
+   {
+    "title": "Match the activity to the energy",
+    "desc": "Four-year-olds look for climbing, sliding and running. Provide routes that can be repeated without queueing at one ladder, and leave floor space that is not filled with equipment."
+   },
+   {
+    "title": "Keep caregivers in view and in reach",
+    "desc": "Check from the seating and entry positions which parts of the zone are hidden. Decide whether adults may enter the structure and confirm that the equipment instructions allow it."
+   },
+   {
+    "title": "Agree what the supplier documents",
+    "desc": "Request the item list, intended ages, installation and inspection instructions and the scope of any test report. A material report does not certify a whole structure."
+   },
+   {
+    "title": "Leave rules and ratios to the operator",
+    "desc": "Admission ages, supervision arrangements and session lengths are operating decisions that follow local requirements and the equipment instructions. They are not fixed by a layout drawing."
+   }
+  ],
+  "equipmentTitle": "Equipment Formats to Compare",
+  "equipment": [
+   {
+    "title": "Low contained play structure",
+    "desc": "A compact enclosed frame with short climbs, crawl routes and a slide. Confirm the intended age range, entry points and how an adult reaches a child inside."
+   },
+   {
+    "title": "Floor-level soft play",
+    "desc": "Covered foam shapes, steps and ramps for free building and balance. Agree storage, inspection and which pieces may be moved by staff."
+   },
+   {
+    "title": "Slides and climbing routes",
+    "desc": "Compare exit space, landing surface and whether two children can use the route without waiting at a single ladder."
+   },
+   {
+    "title": "Role-play and quiet corners",
+    "desc": "Small-world and pretend-play items give a calmer option beside active equipment. Include prop storage and daily reset in the brief."
+   }
+  ],
+  "columns": [
+   "Zone",
+   "Typical users",
+   "What to brief",
+   "Do not assume"
+  ],
+  "rows": [
+   [
+    "Toddler area",
+    "Crawlers and early walkers with a caregiver",
+    "Floor-level items, caregiver access, separate entry",
+    "Preschoolers can share it at busy times"
+   ],
+   [
+    "Preschool zone",
+    "Children around 3–5",
+    "Low climbs, short slides, repeatable routes, clear sightlines",
+    "A “kids” label proves suitability for this age"
+   ],
+   [
+    "School-age structure",
+    "Older, faster children",
+    "Separate entry and circulation",
+    "Younger siblings can follow safely"
+   ],
+   [
+    "Shared family space",
+    "Mixed ages with adults",
+    "Seating position, visibility and walking routes",
+    "Seating placement has no effect on supervision"
+   ]
+  ],
+  "tableTitle": "Preschool Zone Compared with Neighbouring Age Zones",
+  "tableNote": "Age bands are planning labels. Use the intended-age statement for each selected item and local requirements; no universal platform height, capacity or staff ratio is stated here.",
+  "faq": [
+   {
+    "title": "Is an indoor playground suitable for a 4-year-old?",
+    "desc": "Usually yes, where the venue offers equipment intended for that age and keeps it separate from faster, older play. Check the posted age guidance for each zone rather than the venue name."
+   },
+   {
+    "title": "What height should preschool equipment be?",
+    "desc": "There is no single figure that fits every product. Ask the supplier for the intended age range and installation instructions of the chosen structure and confirm local requirements before approving a drawing."
+   },
+   {
+    "title": "Can 2-year-olds and 5-year-olds share one zone?",
+    "desc": "Mixed use is an operating decision. If the venue allows it, the layout should still give the youngest children a protected floor-level area and a way for caregivers to stay close."
+   },
+   {
+    "title": "Do preschool zones need different flooring?",
+    "desc": "Surfacing depends on the activity and the complete floor build-up, not on the age label alone. Review it with the equipment drawing and the flooring specification."
+   },
+   {
+    "title": "What should we send for a preschool zone quotation?",
+    "desc": "A measured plan with ceiling height, the ages you will admit, expected group sizes, whether adults enter the equipment and the country of installation."
+   }
+  ],
+  "imageAlt": "Illustrative 3D soft play equipment concept for a preschool-age zone",
+  "captions": [
+   "Soft play format reference; intended ages must be confirmed item by item.",
+   "Contained structure reference; check entries and adult access on the drawing.",
+   "Detail reference only; not an age-approved layout."
+  ],
+  "parents": [
+   {
+    "slug": "toddler-soft-play-area-design",
+    "label": "Toddler Soft Play Area Design"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Soft Play Equipment"
+   },
+   {
+    "slug": "gross-motor-play-equipment-for-preschoolers",
+    "label": "Gross Motor Play for Preschoolers"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Public Playground Safety Handbook",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Voluntary US guidance for public playground equipment that groups users as toddlers, preschool-age and school-age. It states that soft contained play equipment is outside its scope; used here as an age-grouping reference only."
+   },
+   {
+    "label": "ASTM F1918: soft contained play equipment",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Public scope page of a US standard for soft contained play equipment. Cited to show which standard a buyer may ask about; it is not a certificate held for any product on this page."
+   },
+   {
+    "label": "2010 ADA Standards for Accessible Design",
+    "publisher": "U.S. Department of Justice",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "US accessibility requirements, including play areas. Other countries apply different rules; confirm locally."
+   }
+  ],
+  "checklistTitle": "Preschool Zone Brief Before Quotation",
+  "checklist": [
+   "Ages admitted to the zone and how siblings of other ages are handled.",
+   "Measured plan, ceiling height and position of seating and entry.",
+   "Whether adults may enter the equipment.",
+   "Documents required: item list, intended ages, instructions and report scope."
+  ],
+  "ui": {
+   "home": "Home",
+   "products": "Products",
+   "design": "Request a 3D Design Discussion",
+   "whatsapp": "Chat on WhatsApp",
+   "compare": "Compare Options",
+   "gallery": "Design References",
+   "relatedTitle": "Related Planning Guides",
+   "faqTitle": "Buyer Questions",
+   "sourcesTitle": "Sources & Scope",
+   "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement and operating recommendations below are planning guidance; obtain a project-specific review.",
+   "updated": "Updated December 22, 2026",
+   "author": "NinescapeLand · Commercial Play Planning",
+   "imageNote": "Existing 3D concept renders illustrate equipment formats, not completed projects, age-approved layouts or certified designs.",
+   "inquiryIntro": "Send your site drawings, country, intended ages and operating format for a project-specific discussion."
+  }
+ },
+ "safe-indoor-play-areas-for-6-year-olds": {
+  "slug": "safe-indoor-play-areas-for-6-year-olds",
+  "title": "Safe Indoor Play Areas for 6 Year Olds",
+  "metaTitle": "Indoor Play Areas for 6 Year Olds",
+  "metaDescription": "Plan an indoor play zone for ages 5–8: active challenge, separate entry from younger zones, circulation and the evidence to request per attraction.",
+  "publishedDate": "2026-08-28",
+  "kicker": "Ages 5–8 · Active Challenge · Zone Separation",
+  "intro": "Children of five to eight want speed, height and competition, and they lose interest quickly in equipment built for preschoolers. This guide helps operators brief a school-age active zone and decide which attractions belong in it. Earlier fall-height, gap and aisle figures have been removed: those values come from the applicable standard and the selected product, not from a general guide.",
+  "answerQuestion": "How do you plan an indoor play area for 6-year-olds?",
+  "answer": "Offer real physical challenge in a zone of its own: a multi-level contained structure, climbing and obstacle elements and, where the site allows, trampoline or ninja activities assessed under their own standards. Give the zone a separate entry from toddler and preschool areas, plan one-direction routes and clear slide exits, and request the intended-age statement and applicable evidence for each attraction.",
+  "frameworkTitle": "Plan the School-Age Active Zone",
+  "framework": [
+   {
+    "title": "Choose challenge that can be repeated",
+    "desc": "Climbing routes, obstacle runs and slides hold this age group when there is more than one way through. Ask how many children can move through a route without waiting at one point."
+   },
+   {
+    "title": "Separate from younger children",
+    "desc": "Different running speeds in one space cause collisions. Use a physical boundary and a separate entry so younger siblings do not follow older ones into the structure."
+   },
+   {
+    "title": "Treat each attraction type separately",
+    "desc": "Contained play, trampolines and ninja obstacles are assessed under different standards and instructions. Request evidence for the attraction supplied, not one general statement for the whole venue."
+   },
+   {
+    "title": "Design the circulation",
+    "desc": "Mark entries, one-direction routes, slide exits and waiting space on the drawing. Keep exits clear of walkways and seating."
+   },
+   {
+    "title": "Plan for groups",
+    "desc": "School-age visitors often arrive as a party or class. Brief where a group gathers, stores belongings and re-enters the zone."
+   },
+   {
+    "title": "Keep dimensions tied to the product",
+    "desc": "Fall protection, openings and clearances are defined by the applicable standard and the manufacturer’s drawing. Do not accept figures copied from another product or country."
+   }
+  ],
+  "equipmentTitle": "Attractions for Ages 5–8",
+  "equipment": [
+   {
+    "title": "Multi-level contained structure",
+    "desc": "Decks, net climbs, tunnels and slides inside an enclosed frame. Confirm intended ages, staff access routes and inspection points."
+   },
+   {
+    "title": "Ninja and obstacle elements",
+    "desc": "Balance, hanging and climbing challenges scaled for children. Review landing surfaces, spacing and supervision with the supplier’s instructions."
+   },
+   {
+    "title": "Trampoline area",
+    "desc": "Where included, plan it as a separate court with its own rules, padding and applicable evidence rather than as part of the play structure."
+   },
+   {
+    "title": "Interactive and target games",
+    "desc": "Timed or scoring activities add competition without extra height. Check power, maintenance access and noise for neighbouring zones."
+   }
+  ],
+  "columns": [
+   "Attraction",
+   "Why it suits ages 5–8",
+   "Evidence to request",
+   "Do not assume"
+  ],
+  "rows": [
+   [
+    "Contained play structure",
+    "Height, routes and slides in one enclosed frame",
+    "Intended ages, drawing and instructions",
+    "Toddler-zone dimensions apply"
+   ],
+   [
+    "Ninja obstacles",
+    "Short, repeatable physical challenge",
+    "Product instructions and surfacing details",
+    "Adult-course spacing suits children"
+   ],
+   [
+    "Trampoline court",
+    "High energy use in a defined area",
+    "Scope of the applicable trampoline standard",
+    "A play-structure report covers it"
+   ],
+   [
+    "Interactive games",
+    "Competition and turn-taking",
+    "Electrical and maintenance information",
+    "No supervision is needed"
+   ]
+  ],
+  "tableTitle": "School-Age Attractions and the Evidence Each Needs",
+  "tableNote": "No universal fall height, opening size or aisle width is stated. Confirm the applicable standard, the manufacturer’s drawing and local requirements for the actual project.",
+  "faq": [
+   {
+    "title": "Is a 6-year-old too old for soft play?",
+    "desc": "Not necessarily. Many contained structures are intended for a wide age range, but six-year-olds usually want more height and challenge than a toddler zone provides. Check the intended ages posted for each area."
+   },
+   {
+    "title": "Should 6-year-olds and toddlers use the same structure?",
+    "desc": "Separate zones are the clearer arrangement. Where ages mix, the operator sets the rule and the layout should still protect a floor-level area for the youngest children."
+   },
+   {
+    "title": "Which equipment burns the most energy for this age?",
+    "desc": "Activities that combine climbing, running and repetition, such as multi-level structures, obstacle runs and trampolines. Suitability depends on the product’s intended age and the venue’s rules."
+   },
+   {
+    "title": "Do ninja courses and trampolines follow the same rules as soft play?",
+    "desc": "No. They are different attraction types with their own standards, instructions and operating rules. Ask for documents that match each one."
+   },
+   {
+    "title": "What should we send for a quotation?",
+    "desc": "A measured plan with clear height, the age groups you admit, expected peak and group use, the attraction types you want and the country of installation."
+   }
+  ],
+  "imageAlt": "Illustrative 3D indoor play structure and obstacle concept for school-age children",
+  "captions": [
+   "Contained structure reference; confirm intended ages on the drawing.",
+   "Obstacle course reference; spacing and surfacing follow the product instructions.",
+   "Detail reference only; not a verified school-age layout."
+  ],
+  "parents": [
+   {
+    "slug": "products/indoor-playground",
+    "label": "Indoor Playground Equipment"
+   },
+   {
+    "slug": "products/ninja-course",
+    "label": "Ninja Course Equipment"
+   },
+   {
+    "slug": "preschool-playground-equipment-and-soft-play-design",
+    "label": "Preschool Zone Design"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Public Playground Safety Handbook",
+    "publisher": "U.S. Consumer Product Safety Commission",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Voluntary US guidance for public playground equipment that groups users as toddlers, preschool-age and school-age. It states that soft contained play equipment is outside its scope; used here as an age-grouping reference only."
+   },
+   {
+    "label": "ASTM F1918: soft contained play equipment",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Public scope page of a US standard for soft contained play equipment. Cited to show which standard a buyer may ask about; it is not a certificate held for any product on this page."
+   },
+   {
+    "label": "ASTM F2970: trampoline courts",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f2970-22.html",
+    "note": "Public scope page of a US standard for trampoline courts. Listed to show that trampoline areas are assessed separately from contained play structures; not a certificate."
+   }
+  ],
+  "checklistTitle": "Active Zone Brief Before Quotation",
+  "checklist": [
+   "Age groups admitted and how the zone is separated from younger areas.",
+   "Measured plan with clear height, columns and exits.",
+   "Attraction types wanted and expected group or party use.",
+   "Documents required for each attraction type."
+  ],
+  "ui": {
+   "home": "Home",
+   "products": "Products",
+   "design": "Request a 3D Design Discussion",
+   "whatsapp": "Chat on WhatsApp",
+   "compare": "Compare Options",
+   "gallery": "Design References",
+   "relatedTitle": "Related Planning Guides",
+   "faqTitle": "Buyer Questions",
+   "sourcesTitle": "Sources & Scope",
+   "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement and operating recommendations below are planning guidance; obtain a project-specific review.",
+   "updated": "Updated December 22, 2026",
+   "author": "NinescapeLand · Commercial Play Planning",
+   "imageNote": "Existing 3D concept renders illustrate equipment formats, not completed projects, age-approved layouts or certified designs.",
+   "inquiryIntro": "Send your site drawings, country, intended ages and operating format for a project-specific discussion."
+  }
+ },
+ "soft-play-equipment-shopping-mall-solutions": {
+  "slug": "soft-play-equipment-shopping-mall-solutions",
+  "title": "Soft Play Equipment for Shopping Malls",
+  "metaTitle": "Mall Indoor Playground & Soft Play Areas",
+  "metaDescription": "Plan a shopping mall play area: free amenity or ticketed unit, landlord and code review, queue and stroller space, cleaning access and equipment scope.",
+  "publishedDate": "2026-07-16",
+  "kicker": "Shopping Malls · Tenant Units · Common-Area Play",
+  "intro": "A mall play area works inside someone else’s building: the landlord, the fire strategy and the opening hours shape the equipment more than the theme does. This guide helps mall owners and tenants scope a soft play area by operating model and approval route. Earlier footfall, payback and installation-time figures have been removed because they were not supported by project evidence.",
+  "answerQuestion": "How do you plan an indoor play area in a shopping mall?",
+  "answer": "Decide first whether it is a free common-area amenity or a ticketed tenant unit, because that sets supervision, access control and cleaning. Then confirm the landlord’s fit-out rules and the local building and fire review for a play structure in that location, plan queue, stroller and seating space outside the walkway, and brief equipment that can be inspected and cleaned within mall operating hours.",
+  "frameworkTitle": "Scope the Mall Play Area",
+  "framework": [
+   {
+    "title": "Pick the operating model",
+    "desc": "A free amenity, a ticketed unit and a play corner inside a restaurant or café have different staffing, access and liability arrangements. State the model before requesting a design."
+   },
+   {
+    "title": "Start the approval route early",
+    "desc": "Ask the landlord for fit-out rules, delivery hours and structural and services limits. Building and fire requirements for play structures vary by jurisdiction and location within the mall; the local authority decides."
+   },
+   {
+    "title": "Keep the walkway clear",
+    "desc": "Plan queueing, stroller parking, shoe storage and caregiver seating inside the unit or an agreed area, not in the mall circulation route."
+   },
+   {
+    "title": "Design for mixed, short visits",
+    "desc": "Mall visitors arrive in mixed ages and stay for varying periods. Provide a protected area for younger children and visible boundaries caregivers can understand at a glance."
+   },
+   {
+    "title": "Plan cleaning and inspection access",
+    "desc": "Agree when cleaning, inspection and repairs can take place, where equipment and products are stored and how closed items are marked."
+   },
+   {
+    "title": "Separate equipment supply from fit-out",
+    "desc": "List which items the manufacturer supplies and installs and which belong to local contractors: flooring substrate, power, sprinklers, signage and shopfront."
+   }
+  ],
+  "equipmentTitle": "Equipment Formats for Mall Locations",
+  "equipment": [
+   {
+    "title": "Open soft play island",
+    "desc": "Low, floor-level covered foam elements for a common area. Review edges, boundaries and how the area is closed for cleaning."
+   },
+   {
+    "title": "Contained structure in a tenant unit",
+    "desc": "A multi-level frame behind controlled entry. Confirm ceiling services, sprinkler coverage and exits with the project team."
+   },
+   {
+    "title": "Toddler corner",
+    "desc": "A separated floor-level area with caregiver seating at its edge and its own entry."
+   },
+   {
+    "title": "Play corner for food tenants",
+    "desc": "A compact area beside dining. Check food and drink rules, cleaning responsibility and sightlines from tables."
+   }
+  ],
+  "columns": [
+   "Model",
+   "Access",
+   "Who supervises",
+   "Layout priority"
+  ],
+  "rows": [
+   [
+    "Free common-area amenity",
+    "Open during mall hours",
+    "Caregivers; mall sets rules and inspection",
+    "Low equipment, clear boundaries, walkway protection"
+   ],
+   [
+    "Ticketed tenant unit",
+    "Controlled entry",
+    "Operator staff and caregivers under venue rules",
+    "Check-in, storage, age zones and exits"
+   ],
+   [
+    "Food-tenant play corner",
+    "Customers of the tenant",
+    "Caregivers at tables; tenant inspects",
+    "Sightlines and separation from service routes"
+   ],
+   [
+    "Temporary or seasonal setup",
+    "Event-based",
+    "Organiser, as agreed with the mall",
+    "Movable items, storage and repeat inspection"
+   ]
+  ],
+  "tableTitle": "Mall Play Area Operating Models",
+  "tableNote": "Planning guidance only. No footfall, dwell-time, revenue or payback effect is stated; approvals, capacity and dimensions require project-specific review.",
+  "faq": [
+   {
+    "title": "Does a mall play area increase footfall?",
+    "desc": "It can support a family-oriented offer, but no increase is guaranteed. Assess it with the mall’s own visitor data, operating costs and tenant mix rather than a general percentage."
+   },
+   {
+    "title": "Do play structures in malls need building approval?",
+    "desc": "Often yes. Many jurisdictions regulate play structures inside buildings and mall common areas, and the landlord has its own rules. Confirm with the local authority and the mall’s technical team before ordering."
+   },
+   {
+    "title": "Should a mall play area be free or ticketed?",
+    "desc": "That depends on who operates it and what it is for. Free amenities need simple, low equipment and a clear inspection routine; ticketed units need entry control, staff and more activity."
+   },
+   {
+    "title": "How long does installation take?",
+    "desc": "It depends on equipment size, delivery access and the permitted working hours. Ask for a schedule based on the confirmed drawing and the landlord’s fit-out rules."
+   },
+   {
+    "title": "What should we send for a quotation?",
+    "desc": "The lease plan with dimensions and clear height, landlord fit-out guidelines, the operating model, the ages you will admit and the country of installation."
+   }
+  ],
+  "imageAlt": "Illustrative 3D concept of a soft play area in a retail unit",
+  "captions": [
+   "Concept visualisation of a retail unit; not a completed mall project.",
+   "Soft play format reference; boundaries and entries depend on the lease plan.",
+   "Contained structure reference; ceiling services must be checked on site."
+  ],
+  "parents": [
+   {
+    "slug": "vacant-mall-unit-indoor-playground-conversion",
+    "label": "Vacant Mall Unit Conversion"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Soft Play Equipment"
+   },
+   {
+    "slug": "safe-indoor-playground-equipment-for-small-spaces",
+    "label": "Equipment for Small Spaces"
+   }
+  ],
+  "sources": [
+   {
+    "label": "2021 International Building Code, Chapter 4 (Sections 402 and 424)",
+    "publisher": "International Code Council",
+    "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+    "note": "Model code text for covered mall buildings and for children's play structures inside buildings. It applies only where and as adopted; the local authority decides."
+   },
+   {
+    "label": "2010 ADA Standards for Accessible Design",
+    "publisher": "U.S. Department of Justice",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "US accessibility requirements, including play areas. Other countries apply different rules; confirm locally."
+   },
+   {
+    "label": "Indoor Play Area Maintenance and Sanitation",
+    "publisher": "Minnesota Department of Health",
+    "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+    "note": "Maintenance and sanitation guidance from one US state for indoor play areas at food establishments; not a universal rule."
+   }
+  ],
+  "checklistTitle": "Mall Play Area Brief Before Quotation",
+  "checklist": [
+   "Operating model: free amenity, ticketed unit or food-tenant corner.",
+   "Lease plan, clear height and landlord fit-out and delivery rules.",
+   "Status of the local building and fire review.",
+   "Split between equipment supply and local fit-out work."
+  ],
+  "ui": {
+   "home": "Home",
+   "products": "Products",
+   "design": "Request a 3D Design Discussion",
+   "whatsapp": "Chat on WhatsApp",
+   "compare": "Compare Options",
+   "gallery": "Design References",
+   "relatedTitle": "Related Planning Guides",
+   "faqTitle": "Buyer Questions",
+   "sourcesTitle": "Sources & Scope",
+   "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement and operating recommendations below are planning guidance; obtain a project-specific review.",
+   "updated": "Updated December 22, 2026",
+   "author": "NinescapeLand · Commercial Play Planning",
+   "imageNote": "Existing 3D concept renders illustrate equipment formats, not completed projects, age-approved layouts or certified designs.",
+   "inquiryIntro": "Send your site drawings, country, intended ages and operating format for a project-specific discussion."
+  }
+ },
+ "hotel-resort-indoor-play-amenity-design": {
+  "slug": "hotel-resort-indoor-play-amenity-design",
+  "title": "Hotel & Resort Indoor Play Amenities",
+  "metaTitle": "Hotel Play Area & Resort Kids Club Design",
+  "metaDescription": "Plan a hotel play area or resort kids club: who supervises, guest access, age zones for short stays, room reset between sessions and equipment scope.",
+  "publishedDate": "2026-10-30",
+  "kicker": "Hotels · Resorts · Kids Clubs · Guest Access",
+  "intro": "Hotel guests use a play room differently from visitors to a ticketed playground: stays are short, ages change every week and the same room may host a breakfast overflow or an evening event. This update adds the brief for a staffed kids club versus an unstaffed play room, bad-weather peaks and room reset. It still makes no occupancy or revenue promise.",
+  "answerQuestion": "What does a hotel or resort need to plan for an indoor play area?",
+  "answer": "Decide whether the space is an unstaffed play room used with caregivers or a staffed kids club, because childcare rules, access control and equipment differ. Then set guest access, zones for the ages the property actually receives, cleaning and reset between sessions and acoustic separation from guestrooms. Local childcare, building and fire requirements must be confirmed for the property.",
+  "frameworkTitle": "Start with the Operating Model",
+  "framework": [
+   {
+    "title": "Name who supervises",
+    "desc": "State whether caregivers stay with children or staff take charge. Staffed programmes may fall under childcare rules; review them with local advisers."
+   },
+   {
+    "title": "Set guest access",
+    "desc": "Decide how registered guests, day visitors and event groups enter, and how the room is closed outside staffed or permitted hours."
+   },
+   {
+    "title": "Plan for the ages you receive",
+    "desc": "Family mix changes by season. Provide a protected floor-level area and a separate active area rather than one structure for all ages."
+   },
+   {
+    "title": "Prepare for bad-weather peaks",
+    "desc": "Rainy or very hot days concentrate use. Brief how many children the selected equipment is intended for and how waiting is handled."
+   },
+   {
+    "title": "Design the reset",
+    "desc": "Agree cleaning, inspection and storage between sessions and before the room changes use, with housekeeping involved from the start."
+   },
+   {
+    "title": "Protect quiet neighbours",
+    "desc": "Identify guestrooms, spa and meeting rooms beside or below the space and take acoustic advice. Soft equipment is not an acoustic treatment."
+   }
+  ],
+  "equipmentTitle": "Equipment and Hospitality Interfaces",
+  "equipment": [
+   {
+    "title": "Compact contained play",
+    "desc": "A visible structure where ceiling height, services and exits allow. Confirm intended ages and adult access."
+   },
+   {
+    "title": "Floor-level younger-child zone",
+    "desc": "Separated soft play with caregiver seating at its edge; specify intended ages item by item."
+   },
+   {
+    "title": "Activity and role-play corners",
+    "desc": "Quieter options that suit staffed sessions and mixed ages. Include prop storage and daily reset."
+   },
+   {
+    "title": "Movable items",
+    "desc": "Use only where the instructions allow relocation, and record inspection after each move."
+   }
+  ],
+  "columns": [
+   "Operating model",
+   "Access",
+   "Staffing question",
+   "Layout priority"
+  ],
+  "rows": [
+   [
+    "Unstaffed play room",
+    "Registered guests with posted rules",
+    "Who checks access and condition, and when?",
+    "Caregiver seating, visibility, simple equipment"
+   ],
+   [
+    "Staffed kids club",
+    "Booked and signed in",
+    "Which childcare rules and ratios apply locally?",
+    "Check-in, pickup, toilets and staff sightlines"
+   ],
+   [
+    "Hotel and day guests",
+    "Separate entitlement",
+    "How are visitor numbers managed?",
+    "Controlled entry and waiting space"
+   ],
+   [
+    "Flexible seasonal room",
+    "By programme",
+    "Who inspects after each reconfiguration?",
+    "Storage and repeatable setup"
+   ]
+  ],
+  "tableTitle": "Hotel Play Amenity Operating Models",
+  "tableNote": "Planning guidance only. Final dimensions, capacity, approvals and product suitability require project-specific review; no occupancy or revenue effect is stated.",
+  "faq": [
+   {
+    "title": "Can a hotel play area operate without childcare staff?",
+    "desc": "That depends on the operating model and local rules. Do not describe it as supervised childcare unless staffing and approvals support that claim."
+   },
+   {
+    "title": "What is the difference between a kids club and a play room?",
+    "desc": "A play room is normally used by children with their caregivers present. A kids club takes charge of children for a session, which usually brings registration, staffing and childcare requirements."
+   },
+   {
+    "title": "Will an indoor play amenity raise room occupancy?",
+    "desc": "It may support a family-focused offer, but no increase is guaranteed. Evaluate guest feedback, operating costs and local demand."
+   },
+   {
+    "title": "How do we reduce noise for nearby rooms?",
+    "desc": "Review the room location, floor and wall construction, doors and services with an acoustic professional. Padded equipment alone is not an acoustic specification."
+   },
+   {
+    "title": "What should we send for a quotation?",
+    "desc": "The room plan with clear height, the operating model, the guest ages you expect, neighbouring room uses and the country of installation."
+   }
+  ],
+  "imageAlt": "Illustrative 3D concept of an indoor play amenity for a hotel",
+  "captions": [
+   "Concept visualisation; not a completed hotel project.",
+   "Soft play format reference; intended ages must be confirmed item by item.",
+   "Detail reference only; review access and storage on the room plan."
+  ],
+  "parents": [
+   {
+    "slug": "products/indoor-playground",
+    "label": "Indoor Playground Equipment"
+   },
+   {
+    "slug": "toddler-soft-play-area-design",
+    "label": "Toddler Soft Play Area Design"
+   },
+   {
+    "slug": "inclusive-play-center-design-for-children",
+    "label": "Inclusive Play Center Design"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918: soft contained play equipment",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Public scope page of a US standard for soft contained play equipment. Cited to show which standard a buyer may ask about; it is not a certificate held for any product on this page."
+   },
+   {
+    "label": "2010 ADA Standards for Accessible Design",
+    "publisher": "U.S. Department of Justice",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "US accessibility requirements, including play areas. Other countries apply different rules; confirm locally."
+   },
+   {
+    "label": "Indoor Play Area Maintenance and Sanitation",
+    "publisher": "Minnesota Department of Health",
+    "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+    "note": "Maintenance and sanitation guidance from one US state for indoor play areas at food establishments; not a universal rule."
+   }
+  ],
+  "checklistTitle": "Hotel Play Amenity Brief Before Quotation",
+  "checklist": [
+   "Operating model and who supervises.",
+   "Room plan, clear height and neighbouring room uses.",
+   "Guest ages expected and peak-use scenario.",
+   "Cleaning, storage and reset responsibilities."
+  ],
+  "ui": {
+   "home": "Home",
+   "products": "Products",
+   "design": "Request a 3D Design Discussion",
+   "whatsapp": "Chat on WhatsApp",
+   "compare": "Compare Options",
+   "gallery": "Design References",
+   "relatedTitle": "Related Planning Guides",
+   "faqTitle": "Buyer Questions",
+   "sourcesTitle": "Sources & Scope",
+   "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement and operating recommendations below are planning guidance; obtain a project-specific review.",
+   "updated": "Updated December 22, 2026",
+   "author": "NinescapeLand · Commercial Play Planning",
+   "imageNote": "Existing 3D concept renders illustrate equipment formats, not completed projects, age-approved layouts or certified designs.",
+   "inquiryIntro": "Send your site drawings, country, intended ages and operating format for a project-specific discussion."
+  }
+ },
+ "inclusive-play-center-design-for-children": {
+  "slug": "inclusive-play-center-design-for-children",
+  "title": "Inclusive Play Center Design for Children",
+  "metaTitle": "Inclusive & Sensory-Friendly Play Design",
+  "metaDescription": "Design an inclusive, sensory-friendly indoor play center: accessible routes and entries, a quiet room, lighting and sound control and equipment choices.",
+  "publishedDate": "2026-08-28",
+  "kicker": "Inclusive Layouts · Sensory-Friendly Features · Access",
+  "intro": "Families of children with sensory or mobility needs ask two things of an indoor play center: can my child get in and join, and is there somewhere calm to recover. This guide helps operators brief routes, entries, a quiet room and adjustable lighting and sound. Earlier aisle widths, pocket counts and percentages have been removed; accessibility dimensions come from the rules that apply locally.",
+  "answerQuestion": "What makes an indoor play center inclusive and sensory-friendly?",
+  "answer": "Plan accessible routes to and into the play equipment, offer more than one way to take part in each activity, and provide a quiet room away from the loudest zones. Make lighting and sound adjustable so the operator can run lower-stimulation sessions. Accessibility requirements differ by country, so confirm them with the project team; equipment cannot make a venue suitable for every child, and it is not therapy.",
+  "frameworkTitle": "Brief Inclusion at Layout Stage",
+  "framework": [
+   {
+    "title": "Map the route in",
+    "desc": "Show the accessible route from the entrance to reception, toilets, seating and the play zones. Check thresholds, gates and surface changes on the drawing."
+   },
+   {
+    "title": "Plan entries to the equipment",
+    "desc": "Ask which entry points to a contained structure sit on an accessible route and how a caregiver accompanies a child inside. Requirements depend on the applicable rules."
+   },
+   {
+    "title": "Offer more than one way to join",
+    "desc": "Place ground-level activities, wide or side-by-side elements and easier routes next to the main challenge so a group stays together."
+   },
+   {
+    "title": "Provide a quiet room",
+    "desc": "Locate an enclosed, calm space away from speakers, party rooms and slide exits, visible to caregivers and simple to clean."
+   },
+   {
+    "title": "Make light and sound adjustable",
+    "desc": "Specify dimmable lighting, switchable effects and music zones so sessions with lower stimulation are possible. This is building and equipment coordination, not an add-on."
+   },
+   {
+    "title": "Tell families what to expect",
+    "desc": "Operators can publish a map, photos of each zone and the times of quieter sessions. The layout should make that description accurate."
+   }
+  ],
+  "equipmentTitle": "Equipment Choices That Support Inclusion",
+  "equipment": [
+   {
+    "title": "Ground-level play components",
+    "desc": "Panels, role-play and soft elements reachable without climbing. Review reach, approach space and height with the applicable accessibility rules."
+   },
+   {
+    "title": "Wide and side-by-side elements",
+    "desc": "Slides and routes that two children, or a child and a caregiver, can use together where the product allows."
+   },
+   {
+    "title": "Quiet room furnishing",
+    "desc": "Soft seating, low lighting and a few calm activities. Avoid crowding the room with equipment."
+   },
+   {
+    "title": "Sensory panels and lighting",
+    "desc": "Tactile, visual and sound elements with controls staff can switch off. Confirm power, maintenance and cleaning."
+   }
+  ],
+  "columns": [
+   "Need",
+   "Layout response",
+   "Equipment response",
+   "Operator decision"
+  ],
+  "rows": [
+   [
+    "Mobility access",
+    "Accessible route to and into zones",
+    "Entries on the route, ground-level components",
+    "Assistance and caregiver entry rules"
+   ],
+   [
+    "Noise sensitivity",
+    "Quiet room away from loud zones",
+    "Switchable sound effects",
+    "Quieter session times"
+   ],
+   [
+    "Visual sensitivity",
+    "Zones with calmer lighting",
+    "Dimmable and switchable lighting effects",
+    "Lighting settings per session"
+   ],
+   [
+    "Staying with the group",
+    "Easier routes beside the main challenge",
+    "Side-by-side and wide elements",
+    "Group and party arrangements"
+   ]
+  ],
+  "tableTitle": "Inclusive Design Needs and Responses",
+  "tableNote": "No universal aisle width, quiet-room size or proportion of accessible components is stated. Confirm the accessibility rules that apply to the project and the instructions for the selected equipment.",
+  "faq": [
+   {
+    "title": "What is a sensory-friendly indoor playground?",
+    "desc": "A venue or session with reduced noise, calmer lighting and fewer visitors, plus a quiet space to step away. The layout and building systems need to make those adjustments possible."
+   },
+   {
+    "title": "Does an indoor play center need a quiet room?",
+    "desc": "It is not required everywhere, but families often look for one. Check local requirements and decide during layout, because a calm location is hard to add later."
+   },
+   {
+    "title": "Do soft play structures have to be wheelchair accessible?",
+    "desc": "Accessibility rules for play areas differ by country. In the United States, for example, the ADA Standards address accessible routes and entry points for soft contained play structures. Confirm what applies locally."
+   },
+   {
+    "title": "Is sensory equipment a form of therapy?",
+    "desc": "No. Play equipment can offer sensory experiences, but it is not a medical or therapeutic device. Families and professionals decide what suits an individual child."
+   },
+   {
+    "title": "What should we send for an inclusive layout review?",
+    "desc": "The measured plan, entrance and toilet positions, the age groups you admit, any accessibility requirements already identified and the country of installation."
+   }
+  ],
+  "imageAlt": "Illustrative 3D indoor play hall concept used to discuss inclusive layout",
+  "captions": [
+   "Hall concept reference; accessible routes are not shown or verified.",
+   "Soft play format reference; entries must be reviewed against local rules.",
+   "Detail reference only; not a certified accessible design."
+  ],
+  "parents": [
+   {
+    "slug": "accessible-indoor-playground-design-for-disabilities",
+    "label": "Accessible Indoor Playground Design"
+   },
+   {
+    "slug": "sensory-inclusive-play-equipment",
+    "label": "Sensory-Inclusive Play Equipment"
+   },
+   {
+    "slug": "products/indoor-playground",
+    "label": "Indoor Playground Equipment"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Guide to the ADA Standards, Chapter 10: Play Areas",
+    "publisher": "U.S. Access Board",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "US explanatory guide covering accessible routes, play components and entry points to soft contained play structures. Not a design approval."
+   },
+   {
+    "label": "2010 ADA Standards for Accessible Design",
+    "publisher": "U.S. Department of Justice",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "US accessibility requirements, including play areas. Other countries apply different rules; confirm locally."
+   },
+   {
+    "label": "ASTM F1918: soft contained play equipment",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Public scope page of a US standard for soft contained play equipment. Cited to show which standard a buyer may ask about; it is not a certificate held for any product on this page."
+   }
+  ],
+  "checklistTitle": "Inclusive Layout Brief Before Quotation",
+  "checklist": [
+   "Measured plan with entrance, toilets and level changes.",
+   "Accessibility rules identified for the project location.",
+   "Quiet-room position and neighbouring uses.",
+   "Lighting and sound controls to coordinate with the building."
+  ],
+  "ui": {
+   "home": "Home",
+   "products": "Products",
+   "design": "Request a 3D Design Discussion",
+   "whatsapp": "Chat on WhatsApp",
+   "compare": "Compare Options",
+   "gallery": "Design References",
+   "relatedTitle": "Related Planning Guides",
+   "faqTitle": "Buyer Questions",
+   "sourcesTitle": "Sources & Scope",
+   "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement and operating recommendations below are planning guidance; obtain a project-specific review.",
+   "updated": "Updated December 22, 2026",
+   "author": "NinescapeLand · Commercial Play Planning",
+   "imageNote": "Existing 3D concept renders illustrate equipment formats, not completed projects, age-approved layouts or certified designs.",
+   "inquiryIntro": "Send your site drawings, country, intended ages and operating format for a project-specific discussion."
+  }
+ }
+}

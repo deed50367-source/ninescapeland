@@ -1,0 +1,406 @@
+[
+ {
+  "slug": "indoor-playground-rules",
+  "title": "Indoor Playground Rules: What to Post at the Entrance and in Each Zone",
+  "seo_title": "Indoor Playground Rules and Zone Signs | NinescapeLand",
+  "seo_description": "Sort indoor playground rules into venue rules, zone signs and equipment labels, match them to supplier instructions and decide who keeps them current.",
+  "excerpt": "Sort indoor playground rules into venue rules, zone signs and equipment labels, match them to supplier instructions and decide who keeps them current.",
+  "keywords": [
+   "guides",
+   "indoor playground rules",
+   "soft play rules",
+   "playground rules sign"
+  ],
+  "author": "Gerry",
+  "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Frules-entrance-board.jpg",
+  "parents": [
+   "preschool-playground-equipment-and-soft-play-design"
+  ],
+  "sections": [
+   {
+    "id": "three-layers",
+    "title": "Sort the rules into three layers",
+    "html": "<p>Indoor playground rules work best in three layers: venue rules at the entrance, zone signs at each gate and equipment labels on the item itself. Each layer answers a different question. The entrance tells a family whether they can come in and on what terms; the zone sign tells them whether this child belongs in this area; the label states what the manufacturer intends for that piece of equipment.</p><ul><li>Venue rules: supervision, clothing, food and behaviour that apply everywhere.</li><li>Zone signs: the intended age or height range and how adults may enter.</li><li>Equipment labels: manufacturer information and specific use warnings.</li></ul><p>One long list at the door mixes all three, and families stop reading. This article covers how to divide and place the rules; it is not a model set of rules for every venue.</p>"
+   },
+   {
+    "id": "entrance-board",
+    "title": "What the entrance board should cover",
+    "html": "<p>Keep the entrance board to the soft play rules that apply to every visitor, written so they can be read while queuing. Put the full conditions of entry on the website and at the desk, and use the board for the points staff are asked about most.</p><ul><li>Who must accompany children and whether adults must stay on site.</li><li>Socks, footwear and clothing requirements for children and adults.</li><li>Where food and drink are allowed.</li><li>What to do if a child is unwell.</li><li>A short overview of the zones and their intended users.</li><li>How to find a member of staff.</li></ul><p>Rules about who is responsible for a child, and what a notice can lawfully say, differ by country. Have the wording reviewed locally before printing.</p>"
+   },
+   {
+    "id": "layer-table",
+    "title": "Compare the three layers and temporary notices",
+    "html": "<table><thead><tr><th>Layer</th><th>Where it is posted</th><th>What it states</th><th>Where the wording comes from</th></tr></thead><tbody><tr><td>Venue rules</td><td>Entrance, reception and booking page</td><td>Supervision, clothing, food, behaviour and how to get help</td><td>The operator’s policy, checked against local requirements.</td></tr><tr><td>Zone signs</td><td>At the gate of each zone</td><td>Intended age or height range; adult access; any user number the supplier states</td><td>The supplier’s instructions and drawings for that zone.</td></tr><tr><td>Equipment labels</td><td>On or beside the item</td><td>Manufacturer identification, intended users and specific warnings</td><td>The manufacturer; do not remove or cover them.</td></tr><tr><td>Temporary notices</td><td>At the affected item or area</td><td>Closed equipment, wet floor or a private session</td><td>The duty manager, with a date.</td></tr></tbody></table><p>If two layers disagree, the equipment instructions decide what the zone sign may say, not the other way round.</p>"
+   },
+   {
+    "id": "zone-signs",
+    "title": "Write zone signs from the equipment documents",
+    "html": "<p>A playground rules sign at a zone gate should repeat the intended users stated in the supplier’s documents for that zone. Do not copy age bands from another venue. If the sign says one range and the installation manual says another, correct the sign and brief the staff.</p><ul><li>Ask the supplier for the intended age or height range of each zone in writing.</li><li>Ask whether any item has a stated number of users at one time.</li><li>State how adults may enter a zone built for small children.</li><li>Use the same zone names on signs, drawings and the booking page.</li></ul><p>The US CPSC Public Playground Safety Handbook describes age grouping and signage for public playground equipment and states that it does not cover soft contained play equipment; ASTM F1918 is the standard that addresses that equipment type. Both are references to raise with a supplier, not approvals of a venue. Age zoning itself is covered in <a href=\"/preschool-playground-equipment-and-soft-play-design\">Preschool Playground Equipment and Soft Play Design</a> and <a href=\"/safe-indoor-play-areas-for-6-year-olds\">Safe Indoor Play Areas for 6 Year Olds</a>.</p>"
+   },
+   {
+    "id": "placement",
+    "title": "Place each sign where the decision is made",
+    "html": "<p>A sign works when it is seen before the child enters, not afterwards. Mark sign positions on the layout drawing so they are planned with the gates and fences rather than added later.</p><ul><li>Put the zone sign at the gate, facing the approach route.</li><li>Use pictograms with short text so children and visitors reading another language can follow it.</li><li>Do not fix signs to netting, padding or structural parts unless the supplier confirms the fixing method.</li><li>Keep signs clear of exit signs, fire information and staff sightlines.</li><li>Leave manufacturer labels visible and legible.</li></ul><p>Signs inform; they do not supervise. Staff positions and sightlines are covered in the <a href=\"/blog/playground-supervision-checklist\">playground supervision checklist</a>.</p>"
+   },
+   {
+    "id": "ownership-and-brief",
+    "title": "Keep the signs current, and what to send for a layout",
+    "html": "<p>Give one role responsibility for the signs and review them whenever equipment is added, moved or removed, when session types change and after an incident review. Date each version so staff can tell which is current. Waiver and booking pages should use the same wording; see <a href=\"/blog/indoor-playground-waiver\">who signs an indoor playground waiver</a>.</p><p>When you send a brief through the <a href=\"/contact#inquiry-form\">project inquiry form</a>, include:</p><ul><li>A measured plan with entrances, exits and columns.</li><li>The age groups you plan to admit and how you want them separated.</li><li>Where you expect the reception desk, gates and queue to be.</li><li>The languages your signs need.</li></ul>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "What rules should an indoor playground post at the entrance?",
+    "a": "The rules that apply to every visitor: adult supervision, socks and clothing, food and drink, behaviour, what to do if a child is unwell and how to find staff, with a short overview of the age zones. Details for each zone belong at its gate."
+   },
+   {
+    "q": "Does each age zone need its own sign?",
+    "a": "Where zones are intended for different users, a sign at each gate stating the range from the supplier’s documents is the practical way to tell families. Local requirements may add to this, so check them."
+   },
+   {
+    "q": "Can a rules sign replace supervision?",
+    "a": "No. A sign tells visitors what the venue expects; it does not watch children. Its legal effect also varies by country, so have the wording reviewed locally."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "label": "US CPSC Public Playground Safety Handbook: voluntary US guidance on age grouping and signage; states it does not cover soft contained play equipment"
+   },
+   {
+    "url": "https://store.astm.org/f1918-21.html",
+    "label": "ASTM F1918: scope of the soft contained play equipment standard (a reference buyers can ask about, not a NinescapeLand certificate)"
+   }
+  ],
+  "figures": [
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Frules-entrance-board.jpg",
+    "alt": "Concept illustration of a playground entrance with a pictogram rules board beside the gate",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   },
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Frules-zone-signs.jpg",
+    "alt": "Concept illustration of a toddler zone and an older-child zone, each with a sign at its gate",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   }
+  ],
+  "relatedLabels": [
+   "Preschool Playground Equipment and Soft Play Design"
+  ],
+  "ui": {
+   "relatedTitle": "Related planning guides",
+   "authorBio": "Gerry · NinescapeLand. General planning guidance; equipment instructions, project documents and qualified local review take priority.",
+   "faqTitle": "Frequently asked questions",
+   "sourcesTitle": "Sources and scope",
+   "sourceNote": "Public references checked on the article date. Sources support only their stated scope, not product certification, legal advice or local approval. Confirm applicable requirements with the authority having jurisdiction and qualified advisers.",
+   "contactLabel": "Discuss your project with NinescapeLand",
+   "imageNote": "Site 3D concept render; not a completed project, inspection or approval record."
+  }
+ },
+ {
+  "slug": "indoor-playground-membership",
+  "title": "Indoor Playground Membership: What to Include and What to Put in Writing",
+  "seo_title": "Indoor Playground Membership Terms Guide | NinescapeLand",
+  "seo_description": "Write indoor playground membership terms that state who is covered, when members can visit, what is excluded and how pausing and cancelling work.",
+  "excerpt": "Write indoor playground membership terms that state who is covered, when members can visit, what is excluded and how pausing and cancelling work.",
+  "keywords": [
+   "guides",
+   "indoor playground membership",
+   "indoor playground annual pass",
+   "play cafe membership"
+  ],
+  "author": "Gerry",
+  "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fmembership-reception.jpg",
+  "parents": [
+   "soft-play-equipment-shopping-mall-solutions"
+  ],
+  "sections": [
+   {
+    "id": "what-to-write",
+    "title": "What a membership has to state",
+    "html": "<p>An indoor playground membership is a prepaid or recurring right of entry, and its value to a family depends on the written terms rather than the headline price. Four points decide most questions at the desk, so state them on the sign-up page, not only in the terms.</p><ul><li>Who is covered: named children, siblings and accompanying adults.</li><li>When it can be used: days, times and any peak restrictions.</li><li>What is not included: parties, events, classes, food and drink.</li><li>How it ends: term, renewal, pausing and cancelling.</li></ul><p>This article gives no price, discount level or break-even number of visits. Those depend on the venue’s own costs and local market.</p>"
+   },
+   {
+    "id": "who-is-covered",
+    "title": "Name the children and the adults who can bring them",
+    "html": "<p>Decide whether the membership belongs to a named child, a household or a set number of children per visit. Families will ask about a new baby, a visiting cousin and the day a grandparent or nanny brings the child, so answer those in advance.</p><ul><li>State whether another adult may use the membership with the named child.</li><li>Say how siblings and babies in arms are treated.</li><li>Explain what happens when a child outgrows the zone the family joined for.</li><li>Say whether the membership can be transferred or shared.</li></ul><p>The entry form for carers is a separate question from the membership; see <a href=\"/blog/indoor-playground-waiver\">who signs an indoor playground waiver</a>.</p>"
+   },
+   {
+    "id": "format-table",
+    "title": "Compare membership formats",
+    "html": "<table><thead><tr><th>Format</th><th>What it grants</th><th>What to state in writing</th><th>Check before offering it</th></tr></thead><tbody><tr><td>Monthly membership</td><td>Repeated entry during each paid month</td><td>Renewal date, notice needed to cancel, pause rules</td><td>Renewal and cancellation terms reviewed under local consumer law.</td></tr><tr><td>Indoor playground annual pass</td><td>Entry for a fixed year</td><td>Start and end dates; what happens if the family moves or the venue closes</td><td>Whether peak sessions still need a reservation.</td></tr><tr><td>Multi-visit card</td><td>A set number of entries</td><td>Expiry date, who may use it, whether it can be shared</td><td>How visits are counted at the desk.</td></tr><tr><td>Play cafe membership</td><td>Entry plus a stated cafe benefit</td><td>Whether a food or drink purchase is expected and which items are included</td><td>Cafe seating at the times members visit most.</td></tr></tbody></table><p>There is no standard package. Whichever format is sold, list what it includes item by item.</p>"
+   },
+   {
+    "id": "peak-access",
+    "title": "Say whether members still need to book",
+    "html": "<p>A membership does not raise the number of people the venue may admit. The approved occupancy of the space and the user limits in the equipment instructions apply to members and day visitors alike, so say plainly how members get in when it is busy.</p><ul><li>State whether members must reserve weekend and holiday sessions.</li><li>Say whether a number of places is held for members and when it is released.</li><li>List the days the play area is closed for private hire or events.</li><li>Explain what a member is offered when a session is full.</li></ul><p>The admission models are compared in <a href=\"/blog/soft-play-booking\">Soft Play Booking: Reservations, Walk-Ins and Late Arrivals</a>.</p>"
+   },
+   {
+    "id": "pause-and-cancel",
+    "title": "Write pausing, cancelling and changes in plain terms",
+    "html": "<p>Recurring payments are regulated differently in each country. In the UK, the Consumer Rights Act 2015 requires consumer contract terms to be fair, and the Competition and Markets Authority’s guidance explains how that is assessed; the EU has its own rules on unfair contract terms. These sources apply only within their own jurisdictions.</p><ul><li>State how to cancel and how much notice is needed.</li><li>Say whether a membership can be paused for illness or travel.</li><li>Explain what happens if opening hours change or an attraction is removed.</li><li>Tell members how and when price changes are announced.</li></ul><p>Have renewal and cancellation wording reviewed by a local adviser. This is general planning information, not legal advice.</p>"
+   },
+   {
+    "id": "repeat-visitors",
+    "title": "Plan the venue for repeat visitors",
+    "html": "<p>Members come often, at similar times, and use the same equipment each visit. Base inspection and cleaning frequency on recorded use and the equipment instructions rather than on a quieter opening period; the <a href=\"/indoor-playground-maintenance-and-cleaning-guide\">maintenance and cleaning guide</a> covers the routine.</p><ul><li>Plan adult seating with a view of the zones members’ children use.</li><li>Ask which elements can be rearranged or replaced later.</li><li>Check pushchair parking and storage at member peak times.</li></ul><p>Mall and cafe formats are covered in <a href=\"/soft-play-equipment-shopping-mall-solutions\">Soft Play Equipment for Shopping Malls</a> and the <a href=\"/indoor-playground-cafe-business-model\">indoor playground cafe business model</a>. To discuss a layout, send the plan, age mix and expected visit pattern through the <a href=\"/contact#inquiry-form\">project inquiry form</a>.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Is an indoor playground membership worth it for a family that visits every week?",
+    "a": "It depends on the single-visit price, the days and times the membership allows and whether peak sessions are restricted. Venues should publish those terms so families can compare them with paying per visit."
+   },
+   {
+    "q": "Do members still need to book at peak times?",
+    "a": "That is the venue’s decision and should be stated in the membership terms. A membership never increases the approved occupancy of the space."
+   },
+   {
+    "q": "What does a play cafe membership usually include?",
+    "a": "There is no standard. The terms should list entry, any stated cafe benefit and whether a food or drink purchase is expected on each visit."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.gov.uk/government/publications/unfair-contract-terms-cma37",
+    "label": "UK Competition and Markets Authority: unfair contract terms guidance (CMA37), UK scope"
+   },
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/62",
+    "label": "UK Consumer Rights Act 2015, section 62: requirement for contract terms and notices to be fair"
+   },
+   {
+    "url": "https://europa.eu/youreurope/citizens/consumers/unfair-treatment/unfair-contract-terms/index_en.htm",
+    "label": "European Union, Your Europe: unfair contract terms, EU scope"
+   }
+  ],
+  "figures": [
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fmembership-reception.jpg",
+    "alt": "Concept illustration of a reception desk with membership cards, wristbands and an entry gate",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   },
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fmembership-play-cafe.jpg",
+    "alt": "Concept illustration of play cafe seating beside a toddler soft play area",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   }
+  ],
+  "relatedLabels": [
+   "Soft Play Equipment for Shopping Malls"
+  ],
+  "ui": {
+   "relatedTitle": "Related planning guides",
+   "authorBio": "Gerry · NinescapeLand. General planning guidance; equipment instructions, project documents and qualified local review take priority.",
+   "faqTitle": "Frequently asked questions",
+   "sourcesTitle": "Sources and scope",
+   "sourceNote": "Public references checked on the article date. Sources support only their stated scope, not product certification, legal advice or local approval. Confirm applicable requirements with the authority having jurisdiction and qualified advisers.",
+   "contactLabel": "Discuss your project with NinescapeLand",
+   "imageNote": "Site 3D concept render; not a completed project, inspection or approval record."
+  }
+ },
+ {
+  "slug": "indoor-playground-waiver",
+  "title": "Indoor Playground Waivers: Who Signs When a Nanny or Grandparent Brings the Child",
+  "seo_title": "Indoor Playground Waiver: Who Can Sign | NinescapeLand",
+  "seo_description": "Plan indoor playground waiver check-in: who may sign for a child, what a nanny or grandparent needs, how long a form lasts and what local law decides.",
+  "excerpt": "Plan indoor playground waiver check-in: who may sign for a child, what a nanny or grandparent needs, how long a form lasts and what local law decides.",
+  "keywords": [
+   "guides",
+   "indoor playground waiver",
+   "trampoline park waiver",
+   "indoor playground waiver for nanny or grandparent"
+  ],
+  "author": "Gerry",
+  "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fwaiver-check-in.jpg",
+  "parents": [
+   "safe-indoor-play-areas-for-6-year-olds"
+  ],
+  "sections": [
+   {
+    "id": "who-signs",
+    "title": "Who can sign for a child",
+    "html": "<p>Whether a nanny or grandparent can sign an indoor playground waiver depends on the venue’s written policy and on local law, which differs between countries and between US states. A practical arrangement is for a parent or legal guardian to complete the form online before the visit, so the adult who brings the child only has to check in.</p><ul><li>State on the website who is accepted as a signer.</li><li>Offer the form online so it can be completed in advance.</li><li>Tell families what the accompanying adult must show or confirm at the desk.</li><li>Train desk staff to give the same answer every time.</li></ul><p>This article covers the check-in process. It is not legal advice and does not say whether any form is enforceable.</p>"
+   },
+   {
+    "id": "what-to-record",
+    "title": "Record only what check-in needs",
+    "html": "<p>A waiver record links a child, the adult who signed and the version of the terms they accepted. Collect the minimum needed to do that and to apply the equipment’s stated age or height limits. Rules on collecting and keeping children’s personal data differ by country and need local review.</p><ul><li>The child’s name, and date of birth only where a zone limit requires it.</li><li>The signer’s name and relationship to the child.</li><li>The name of the adult accompanying the child on the day, if different.</li><li>An emergency contact number.</li><li>The date signed and the version of the form.</li><li>The activity areas the form covers.</li></ul><p>Decide how long records are kept and who can see them, and state that in the privacy notice.</p>"
+   },
+   {
+    "id": "signer-table",
+    "title": "Compare who brings the child and what the desk needs",
+    "html": "<table><thead><tr><th>Who brings the child</th><th>What the venue needs before entry</th><th>Decide in the written policy</th></tr></thead><tbody><tr><td>Parent or legal guardian</td><td>Completed form, in advance or at the desk</td><td>How long the form stays valid.</td></tr><tr><td>Nanny, childminder or au pair</td><td>Form completed in advance by a parent or guardian, or the venue’s stated alternative</td><td>Whether written authorisation is accepted and how it is checked.</td></tr><tr><td>Grandparent or other relative</td><td>The same as for any other carer</td><td>One rule for all carers, published where families book.</td></tr><tr><td>Party guest</td><td>A form from each child’s own parent before the party</td><td>What the host must send out and by when.</td></tr><tr><td>School, nursery or group visit</td><td>The organiser’s booking record and the forms the venue requires</td><td>Who collects forms and what happens when one is missing.</td></tr><tr><td>Hotel or resort guest</td><td>Registration by the accompanying adult at the play room</td><td>Whether guest registration covers the play area.</td></tr></tbody></table><p>Play rooms in accommodation are discussed in <a href=\"/hotel-resort-indoor-play-amenity-design\">Hotel &amp; Resort Indoor Play Amenities</a>.</p>"
+   },
+   {
+    "id": "validity",
+    "title": "Decide how long a form lasts",
+    "html": "<p>There is no universal validity period. Some venues ask for a form on every visit; others keep it on file for a stated period. Choose with your legal adviser and insurer, then publish the answer so regular visitors are not surprised.</p><ul><li>State whether the form is per visit or valid for a period.</li><li>Ask for a new form when the terms or the activities change.</li><li>Keep the version number with each record.</li><li>Tell members whether their membership changes any of this.</li></ul><p>Membership terms are covered in <a href=\"/blog/indoor-playground-membership\">Indoor Playground Membership: What to Include and What to Put in Writing</a>.</p>"
+   },
+   {
+    "id": "activity-areas",
+    "title": "Match the form to each activity area",
+    "html": "<p>A venue with soft play, a ninja course and trampolines has different equipment instructions for each. A trampoline park waiver written for a trampoline court does not automatically describe a toddler soft play zone. Ask your adviser whether one form with sections or separate forms suits the site.</p><ul><li>List the activity areas the form applies to.</li><li>Use the same age and height limits as the zone signs and equipment instructions.</li><li>Update the form when an attraction is added or removed.</li></ul><p>ASTM F2970 addresses trampoline courts and ASTM F1918 addresses soft contained play equipment; they are standards to ask each supplier about, not certificates held by a venue. Zone signs are covered in <a href=\"/blog/indoor-playground-rules\">indoor playground rules</a>, and attraction types for older children in <a href=\"/safe-indoor-play-areas-for-6-year-olds\">Safe Indoor Play Areas for 6 Year Olds</a>.</p>"
+   },
+   {
+    "id": "limits",
+    "title": "What a waiver does not do",
+    "html": "<p>A signed form does not replace inspection, maintenance, supervision or insurance. Its legal effect varies widely. In the UK, for example, the Consumer Rights Act 2015 prevents a trader from excluding or restricting liability for death or personal injury resulting from negligence. Other jurisdictions treat forms signed on behalf of children in their own ways.</p><ul><li>Have the form reviewed by a local lawyer and shown to your insurer.</li><li>Keep inspection and repair records separately; see the <a href=\"/blog/playground-inspection-checklist\">playground inspection checklist</a>.</li><li>Compare insurance terms using the <a href=\"/blog/indoor-playground-insurance-cost\">insurance quote comparison guide</a>.</li></ul><p>For the check-in area itself, send a plan showing the entrance, desk and queue space through the <a href=\"/contact#inquiry-form\">project inquiry form</a> so kiosks and gates can be placed without blocking exit routes.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a nanny or grandparent sign an indoor playground waiver?",
+    "a": "It depends on the venue’s policy and local law. Many forms ask for a parent or legal guardian, so completing the form online in advance lets another adult bring the child without a problem at the desk. Check with the venue before the visit."
+   },
+   {
+    "q": "Does a waiver have to be signed on every visit?",
+    "a": "There is no universal rule. The venue decides whether a form is per visit or kept on file for a stated period, and should ask for a new one when its terms or activities change."
+   },
+   {
+    "q": "Does a signed waiver remove the operator’s responsibility?",
+    "a": "No. It does not replace inspection, maintenance or supervision, and the law limits what a form can exclude. In the UK, liability for death or personal injury caused by negligence cannot be excluded. Take local legal advice."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://www.legislation.gov.uk/ukpga/2015/15/section/65",
+    "label": "UK Consumer Rights Act 2015, section 65: bar on exclusion of negligence liability for death or personal injury, UK scope"
+   },
+   {
+    "url": "https://store.astm.org/f2970-22.html",
+    "label": "ASTM F2970: scope of the trampoline courts standard (a reference to ask suppliers about, not a NinescapeLand certificate)"
+   },
+   {
+    "url": "https://store.astm.org/f1918-21.html",
+    "label": "ASTM F1918: scope of the soft contained play equipment standard (a reference buyers can ask about, not a NinescapeLand certificate)"
+   }
+  ],
+  "figures": [
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fwaiver-check-in.jpg",
+    "alt": "Concept illustration of check-in kiosks and a reception desk at a playground entrance",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   },
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fwaiver-activity-zones.jpg",
+    "alt": "Concept illustration of a trampoline court and a soft play structure with separate entry gates",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   }
+  ],
+  "relatedLabels": [
+   "Safe Indoor Play Areas for 6 Year Olds"
+  ],
+  "ui": {
+   "relatedTitle": "Related planning guides",
+   "authorBio": "Gerry · NinescapeLand. General planning guidance; equipment instructions, project documents and qualified local review take priority.",
+   "faqTitle": "Frequently asked questions",
+   "sourcesTitle": "Sources and scope",
+   "sourceNote": "Public references checked on the article date. Sources support only their stated scope, not product certification, legal advice or local approval. Confirm applicable requirements with the authority having jurisdiction and qualified advisers.",
+   "contactLabel": "Discuss your project with NinescapeLand",
+   "imageNote": "Site 3D concept render; not a completed project, inspection or approval record."
+  }
+ },
+ {
+  "slug": "soft-play-booking",
+  "title": "Soft Play Booking: Reservations, Walk-Ins and Late Arrivals",
+  "seo_title": "Soft Play Booking: Reservations & Walk-Ins | NinescapeLand",
+  "seo_description": "Set soft play booking rules: timed sessions or walk-ins, arrival windows, late arrivals, waitlists and how ticket numbers relate to approved occupancy.",
+  "excerpt": "Set soft play booking rules: timed sessions or walk-ins, arrival windows, late arrivals, waitlists and how ticket numbers relate to approved occupancy.",
+  "keywords": [
+   "guides",
+   "soft play booking",
+   "indoor playground booking",
+   "indoor playground reservations"
+  ],
+  "author": "Gerry",
+  "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fbooking-entrance-queue.jpg",
+  "parents": [
+   "hotel-resort-indoor-play-amenity-design"
+  ],
+  "sections": [
+   {
+    "id": "do-you-need-to-book",
+    "title": "Do families need to book?",
+    "html": "<p>Whether soft play booking is needed depends on the venue’s admission model: walk-in only, timed sessions booked ahead, or a mix of both. None is correct for every site. What matters is that the model is stated where families look first, so they know before travelling whether they can simply turn up.</p><ul><li>Say on the home page and map listing whether booking is required, recommended or not offered.</li><li>State whether walk-ins are accepted when booked places remain.</li><li>Show session start and end times if sessions are timed.</li></ul><p>This article covers ordinary admission. Party deposits and refunds are in the <a href=\"/blog/indoor-playground-party-cancellation-policy\">party cancellation policy</a> article.</p>"
+   },
+   {
+    "id": "model-table",
+    "title": "Compare admission models",
+    "html": "<table><thead><tr><th>Model</th><th>How families get in</th><th>What to publish</th><th>Check before offering it</th></tr></thead><tbody><tr><td>Walk-in only</td><td>Pay at the desk on arrival</td><td>What happens when the venue is full</td><td>Staff can count people in and out reliably.</td></tr><tr><td>Timed sessions booked ahead</td><td>Reserve a start time online</td><td>Session times, arrival window and late-arrival rule</td><td>The gap between sessions fits the cleaning and reset routine.</td></tr><tr><td>Booked places plus walk-ins</td><td>Booked visitors first; remaining places sold at the desk</td><td>How many places are held and when they are released</td><td>The desk can see the live count.</td></tr><tr><td>Members</td><td>As the membership terms state</td><td>Whether members must reserve peak sessions</td><td>Member places are counted in the same total.</td></tr></tbody></table><p>We give no standard session length or places per session. Both depend on the site, its equipment and its approved occupancy.</p>"
+   },
+   {
+    "id": "three-limits",
+    "title": "Keep ticket numbers, occupancy and equipment limits apart",
+    "html": "<p>The number of indoor playground reservations sold per session is a commercial setting. It has to sit inside two limits the operator does not set alone: the occupancy approved for the space through local building and fire review, and the user limits in the equipment supplier’s instructions.</p><ul><li>Count adults as well as children against the occupancy of the space.</li><li>Apply each zone’s intended users and any stated user number separately.</li><li>Do not work out a capacity from floor area alone.</li><li>Recheck the numbers when the layout or equipment changes.</li></ul><p>Model codes such as the International Building Code and NFPA 101 describe how occupant load and exits are assessed where they are adopted; the local authority decides what applies to a given building.</p>"
+   },
+   {
+    "id": "confirmation",
+    "title": "What the booking confirmation should say",
+    "html": "<p>An indoor playground booking confirmation should answer the questions the desk would otherwise field by phone. Send it immediately and repeat the key points in a reminder.</p><ul><li>Date, session start time and end time.</li><li>The arrival window and where to queue.</li><li>The number of children and adults booked.</li><li>What to bring, such as socks, and what not to bring.</li><li>A link to any entry form that must be completed first.</li><li>How to change or cancel the booking.</li></ul><p>Entry forms are covered in <a href=\"/blog/indoor-playground-waiver\">who signs an indoor playground waiver</a>, and member bookings in <a href=\"/blog/indoor-playground-membership\">indoor playground membership terms</a>.</p>"
+   },
+   {
+    "id": "late-and-waitlist",
+    "title": "Late arrivals, no-shows and the waitlist",
+    "html": "<p>Decide these three rules before the first busy weekend and publish them with the booking terms. Consistency at the desk matters more than which option is chosen.</p><ul><li>Late arrivals: say whether the session still ends at the published time.</li><li>No-shows: say when an unclaimed place is released to walk-ins.</li><li>Waitlist: say how families are told a place is free and how long they have to claim it.</li><li>Full venue: tell walk-in families when the next places open.</li></ul><p>Venues that publish reduced-stimulation sessions should give their booking details separately; see <a href=\"/blog/indoor-playground-quiet-hours\">indoor playground quiet hours</a>. Hotel play rooms face their own peaks in bad weather, discussed in <a href=\"/hotel-resort-indoor-play-amenity-design\">Hotel &amp; Resort Indoor Play Amenities</a>.</p>"
+   },
+   {
+    "id": "entrance-layout",
+    "title": "Plan the entrance for the model you choose",
+    "html": "<p>Timed sessions bring a group to the door at the same moment; walk-ins arrive unevenly and may have to wait. Either way, the queue, the shoe change and pushchair parking need space that does not block the exit route.</p><ul><li>Mark a queue lane that keeps doors and exit routes clear.</li><li>Put the shoe change and cubbies before the gate, not inside the play area.</li><li>Give the desk a view of the gate and the queue.</li><li>Provide a waiting area for families whose session has not started.</li></ul><p>Mall units have landlord rules on queuing in common areas; see <a href=\"/soft-play-equipment-shopping-mall-solutions\">Soft Play Equipment for Shopping Malls</a>. Send a measured plan, the admission model you intend to use and the age groups through the <a href=\"/contact#inquiry-form\">project inquiry form</a>.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Do you need to book soft play in advance?",
+    "a": "It depends on the venue. Some admit walk-ins only, some sell timed sessions online and some do both. Check the venue’s website; operators should state clearly whether booking is required and whether walk-ins are accepted."
+   },
+   {
+    "q": "What happens if we arrive late for a booked session?",
+    "a": "The venue’s booking terms decide. Operators should state in the confirmation whether the session still ends at the published time and when an unclaimed place is released."
+   },
+   {
+    "q": "Do members need to book too?",
+    "a": "Only if the membership terms say so. Member visits still count toward the same approved occupancy and equipment limits as other visitors."
+   }
+  ],
+  "sources": [
+   {
+    "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-10-means-of-egress",
+    "label": "ICC International Building Code 2021, Chapter 10: means of egress and occupant load (model code; applies where adopted)"
+   },
+   {
+    "url": "https://www.nfpa.org/codes-and-standards/nfpa-101-standard-development/101",
+    "label": "NFPA 101 Life Safety Code: document scope"
+   },
+   {
+    "url": "https://store.astm.org/f1918-21.html",
+    "label": "ASTM F1918: scope of the soft contained play equipment standard (a reference buyers can ask about, not a NinescapeLand certificate)"
+   }
+  ],
+  "figures": [
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fbooking-entrance-queue.jpg",
+    "alt": "Concept illustration of a playground entrance lobby with queue lanes, a clock and a session board",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   },
+   {
+    "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fbooking-waiting-area.jpg",
+    "alt": "Concept illustration of a waiting area with benches, shoe cubbies and a pushchair bay before the gate",
+    "caption": "Site 3D concept illustration, not an installed venue or evidence of approval, test results or compliance."
+   }
+  ],
+  "relatedLabels": [
+   "Hotel & Resort Indoor Play Amenities"
+  ],
+  "ui": {
+   "relatedTitle": "Related planning guides",
+   "authorBio": "Gerry · NinescapeLand. General planning guidance; equipment instructions, project documents and qualified local review take priority.",
+   "faqTitle": "Frequently asked questions",
+   "sourcesTitle": "Sources and scope",
+   "sourceNote": "Public references checked on the article date. Sources support only their stated scope, not product certification, legal advice or local approval. Confirm applicable requirements with the authority having jurisdiction and qualified advisers.",
+   "contactLabel": "Discuss your project with NinescapeLand",
+   "imageNote": "Site 3D concept render; not a completed project, inspection or approval record."
+  }
+ }
+]

@@ -1,0 +1,872 @@
+{
+  "private-indoor-playground-party-room-design": {
+    "slug": "private-indoor-playground-party-room-design",
+    "title": "Conception de Salle de Fête pour Aire de Jeux Intérieure",
+    "metaTitle": "Salles de fêtes en aire de jeux",
+    "metaDescription": "Planifiez vos salles de fête : périmètre réservé, effectifs, mobilier nettoyable, circuits de restauration et cahier des charges propre au site.",
+    "kicker": "Aire de Jeux Commerciale · Conception & Approvisionnement",
+    "intro": "Une salle de fête privative n’est pas automatiquement une aire de jeux privatisée. Ce guide aide les exploitants professionnels à relier la promesse de réservation à la salle, aux équipements et aux circuits de service. Avant de valider un plan, distinguez l’effectif du forfait de la capacité autorisée localement et précisez qui fournit nourriture, décorations et mobilier.",
+    "answerQuestion": "Que faut-il convenir avant de concevoir une salle de fête pour aire de jeux ?",
+    "answer": "Convenez des salles et attractions exclusives, de la répartition des invités entre enfants et adultes et de la position du mobilier pendant l’utilisation. Planifiez l’arrivée, le service des repas et le départ sans obstruer les sorties. L’effectif d’un forfait est une prestation commerciale, pas un calcul de capacité de la salle ; l’équipe projet doit examiner l’occupation et les cheminements accessibles du site réel.",
+    "frameworkTitle": "Construire la Salle et le Cahier des Charges",
+    "framework": [
+      {
+        "title": "Définir les limites de la réservation",
+        "desc": "Recensez les salles exclusives, les attractions partagées, les adultes accompagnateurs et l’accès des frères et sœurs. Indiquez la porte ou le point de contrôle séparant le groupe des entrées générales. Ne présentez pas une réservation de salle comme une privatisation de l’établissement."
+      },
+      {
+        "title": "Cartographier arrivée, activités et restauration",
+        "desc": "Planifiez séparément l’accueil, les effets personnels, le jeu surveillé, le repas, le départ et la remise en état. Identifiez le responsable à chaque relais et gardez les sorties libres de mobilier, chariots de restauration et invités en attente. Vérifiez les exigences locales d’accessibilité et de restauration. Prévoyez un circuit de service depuis l’entrée de restauration ou le point de préparation jusqu’aux tables de fête, puis un point de collecte distinct pour les déchets et la vaisselle usagée. Écartez ces déplacements du jeu actif, des files d’entrée et des passations entre groupes ; si les circuits doivent se croiser, documentez une passation contrôlée avec l’exploitant."
+      },
+      {
+        "title": "Tester le scénario de deux heures",
+        "desc": "Simulez ces tâches avec l’exploitant sur un créneau type de deux heures en libre-service. Consignez l’accès pour l’installation, le temps d’activité réel, la responsabilité de restauration et la gestion des départs tardifs. Évaluez les besoins de remise en état avant de fixer les intervalles entre réservations ; aucun délai tampon universel n’est présumé."
+      },
+      {
+        "title": "Gérer les chevauchements de groupes",
+        "desc": "Planifiez le départ du groupe précédent pendant l’accueil du suivant. Prévoyez une zone d’attente et un accès pour le nettoyage sans faire passer les arrivants à travers le jeu actif ou le débarrassage des repas. Transmettez au fournisseur les dimensions des salles, les portes, les réseaux techniques, la répartition des âges et le modèle d’exploitation proposé."
+      },
+      {
+        "title": "Consigner le cahier des charges d’utilisation de la salle",
+        "desc": "Demandez à l’exploitant le modèle de réservation, la répartition enfants/adultes, les dispositions du mobilier, l’entrée du service de restauration et les restrictions de décoration. Une table mobile doit être vérifiée en position d’utilisation comme de rangement."
+      },
+      {
+        "title": "Ne pas fixer les décorations aux équipements",
+        "desc": "Distinguez les surfaces de décoration autorisées des filets de protection, rembourrages, portillons et panneaux. Ne fixez pas de décorations aux éléments de jeu sans accord écrit du fournisseur et ne masquez ni les sorties ni les points d’inspection."
+      }
+    ],
+    "equipmentTitle": "Comparer Modèles de Réservation et d'Espace",
+    "equipment": [
+      {
+        "title": "Salle privative, jeu partagé",
+        "desc": "Une salle séparée offre un point de ralliement tandis que le jeu reste public. Coordonnez l'identification des invités et la surveillance adulte."
+      },
+      {
+        "title": "Zone de fête partagée",
+        "desc": "Une zone flexible nécessite des limites claires de stockage et de groupe. Testez bruit, accès restauration et sièges quotidiens déplacés."
+      },
+      {
+        "title": "Privatisation complète",
+        "desc": "L'usage exclusif modifie le contrôle d'accès et le périmètre de personnel, pas la pertinence des équipements. Documentez les attractions et services inclus."
+      },
+      {
+        "title": "Forfait libre-service",
+        "desc": "Précisez ce que les invités apportent, ce que fait le personnel et qui nettoie. La fourniture d'équipements n'inclut pas restauration ou supervision opérationnelle sauf contrat."
+      }
+    ],
+    "columns": [
+      "Modèle",
+      "Limite d'espace",
+      "Tâche opérateur",
+      "Preuve acheteur"
+    ],
+    "rows": [
+      [
+        "Salle privative",
+        "Salle uniquement ; jeu peut être partagé",
+        "Accueil de groupe et observation",
+        "Trajet salle/jeu et forfait écrit"
+      ],
+      [
+        "Zone partagée",
+        "Tables marquées ou espace mobile",
+        "Séparation et remise en état",
+        "Essai meubles/stockage"
+      ],
+      [
+        "Privatisation totale",
+        "Zones définies de l'établissement",
+        "Contrôle d'accès et personnel",
+        "Calendrier des attractions incluses"
+      ],
+      [
+        "Libre-service",
+        "Comme indiqué dans la réservation",
+        "Supervision et nettoyage assignés",
+        "Champ de service tâche par tâche"
+      ]
+    ],
+    "faq": [
+      {
+        "title": "Une salle de fête signifie-t-elle une privatisation de l’aire de jeux ?",
+        "desc": "Non. Définissez séparément dans la réservation et le plan l’exclusivité de la salle, les attractions partagées et l’exclusivité de l’établissement."
+      },
+      {
+        "title": "Deux heures est-il la durée recommandée pour une fête ?",
+        "desc": "C’est le scénario mentionné dans le brief de mots-clés, pas une norme. Fixez le temps d’activité utile et les intervalles de passation selon vos tâches et relevés réels."
+      },
+      {
+        "title": "Le libre-service dispense-t-il de personnel ?",
+        "desc": "Non. La nourriture ou les décorations apportées par les clients n’éliminent pas les responsabilités de surveillance, de contrôle d’accès, d’urgence ou de nettoyage."
+      },
+      {
+        "title": "Que doit recevoir le fournisseur d’équipements ?",
+        "desc": "Un plan coté du site, les utilisateurs prévus, les trajets des invités, le mobilier de la salle, les réseaux techniques et la délimitation écrite entre équipements fournis et exploitation de l’établissement."
+      },
+      {
+        "title": "L’effectif d’un forfait fête détermine-t-il la capacité de la salle ?",
+        "desc": "Non. Les effectifs inclus dans les forfaits, le nombre total de personnes dans le bâtiment et les limites d’utilisation des équipements sont distincts. Demandez à l’équipe projet locale d’examiner la salle et les cheminements réels."
+      }
+    ],
+    "tableTitle": "Comparer Modèles de Réservation et d'Espace — Matrice de Décision",
+    "tableNote": "Guide de planification, pas un certificat de sécurité ou engagement contractuel. Vérifiez dimensions, usage prévu, exigences locales et responsabilités écrites pour votre projet.",
+    "imageAlt": "Conception de Salle de Fête pour Aire de Jeux Intérieure — rendu 3D illustratif",
+    "captions": [
+      "Rendu conceptuel d'un espace de rassemblement dédié.",
+      "Structure de jeu comme référence pour trajets partagés.",
+      "Rendu conceptuel d’un site thématique complet ; une zone distincte pour les jeunes frères et sœurs nécessite un plan propre au projet."
+    ],
+    "ui": {
+      "home": "Accueil",
+      "products": "Produits",
+      "design": "Demander une conception 3D gratuite",
+      "whatsapp": "Discuter sur WhatsApp",
+      "compare": "Comparer les options",
+      "gallery": "Références de conception",
+      "relatedTitle": "Guides de planification associés",
+      "faqTitle": "Questions des acheteurs",
+      "sourcesTitle": "Sources et périmètre",
+      "sourcesIntro": "Les sources liées précisent leur propre champ d’application technique ou territorial. Elles ne constituent pas des certificats de produit. Les recommandations d’approvisionnement et d’exploitation ci-dessous sont des conseils de planification ; faites réaliser un examen propre au projet.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Planification d’aires de jeux professionnelles",
+      "imageNote": "Les rendus conceptuels 3D existants illustrent des équipements, pas des projets achevés, des échantillons de matériaux ou des compositions de sol vérifiées.",
+      "inquiryIntro": "Envoyez vos plans du site, votre pays et vos exigences d’approvisionnement pour un échange propre à votre projet."
+    },
+    "parents": [
+      {
+        "slug": "products/indoor-playground",
+        "label": "Équipements d'Aire de Jeux Intérieure"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Périmètre Complet de Centre de Jeux"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F1918 — Équipements de jeux souples confinés",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/standards/f1918",
+        "note": "Les sections 1.1–1.4 concernent les équipements souples confinés, pas toutes les attractions ni toutes les exigences d’accessibilité. Utilisez l’édition applicable et les justificatifs propres à chaque article."
+      },
+      {
+        "label": "Normes ADA 2010 pour la conception accessible",
+        "publisher": "Département de la Justice des États-Unis",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "note": "Exigences américaines d’accessibilité, notamment pour les cheminements accessibles et les aires de jeux (sections 240 et 1008). Pas une approbation mondiale."
+      },
+      {
+        "label": "Exemples de réservation d’anniversaire",
+        "publisher": "La Petite Playhouse",
+        "url": "https://lapetiteplay.com/birthday-parties-faqs/",
+        "note": "Les règles de réservation et d’installation publiées par un établissement illustrent les choix d’un exploitant ; ce n’est ni une norme de sécurité ni une promesse de service de NinescapeLand."
+      }
+    ],
+    "publishedDate": "2026-10-30",
+    "checklist": [
+      "Plan coté de la salle, portes, poteaux, réseaux techniques et capacité examinée localement.",
+      "Périmètre écrit de réservation : salle seule, jeu partagé ou établissement privatisé.",
+      "Répartition enfants/adultes ; plans du mobilier utilisé et rangé.",
+      "Livraison des repas, évacuation des déchets et emplacements de décoration autorisés."
+    ],
+    "checklistTitle": "Données d’approvisionnement pour les salles de fête"
+  },
+  "first-birthday-soft-play-equipment-for-venues": {
+    "slug": "first-birthday-soft-play-equipment-for-venues",
+    "title": "Espace de Jeu Souple pour Premier Anniversaire - Établissements",
+    "metaTitle": "Jeux souples pour le premier anniversaire",
+    "metaDescription": "Spécifiez vos kits de jeux souples : usage documenté, accès des accompagnateurs, repas et décorations séparés, inspection et stockage propre.",
+    "kicker": "Premier Anniversaire · Accès Accompagnateurs · Organisation Événement",
+    "intro": "Les équipements pour un premier anniversaire exigent une installation reproductible pour les bébés, leurs frères et sœurs et les adultes. Ce guide concerne les kits événementiels professionnels, pas la conception d’une zone permanente pour tout-petits ni une affirmation générale selon laquelle tout bébé peut utiliser des jeux souples. Coordonnez les instructions du fournisseur avec les règles de l’exploitant concernant nourriture, décorations et invités.",
+    "answerQuestion": "Que doit vérifier un établissement avant d’installer des jeux souples pour un premier anniversaire ?",
+    "answer": "Associez chaque module aux utilisateurs prévus dans sa documentation, organisez des activités stables au sol avec accès pour les accompagnateurs et maintenez nourriture, décorations libres et jeux plus rapides hors de la zone bébé. Inspectez le kit après tout déplacement et confirmez les étapes de nettoyage et de séchage avant sa mise à disposition. Ni le premier anniversaire ni une housse souple ne prouve l’adéquation à un enfant donné.",
+    "frameworkTitle": "Concevoir pour Bébés et Accompagnateurs",
+    "framework": [
+      {
+        "title": "Commencer par la tranche d’âge déclarée",
+        "desc": "Demandez pour chaque article les indications du fabricant sur l’usage prévu, la tranche d’âge et la surveillance. Rejetez les affirmations générales selon lesquelles tous les produits conviennent à tous les âges."
+      },
+      {
+        "title": "Séparer les frères et sœurs",
+        "desc": "Prévoyez un parcours distinct ou une activité surveillée pour les plus grands, plutôt que de les faire traverser une zone de rampement."
+      },
+      {
+        "title": "Maintenir les modules accessibles",
+        "desc": "Disposez des modules bas avec un accès dégagé pour les accompagnateurs. Évitez les parcours fermés qui compliquent la surveillance ou l’assistance."
+      },
+      {
+        "title": "Traiter chaque événement comme une nouvelle installation",
+        "desc": "Inspectez housses, coutures, fixations et état du sol après transport ou déplacement. Conservez un relevé d’installation signé avant l’arrivée des invités."
+      },
+      {
+        "title": "Séparer les accessoires de fête des éléments de jeu",
+        "desc": "Éloignez nourriture, cadeaux, ballons libres et fixations décoratives de la surface de rampement et des fermetures des éléments. Obtenez les règles de l’exploitant sur les objets autorisés plutôt que de considérer les accessoires de fête comme des équipements testés."
+      },
+      {
+        "title": "Créer une fiche d’autorisation d’utilisation du kit",
+        "desc": "Identifiez chaque module et consignez son emplacement, l’état de sa housse, le montage autorisé, la fin du nettoyage et l’autorisation d’utilisation donnée par le personnel. Stockez les articles en attente de réparation ou de traitement séparément du kit du prochain événement."
+      }
+    ],
+    "equipmentTitle": "Constituer un Kit Événementiel Reproductible",
+    "equipment": [
+      {
+        "title": "Formes basses rembourrées",
+        "desc": "Choisissez des modules stables avec fermetures couvertes, accompagnés de leur notice d'âge et instructions de nettoyage."
+      },
+      {
+        "title": "Surface de rampement ouverte",
+        "desc": "Sélectionnez une surface adaptée aux activités prévues ; le rembourrage ne garantit pas une performance anti-choc testée."
+      },
+      {
+        "title": "Sièges accompagnateurs",
+        "desc": "Placez les sièges près de la zone bébé sans obstruer l'accès, sorties ou surveillance du personnel."
+      },
+      {
+        "title": "Stockage propre",
+        "desc": "Isolez les modules inspectés/prêts à l'emploi de ceux en attente de nettoyage/réparation ; étiquetez chaque kit pour traçabilité."
+      }
+    ],
+    "columns": [
+      "Article",
+      "Question acheteur",
+      "Preuve à demander",
+      "Décision d'installation"
+    ],
+    "rows": [
+      [
+        "Formes rembourrées",
+        "Quels âges et usages sont prévus ?",
+        "Instructions spécifiques",
+        "Disposition stable au sol"
+      ],
+      [
+        "Housses et coutures",
+        "Comment nettoyer les surfaces ?",
+        "Méthode de nettoyage approuvée",
+        "Sécher avant accès"
+      ],
+      [
+        "Revêtement de sol",
+        "Quelles activités supporte-t-il ?",
+        "Spécifications produit",
+        "Pas de bords décollés"
+      ],
+      [
+        "Limite frères/sœurs",
+        "Comment séparer les jeux vifs ?",
+        "Plan de supervision",
+        "Entrée contrôlée visible"
+      ]
+    ],
+    "faq": [
+      {
+        "title": "Les jeux souples sont-ils automatiquement sûrs pour les enfants d’un an ?",
+        "desc": "Non. L’adéquation dépend de l’article, de l’âge prévu, de l’agencement et de la surveillance. Demandez des consignes écrites et inspectez l’installation réelle."
+      },
+      {
+        "title": "Les frères et sœurs plus âgés doivent-ils utiliser la même zone ?",
+        "desc": "Ne le présumez pas. Proposez une activité séparée adaptée à leurs besoins et surveillez la limite entre les zones."
+      },
+      {
+        "title": "Peut-on déplacer les équipements entre les salles de fête ?",
+        "desc": "Uniquement si le fabricant autorise le déplacement et la méthode de montage. Intégrez transport, stockage, inspection et nettoyage aux procédures de l’établissement."
+      },
+      {
+        "title": "En quoi cela diffère-t-il d’une zone permanente pour tout-petits ?",
+        "desc": "Le guide existant sur les zones pour tout-petits traite d’un aménagement fixe au quotidien. Cette page porte sur les kits événementiels, l’accès des accompagnateurs et les relevés d’installation pour les réservations de premier anniversaire."
+      },
+      {
+        "title": "Peut-on fixer des décorations d’anniversaire aux modules de jeux souples ?",
+        "desc": "Ne le présumez pas. Vérifiez les restrictions du fournisseur et les emplacements de décoration autorisés dans l’établissement. Les décorations ne doivent compromettre ni housses, ni fixations, ni visibilité, ni accès."
+      }
+    ],
+    "tableTitle": "Constituer un Kit Événementiel - Matrice de Décision",
+    "tableNote": "Conseils de planification uniquement. Dimensions finales, capacité, approbations et adéquation des produits nécessitent une analyse spécifique.",
+    "imageAlt": "Espace de Jeu Souple Premier Anniversaire - rendu 3D illustratif",
+    "captions": [
+      "Format d'équipement à comparer avec l'étude de site réelle.",
+      "Vérifiez transitions, supervision et accès technique dans le montage.",
+      "Incluez les espaces annexes dans le cahier des charges."
+    ],
+    "ui": {
+      "home": "Accueil",
+      "products": "Produits",
+      "design": "Demander une conception 3D gratuite",
+      "whatsapp": "Discuter sur WhatsApp",
+      "compare": "Comparer les options",
+      "gallery": "Références de conception",
+      "relatedTitle": "Guides de planification associés",
+      "faqTitle": "Questions des acheteurs",
+      "sourcesTitle": "Sources et périmètre",
+      "sourcesIntro": "Confirmez l’édition actuelle de la norme et les exigences locales de construction, de sécurité incendie et d’accessibilité avec votre équipe projet qualifiée. Ces références ne constituent pas des certificats de produit.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Planification d’aires de jeux professionnelles",
+      "imageNote": "Les rendus conceptuels 3D existants illustrent des équipements, pas des projets achevés, des échantillons de matériaux ou des compositions de sol vérifiées.",
+      "inquiryIntro": "Indiquez votre pays, les dimensions du site, les âges visés et le mode d’exploitation pour une proposition propre à votre projet."
+    },
+    "publishedDate": "2026-10-30",
+    "checklist": [
+      "Identifiants des modules et consignes pour les utilisateurs prévus.",
+      "Agencement approuvé avec accès des accompagnateurs et espace repas séparé.",
+      "Contrôle après transport ou déplacement, stockage propre et relevés de traitement.",
+      "Exploitant désigné responsable de l’autorisation d’utilisation du kit avant l’accès des invités."
+    ],
+    "checklistTitle": "Liste de contrôle de remise du kit événementiel",
+    "parents": [
+      {
+        "slug": "private-indoor-playground-party-room-design",
+        "label": "Conception de Salle de Fête pour Aire de Jeux Intérieure"
+      },
+      {
+        "slug": "toddler-soft-play-area-design",
+        "label": "Conception d'une aire de jeu souple pour tout-petits"
+      },
+      {
+        "slug": "hygienic-indoor-playground-for-infants",
+        "label": "Planification d'hygiène pour une aire de jeu intérieure pour nourrissons"
+      },
+      {
+        "slug": "soft-play-foam-and-material-specifications",
+        "label": "Spécifications des Mousses et Matériaux pour Jeux Souples"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Étiquettes et consignes des désinfectants",
+        "publisher": "Agence américaine de protection de l’environnement",
+        "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+        "note": "Enregistrement américain des désinfectants et consignes d’étiquetage ; ne certifie pas les matériaux d’aires de jeux et ne remplace pas les exigences locales."
+      },
+      {
+        "label": "Exemples de réservation d’anniversaire",
+        "publisher": "La Petite Playhouse",
+        "url": "https://lapetiteplay.com/birthday-parties-faqs/",
+        "note": "Les règles de réservation et d’installation publiées par un établissement illustrent les choix d’un exploitant ; ce n’est ni une norme de sécurité ni une promesse de service de NinescapeLand."
+      }
+    ]
+  },
+  "indoor-playground-maintenance-and-cleaning-guide": {
+    "slug": "indoor-playground-maintenance-and-cleaning-guide",
+    "title": "Maintenance et Nettoyage des Aires de Jeux Intérieures",
+    "metaTitle": "Nettoyage des aires de jeux intérieures",
+    "metaDescription": "Planifiez le nettoyage : accès aux surfaces, suivi des défauts, traitement conforme à l’étiquette, contrôle après déversement et réouverture documentée.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Jeu Commercial · Approvisionnement & Exploitation",
+    "intro": "Le nettoyage des aires de jeux professionnelles doit atteindre les surfaces réelles, pas seulement les dessus visibles. Associez traitement des surfaces, inspection, conception accessible des équipements et décision d’autorisation d’utilisation attribuée à un responsable. Cette mise à jour porte sur coutures, dessous, déversements et justificatifs de réouverture ; elle ne reprend pas les articles distincts sur la qualité de l’air ou la compatibilité des désinfectants.",
+    "answerQuestion": "Comment un exploitant peut-il savoir si son nettoyage atteint toute l’aire de jeux ?",
+    "answer": "Cartographiez les surfaces souvent touchées, coutures, dessous des tapis, intérieurs des fosses et parcours fermés, puis confirmez l’accès du personnel à chacun selon les notices des équipements. Nettoyez avant toute réduction microbienne ou désinfection requise, suivez l’étiquette du produit et consignez les étapes achevées. Un aspect propre ou une forte odeur chimique ne vérifie pas le traitement et ne retire pas un élément endommagé de la liste des défauts.",
+    "frameworkTitle": "Établissez la Routine de Nettoyage et de Gestion de l'Air",
+    "framework": [
+      {
+        "title": "Distinguer les tâches et les responsables",
+        "desc": "Énumérez séparément nettoyage, réduction microbienne ou désinfection éventuellement requise, inspection mécanique et examen du système de traitement de l’air. Désignez un exploitant pour les relevés, un adulte formé pour l’application des produits chimiques et un interlocuteur bâtiment qualifié pour la ventilation. La fourniture des équipements n’inclut pas automatiquement ces services."
+      },
+      {
+        "title": "Définir la fréquence selon la tâche réelle",
+        "desc": "Établissez le calendrier à partir des instructions du fabricant, des exigences sanitaires locales, de la fréquentation et des épisodes de contamination. Notez le déclencheur des travaux supplémentaires et leur date d’achèvement. Un incident impliquant des fluides corporels ou une surface endommagée exige une réponse maîtrisée spécifique ; ne poursuivez pas l’utilisation pendant que le personnel improvise une méthode."
+      },
+      {
+        "title": "Faire correspondre l’étiquette et le matériau",
+        "desc": "Identifiez la surface, le produit, l’effet revendiqué recherché, la méthode autorisée, le temps de contact et les éventuelles exigences de rinçage ou de séchage. Respectez l’étiquette et les consignes de compatibilité du fournisseur d’équipements. Les enfants ne doivent pas appliquer de désinfectants. La nébulisation ou la pulvérisation électrostatique n’est pas une méthode par défaut ; l’EPA exige des indications correspondantes sur l’étiquette."
+      },
+      {
+        "title": "Examiner séparément l’air et la réouverture",
+        "desc": "Demandez à l’exploitant du bâtiment d’examiner la ventilation selon les exigences applicables à l’établissement et l’occupation prévue. Gardez utilisables les entrées, sorties et accès de maintenance de la ventilation. Consignez la réouverture uniquement après les traitements de surface et mesures de maîtrise des défauts requis ; une odeur chimique ou une fenêtre ouverte n’est pas un test de débit d’air."
+      },
+      {
+        "title": "Inspecter les interfaces cachées",
+        "desc": "Examinez avec le fournisseur les housses amovibles, joints de tapis, surfaces de base et intérieurs des fosses. Ne démontez pas un élément fixe uniquement pour atteindre la saleté, sauf si les instructions autorisent cette méthode."
+      },
+      {
+        "title": "Réagir aux déversements sans délai universel",
+        "desc": "Restreignez l’accès à la zone concernée, identifiez la contamination et appliquez la procédure documentée adaptée. Consignez les étapes requises de contact, rinçage et séchage ainsi que toute réparation. Rouvrez lorsque les conditions sont remplies, pas après une remise en état générique de quinze minutes."
+      }
+    ],
+    "equipmentTitle": "Comparez les Décisions du Projet",
+    "equipment": [
+      {
+        "title": "Rembourrage et housses",
+        "desc": "Enregistrez le matériau de la housse, les coutures et les surfaces de nettoyage accessibles. Une déchirure exposant la mousse appartient au registre des défauts ; la nettoyer ne restaure pas la housse."
+      },
+      {
+        "title": "Balles, filets et zones fermées",
+        "desc": "Documentez comment le personnel accède et retire les articles, nettoie l'intérieur de la fosse, vérifie les fixations et sèche les composants selon les instructions. Aucun calendrier unique ne convient à toutes les fosses ou filets."
+      },
+      {
+        "title": "Toboggans et surfaces mobiles",
+        "desc": "Utilisez la méthode d'entretien spécifique à l'équipement et inspectez les joints, supports et interfaces de protection. N'utilisez pas un produit chimique ou un polish simplement parce qu'il convient à une autre surface."
+      },
+      {
+        "title": "Services du bâtiment",
+        "desc": "Maintenez le contact pour le service de ventilation, les registres de maintenance et le chemin d'escalade. Une inspection d'équipement ou un registre de désinfection des surfaces ne peut pas remplacer ce dossier."
+      }
+    ],
+    "columns": [
+      "Tâche",
+      "Déclencheur ou entrée",
+      "Registre",
+      "Rôle responsable"
+    ],
+    "rows": [
+      [
+        "Entretien des surfaces",
+        "Utilisation, contamination, étiquette et instructions matérielles",
+        "Produit, méthode et achèvement",
+        "Personnel de nettoyage formé"
+      ],
+      [
+        "Inspection mécanique",
+        "Manuel d'équipement, dommage ou signalement",
+        "Composant, défaut et restriction",
+        "Responsable de la maintenance"
+      ],
+      [
+        "Vérification du système d'air",
+        "Exigences du bâtiment et utilisation proposée",
+        "Revue de service et responsable",
+        "Opérateur du bâtiment / spécialiste qualifié"
+      ],
+      [
+        "Réouverture",
+        "Traitement requis et contrôles des défauts terminés",
+        "Décision de libération et restrictions non résolues",
+        "Gestionnaire désigné"
+      ]
+    ],
+    "tableTitle": "Maintenance et Nettoyage des Aires de Jeux Intérieures — Matrice de Décision pour l'Acheteur",
+    "tableNote": "Conseils de planification, pas une capacité universelle, un avis médical, une règle de licence ou un certificat. Enregistrez les exigences spécifiques au projet et les responsabilités désignées avant l'approvisionnement.",
+    "faq": [
+      {
+        "title": "À quelle fréquence faut-il désinfecter les équipements ?",
+        "desc": "Cette page ne fixe aucune fréquence universelle. Appuyez-vous sur les exigences locales, la contamination réelle, l’étiquette du produit et les notices des équipements. Le nettoyage et les contrôles mécaniques ont des déclencheurs différents."
+      },
+      {
+        "title": "Pulvériser tout l’établissement suffit-il ?",
+        "desc": "Non. La méthode d’application doit être autorisée par l’étiquette du produit, et le traitement des surfaces ne remplace ni la gestion de l’air, ni l’inspection des équipements, ni les mesures d’encadrement du personnel."
+      },
+      {
+        "title": "Une housse antimicrobienne supprime-t-elle le besoin de nettoyer ?",
+        "desc": "Non. Obtenez les justificatifs précis du produit et suivez ses consignes d’entretien. Ne transformez pas une allégation sur un matériau en garantie de protection des visiteurs."
+      },
+      {
+        "title": "Quand peut-on remettre en service un élément fermé ?",
+        "desc": "Après achèvement du traitement documenté et de toute réparation ou vérification spécialisée, avec l’accord de l’exploitant désigné. N’inventez pas de délai d’attente universel."
+      },
+      {
+        "title": "Un essuyage visible prouve-t-il la propreté de la piscine à balles ou du support des tapis ?",
+        "desc": "Non. La procédure doit identifier les surfaces intérieures et inférieures ainsi qu’un moyen autorisé de les atteindre. Un contrôle visuel ne confirme ni l’état microbiologique ni l’achèvement d’un traitement conforme à l’étiquette."
+      }
+    ],
+    "imageAlt": "Maintenance et Nettoyage des Aires de Jeux Intérieures — rendu 3D conceptuel illustratif",
+    "captions": [
+      "Référence conceptuelle de jeu souple ; aucune performance de nettoyage n'est démontrée.",
+      "Référence conceptuelle de structure ; les besoins réels d'accès à la maintenance nécessitent un examen spécifique au site.",
+      "Référence conceptuelle de trampoline ; les instructions d'entretien doivent correspondre à l'équipement réel."
+    ],
+    "ui": {
+      "home": "Accueil",
+      "products": "Produits",
+      "design": "Demander un échange sur la conception 3D",
+      "whatsapp": "Discuter sur WhatsApp",
+      "compare": "Comparer les options",
+      "gallery": "Références de conception",
+      "relatedTitle": "Guides de planification associés",
+      "faqTitle": "Questions des acheteurs",
+      "sourcesTitle": "Sources et périmètre",
+      "sourcesIntro": "Les sources liées précisent leur propre champ d’application technique ou territorial. Elles ne constituent pas des certificats de produit. Les recommandations d’approvisionnement et d’exploitation ci-dessous sont des conseils de planification ; faites réaliser un examen propre au projet.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Planification d’aires de jeux professionnelles",
+      "imageNote": "Les rendus conceptuels 3D existants illustrent des équipements, pas des projets achevés, des échantillons de matériaux ou des compositions de sol vérifiées.",
+      "inquiryIntro": "Envoyez vos plans du site, votre pays et vos exigences d’approvisionnement pour un échange propre à votre projet."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Équipements de Jeu Souple"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Responsabilités des Centres de Jeu Complets"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Étiquettes et consignes des désinfectants",
+        "publisher": "Agence américaine de protection de l’environnement",
+        "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+        "note": "Enregistrement américain des désinfectants et consignes d’étiquetage ; ne certifie pas les matériaux d’aires de jeux et ne remplace pas les exigences locales."
+      },
+      {
+        "label": "Un air plus propre pour prévenir les virus respiratoires",
+        "publisher": "Centres américains de contrôle et de prévention des maladies",
+        "url": "https://cdc.gov/respiratory-viruses/prevention/air-quality.html",
+        "note": "Conseils américains de santé publique pour un air plus propre et une réduction du risque d’exposition ; ni conception de ventilation d’aire de jeux ni garantie contre l’infection."
+      },
+      {
+        "label": "Méthodes d’application et étiquettes des désinfectants",
+        "publisher": "Agence américaine de protection de l’environnement",
+        "url": "https://www.epa.gov/coronavirus-and-disinfectants/can-i-use-fogging-fumigation-or-electrostatic-spraying-or-drones-help",
+        "note": "La nébulisation ou la pulvérisation électrostatique exige des consignes explicites sur l’étiquette ; aucune recommandation de pulvérisation systématique de tout l’établissement."
+      },
+      {
+        "label": "Désinfectants et enfants",
+        "publisher": "Agence américaine de protection de l’environnement",
+        "url": "https://www.epa.gov/coronavirus-and-disinfectants/are-disinfectants-harmful-children-can-children-apply-disinfectants",
+        "note": "Les enfants ne doivent pas appliquer de désinfectants. Les produits exigent un stockage sûr et une utilisation conforme à leur étiquette ; il ne s’agit pas d’une règle d’admission ou de retour au jeu."
+      },
+      {
+        "label": "Entretien et hygiène des aires de jeux intérieures",
+        "publisher": "Département de la Santé du Minnesota",
+        "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+        "note": "Conseils d’un État américain sur l’inspection et le nettoyage des aires de jeux intérieures ; ni calendrier universel ni certificat de produit."
+      }
+    ],
+    "checklistTitle": "Fiche d’accès aux surfaces et d’autorisation d’utilisation",
+    "checklist": [
+      "Plan des éléments et surfaces incluant joints, dessous et zones fermées.",
+      "Méthode d’accès autorisée et personnel responsable de chaque tâche.",
+      "Événement de contamination, étiquette du produit, traitement et séchage requis.",
+      "Défauts, restrictions non levées et décision de réouverture attribuée à un responsable."
+    ]
+  },
+  "soft-play-foam-and-material-specifications": {
+    "slug": "soft-play-foam-and-material-specifications",
+    "title": "Spécifications des Mousses et Matériaux pour Jeux Souples",
+    "metaTitle": "Matériaux de jeux souples et preuves",
+    "metaDescription": "Spécifiez mousses, housses et coutures avec échantillons traçables, accès aux réparations et rapports correspondant aux éléments du devis.",
+    "publishedDate": "2026-10-22",
+    "kicker": "Jeu Commercial · Approvisionnement & Exploitation",
+    "intro": "Une spécification utile de jeux souples relie l’assemblage du devis, l’échantillon physique et le rapport justificatif. Cette mise à jour porte sur les coutures, fermetures, accès au remplacement et traçabilité des échantillons, plutôt que de reprendre la compatibilité chimique générale. La couleur, la densité de mousse et une mention « facile à nettoyer » ne démontrent pas les performances de l’article complet.",
+    "answerQuestion": "Quels justificatifs doivent relier un échantillon de jeu souple au devis d’équipements ?",
+    "answer": "Utilisez des identifiants d’articles concordants, des descriptions de mousse et de housse, les détails des coutures et fermetures ainsi que l’échantillon et le périmètre d’essai du rapport. Consignez toute modification entre l’échantillon et l’assemblage fourni. Des documents EN 1176 et CE et certains rapports d’essais au feu des matériaux peuvent être fournis pour les articles concernés du devis ; un essai au feu de matériau ne certifie pas toute l’aire de jeux.",
+    "frameworkTitle": "Spécifiez les Matériaux par Utilisation et Preuve",
+    "framework": [
+      {
+        "title": "Définir l’élément et son usage",
+        "desc": "Précisez s’il s’agit d’un panneau, d’un toboggan, d’une plateforme, d’un rembourrage ou d’un module mobile. Définissez les utilisateurs prévus, le mode de support et les conditions de nettoyage attendues. Ne considérez pas un jeu domestique et une structure professionnelle comme interchangeables simplement parce qu’ils emploient tous deux du bois ou du plastique."
+      },
+      {
+        "title": "Décrire l’assemblage complet",
+        "desc": "Demandez, selon le cas, l’essence de bois ou la constitution des panneaux et leur finition, la résine plastique et la construction moulée, le type et la densité de mousse, le matériau de housse, les coutures, fixations et bords. Examinez les interfaces ensemble ; un échantillon satisfaisant d’une seule couche ne valide pas l’article complet."
+      },
+      {
+        "title": "Confirmer la compatibilité du nettoyage",
+        "desc": "Communiquez au fournisseur le produit de nettoyage réel et la méthode envisagée. Consignez les surfaces autorisées, le temps de contact, les conditions de rinçage/séchage et les restrictions du fournisseur. L’enregistrement EPA étaye l’allégation désinfectante de l’étiquette, pas la durabilité d’une housse de jeu soumise à ce traitement."
+      },
+      {
+        "title": "Faire correspondre les justificatifs à l’article livré",
+        "desc": "Comparez numéro de rapport, laboratoire, date, identification du produit, périmètre et description de l’échantillon à la commande. Demandez quelles différences nécessitent de nouveaux justificatifs. Appliquez les exigences relatives aux équipements et les règles locales incendie/chimie ; un rapport sur un jouet ne démontre pas automatiquement la conformité de toute la structure professionnelle."
+      },
+      {
+        "title": "Examiner les coutures et l’accès au remplacement",
+        "desc": "Demandez comment les coutures, fermetures à glissière et autres fermetures sont protégées en service, comment remplacer les housses et comment le personnel inspecte l’article sous-jacent. Comparez l’échantillon assemblé, pas seulement un coupon de tissu libre."
+      },
+      {
+        "title": "Consigner les limites du dossier de certificats",
+        "desc": "Demandez avec le devis les documents EN 1176 ou CE pertinents et les rapports d’essais au feu des matériaux. Vérifiez l’échantillon désigné, le demandeur, le statut du rapport et l’article fourni. Un projet de rapport ou un rapport limité aux matériaux ne doit pas être présenté comme une certification finale de l’ensemble."
+      }
+    ],
+    "equipmentTitle": "Comparez les Décisions du Projet",
+    "equipment": [
+      {
+        "title": "Composants en bois",
+        "desc": "Spécifiez le substrat, la finition, les joints et l'accès pour l'inspection. Confirmez les restrictions d'entretien et l'état des bords ; l'apparence n'est pas une preuve chimique ou structurelle."
+      },
+      {
+        "title": "Composants en plastique moulé",
+        "desc": "Spécifiez la résine, la construction assemblée, les supports et les instructions d'entretien. Un acronyme de résine seul n'établit pas le comportement aux chocs ou la durée de vie."
+      },
+      {
+        "title": "Mousses et housses",
+        "desc": "Enregistrez la mousse, la housse, les coutures et les pièces remplaçables ensemble. La densité est une caractéristique, pas un substitut à une preuve de protection assemblée."
+      },
+      {
+        "title": "Cadres, planchers et fixations",
+        "desc": "Demandez les dimensions, le revêtement, les connexions, les instructions d'installation et l'accès à l'inspection. Vérifiez les interfaces de protection plutôt que de compter sur des pièces cachées dans un rendu."
+      }
+    ],
+    "columns": [
+      "Composant",
+      "Spécification écrite",
+      "Preuve à faire correspondre",
+      "Ne pas déduire"
+    ],
+    "rows": [
+      [
+        "Panneau en bois",
+        "Substrat, finition, joints et entretien",
+        "Description de l'article et preuve de finition/assemblage pertinente",
+        "Tout bois est plus inclusif"
+      ],
+      [
+        "Toboggan en plastique",
+        "Résine, supports, joints et entretien",
+        "Article spécifié et portée de test applicable",
+        "Un nom de résine garantit la sécurité"
+      ],
+      [
+        "Module rembourré",
+        "Mousse, housse, coutures et remplacement",
+        "Détails d'assemblage et compatibilité d'entretien",
+        "La densité seule prouve la protection"
+      ],
+      [
+        "Cadre et plancher",
+        "Sections, connexions, finition et installation",
+        "Dessins, manuel et évaluation pertinente",
+        "Un échantillon de matériau vérifie toute la structure"
+      ]
+    ],
+    "tableTitle": "Spécifications des Mousses et Matériaux pour Jeux Souples — Matrice de Décision pour l'Acheteur",
+    "tableNote": "Conseils de planification, pas une capacité universelle, un avis médical, une règle de licence ou un certificat. Enregistrez les exigences spécifiques au projet et les responsabilités désignées avant l'approvisionnement.",
+    "faq": [
+      {
+        "title": "La mousse haute densité est-elle toujours la plus sûre ?",
+        "desc": "Non. Évaluez la mousse avec sa housse, son épaisseur, son support et son usage prévu. La densité seule ne démontre ni les performances d’amortissement ni l’adéquation à un usage professionnel."
+      },
+      {
+        "title": "Le bois est-il plus agréable sensoriellement que le plastique ?",
+        "desc": "Pas systématiquement. Texture, odeur, finition, son et préférences personnelles comptent. Évaluez l’élément réel avec les utilisateurs prévus plutôt que d’attribuer une propriété thérapeutique à son matériau."
+      },
+      {
+        "title": "Un essai de matériau certifie-t-il toute l’aire de jeux ?",
+        "desc": "Non. Vérifiez l’échantillon, la norme et le périmètre du rapport. Les justificatifs des éléments et l’évaluation de l’équipement assemblé répondent à des questions différentes."
+      },
+      {
+        "title": "Que faire si les instructions du désinfectant et de la housse se contredisent ?",
+        "desc": "N’improvisez ni mélange ni méthode. Obtenez une approche compatible autorisée et une clarification écrite avant utilisation ; la compatibilité indiquée par le fournisseur et l’étiquette du produit chimique comptent toutes deux."
+      },
+      {
+        "title": "Un essai au feu ASTM d’un matériau certifie-t-il toute la structure de jeu ?",
+        "desc": "Non. Il étaye uniquement l’échantillon et le périmètre d’essai indiqués. Demandez séparément les documents applicables aux équipements et n’interprétez pas le rapport comme une certification ASTM F1918 de l’ensemble."
+      }
+    ],
+    "imageAlt": "Spécifications des Mousses et Matériaux pour Jeux Souples — rendu 3D conceptuel illustratif",
+    "captions": [
+      "Concept de jeu souple montrant des configurations, pas un échantillon de mousse ou de housse vérifié.",
+      "Concept de structure de jeu ; la construction interne nécessite des spécifications écrites.",
+      "Rendu conceptuel thématique ; les couleurs ne démontrent pas la conformité des matériaux ou des produits chimiques."
+    ],
+    "ui": {
+      "home": "Accueil",
+      "products": "Produits",
+      "design": "Demander un échange sur la conception 3D",
+      "whatsapp": "Discuter sur WhatsApp",
+      "compare": "Comparer les options",
+      "gallery": "Références de conception",
+      "relatedTitle": "Guides de planification associés",
+      "faqTitle": "Questions des acheteurs",
+      "sourcesTitle": "Sources et périmètre",
+      "sourcesIntro": "Les sources liées précisent leur propre champ d’application technique ou territorial. Elles ne constituent pas des certificats de produit. Les recommandations d’approvisionnement et d’exploitation ci-dessous sont des conseils de planification ; faites réaliser un examen propre au projet.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Planification d’aires de jeux professionnelles",
+      "imageNote": "Les rendus conceptuels 3D existants illustrent des équipements, pas des projets achevés, des échantillons de matériaux ou des compositions de sol vérifiées.",
+      "inquiryIntro": "Envoyez vos plans du site, votre pays et vos exigences d’approvisionnement pour un échange propre à votre projet."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Équipements de Jeu Souple"
+      },
+      {
+        "slug": "indoor-playground-maintenance-and-cleaning-guide",
+        "label": "Maintenance et Nettoyage"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Portée des Centres de Jeu Complets"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Étiquettes et instructions des désinfectants",
+        "publisher": "Agence de Protection de l'Environnement des États-Unis",
+        "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+        "note": "Enregistrement et instructions d'étiquette des désinfectants aux États-Unis ; ne certifie pas les matériaux des aires de jeux ni ne remplace les exigences locales."
+      },
+      {
+        "label": "ASTM F1918 : équipements de jeu souples contenus",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/standards/f1918",
+        "note": "Le domaine public de la norme ASTM F1918-21 concerne les équipements de jeu souple confiné, du 5e percentile des enfants de deux ans au 95e percentile des enfants de douze ans. Il exclut les équipements de jeux domestiques et publics et les autres catégories indiquées. Vérifiez chaque élément ; toutes les attractions et exigences d’accessibilité ne sont pas couvertes."
+      },
+      {
+        "label": "Environnements accessibles",
+        "publisher": "Société Nationale de l'Autisme",
+        "url": "https://www.autism.org.uk/learn/knowledge-hub/guides-and-resources/accessible-environments",
+        "note": "Ajustements pratiques britanniques pour la lumière, le bruit, les foules et les files d'attente ; les besoins individuels diffèrent. Pas une prescription thérapeutique ou un certificat d'équipement."
+      }
+    ],
+    "checklistTitle": "Liste des justificatifs reliant l’échantillon à la commande",
+    "checklist": [
+      "Identifiant de l’élément du devis et description complète de l’échantillon.",
+      "Détails de mousse, housse, couture, fermeture et remplacement autorisé.",
+      "Numéro du rapport, demandeur, échantillon, périmètre d’essai et statut final ou provisoire.",
+      "Examen écrit de toute modification de matériau ou d’assemblage avant livraison."
+    ]
+  },
+  "commercial-indoor-playground-flooring-and-mats": {
+    "slug": "commercial-indoor-playground-flooring-and-mats",
+    "title": "Sols et tapis pour aires de jeux intérieures professionnelles",
+    "metaTitle": "Sols et tapis pour aires de jeux",
+    "metaDescription": "Comparez sols et tapis selon l’activité, l’assemblage testé, les transitions accessibles, l’entretien des coutures et le périmètre de pose défini.",
+    "publishedDate": "2026-08-20",
+    "kicker": "Jeux professionnels · Revêtements & Approvisionnement",
+    "intro": "Choisissez le sol d’une aire de jeux intérieure en tenant compte de l’activité, de l’assemblage complet et de l’accès pour l’entretien. Ce guide remplace les tableaux génériques d’épaisseurs et de hauteurs de chute par une liste de justificatifs propre au projet. Un aspect rembourré, une dalle en caoutchouc ou une moquette ne prouve pas à lui seul les performances d’amortissement ; fourniture du sol, travaux du support et approbation locale doivent être convenus séparément.",
+    "answerQuestion": "Comment spécifier un sol d’aire de jeux intérieure sans tableau générique d’épaisseurs ?",
+    "answer": "Cartographiez les activités prévues et les zones d’usage concernées, puis demandez des justificatifs correspondant à l’ensemble du revêtement, des couches de support et de la pose. Examinez bords, transitions, accessibilité et accès au nettoyage avec les exigences d’amortissement. L’épaisseur seule ne démontre pas les performances. Confirmez le périmètre d’essai applicable et les exigences locales avec l’équipe projet qualifiée avant d’accepter une composition de sol.",
+    "frameworkTitle": "Spécifier le revêtement comme un assemblage",
+    "framework": [
+      {
+        "title": "Cartographier les activités et zones d’usage",
+        "desc": "Distinguez les jeux souples confinés, activités au sol, sorties de toboggans et circulations ordinaires. Consignez les notices des équipements et l’évaluation applicable plutôt que d’assimiler toutes les activités intérieures à une aire de jeux extérieure."
+      },
+      {
+        "title": "Faire correspondre les essais à la composition du sol",
+        "desc": "Demandez quels revêtement, couches de support, support de base et conditions de pose ont été évalués. ASTM F1292 traite de l’amortissement des impacts des sols d’aires de jeux dans son champ d’application ; ce n’est ni un certificat pour chaque attraction intérieure ni un tableau universel d’épaisseurs."
+      },
+      {
+        "title": "Examiner les transitions et l’accès pour l’entretien",
+        "desc": "Vérifiez bords, joints, seuils de portes, cheminements en fauteuil roulant et accès sous les tapis amovibles. Un rapport d’impact ne démontre pas à lui seul l’accessibilité des circulations ni les performances de nettoyage."
+      },
+      {
+        "title": "Attribuer la pose et l’autorisation d’utilisation",
+        "desc": "Convenez de qui prépare le support, fournit chaque couche, pose le revêtement et vérifie les travaux achevés. Consignez les exigences d’humidité ou de planéité des instructions du système choisi, pas une tolérance générale copiée sur un autre produit."
+      }
+    ],
+    "equipmentTitle": "Choix de sol à préciser dans le devis",
+    "equipment": [
+      {
+        "title": "Tapis en mousse avec housse",
+        "desc": "Demandez les spécifications de mousse, housse, coutures et surface de support pour l’activité prévue. Confirmez les modalités autorisées de dépose, nettoyage et remplacement."
+      },
+      {
+        "title": "Options de revêtement en caoutchouc",
+        "desc": "Si l’équipe projet en propose, comparez l’assemblage réel et l’évaluation applicable. Ne supposez pas que tous les produits en caoutchouc ont les mêmes performances d’amortissement ou de réaction au feu."
+      },
+      {
+        "title": "Sols de circulation et de service",
+        "desc": "Examinez nettoyage, conditions de glissance et transitions accessibles séparément de l’amortissement de la surface de jeu. Les travaux d’aménagement locaux peuvent être exclus de la commande d’équipements."
+      },
+      {
+        "title": "Joints et détails de rive",
+        "desc": "Indiquez raccordements, seuils et points d’inspection sur le plan. Conservez les bords endommagés ou soulevés dans le registre des défauts et des autorisations d’utilisation."
+      }
+    ],
+    "columns": [
+      "Décision",
+      "Justificatifs à demander",
+      "Vérification sur site",
+      "Ne pas présumer"
+    ],
+    "rows": [
+      [
+        "Surface de jeu",
+        "Assemblage complet et périmètre d’essai applicable",
+        "Correspondance avec l’activité prévue et la pose",
+        "L’épaisseur prouve la protection"
+      ],
+      [
+        "Support de base",
+        "Instructions de préparation du système choisi",
+        "Poseur désigné et état réel",
+        "Une tolérance convient à tous les systèmes"
+      ],
+      [
+        "Transitions",
+        "Détail de rive et examen de l’accessibilité",
+        "Portes, cheminements et mobilier en utilisation",
+        "Le classement d’impact prouve l’accessibilité"
+      ],
+      [
+        "Entretien et réparation",
+        "Méthode autorisée de nettoyage et de remplacement",
+        "Coutures, dessous et bords endommagés",
+        "Un essuyage visible atteint toutes les surfaces"
+      ]
+    ],
+    "tableTitle": "Matrice de décision pour l’approvisionnement des sols",
+    "tableNote": "Aucune épaisseur, hauteur de chute couverte, tolérance de dalle ou durée de vie universelle n’est indiquée. Confirmez l’assemblage retenu, la pose et l’examen local pour le projet réel.",
+    "faq": [
+      {
+        "title": "Existe-t-il une épaisseur de tapis standard pour toutes les aires de jeux intérieures ?",
+        "desc": "Non. Demandez l’assemblage retenu, l’usage prévu et les justificatifs de performance applicables. Une épaisseur sans ces précisions n’est pas un critère d’acceptation."
+      },
+      {
+        "title": "La moquette ou la mousse EVA peut-elle automatiquement remplacer une surface de jeu testée ?",
+        "desc": "Non. Le nom d’un matériau ne démontre pas son adéquation. Examinez l’activité réelle, l’assemblage et l’évaluation pertinente avec le fournisseur d’équipements et l’équipe projet."
+      },
+      {
+        "title": "Un rapport d’impact prouve-t-il aussi l’accessibilité des cheminements ?",
+        "desc": "Non. Les performances d’amortissement et les exigences de cheminements accessibles répondent à des questions différentes. Examinez séparément les transitions, portes et états de surface réels."
+      },
+      {
+        "title": "Que doit inclure un devis de revêtement de sol ?",
+        "desc": "La description des éléments et couches, le périmètre de pose, les responsabilités relatives au support, les justificatifs applicables, les consignes d’entretien et les détails de remplacement. Confirmez les éléments fournis et ceux relevant des travaux d’aménagement locaux."
+      }
+    ],
+    "imageAlt": "Configuration 3D illustrative d’équipements de jeux intérieurs ; la composition du sol n’est ni montrée ni vérifiée",
+    "captions": [
+      "Référence de concept d’équipements ; pas un détail vérifié des couches du sol.",
+      "Référence de jeux souples ; l’assemblage réel des tapis nécessite une spécification écrite.",
+      "Référence de structure ; examiner les transitions du sol à l’aide du plan coté."
+    ],
+    "ui": {
+      "home": "Accueil",
+      "products": "Produits",
+      "design": "Demander un échange sur la conception 3D",
+      "whatsapp": "Discuter sur WhatsApp",
+      "compare": "Comparer les options",
+      "gallery": "Références de conception",
+      "relatedTitle": "Guides de planification associés",
+      "faqTitle": "Questions des acheteurs",
+      "sourcesTitle": "Sources et périmètre",
+      "sourcesIntro": "Les sources liées précisent leur propre champ d’application technique ou territorial. Elles ne constituent pas des certificats de produit. Les recommandations d’approvisionnement et d’exploitation ci-dessous sont des conseils de planification ; faites réaliser un examen propre au projet.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Planification d’aires de jeux professionnelles",
+      "imageNote": "Les rendus conceptuels 3D existants illustrent des équipements, pas des projets achevés, des échantillons de matériaux ou des compositions de sol vérifiées.",
+      "inquiryIntro": "Envoyez vos plans du site, votre pays et vos exigences d’approvisionnement pour un échange propre à votre projet."
+    },
+    "parents": [
+      {
+        "slug": "products/indoor-playground",
+        "label": "Équipements d’aire de jeux intérieure"
+      },
+      {
+        "slug": "products/soft-play",
+        "label": "Équipements de jeux souples"
+      },
+      {
+        "slug": "indoor-playground-maintenance-and-cleaning-guide",
+        "label": "Entretien et nettoyage"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F1292 : amortissement des impacts des revêtements",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1292-26.html",
+        "note": "Référence d’essai d’impact des revêtements uniquement ; confirmez le champ applicable et l’assemblage évalué. Ce n’est pas un certificat pour une attraction entière."
+      },
+      {
+        "label": "Normes ADA 2010 pour la conception accessible",
+        "publisher": "Département de la Justice des États-Unis",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "note": "Exigences américaines d’accessibilité ; les exigences locales diffèrent. Les justificatifs d’impact sont distincts de l’examen des cheminements accessibles."
+      },
+      {
+        "label": "Entretien et hygiène des aires de jeux intérieures",
+        "publisher": "Département de la Santé du Minnesota",
+        "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+        "note": "Conseils d’entretien des aires de jeux intérieures et des surfaces dans une juridiction américaine ; pas une spécification de pose."
+      }
+    ],
+    "checklistTitle": "Cahier des charges du sol avant devis",
+    "checklist": [
+      "Plan coté des activités et notices des équipements concernés.",
+      "Identification de l’assemblage et justificatifs de performance applicables.",
+      "Responsabilités relatives au support, à la pose et aux travaux locaux.",
+      "Détails des bords, transitions, nettoyage et remplacement."
+    ]
+  }
+}

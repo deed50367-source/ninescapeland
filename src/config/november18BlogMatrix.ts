@@ -9,7 +9,7 @@ export const november18BlogSlugs = [
 export const november18BlogParents: Record<string, readonly string[]> = {
   "indoor-playground-air-quality": ["indoor-playground-maintenance-and-cleaning-guide"],
   "soft-play-disinfectant-compatibility": ["soft-play-foam-and-material-specifications"],
-  "indoor-playground-quiet-hours": ["sensory-inclusive-play-equipment"],
+  "indoor-playground-quiet-hours": ["sensory-inclusive-play-equipment", "inclusive-play-center-design-for-children"],
   "playground-supervision-checklist": ["daycare-indoor-playground-equipment"],
   "church-playground-volunteer-training": ["church-indoor-playground-equipment"],
 };

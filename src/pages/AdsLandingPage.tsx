@@ -22,7 +22,7 @@ const WHATSAPP_URL = "https://wa.me/18969753002";
 const EMAIL = "sale@indoorplaygroundsolution.com";
 const baseUrl = "https://indoorplaygroundsolution.com";
 
-const certifications = ["ASTM", "TUV", "EN1176", "CE", "ISO9001", "SGS"];
+const certifications = ["EN 1176", "CE", "Material Flame Tests"];
 
 const trustStats = [
   { icon: Clock, value: "15+", label: "Years Manufacturing" },

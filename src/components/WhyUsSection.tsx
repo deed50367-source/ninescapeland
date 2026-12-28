@@ -150,12 +150,10 @@ export const WhyUsSection = () => {
           </div>
           <div className="flex flex-wrap justify-center items-center gap-2 sm:gap-4 lg:gap-8">
             {[
-              "ISO 9001:2015",
-              "ISO 14001:2015",
-              "ISO 45001:2018",
+              "EN 1176 Certified",
               "CE Certified",
-              "TUV Certified",
-              "ASTM Compliant",
+              "Trampoline Certificates (EU / US)",
+              "Material Flame Tests",
               "IAAPA Member",
             ].map((cert, index) => (
               <div

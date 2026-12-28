@@ -8,6 +8,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { FloatingCTA } from "@/components/FloatingCTA";
 import { SEOHead } from "@/components/SEOHead";
+import { localizedProductMetadata } from "@/lib/seoMetadata";
 import { ProductSchema, BreadcrumbSchema } from "@/components/StructuredData";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -299,6 +300,8 @@ const DynamicProductDetail = () => {
     );
   }
 
+  const metadata = localizedProductMetadata(product, i18n.language);
+
   // Generate breadcrumb schema data
   const breadcrumbSchemaItems = [
     { name: t("nav.home", "Home"), url: "https://indoorplaygroundsolution.com" },
@@ -314,8 +317,8 @@ const DynamicProductDetail = () => {
     <div className="min-h-screen">
       <SEOHead
         pageKey="products"
-        dynamicTitle={product.seo_title || getLocalizedName(product)}
-        dynamicDescription={product.seo_description || product.short_description || undefined}
+        dynamicTitle={metadata.title}
+        dynamicDescription={metadata.description || undefined}
       />
       <BreadcrumbSchema items={breadcrumbSchemaItems} />
       <ProductSchema

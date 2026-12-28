@@ -195,8 +195,8 @@
     "slug": "indoor-playground-quiet-hours",
     "title": "Horarios Silenciosos en Parques Infantiles Cubiertos: Una Auditoría Sensorial In Situ",
     "seo_title": "Horarios de juego tranquilos | NinescapeLand",
-    "seo_description": "Audita luz, sonido, olores, colas y opciones de retiro. Describe ajustes reales en sesiones silenciosas y condiciones remanentes sin promesas universales.",
-    "excerpt": "Audita luz, sonido, olores, colas y opciones de retiro. Describe ajustes reales en sesiones silenciosas y condiciones remanentes sin promesas universales.",
+    "seo_description": "Audita luz, sonido, olores y colas, y publica una hoja previa a la visita con los ajustes del horario silencioso y las condiciones que permanecen.",
+    "excerpt": "Audita luz, sonido, olores y colas, y publica una hoja previa a la visita con los ajustes del horario silencioso y las condiciones que permanecen.",
     "keywords": [
       "guides",
       "horarios silenciosos en parques infantiles cubiertos",
@@ -206,7 +206,8 @@
     "author": "Gerry",
     "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/adaf5265-c979-48b7-b4c1-808e1e4b87b8/1768294592888-x69bgi.jpg",
     "parents": [
-      "sensory-inclusive-play-equipment"
+      "sensory-inclusive-play-equipment",
+      "inclusive-play-center-design-for-children"
     ],
     "sections": [
       {
@@ -235,9 +236,14 @@
         "html": "<p>Registra las configuraciones usadas realmente, fuentes de ruido remanentes, colas, disposiciones de personal, interrupciones y comentarios. Asigna un responsable a cada ajuste propuesto. Si las condiciones difieren de la oferta publicitada, comunícalo pronto en lugar de mantener una promesa genérica de ser sensorialmente amigable.</p><p>Revisa participación y uso de recursos con registros reales del lugar si evalúas el caso de negocio. Esta guía no garantiza asistencia, retorno de inversión o implementación sin costo. Los comentarios individuales y la operación segura siguen siendo necesarios incluso cuando una sesión tiene éxito comercial.</p>"
       },
       {
+        "id": "pre-visit-sheet",
+        "title": "Publica una hoja informativa previa a la visita",
+        "html": "<p>Las familias que deciden si asistir a horarios sensorialmente amigables preguntan dos cosas: qué cambia realmente y qué permanece igual. Responde a ambas en una sola página, cumplimentada a partir de cómo se desarrolla realmente la sesión, y actualízala cada vez que la sesión cambie.</p><table><thead><tr><th>Elemento de la hoja</th><th>Qué indicar, a partir de la operación real</th><th>Evita</th></tr></thead><tbody><tr><td>Ajustes realizados</td><td>Qué luces, música, anuncios y elementos motorizados se modifican durante la sesión</td><td>“Silencioso” o “tranquilo para todos”.</td></tr><tr><td>Qué permanece igual</td><td>Sonidos y condiciones remanentes, como la ventilación, otros niños, los secadores de manos, las alarmas y las luces de seguridad</td><td>Un nivel sonoro declarado que no se ha medido.</td></tr><tr><td>Reserva y número de plazas</td><td>Si la sesión debe reservarse y si se venden menos plazas, tal como se opera realmente</td><td>Una cifra reducida que no se aplica ese día.</td></tr><tr><td>Adultos acompañantes y hermanos</td><td>Quién puede asistir con el niño y cualquier formulario de entrada necesario</td><td>Pedir un diagnóstico como condición de entrada.</td></tr><tr><td>Salir y volver a entrar</td><td>Si una familia puede salir un momento y volver, y dónde está el espacio más silencioso</td><td>Dar a entender que el espacio más silencioso cuenta con personal cuando no es así.</td></tr><tr><td>Contacto</td><td>El puesto con el que contactar antes de la visita y el mismo día</td><td>Un buzón general que nadie revisa antes de la sesión.</td></tr></tbody></table><p>Muestra la fecha en que la hoja se comprobó por última vez. Si una sesión se desarrolló de forma distinta a lo indicado en la hoja, corrige la hoja.</p>"
+      },
+      {
         "id": "review",
         "title": "Conecta la auditoría con la discusión del equipo",
-        "html": "<p>Mantén la auditoría con el plan de sesión del operador y revísala después de cambios en equipo, configuración o necesidades de usuarios. <a href=\"https://www.access-board.gov/ada/guides/chapter-10-play-areas/\" target=\"_blank\" rel=\"noopener noreferrer\">La guía de áreas de juego de la Junta de Acceso de EE.UU.</a> aborda accesibilidad en su alcance estadounidense; una etiqueta de horario silencioso no es evidencia de que un lugar cumpla todos los requisitos de acceso aplicables.</p><p>El tema vinculado sobre equipos sensorialmente inclusivos cubre opciones de adquisición. Usa esta auditoría operativa para llevar observaciones específicas a NinescapeLand, mientras revisores calificados abordan requisitos acústicos, de accesibilidad y del sitio por separado.</p>"
+        "html": "<p>Mantén la auditoría con el plan de sesión del operador y revísala después de cambios en equipo, configuración o necesidades de usuarios. <a href=\"https://www.access-board.gov/ada/guides/chapter-10-play-areas/\" target=\"_blank\" rel=\"noopener noreferrer\">La guía de áreas de juego de la Junta de Acceso de EE.UU.</a> aborda accesibilidad en su alcance estadounidense; una etiqueta de horario silencioso no es evidencia de que un lugar cumpla todos los requisitos de acceso aplicables.</p><p>El tema vinculado sobre equipos sensorialmente inclusivos cubre opciones de adquisición. Usa esta auditoría operativa para llevar observaciones específicas a NinescapeLand, mientras revisores calificados abordan requisitos acústicos, de accesibilidad y del sitio por separado.</p><p>Las decisiones de distribución y de equipo para estas sesiones se tratan en <a href=\"/inclusive-play-center-design-for-children\">Diseño de centros de juego inclusivos para niños</a>. Las reservas de las sesiones ordinarias se tratan en <a href=\"/blog/soft-play-booking\">Reservas en zonas de juego blando: reserva previa, entrada sin reserva y llegadas tardías</a>.</p>"
       }
     ],
     "faq": [
@@ -252,6 +258,14 @@
       {
         "q": "¿Puede un render 3D probar un entorno más silencioso?",
         "a": "No. Es una ilustración de coordinación, no una prueba acústica ni garantía de resultado sensorial."
+      },
+      {
+        "q": "¿Qué cambian realmente los horarios silenciosos en parques infantiles cubiertos?",
+        "a": "Solo lo que el lugar indica, por ejemplo qué luces, música, anuncios o elementos motorizados se ajustan. Pide esa lista y la de lo que permanece igual, como el ruido de la ventilación y otros niños."
+      },
+      {
+        "q": "¿Qué debe confirmar una familia antes de reservar una sesión sensorialmente amigable?",
+        "a": "Qué ajustes se realizan, qué sonidos y luces permanecen, si se venden menos plazas, quién puede acompañar al niño, si se puede salir y volver a entrar, y con quién contactar ese día."
       }
     ],
     "sources": [
@@ -271,13 +285,14 @@
         "caption": "Ilustración conceptual 3D del sitio, no un lugar operativo ni evidencia de medición de aire, rendimiento acústico, compatibilidad de limpieza o cumplimiento."
       },
       {
-        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/dcbc5ed3-1863-4db6-bacf-59919b3abec6/1768294400190-bx9gha.jpg",
-        "alt": "Render en perspectiva de un concepto de equipo de juego comercial",
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2026-12-13%2Fquiet-hours-calm-corner.jpg",
+        "alt": "Ilustración conceptual de un rincón de calma semiabierto junto al área de juego principal",
         "caption": "Ilustración conceptual 3D del sitio, no un lugar operativo ni evidencia de medición de aire, rendimiento acústico, compatibilidad de limpieza o cumplimiento."
       }
     ],
     "relatedLabels": [
-      "Equipos de Juego Sensorialmente Inclusivos"
+      "Equipos de Juego Sensorialmente Inclusivos",
+      "Diseño de centros de juego inclusivos para niños"
     ],
     "ui": {
       "relatedTitle": "Guías de planificación relacionadas",

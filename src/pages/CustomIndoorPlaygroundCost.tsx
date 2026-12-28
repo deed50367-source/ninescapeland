@@ -112,7 +112,7 @@ const CustomIndoorPlaygroundCost = () => {
   const fullService = [
     { icon: FileText, title: "Site Survey & Feasibility", desc: "We translate your column grid, ceiling soffit and electrical mains into what's actually buildable." },
     { icon: Sparkles, title: "Free 3D Concept Design", desc: "Photoreal renders, top-down plan and BOQ — yours to keep whether you order or not." },
-    { icon: Factory, title: "ISO 9001 Manufacturing", desc: "All steel, foam, vinyl and electronics produced in one Wenzhou factory. Single point of accountability." },
+    { icon: Factory, title: "In-House Manufacturing", desc: "All steel, foam, vinyl and electronics produced in one Wenzhou factory. Single point of accountability." },
     { icon: Shield, title: "Multi-Standard Certification", desc: "EN 1176, ASTM F1918, AS/NZS 4685, CSA Z614, SASO — we certify to whichever standard your market requires." },
     { icon: Truck, title: "Logistics & Customs (DDP)", desc: "Container loading plan, sea/air freight booking, customs liaison in 50+ countries." },
     { icon: Wrench, title: "Install + Operator Training", desc: "Our supervisor leads the on-site crew, then trains your staff on daily inspection and safety protocols." },

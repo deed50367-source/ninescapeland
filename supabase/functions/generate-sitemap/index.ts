@@ -118,6 +118,18 @@ Deno.serve(async (req) => {
 
     // ==================== STATIC PAGES ====================
     const staticPages = [
+      // Existing topic refresh; retain the actual content revision, not request time.
+      { path: "/preschool-playground-equipment-and-soft-play-design", lastmod: "2026-12-22", changefreq: "weekly", priority: "0.8" },
+      { path: "/safe-indoor-play-areas-for-6-year-olds", lastmod: "2026-12-22", changefreq: "weekly", priority: "0.8" },
+      { path: "/soft-play-equipment-shopping-mall-solutions", lastmod: "2026-12-22", changefreq: "weekly", priority: "0.8" },
+      { path: "/hotel-resort-indoor-play-amenity-design", lastmod: "2026-12-22", changefreq: "weekly", priority: "0.8" },
+      { path: "/inclusive-play-center-design-for-children", lastmod: "2026-12-22", changefreq: "weekly", priority: "0.8" },
+      { path: "/private-indoor-playground-party-room-design", lastmod: "2026-12-15", changefreq: "weekly", priority: "0.8" },
+      { path: "/first-birthday-soft-play-equipment-for-venues", lastmod: "2026-12-15", changefreq: "weekly", priority: "0.8" },
+      { path: "/indoor-playground-maintenance-and-cleaning-guide", lastmod: "2026-12-15", changefreq: "weekly", priority: "0.8" },
+      { path: "/soft-play-foam-and-material-specifications", lastmod: "2026-12-15", changefreq: "weekly", priority: "0.8" },
+      { path: "/commercial-indoor-playground-flooring-and-mats", lastmod: "2026-12-15", changefreq: "weekly", priority: "0.8" },
+
       { path: "/", changefreq: "weekly", priority: "1.0" },
       { path: "/products", changefreq: "weekly", priority: "0.9" },
       { path: "/products/indoor-playground", changefreq: "weekly", priority: "0.9" },
@@ -134,7 +146,6 @@ Deno.serve(async (req) => {
       // Industry niche landing pages
       { path: "/best-indoorplaygroundsolution-active-play-for-running-facilities", changefreq: "monthly", priority: "0.7" },
       { path: "/indoorplaygroundsolution-office-wellness-solutions", changefreq: "monthly", priority: "0.7" },
-      { path: "/soft-play-equipment-shopping-mall-solutions", changefreq: "monthly", priority: "0.7" },
       { path: "/trampoline-park-fec-solutions", changefreq: "monthly", priority: "0.7" },
       // ROI analysis pages
       { path: "/indoor-playground-roi-analysis-uk", changefreq: "monthly", priority: "0.7" },
@@ -180,7 +191,7 @@ Deno.serve(async (req) => {
       .join("\n");
 
     const staticUrlEntries = staticPages
-      .map((page) => generateMultiLangUrls(page.path, null, page.changefreq, page.priority))
+      .map((page) => generateMultiLangUrls(page.path, "lastmod" in page ? page.lastmod : null, page.changefreq, page.priority))
       .join("\n\n");
 
     // ==================== DYNAMIC PRODUCT PAGES ====================

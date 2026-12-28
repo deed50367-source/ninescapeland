@@ -1,4 +1,12 @@
 {
+  "iaapa": {
+    "metaTitle": "IAAPA Asia 2026 Hongkong · Stand 2328",
+    "metaDesc": "Informationen zur IAAPA Asia 2026 in Hongkong: 10.–12. Juni, Stand 2328. Indoor-Spielgeräte, Trampoline und interaktive FEC-Ausstattung."
+  },
+  "taape": {
+    "metaTitle": "TAAPE 2026 in Bangkok · Stand H33",
+    "metaDesc": "Informationen zur TAAPE 2026 in Bangkok: IMPACT, 29.–31. Oktober, Stand H33. Planung von Indoor-Spielplätzen, Trampolinen und FECs."
+  },
   "nav": {
     "home": "Startseite",
     "aboutUs": "Über Uns",
@@ -109,7 +117,7 @@
     "products": {
       "title": "Kommerzielle Spielplatz",
       "titleHighlight": "Ausrüstung & Lösungen",
-      "description": "Von aufregenden <strong>Trampolinparks</strong> über fantasievolle <strong>Indoor-Spielplätze</strong> bis zu Ninja-Parcours und sicheren Soft-Play-Bereichen - entdecken Sie unser komplettes Sortiment an ASTM & TUV-zertifizierten Spielplatzgeräten."
+      "description": "Von aufregenden <strong>Trampolinparks</strong> über fantasievolle <strong>Indoor-Spielplätze</strong> bis zu Ninja-Parcours und sicheren Soft-Play-Bereichen - entdecken Sie unser komplettes Sortiment an EN 1176- und CE-zertifizierten Spielplatzgeräten."
     },
     "process": {
       "title": "Spielplatz-Fertigung",
@@ -141,7 +149,7 @@
     "badge": "🏭 Führender Indoor-Spielplatz-Hersteller seit 2008 | 2.000+ globale Projekte",
     "title": "Kommerzielle Indoor-Spielplatz-Ausrüstung",
     "titleHighlight": "Hersteller & Lösungen",
-    "description": "NinescapeLand ist ein professioneller Indoor-Spielplatz-Hersteller und -Lieferant mit über 15 Jahren Branchenerfahrung. Wir sind spezialisiert auf Design, Fertigung und Installation von schlüsselfertigen Lösungen für kommerzielle Indoor-Spielplätze, Trampolinparks, Ninja-Warrior-Parcours, Soft-Play-Bereiche und Familienunterhaltungszentren. Unsere hochmoderne 50.000 qm große Fabrik verwendet Premium-Materialien und fortschrittliche Produktionstechnologie für ASTM- und TUV-zertifizierte Geräte. Von der ersten Konzeption und kostenlosen 3D-Designberatung bis zur professionellen Fertigung, weltweitem Versand und Installationsunterstützung kümmern wir uns um jeden Aspekt Ihres Projekts. Mit erfolgreichen Installationen in über 50 Ländern haben wir Tausenden von Unternehmern geholfen, profitable und sichere Spielumgebungen zu schaffen.",
+    "description": "NinescapeLand ist ein professioneller Indoor-Spielplatz-Hersteller und -Lieferant mit über 15 Jahren Branchenerfahrung. Wir sind spezialisiert auf Design, Fertigung und Installation von schlüsselfertigen Lösungen für kommerzielle Indoor-Spielplätze, Trampolinparks, Ninja-Warrior-Parcours, Soft-Play-Bereiche und Familienunterhaltungszentren. Unsere hochmoderne 50.000 qm große Fabrik verwendet Premium-Materialien und fortschrittliche Produktionstechnologie für EN 1176- und CE-zertifizierte Geräte. Von der ersten Konzeption und kostenlosen 3D-Designberatung bis zur professionellen Fertigung, weltweitem Versand und Installationsunterstützung kümmern wir uns um jeden Aspekt Ihres Projekts. Mit erfolgreichen Installationen in über 50 Ländern haben wir Tausenden von Unternehmern geholfen, profitable und sichere Spielumgebungen zu schaffen.",
     "benefits": {
       "customDesign": "Kostenloses 3D-Design",
       "certified": "EN 1176 · CE · ASTM geprüft",
@@ -159,7 +167,7 @@
     "sectionLabel": "Unsere Produkte",
     "title": "Kommerzielle Spielplatz-",
     "titleHighlight": "Lösungen",
-    "description": "Von der Planung bis zur Installation bieten wir komplette schlüsselfertige Lösungen für Indoor-Unterhaltungszentren, Familienunterhaltungszentren und Freizeitparks weltweit.",
+    "description": "Von der Planung bis zur Installation bieten wir komplette schlüsselfertige Lösungen für Indoor-Unterhaltungszentren, Familienunterhaltungszentren und Freizeitparks weltweit. Alle Geräte durchlaufen strenge Sicherheitsprüfungen; EN 1176- und CE-Zertifikate sowie Brandprüfberichte für Materialien erhalten Sie mit Ihrem Angebot.",
     "viewDetails": "Details ansehen",
     "customCta": "Suchen Sie etwas Bestimmtes? Wir bieten individuelle Designservices.",
     "discussProject": "Projekt besprechen",
@@ -221,7 +229,7 @@
       },
       "safetyCertified": {
         "title": "Sicherheitszertifiziert",
-        "description": "Alle Produkte erfüllen ASTM, TUV, CE und internationale Sicherheitsstandards. Die Sicherheit Ihrer Besucher hat Priorität."
+        "description": "Unsere Spielgeräte verfügen über EN 1176- und CE-Zertifikate, und für ausgewählte Materialien liegen Prüfberichte unabhängiger Labore zur Schwerentflammbarkeit vor. Kopien der Berichte erhalten Sie mit Ihrem Angebot."
       },
       "globalShipping": {
         "title": "Weltweiter Versand",
@@ -427,7 +435,7 @@
     },
     "milestone3": {
       "title": "Zertifizierungen erhalten",
-      "description": "Erhalt internationaler Sicherheitszertifizierungen ISO, CE, TUV"
+      "description": "Erhalt von EN 1176- und CE-Zertifikaten sowie unabhängigen Materialprüfberichten"
     },
     "milestone4": {
       "title": "Globales Geschäft",
@@ -455,7 +463,7 @@
       },
       "safety": {
         "question": "Welche Sicherheitszertifizierungen haben Ihre Produkte?",
-        "answer": "Alle unsere Produkte entsprechen internationalen Sicherheitsstandards einschließlich ASTM F1918 (USA), EN 1176 (Europa), AS 4685 (Australien) und mehr. Wir besitzen ISO 9001, ISO 14001, ISO 45001 Zertifizierungen und sind IAAPA-Mitglieder. TUV und CE-Zertifikate werden mit jedem Projekt geliefert."
+        "answer": "Unsere Spielgeräte verfügen über EN 1176- und CE-Zertifikate, unsere Trampolinausrüstung über Zertifikate nach europäischen und US-amerikanischen Normen. Für ausgewählte Materialien liegen Prüfberichte unabhängiger Labore zur Schwerentflammbarkeit vor. Kopien der Berichte erhalten Sie mit Ihrem Angebot; nennen Sie uns Ihren Zielmarkt, damit wir bestätigen können, welche Dokumente zutreffen. Außerdem sind wir Mitglied der IAAPA."
       },
       "warranty": {
         "question": "Welche Garantie bieten Sie?",
@@ -754,7 +762,7 @@
     "indoorPlayground": {
       "title": "Indoor-Spielplatz",
       "titleHighlight": "Ausrüstung",
-      "description": "Mehrstöckige Spielstrukturen mit Rutschen, Bällebädern, Kletternetzen und interaktiven Elementen für Kinder jeden Alters. Individuelle Themen und ASTM & TÜV zertifiziert für maximale Sicherheit.",
+      "description": "Mehrstöckige Spielstrukturen mit Rutschen, Bällebädern, Kletternetzen und interaktiven Elementen für Kinder jeden Alters. Individuelle Themen, mit EN 1176- und CE-Zertifikaten.",
       "featuresLabel": "Hauptmerkmale",
       "featuresTitle": "Warum unsere",
       "featuresTitleHighlight": "Indoor-Spielplätze wählen",
@@ -765,7 +773,7 @@
         },
         "safety": {
           "title": "Sicherheitszertifiziert",
-          "description": "Alle Geräte erfüllen ASTM, TÜV, CE und internationale Sicherheitsstandards für sorgenfreies Spielen."
+          "description": "Die Geräte verfügen über EN 1176- und CE-Zertifikate, ausgewählte Materialien über unabhängige Brandprüfungen."
         },
         "allAges": {
           "title": "Alle Altersgruppen",
@@ -831,7 +839,7 @@
       "advantages": {
         "certified": {
           "title": "International Zertifiziert",
-          "description": "Alle Produkte erfüllen ASTM, TÜV, CE, EN 1176 Sicherheitsstandards mit vollständiger Zertifizierungsdokumentation."
+          "description": "EN 1176- und CE-Zertifikate sowie Brandprüfberichte für Materialien erhalten Sie mit Ihrem Angebot."
         },
         "fastDelivery": {
           "title": "Schnelle Produktion",
@@ -957,12 +965,12 @@
       "safetyCertified": "100% Zertifiziert",
       "safety": {
         "astm": {
-          "title": "ASTM F1918",
-          "description": "US-Standard für Spielplatzsicherheit."
+          "title": "Brandprüfungen für Materialien",
+          "description": "Prüfberichte unabhängiger Labore zur Schwerentflammbarkeit ausgewählter Materialien."
         },
         "tuv": {
-          "title": "TÜV-zertifiziert",
-          "description": "Deutsches Qualitäts- und Sicherheitszeichen."
+          "title": "Berichtskopien",
+          "description": "Kopien der Zertifikate und Prüfberichte erhalten Sie mit Ihrem Angebot."
         },
         "ce": {
           "title": "CE-Kennzeichnung",
@@ -1037,7 +1045,7 @@
       "advantages": {
         "certified": {
           "title": "International Zertifiziert",
-          "description": "ASTM, TUV, CE zertifizierte Geräte, die globale Sicherheitsstandards erfüllen."
+          "description": "Unsere Trampolinausrüstung verfügt über Zertifikate nach europäischen und US-amerikanischen Normen."
         },
         "production": {
           "title": "Schnelle Produktion",
@@ -1133,7 +1141,7 @@
         },
         "certification": {
           "title": "Internationale Zertifizierungen",
-          "description": "Alle Geräte erfüllen ASTM F2970, TUV, CE und EN Standards."
+          "description": "Unsere Trampolinausrüstung verfügt über Zertifikate nach europäischen und US-amerikanischen Normen; Kopien erhalten Sie mit Ihrem Angebot."
         },
         "materials": {
           "title": "Kommerzielle Materialien",
@@ -1283,7 +1291,7 @@
       "advantages": {
         "certified": {
           "title": "International Zertifiziert",
-          "description": "ASTM, TUV, CE zertifizierte Ausrüstung, die globale Sicherheitsstandards erfüllt."
+          "description": "EN 1176- und CE-zertifizierte Ausrüstung mit Brandprüfberichten für Materialien."
         },
         "production": {
           "title": "Schnelle Produktion",
@@ -1411,7 +1419,7 @@
         },
         "certification": {
           "title": "International Zertifiziert",
-          "description": "Alle Geräte erfüllen ASTM, TUV, CE und EN Standards."
+          "description": "EN 1176- und CE-Zertifikate sowie Brandprüfberichte für Materialien erhalten Sie mit Ihrem Angebot."
         }
       },
       "ageGroups": {
@@ -1584,7 +1592,7 @@
       "safety": {
         "standards": {
           "title": "Internationale Zertifizierungen",
-          "description": "Alle Produkte erfüllen ASTM F1487, EN 1176 und TÜV-Standards für kommerzielle Spielgeräte."
+          "description": "Unsere Soft-Play-Geräte verfügen über EN 1176- und CE-Zertifikate; für die Polstermaterialien liegen unabhängige Aufprall- und Brandprüfberichte vor."
         },
         "materials": {
           "title": "Ungiftige Materialien",
@@ -1601,7 +1609,7 @@
       "advantages": {
         "certified": {
           "title": "Sicherheitszertifiziert",
-          "description": "Alle Produkte erfüllen internationale ASTM, EN und TÜV-Standards."
+          "description": "EN 1176- und CE-Zertifikate sowie unabhängige Materialprüfberichte."
         },
         "fast": {
           "title": "Schnelle Produktion",
@@ -1689,7 +1697,7 @@
     },
     "manufacturing": {
       "title": "Präzisionsfertigung",
-      "description": "Die Produktion beginnt in unserer hochmodernen 50.000 m² großen Anlage mit ISO 9001-Zertifizierung. Jede Komponente wird mit Premium-Materialien, fortschrittlichen CNC-Maschinen und strengen Qualitätskontrollen gefertigt.",
+      "description": "Die Produktion beginnt in unserer hochmodernen 50.000 m² großen Anlage. Jede Komponente wird mit Premium-Materialien, fortschrittlichen CNC-Maschinen und strengen Qualitätskontrollen gefertigt.",
       "feature1": "Premium umweltfreundliche Materialien",
       "feature2": "Automatisierte Qualitätsprüfsysteme",
       "feature3": "Echtzeit-Produktionsupdates mit Fotos",
@@ -2040,7 +2048,7 @@
         },
         "q3": {
           "question": "Welche Sicherheitszertifizierungen erfüllen Ihre Indoor-Spielplätze?",
-          "answer": "Alle unsere Indoor-Spielplatzgeräte sind nach ASTM F1918 (USA), TÜV, CE und EN 1176 (europäisch) zertifiziert. Wir verwenden ausschließlich hochwertige, bleifreie, ungiftige Materialien, die strenge Sicherheitstests für Kinderausrüstung bestanden haben."
+          "answer": "Unsere Indoor-Spielplatzgeräte verfügen über EN 1176- und CE-Zertifikate, und für ausgewählte Materialien liegen Prüfberichte unabhängiger Labore zur Schwerentflammbarkeit vor. Kopien der Berichte erhalten Sie mit Ihrem Angebot."
         },
         "q4": {
           "question": "Können Sie maßgeschneiderte thematische Indoor-Spielplätze erstellen?",
@@ -2072,7 +2080,7 @@
         },
         "q3": {
           "question": "Welche Sicherheitsmerkmale sind bei Trampolinpark-Ausrüstung enthalten?",
-          "answer": "Sicherheit hat oberste Priorität. Unsere Trampoline verfügen über gepolsterte Rahmenabdeckungen, Sicherheitsnetze, stoßdämpfende Landezonen und gewerbliche Federn für intensive Nutzung. Alle Geräte erfüllen ASTM F2970 Trampolinpark-Standards, TÜV-Zertifizierung und internationale Sicherheitsanforderungen."
+          "answer": "Sicherheit hat oberste Priorität. Unsere Trampoline verfügen über gepolsterte Rahmenabdeckungen, Sicherheitsnetze, stoßdämpfende Landezonen und gewerbliche Federn für intensive Nutzung. Unsere Trampolinausrüstung verfügt über Zertifikate nach europäischen und US-amerikanischen Normen; Kopien erhalten Sie mit Ihrem Angebot."
         },
         "q4": {
           "question": "Wie oft müssen Trampolinpark-Komponenten ausgetauscht werden?",
@@ -2208,20 +2216,20 @@
     "title": "Global Zertifiziert, Lokal Vertraut",
     "certifications": {
       "iso": {
-        "name": "ISO 9001:2015",
-        "description": "Qualitätsmanagementsystem"
+        "name": "CE",
+        "description": "Konformitätszertifikat"
       },
       "astm": {
-        "name": "ASTM F1918",
-        "description": "US-Sicherheitsstandards"
+        "name": "Brandprüfungen für Materialien",
+        "description": "Unabhängige Prüfberichte"
       },
       "en": {
         "name": "EN 1176 & 1177",
         "description": "Europäische Spielplatzsicherheit"
       },
       "tuv": {
-        "name": "TÜV Zertifiziert",
-        "description": "Deutsche Qualitätssicherung"
+        "name": "Trampolin-Zertifikate",
+        "description": "Europäische und US-Normen"
       }
     },
     "clients": [
@@ -2253,7 +2261,7 @@
     },
     "safetyCertified": {
       "title": "Sicherheitszertifiziert",
-      "description": "ASTM, TÜV, EN, CE zertifizierte Ausrüstung"
+      "description": "EN 1176- und CE-zertifizierte Ausrüstung für mehr Sicherheit"
     },
     "globalShipping": {
       "title": "Weltweiter Versand",
@@ -2296,16 +2304,92 @@
     "whatsappCTA": "Per WhatsApp chatten für schnellere Antwort"
   },
   "seo": {
-    "defaultKeywords": "Indoor-Spielplatz-Ausrüstung Hersteller, Indoor-Spielplatz-Ausrüstung kaufen, kommerzielle Spielplatz-Ausrüstung zu verkaufen, kommerzieller Spielplatz-Lieferant, Trampolinpark-Ausrüstung Hersteller, Trampolinpark zu verkaufen, Indoor-Spielstrukturen, Ninja-Warrior-Parcours-Ausrüstung, Soft-Play-Ausrüstung Hersteller, Familienunterhaltungszentrum FEC Ausrüstung, ASTM TUV zertifizierter Spielplatz, Spielplatz-Ausrüstung Großhandel, Spielplatz-Ausrüstung online kaufen",
+    "accessible-indoor-playground-design-for-disabilities": {
+      "title": "Barrierefreie Indoor-Spielplatzplanung",
+      "description": "Planen Sie barrierefreies Spielen: stufenlose Wege, Transferpunkte, bodennahe Aktivitäten und Geräte für unterschiedliche Zugangsbedürfnisse."
+    },
+    "after-school-program-indoor-play-equipment": {
+      "title": "Spielgeräte für die Nachmittagsbetreuung",
+      "description": "Planen Sie Spielgeräte für die Betreuung: Alterszonen, Aktivitätswechsel, Sichtlinien der Aufsicht und Lagerung in gemeinsam genutzten Räumen."
+    },
+    "home-playroom-design-for-toddlers": {
+      "title": "Kleinkind-Spielzimmer zu Hause",
+      "description": "Planen Sie ein Kleinkind-Spielzimmer: Raum, Türen und Decke messen, Aktivitäten trennen, Gerätewahl und Sichtlinien der Aufsicht prüfen."
+    },
+    "homeschool-coop-indoor-play-solutions": {
+      "title": "Indoor-Spiel für Homeschool-Gruppen",
+      "description": "Prüfen Sie modulare Spiele für Homeschool-Gruppen: gemeinsame Räume, Elternaufsicht, Altersgruppen, Aufbau und Lagerung."
+    },
+    "how-to-design-an-educational-indoor-play-area": {
+      "title": "Pädagogische Indoor-Spielbereiche",
+      "description": "Planen Sie pädagogische Spielbereiche: Lernziel je Zone, Wege und Sichtlinien festlegen und danach die Geräte auswählen."
+    },
+    "indoor-pe-equipment-for-schools": {
+      "title": "Indoor-Sportgeräte für Schulen",
+      "description": "Planen Sie Schulsportgeräte: Bewegungsstationen, Schwierigkeitsstufen, beaufsichtigte Wege, Unterrichtswechsel und Lagerung."
+    },
+    "indoor-playground-business-plan": {
+      "title": "Businessplan für Indoor-Spielplätze",
+      "description": "Erstellen Sie einen Businessplan: lokale Nachfrage, Geräte, Ausbau, Eintritt, Feiern, Personal und Betriebsannahmen prüfen."
+    },
+    "indoor-playground-equipment-for-early-childhood-centers": {
+      "title": "Spielgeräte für frühkindliche Zentren",
+      "description": "Spezifizieren Sie Spielgeräte für frühkindliche Zentren: Alter, Materialunterlagen, Reinigung, Prüfungen, Garantieumfang und Ersatzteile."
+    },
+    "indoor-playground-total-cost-of-ownership": {
+      "title": "Gesamtkosten eines Indoor-Spielplatzes",
+      "description": "Vergleichen Sie Gesamtkosten: Kauf, Verschleißteile, Bodenbeläge, Prüfungen, Erneuerung, Ausfallzeiten und Wartung."
+    },
+    "indoor-summer-camp-playground-ideas": {
+      "title": "Indoor-Spielideen für Feriencamps",
+      "description": "Planen Sie Indoor-Ferienspiele: Schlechtwetter-Layouts, Aktivitätswechsel, Themenaufgaben, Gruppenwege und tägliches Zurücksetzen."
+    },
+    "interactive-play-equipment-for-learning-centers": {
+      "title": "Interaktive Spiele für Lernzentren",
+      "description": "Spezifizieren Sie interaktive Spiele: Projektion, Sensoren, Umgebungslicht, Platzbedarf, Stromversorgung und Inhaltslizenzen."
+    },
+    "montessori-indoor-playground-design": {
+      "title": "Montessori-Indoor-Spielplatzplanung",
+      "description": "Planen Sie Montessori-Spiele: selbstbestimmte Wege, abgestufte Herausforderungen, natürliche Farben, ruhige Aktivitäten und Reinigung."
+    },
+    "screen-free-play-alternatives-for-kids": {
+      "title": "Bildschirmfreie Spiele für Kinder",
+      "description": "Planen Sie bildschirmfreie Spiele: körperliche Aufgaben, kooperative Aktivitäten, klare Rückmeldung und Geräteanordnung im Innenraum."
+    },
+    "tuv-certified-playground-equipment-supplier": {
+      "title": "Lieferantenzertifikate für Spielgeräte",
+      "description": "Prüfen Sie Lieferantenunterlagen: Zertifikatsumfang, Modelle, Prüfberichtreferenzen, Hersteller und Übergabedokumente des Projekts."
+    },
+    "maintenanceWarranty": {
+      "title": "Wartung, Garantie und Ersatzteile",
+      "description": "Informationen zu Wartung, Prüfungen, Garantieumfang und Ersatzteilen für Indoor-Spielplätze. Projektspezifische Bedingungen im Angebot klären."
+    },
+    "customerTestimonials": {
+      "title": "Kundenstimmen zu Indoor-Spielplätzen",
+      "description": "Lesen Sie Kundenstimmen zu Planung, Geräten und Projektbetreuung. Besprechen Sie passende Referenzen für Ihren Standort mit NinescapeLand."
+    },
+    "gamifiedAttractions": {
+      "title": "Interaktive Geräte für FECs",
+      "description": "Entdecken Sie interaktives Klettern, Projektionsspiele und sensorbasierte FEC-Attraktionen. Klären Sie Layout, Integration und Projektanforderungen."
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "description": "Lesen Sie die NinescapeLand-Bedingungen zu Website, Angeboten, Zahlung, Lieferung und Garantie. Klären Sie die Bedingungen für Ihr Projekt."
+    },
+    "privacy": {
+      "title": "Datenschutzerklärung",
+      "description": "Erfahren Sie, wie NinescapeLand geschäftliche Kontaktdaten aus Angebotsanfragen, WhatsApp und der Website verarbeitet."
+    },
+    "defaultKeywords": "Indoor-Spielplatz-Ausrüstung Hersteller, Indoor-Spielplatz-Ausrüstung kaufen, kommerzielle Spielplatz-Ausrüstung zu verkaufen, kommerzieller Spielplatz-Lieferant, Trampolinpark-Ausrüstung Hersteller, Trampolinpark zu verkaufen, Indoor-Spielstrukturen, Ninja-Warrior-Parcours-Ausrüstung, Soft-Play-Ausrüstung Hersteller, Familienunterhaltungszentrum FEC Ausrüstung, EN 1176 zertifizierter Spielplatz, Spielplatz-Ausrüstung Großhandel, Spielplatz-Ausrüstung online kaufen",
     "home": {
       "title": "Indoor-Spielplatz-Hersteller | NinescapeLand",
       "description": "Individuelle Indoor-Spielplätze, Trampolinparks, Ninja-Parcours und Softplay für Gewerbe. Maße senden und kostenloses 3D-Design und Angebot anfragen.",
-      "keywords": "Indoor-Spielplatz-Ausrüstung Hersteller, kommerzieller Spielplatz-Lieferant, Trampolinpark-Hersteller, Ninja-Warrior-Parcours-Ausrüstung, Soft-Play-Ausrüstung Hersteller, FEC-Ausrüstung, ASTM TUV zertifizierter Spielplatz, Spielplatz-Design, Spielplatz-Ausrüstung Großhandel"
+      "keywords": "Indoor-Spielplatz-Ausrüstung Hersteller, kommerzieller Spielplatz-Lieferant, Trampolinpark-Hersteller, Ninja-Warrior-Parcours-Ausrüstung, Soft-Play-Ausrüstung Hersteller, FEC-Ausrüstung, EN 1176 zertifizierter Spielplatz, Spielplatz-Design, Spielplatz-Ausrüstung Großhandel"
     },
     "aboutUs": {
       "title": "Über NinescapeLand — 15+ Jahre, 2000+ Projekte",
-      "description": "NinescapeLand: 15+ Jahre, 50.000 qm Fabrik, 200+ Experten & 2.000+ Projekte in 50+ Ländern. ISO, ASTM & TUV zertifiziert. Ihr Partner heute!",
-      "keywords": "NinescapeLand Unternehmensgeschichte, Indoor-Spielplatz-Hersteller über uns, Spielplatz-Ausrüstung Fabrik China, kommerzielle Spielplatz-Firma, Spielplatz-Hersteller 15 Jahre Erfahrung, ISO-zertifizierte Spielplatz-Fabrik"
+      "description": "NinescapeLand: 15+ Jahre, 50.000 qm Fabrik, 200+ Experten & 2.000+ Projekte in 50+ Ländern. EN 1176 & CE zertifiziert. Ihr Partner heute!",
+      "keywords": "NinescapeLand Unternehmensgeschichte, Indoor-Spielplatz-Hersteller über uns, Spielplatz-Ausrüstung Fabrik China, kommerzielle Spielplatz-Firma, Spielplatz-Hersteller 15 Jahre Erfahrung, EN 1176 zertifizierte Spielplatz-Fabrik"
     },
     "products": {
       "title": "Spielgeräte für Gewerbe | NinescapeLand",
@@ -2349,7 +2433,7 @@
     },
     "faq": {
       "title": "FAQ | Preise, Versand & Garantie für Spielplätze",
-      "description": "Antworten zu Spielplatz-Preisen, Produktion (25-35 Tage), weltweiter Versand, 3-Jahres-Garantie & ASTM/TUV-Zertifizierungen. Fragen Sie uns!",
+      "description": "Antworten zu Spielplatz-Preisen, Produktion (25-35 Tage), weltweiter Versand, 3-Jahres-Garantie & EN 1176/CE-Zertifikate. Fragen Sie uns!",
       "keywords": "Indoor-Spielplatz FAQ, Spielplatz-Ausrüstung Preise, Spielplatz-Versandzeit, Spielplatz-Garantie, Spielplatz-Installationsfragen, FEC-Kostenschätzungen, Trampolinpark FAQ"
     },
     "blog": {
@@ -2363,13 +2447,13 @@
       "keywords": "Spielplatz-Fallstudien, FEC-Erfolgsgeschichten, Indoor-Spielplatz-Beispiele, Trampolinpark-Projektgalerie, Spielplatz-Vorher-Nachher-Fotos, Spielplatz-ROI-Beispiele, Kundenstimmen"
     },
     "activePlayRunning": {
-      "title": "Aktiv-Spielgeräte für Laufeinrichtungen",
-      "description": "Abenteuerpark- und Ninja-Parcours-Ausrüstung für energiegeladene Einrichtungen. Langlebig, sicher & individuell gestaltet. Gratis Designberatung!",
+      "title": "Aktivspiel- und Ninja-Geräte",
+      "description": "Entdecken Sie Aktivspielgeräte und Ninja-Parcours. Besprechen Sie Aktivitätszonen, Standortgrenzen und individuelle Planung mit NinescapeLand.",
       "keywords": "aktive Spielgeräte, Abenteuerpark, Ninja-Parcours"
     },
     "officeWellness": {
-      "title": "Arbeitsplatz-Spielbereiche | NinescapeLand",
-      "description": "Verwandeln Sie Ihr Büro mit individuellen Spielstrukturen für Corporate Wellness. Stressabbau & Kreativitätsförderung durch professionelle Spielzonen.",
+      "title": "Spielstrukturen für Büro-Freizeitbereiche",
+      "description": "Entdecken Sie Spielstrukturen für Freizeitbereiche am Arbeitsplatz. Klären Sie Platzbedarf, Geräteauswahl und Projektanforderungen.",
       "keywords": "Büro Wellness, Spielstrukturen Arbeitsplatz"
     },
     "softPlayMallSolutions": {
@@ -2378,8 +2462,8 @@
       "keywords": "Soft-Play Einkaufszentren, Mall Spielbereiche"
     },
     "trampolineParkFEC": {
-      "title": "Trampolinpark-Lösungen für FECs",
-      "description": "Schlüsselfertige Trampolinpark-Lösungen für Familienunterhaltungszentren. Hochleistungsgeräte mit 12+ Aktivzonen für maximalen ROI. Jetzt anfragen!",
+      "title": "Trampolinpark-Geräte für FECs",
+      "description": "Entdecken Sie Trampolinpark-Geräte für Familienfreizeitzentren. Prüfen Sie Zonen, Layout, Prüfdokumente und Angebotsumfang.",
       "keywords": "Trampolinpark FEC, Familienunterhaltung"
     },
     "roiUK": {
@@ -2699,7 +2783,7 @@
       "q3": "Bieten Sie 3D-Designservices an?",
       "a3": "Ja! Wir bieten kostenlose 3D-Design- und CAD-Layout-Services. Teilen Sie einfach Ihren Grundriss und Ihre Vorstellungen mit, und unser Designteam erstellt fotorealistische Renderings — absolut kostenlos und mit unbegrenzten Überarbeitungen.",
       "q4": "Welche Sicherheitszertifizierungen erfüllen Ihre Produkte?",
-      "a4": "Alle unsere Produkte entsprechen internationalen Sicherheitsstandards einschließlich ASTM F1918 (USA), EN1176 (Europa), AS4685 (Australien) und CSA Z614 (Kanada). Wir besitzen auch TUV- und SGS-Zertifizierungen.",
+      "a4": "Unsere Spielgeräte verfügen über EN 1176- und CE-Zertifikate, und für ausgewählte Materialien liegen Prüfberichte unabhängiger Labore zur Schwerentflammbarkeit vor. Kopien der Berichte erhalten Sie mit Ihrem Angebot.",
       "q5": "Können Sie in mein Land liefern?",
       "a5": "Absolut! Wir liefern in über 80 Länder weltweit mit Tür-zu-Tür-Zustellung inklusive Vollversicherung. Unser Logistikteam übernimmt die Zollabfertigung und stellt alle erforderlichen Dokumente bereit.",
       "q6": "Bieten Sie Installationsservices an?",
@@ -2716,8 +2800,8 @@
   "industryPages": {
     "realEstate": {
       "seo": {
-        "title": "Indoor-Spielplatz-Lösungen für Immobilienentwickler",
-        "description": "Steigern Sie den Immobilienwert mit Premium-Indoor-Spielplätzen. Maßgeschneiderte Spielbereiche für Wohnanlagen, Mischnutzungsprojekte und Hotelprojekte. ASTM-zertifiziert.",
+        "title": "Spielbereiche für Immobilienprojekte",
+        "description": "Planen Sie Spielbereiche für Wohn- und Mischbauprojekte. Prüfen Sie Layout, Standortanforderungen, Gerätedokumente und Angebotsumfang.",
         "keywords": "Indoor-Spielplatz Immobilien, Wohnanlage Spielplatz, Immobilien-Amenität Spielplatz, gewerblicher Spielbereich"
       },
       "breadcrumb": "Immobilienlösungen",
@@ -2755,7 +2839,7 @@
         "features": {
           "f1": "Immobilienbewertung um 10-15% steigern mit Premium-Spielbereichen",
           "f2": "Maßgeschneiderte Themendesigns passend zu Ihrer architektonischen Vision",
-          "f3": "ASTM- und TÜV-zertifizierte Geräte nach internationalen Sicherheitsstandards",
+          "f3": "EN 1176- und CE-zertifizierte Geräte",
           "f4": "Anker-Amenitäten schaffen, die den Fußverkehr zu Gewerbeflächen lenken"
         }
       },
@@ -2822,8 +2906,8 @@
           "label": "Elternzufriedenheit"
         },
         "s4": {
-          "value": "ISO 9001",
-          "label": "Qualitätszertifiziert"
+          "value": "EN 1176",
+          "label": "Zertifizierte Geräte"
         }
       },
       "section1": {
@@ -2847,7 +2931,7 @@
           "f1": "Einhaltung von Krankenhaus-Infektionskontrollprotokollen",
           "f2": "Flammhemmende und ungiftige zertifizierte Materialien",
           "f3": "Modulare Designs für einfachen Zugang zur Tiefenreinigung",
-          "f4": "ASTM F1918, EN 1176 & TÜV SÜD zertifiziert"
+          "f4": "EN 1176 & CE zertifiziert"
         },
         "cta": "Healthcare-Beratung anfordern"
       },
@@ -2874,8 +2958,8 @@
     },
     "education": {
       "seo": {
-        "title": "Indoor-Spielplatz-Lösungen für Schulen und Kindergärten",
-        "description": "Fördern Sie die körperliche Entwicklung mit pädagogischen Indoor-Spielgeräten. Altersgerechte Designs für Schulen, Kindergärten und Kindertagesstätten. ASTM & EN 1176 zertifiziert.",
+        "title": "Indoor-Spielgeräte für Schulen",
+        "description": "Planen Sie Indoor-Spielbereiche für Schulen und Kindergärten. Prüfen Sie Alterseignung, Gerätewahl, Sichtlinien und Projektdokumente.",
         "keywords": "Schulspielplatz Indoor, Kindergarten Spielgeräte, pädagogische Spielgeräte, Kindertagesstätte Spielplatz"
       },
       "breadcrumb": "Bildungslösungen",
@@ -3111,8 +3195,8 @@
     },
     "legal": {
       "seo": {
-        "title": "Indoor-Spielplatz-Lösungen für Anwaltskanzleien",
-        "description": "Premium Indoor-Spielplatz-Lösungen für Kanzlei-Lobbys und Rechtsanwaltsbüros. Professionelle, sichere Spielbereiche für verbesserte Kundenerfahrung. ASTM & TÜV zertifiziert.",
+        "title": "Spielbereiche für Anwaltskanzleien",
+        "description": "Planen Sie einen Kinderwartebereich für Anwaltskanzleien. Prüfen Sie Platz, Sichtlinien für die Aufsicht, Gerätewahl und Installation.",
         "keywords": "Anwaltskanzlei Spielplatz, Rechtsanwaltsbüro Spielbereich, Kanzlei Kinderbereich, professioneller Lobby-Spielplatz"
       },
       "breadcrumb": "Rechtsbranche-Lösungen",
@@ -3161,7 +3245,7 @@
         "content": "Wir verstehen, dass Rechtsanwälte höchste Standards verlangen. Jeder von uns gebaute Spielplatz erfüllt oder übertrifft internationale Sicherheitszertifizierungen.",
         "features": {
           "f1": "Vollständiges Dokumentationspaket für Haftung und Versicherung",
-          "f2": "ASTM F1918 & EN 1176 zertifizierte Geräte",
+          "f2": "EN 1176 & CE zertifizierte Geräte",
           "f3": "Professionelle Materialien mit antimikrobiellen Eigenschaften",
           "f4": "Umfassende Wartungs- und Inspektionsprotokolle"
         },
@@ -3180,7 +3264,7 @@
         "titleHighlight": "Fragen",
         "q1": {
           "question": "Welche Haftungsdokumentation stellen Sie bereit?",
-          "answer": "Wir liefern umfassende Dokumentation einschließlich Sicherheitszertifikate (ASTM, TÜV, EN 1176), Materialsicherheitsdatenblätter, Installationskonformitätsaufzeichnungen und empfohlene Versicherungsrichtlinien."
+          "answer": "Wir liefern umfassende Dokumentation einschließlich Sicherheitszertifikate (EN 1176, CE und Brandprüfberichte für Materialien), Materialsicherheitsdatenblätter, Installationskonformitätsaufzeichnungen und empfohlene Versicherungsrichtlinien."
         },
         "q2": {
           "question": "Wie viel Platz wird für einen Spielbereich in einer Kanzlei benötigt?",
@@ -3319,7 +3403,7 @@
         "content": "Unsere Firmenspielplatz-Lösungen erfüllen die höchsten Sicherheitsstandards für Arbeitsumgebungen. Jede Installation umfasst vollständige HR-Compliance-Dokumentation und Versicherungsanforderungen.",
         "features": {
           "f1": "Vollständiges HR-Compliance-Dokumentationspaket",
-          "f2": "Versicherungsfreundliche Sicherheitszertifizierungen (ASTM, TÜV)",
+          "f2": "Versicherungsfreundliche Sicherheitszertifikate (EN 1176, CE)",
           "f3": "Geräuscharme Designs für Büroumgebungen",
           "f4": "Leicht zu reinigende, hypoallergene Materialien"
         },
@@ -3428,7 +3512,7 @@
     "manufacturing": {
       "seo": {
         "title": "Indoor-Spielplatz für Fertigungs- und Fabrikeinrichtungen",
-        "description": "Sicherheitsorientierte Indoor-Spielplatzlösungen für Fertigungsbetriebe und Fabriken. Langlebige Geräte nach industriellen Sicherheitsstandards. ASTM & TÜV zertifiziert.",
+        "description": "Sicherheitsorientierte Indoor-Spielplatzlösungen für Fertigungsbetriebe und Fabriken. Langlebige Geräte nach industriellen Sicherheitsstandards. EN 1176 & CE zertifiziert.",
         "keywords": "Fabrik Indoor-Spielplatz, Fertigungsbetrieb Spielplatz, Industrieanlage Spielbereich, Fabrik Kinderbetreuung"
       },
       "breadcrumb": "Fertigungslösungen",
@@ -3454,8 +3538,8 @@
           "label": "Mitarbeiterzufriedenheit"
         },
         "s4": {
-          "value": "ISO 9001",
-          "label": "Qualitätszertifiziert"
+          "value": "EN 1176",
+          "label": "Zertifizierte Geräte"
         }
       },
       "section1": {
@@ -3479,7 +3563,7 @@
           "f1": "Drittanbieter-Sicherheitsaudits und Zertifizierungsdokumentation",
           "f2": "Vierteljährliche Inspektionsprotokoll-Empfehlungen",
           "f3": "Materialnachverfolgbarkeit und Sicherheitsdatenblätter",
-          "f4": "ASTM F1918, EN 1176 & ISO 9001 zertifiziert"
+          "f4": "EN 1176 & CE zertifiziert"
         },
         "cta": "Fabrikberatung anfordern"
       },
@@ -3508,7 +3592,7 @@
   "eeat": {
     "role": "Senior Design Lead · NinescapeLand",
     "updated": "August 2026",
-    "bio": "Über 16 Jahre (seit 2008) Leitung von mehr als 2.000 kommerziellen Indoor-Spielplatz-, Trampolinpark- und FEC-Projekten in über 50 Ländern. ASTM F1918 und EN 1176 zertifiziert.",
+    "bio": "Über 16 Jahre (seit 2008) Leitung von mehr als 2.000 kommerziellen Indoor-Spielplatz-, Trampolinpark- und FEC-Projekten in über 50 Ländern. EN 1176- und CE-zertifizierte Geräte.",
     "story": "Bei unserem letzten 1.200 m² FEC in Dubai habe ich jeden Schaumstoffgruben-Anker und jede stoßdämpfende Matte persönlich zweimal geprüft, bevor abgenommen wurde — mit dieser Sicherheitsmarge liefern wir an unsere B2B-Kunden.",
     "storyContext": "Bei unserem letzten {{context}}-Projekt habe ich jeden Schaumstoffgruben-Anker und jede stoßdämpfende Matte zweimal geprüft, bevor abgenommen wurde — mit dieser Sicherheitsmarge liefern wir an unsere B2B-Kunden.",
     "sectionLabel": "Designer-Signatur & Erfahrung",
@@ -3527,7 +3611,7 @@
       },
       "standards": {
         "q": "Welche Sicherheitsnormen muss gewerbliche Spielgeräteausrüstung erfüllen?",
-        "a": "Geräte für den öffentlichen Gebrauch werden nach ASTM F1487 (USA) und EN 1176 (Europa) gefertigt; Trampolinparks folgen ASTM F2970. Polsterschaum ist CMHR-schwerentflammbar, Stahl ist galvanisiert und pulverbeschichtet, alle Soft-Play-Stoffe sind phthalatfrei. TÜV- und SGS-Berichte werden pro Auftrag ausgestellt."
+        "a": "Geräte für den öffentlichen Gebrauch werden nach ASTM F1487 (USA) und EN 1176 (Europa) gefertigt; Trampolinparks folgen ASTM F2970. Polsterschaum ist CMHR-schwerentflammbar, Stahl ist galvanisiert und pulverbeschichtet, alle Soft-Play-Stoffe sind phthalatfrei. Kopien der Zertifikate und Prüfberichte erhalten Sie mit Ihrem Angebot."
       },
       "space": {
         "q": "Wie viel Fläche braucht ein Indoor-Spielplatz oder Trampolinpark?",

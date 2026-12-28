@@ -58,7 +58,7 @@ const AccessibleIndoorPlaygroundDesign = () => (
       { title: "Does the whole structure need to be wheelchair accessible?", desc: "No, and standards do not require it. The requirement is an accessible route to the play area plus a meaningful proportion of play experiences that are reachable — practically, ramped access to at least one elevated deck plus ground-level activity of comparable play value." },
       { title: "What ramp gradient and width do you build to?", desc: "1:12 maximum gradient with level landings every 9 m of run, 915 mm minimum clear width, and a 1.5 m turning space at each decision point. Tighter local requirements can be applied on request." },
       { title: "Can accessible equipment be added to an existing playground?", desc: "Often yes. Transfer platforms, ground-level sensory panels, roll-on rockers and a quiet room can usually be retrofitted; adding compliant ramp access to an existing high deck depends on available floor area." },
-      { title: "Is inclusive equipment certified the same way?", desc: "Yes. All equipment is manufactured to ASTM and TUV requirements, and accessibility features are detailed on the layout drawing so they can be checked against local accessibility codes before production." },
+      { title: "Is inclusive equipment certified the same way?", desc: "Our play equipment holds EN 1176 and CE certificates, and accessibility features are detailed on the layout drawing so they can be checked against local accessibility codes before production." },
     ]}
   />
 );

@@ -21,7 +21,7 @@ export const AboutTeamSection = () => {
     {
       year: "2016",
       title: t("aboutTeam.milestone3.title", "获得认证"),
-      description: t("aboutTeam.milestone3.description", "获得ISO、CE、TUV等国际安全认证"),
+      description: t("aboutTeam.milestone3.description", "Obtained EN 1176 and CE certificates and third-party material test reports"),
     },
     {
       year: "2020",

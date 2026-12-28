@@ -15,8 +15,6 @@ const PrivacyPolicy = () => (
   <div className="min-h-screen">
     <SEOHead
       pageKey="privacy"
-      dynamicTitle="Privacy Policy"
-      dynamicDescription="How NinescapeLand collects, uses, stores and protects the business contact data you submit through quote requests, WhatsApp and our website."
       serviceSchema={false}
     />
     <BreadcrumbSchema items={breadcrumbItems} />
@@ -162,7 +160,7 @@ const PrivacyPolicy = () => (
         intro="Other pages covering how we operate, certify and support every project."
         items={[
           { title: "Terms of Service", desc: "Quotation validity, payment terms, delivery and warranty scope.", href: "/terms" },
-          { title: "Safety Certifications", desc: "ASTM, EN 1176, TÜV and SGS test reports for our equipment.", href: "/safety-certifications" },
+          { title: "Safety Certifications", desc: "EN 1176 and CE certificates and material test reports for our equipment.", href: "/safety-certifications" },
           { title: "Maintenance & Warranty", desc: "Warranty matrix, spare-part guarantee and inspection schedule.", href: "/maintenance-warranty" },
           { title: "About NinescapeLand", desc: "Our factory, team and 16+ year manufacturing history.", href: "/about-us" },
           { title: "Contact Our Team", desc: "Get a free 3D design and quote within 24 hours.", href: "/contact" },

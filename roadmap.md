@@ -1,4 +1,18 @@
+- [x] December 26: audit formal-domain metadata; repair country/industry/legacy-topic/exhibition/product metadata and 17 confirmed CMS records without changing URLs or publication dates. Browser-verify 958 distinct pages with zero emitted metadata collisions/length violations; all 1,330 published blog records have no truncated metadata duplicates. 137 tests pass; build OK. Native proofreading and old-body translation not claimed.
+- [ ] December 26: formal-domain static HTML correction and webmaster rescan await a production release and the original duplicate-URL export; do not equate preview changes with cleared external warnings.
+- [x] December 22: verify seven uploaded reports with Semrush; refresh five existing topics (preschool, six-year-olds, mall, hotel, inclusive) in six languages on original URLs; deliver three blog keyword groups
+- [x] December 22: browser-verify 30 pages, parent backlinks and mobile layout; live sitemap output refreshed
+- [ ] Deploy December 22 topic refresh to the formal domain and verify page by page; requires the user's release request
+
 # Roadmap
+
+- [x] December 15 blogs: five uploaded party-policy drafts (guest count, outside food, decoration rules, cancellation, lost property) rewritten without unsupported figures, credited to Gerry, dated 2026-12-08 to 2026-12-12; 10 new 3D concept images; six languages (30 records) saved with the sales account and read back. 30 public pages (H1, author, table, images, canonical, description, lang), parent links EN/ES, click-through, blog list, AR mobile and admin list verified, zero page errors; 8 tests pass. Formal-domain check and native proofreading not done.
+
+- [x] December 15: validated six reports, US keyword data, current CMS titles/keywords and scoped public sources; refreshed five existing party/cleaning/material/flooring topics in six languages without duplicate URLs, retaining original publication dates.
+- [x] December 15: delivered five distinct blog keyword groups (guest counts, outside food, decoration rules, cancellation/rescheduling, lost property), GEO intent, evidence limits and standalone Chinese report; blogs are keywords only, not published.
+- [x] December 15: 30 localized routes, all Spanish declared parent links, 10 EN/AR mobile routes and unsubmitted Spanish inquiry flow checked; images, FAQ, metadata/schema/dates verified, zero page errors. 21 tests/1651 assertions and build passed; live sitemap updated and 30 relevant URL/date entries checked. Formal-domain publication/indexing and independent native proofreading remain unverified.
+
+- [x] December 10 workspace move: Lovable Cloud recovered (database and auth reachable, blog data readable); GitHub API connected in the new workspace and verified with an account read.
 
 - [x] December 9: researched five uploaded reports, existing topics and CMS blog metadata against US keyword evidence; standalone report contains three complete blog groups and GEO intent with missing-data limits.
 - [x] December 9: refreshed five existing topics in six languages (30 pages), retained original publication dates, added scoped sources, comparison matrices, FAQ, images and reciprocal links; corrected sitemap discovery without duplicate URLs.
@@ -129,3 +143,8 @@
 - [x] Verify navigation links, viewport bounds, keyboard controls and reduced motion
 - [x] Apply approved Modern Enterprise Manufacturer direction to shared theme, heroes, blog, product and admin surfaces
 - [x] Verify representative pages at 1280px and 390px, 65 desktop navigation destinations, Escape closure and multilingual rendering; current build OK
+
+- [x] December 23 blogs: four new policy articles (rules, membership, waiver, booking) plus quiet-hours refresh, six languages, Gerry, cover and inline figures; 36 pages browser-checked; December 8 batch inline figures restored
+- [ ] Deploy the December 13 blog batch and sitemap to the formal domain; native-speaker review of the five translations not done
+
+- [x] Correct four policy blogs to approved December 20–23 display dates in all 24 language records; preserve quiet-hours original November 18 date.

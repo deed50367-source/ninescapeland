@@ -1,0 +1,882 @@
+{
+ "preschool-playground-equipment-and-soft-play-design": {
+  "slug": "preschool-playground-equipment-and-soft-play-design",
+  "title": "Equipos de juego para preescolares y diseño de juego blando",
+  "metaTitle": "Equipos de juego preescolar: de 3 a 5 años",
+  "metaDescription": "Defina una zona de juego preescolar de 3 a 5 años: edad prevista, separación de menores y mayores, visibilidad de cuidadores y documentos del proveedor.",
+  "publishedDate": "2026-08-28",
+  "kicker": "De 3 a 5 años · Definición de la zona · Selección de equipos",
+  "intro": "Los niños de tres a cinco años trepan, corren y se deslizan con mucha más energía que los más pequeños, pero aún no están preparados para las alturas, la velocidad y la aglomeración de una estructura para edad escolar. Esta guía ayuda a operadores y compradores a definir una zona preescolar según la edad prevista, la separación y la visibilidad. Sustituye las alturas fijas, las ratios de personal y las duraciones de sesión de versiones anteriores, que requieren una base específica para cada proyecto.",
+  "answerQuestion": "¿Qué debe incluir una zona de juego de interior para niños de 3 a 5 años?",
+  "answer": "Dé a los preescolares una zona propia con equipos que el fabricante identifique para ese grupo de edad: recorridos de trepa bajos, toboganes cortos, actividades de gateo y equilibrio y suelo libre para correr. Sepárela físicamente de las áreas para niños pequeños y para edad escolar, procure que los cuidadores puedan ver a los niños y llegar hasta ellos, y pida al proveedor la declaración de edad prevista y las instrucciones de instalación de cada elemento. Las alturas y los aforos dependen de los equipos seleccionados y de la normativa local.",
+  "frameworkTitle": "Defina la zona preescolar en cuatro decisiones",
+  "framework": [
+   {
+    "title": "Indique la edad prevista de cada elemento",
+    "desc": "Pida al proveedor que señale la edad de uso prevista en el plano y en las etiquetas de los equipos. Una zona llamada “preescolar” dice poco si algunos elementos están diseñados para niños mayores."
+   },
+   {
+    "title": "Separe con barreras, no con carteles",
+    "desc": "Prevea un límite físico y una abertura controlada entre la zona preescolar, el área de niños pequeños y las actividades más rápidas de edad escolar. Indique por dónde entra un cuidador con un hermano menor."
+   },
+   {
+    "title": "Ajuste la actividad a la energía",
+    "desc": "Los niños de cuatro años buscan trepar, deslizarse y correr. Ofrezca recorridos que puedan repetirse sin hacer cola ante una sola escalera y deje superficie de suelo sin ocupar con equipos."
+   },
+   {
+    "title": "Mantenga a los cuidadores a la vista y al alcance",
+    "desc": "Compruebe desde los asientos y desde la entrada qué partes de la zona quedan ocultas. Decida si los adultos pueden entrar en la estructura y confirme que las instrucciones del equipo lo permiten."
+   },
+   {
+    "title": "Acuerde qué documenta el proveedor",
+    "desc": "Solicite la lista de elementos, las edades previstas, las instrucciones de instalación e inspección y el alcance de cualquier informe de ensayo. Un informe sobre un material no certifica una estructura completa."
+   },
+   {
+    "title": "Deje las normas y las ratios al operador",
+    "desc": "Las edades de admisión, la organización de la supervisión y la duración de las sesiones son decisiones de operación que se rigen por los requisitos locales y las instrucciones del equipo. No las fija un plano de distribución."
+   }
+  ],
+  "equipmentTitle": "Formatos de equipos para comparar",
+  "equipment": [
+   {
+    "title": "Estructura de juego cerrada de baja altura",
+    "desc": "Un armazón cerrado y compacto con trepas cortas, recorridos de gateo y un tobogán. Confirme el rango de edad previsto, los puntos de entrada y cómo llega un adulto hasta un niño en el interior."
+   },
+   {
+    "title": "Juego blando a nivel de suelo",
+    "desc": "Figuras, escalones y rampas de espuma forrada para construir libremente y practicar el equilibrio. Acuerde el almacenamiento, la inspección y qué piezas puede mover el personal."
+   },
+   {
+    "title": "Toboganes y recorridos de trepa",
+    "desc": "Compare el espacio de salida, la superficie de recepción y si dos niños pueden usar el recorrido sin esperar ante una única escalera."
+   },
+   {
+    "title": "Juego simbólico y rincones tranquilos",
+    "desc": "Los elementos de mundos en miniatura y de juego de imitación ofrecen una opción más calmada junto a los equipos activos. Incluya en las especificaciones el almacenamiento del material y la reposición diaria."
+   }
+  ],
+  "columns": [
+   "Zona",
+   "Usuarios habituales",
+   "Qué especificar",
+   "No dé por supuesto"
+  ],
+  "rows": [
+   [
+    "Área para niños pequeños",
+    "Niños que gatean o dan sus primeros pasos, con un cuidador",
+    "Elementos a nivel de suelo, acceso para cuidadores, entrada independiente",
+    "Que los preescolares pueden compartirla en horas de mucha afluencia"
+   ],
+   [
+    "Zona preescolar",
+    "Niños de unos 3 a 5 años",
+    "Trepas bajas, toboganes cortos, recorridos repetibles, líneas de visión despejadas",
+    "Que una etiqueta “infantil” demuestra la idoneidad para esta edad"
+   ],
+   [
+    "Estructura para edad escolar",
+    "Niños mayores y más rápidos",
+    "Entrada y circulación independientes",
+    "Que los hermanos menores pueden seguirlos con seguridad"
+   ],
+   [
+    "Espacio familiar compartido",
+    "Edades mixtas con adultos",
+    "Posición de los asientos, visibilidad y recorridos peatonales",
+    "Que la ubicación de los asientos no influye en la supervisión"
+   ]
+  ],
+  "tableTitle": "La zona preescolar frente a las zonas de edades contiguas",
+  "tableNote": "Las franjas de edad son etiquetas de planificación. Utilice la declaración de edad prevista de cada elemento seleccionado y los requisitos locales; aquí no se indica ninguna altura de plataforma, aforo ni ratio de personal de validez universal.",
+  "faq": [
+   {
+    "title": "¿Es adecuado un parque infantil de interior para un niño de 4 años?",
+    "desc": "Por lo general sí, cuando el local ofrece equipos previstos para esa edad y los mantiene separados del juego más rápido de los niños mayores. Consulte la indicación de edad expuesta en cada zona, no el nombre del local."
+   },
+   {
+    "title": "¿Qué altura deben tener los equipos preescolares?",
+    "desc": "No hay una cifra única válida para todos los productos. Pida al proveedor el rango de edad previsto y las instrucciones de instalación de la estructura elegida y confirme los requisitos locales antes de aprobar un plano."
+   },
+   {
+    "title": "¿Pueden compartir una misma zona niños de 2 y de 5 años?",
+    "desc": "El uso mixto es una decisión de operación. Si el local lo permite, la distribución debe ofrecer igualmente a los más pequeños un área protegida a nivel de suelo y una forma de que los cuidadores permanezcan cerca."
+   },
+   {
+    "title": "¿Necesitan las zonas preescolares un pavimento distinto?",
+    "desc": "El pavimento depende de la actividad y de la composición completa del suelo, no solo de la etiqueta de edad. Revíselo junto con el plano de los equipos y la especificación del pavimento."
+   },
+   {
+    "title": "¿Qué debemos enviar para cotizar una zona preescolar?",
+    "desc": "Un plano acotado con la altura del techo, las edades que admitirá, el tamaño previsto de los grupos, si los adultos entran en los equipos y el país de instalación."
+   }
+  ],
+  "imageAlt": "Concepto 3D ilustrativo de equipos de juego blando para una zona de edad preescolar",
+  "captions": [
+   "Referencia de formato de juego blando; las edades previstas deben confirmarse elemento por elemento.",
+   "Referencia de estructura cerrada; compruebe en el plano las entradas y el acceso de adultos.",
+   "Solo referencia de detalle; no es una distribución aprobada por edad."
+  ],
+  "parents": [
+   {
+    "slug": "toddler-soft-play-area-design",
+    "label": "Diseño de áreas de juego blando para niños pequeños"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Equipos de juego blando"
+   },
+   {
+    "slug": "gross-motor-play-equipment-for-preschoolers",
+    "label": "Juego de motricidad gruesa para preescolares"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Manual de seguridad para parques infantiles públicos",
+    "publisher": "Comisión de Seguridad de Productos del Consumidor de EE. UU. (CPSC)",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Guía voluntaria de EE. UU. para equipos de parques infantiles públicos que agrupa a los usuarios en niños pequeños, edad preescolar y edad escolar. Indica que los equipos de juego blando cerrado quedan fuera de su alcance; aquí se usa solo como referencia para la agrupación por edades."
+   },
+   {
+    "label": "ASTM F1918: equipos de juego blando cerrado",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Página pública con el alcance de una norma de EE. UU. para equipos de juego blando cerrado. Se cita para mostrar por qué norma puede preguntar un comprador; no es un certificado que posea ningún producto de esta página."
+   },
+   {
+    "label": "Normas ADA de Diseño Accesible de 2010",
+    "publisher": "Departamento de Justicia de EE. UU.",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "Requisitos de accesibilidad de EE. UU., incluidas las áreas de juego. Otros países aplican reglas distintas; confírmelo a nivel local."
+   }
+  ],
+  "checklistTitle": "Datos de la zona preescolar antes de cotizar",
+  "checklist": [
+   "Edades admitidas en la zona y cómo se gestiona a los hermanos de otras edades.",
+   "Plano acotado, altura del techo y posición de los asientos y de la entrada.",
+   "Si los adultos pueden entrar en los equipos.",
+   "Documentos requeridos: lista de elementos, edades previstas, instrucciones y alcance de los informes."
+  ],
+  "ui": {
+   "home": "Inicio",
+   "products": "Productos",
+   "design": "Solicitar una consulta de diseño 3D",
+   "whatsapp": "Escribir por WhatsApp",
+   "compare": "Comparar opciones",
+   "gallery": "Referencias de diseño",
+   "relatedTitle": "Guías de planificación relacionadas",
+   "faqTitle": "Preguntas de compradores",
+   "sourcesTitle": "Fuentes y alcance",
+   "sourcesIntro": "Las fuentes enlazadas explican su propio alcance en cuanto a equipos o jurisdicción. No son certificados de producto. Las recomendaciones de compra y de operación que siguen son orientaciones de planificación; solicite una revisión específica para su proyecto.",
+   "updated": "Actualizado el 22 de diciembre de 2026",
+   "author": "NinescapeLand · Planificación de juego comercial",
+   "imageNote": "Los renders conceptuales 3D existentes ilustran formatos de equipos, no proyectos terminados, distribuciones aprobadas por edad ni diseños certificados.",
+   "inquiryIntro": "Envíe los planos del local, el país, las edades previstas y el formato de operación para una consulta específica sobre su proyecto."
+  }
+ },
+ "safe-indoor-play-areas-for-6-year-olds": {
+  "slug": "safe-indoor-play-areas-for-6-year-olds",
+  "title": "Áreas de juego de interior seguras para niños de 6 años",
+  "metaTitle": "Zonas de juego de interior para 6 años",
+  "metaDescription": "Planifique una zona de juego de interior para 5 a 8 años: reto activo, entrada separada de las zonas de menores, circulación y documentación por atracción.",
+  "publishedDate": "2026-08-28",
+  "kicker": "De 5 a 8 años · Reto activo · Separación de zonas",
+  "intro": "Los niños de cinco a ocho años quieren velocidad, altura y competición, y pierden pronto el interés por los equipos pensados para preescolares. Esta guía ayuda a los operadores a definir una zona activa para edad escolar y a decidir qué atracciones le corresponden. Se han eliminado las cifras anteriores de altura de caída, separaciones y pasillos: esos valores proceden de la norma aplicable y del producto seleccionado, no de una guía general.",
+  "answerQuestion": "¿Cómo se planifica un área de juego de interior para niños de 6 años?",
+  "answer": "Ofrezca un reto físico real en una zona propia: una estructura cerrada de varios niveles, elementos de trepa y de obstáculos y, donde el local lo permita, actividades de trampolín o ninja evaluadas conforme a sus propias normas. Dé a la zona una entrada separada de las áreas de niños pequeños y de preescolares, prevea recorridos de sentido único y salidas de tobogán despejadas, y solicite la declaración de edad prevista y la documentación aplicable de cada atracción.",
+  "frameworkTitle": "Planifique la zona activa para edad escolar",
+  "framework": [
+   {
+    "title": "Elija retos que puedan repetirse",
+    "desc": "Los recorridos de trepa, los circuitos de obstáculos y los toboganes retienen a este grupo de edad cuando hay más de una forma de atravesarlos. Pregunte cuántos niños pueden avanzar por un recorrido sin esperar en un mismo punto."
+   },
+   {
+    "title": "Sepárela de los niños más pequeños",
+    "desc": "Las distintas velocidades de carrera en un mismo espacio provocan choques. Utilice un límite físico y una entrada independiente para que los hermanos menores no sigan a los mayores al interior de la estructura."
+   },
+   {
+    "title": "Trate cada tipo de atracción por separado",
+    "desc": "El juego cerrado, los trampolines y los obstáculos ninja se evalúan conforme a normas e instrucciones distintas. Solicite documentación de la atracción suministrada, no una declaración general para todo el local."
+   },
+   {
+    "title": "Diseñe la circulación",
+    "desc": "Marque en el plano las entradas, los recorridos de sentido único, las salidas de los toboganes y el espacio de espera. Mantenga las salidas alejadas de pasos peatonales y asientos."
+   },
+   {
+    "title": "Planifique pensando en los grupos",
+    "desc": "Los visitantes en edad escolar suelen llegar como fiesta o como clase. Especifique dónde se reúne un grupo, dónde guarda sus pertenencias y por dónde vuelve a entrar en la zona."
+   },
+   {
+    "title": "Mantenga las dimensiones vinculadas al producto",
+    "desc": "La protección contra caídas, las aberturas y las distancias libres las definen la norma aplicable y el plano del fabricante. No acepte cifras copiadas de otro producto o de otro país."
+   }
+  ],
+  "equipmentTitle": "Atracciones para edades de 5 a 8 años",
+  "equipment": [
+   {
+    "title": "Estructura cerrada de varios niveles",
+    "desc": "Plataformas, trepas de red, túneles y toboganes dentro de un armazón cerrado. Confirme las edades previstas, las rutas de acceso del personal y los puntos de inspección."
+   },
+   {
+    "title": "Elementos ninja y de obstáculos",
+    "desc": "Retos de equilibrio, suspensión y trepa a escala infantil. Revise las superficies de recepción, las separaciones y la supervisión con las instrucciones del proveedor."
+   },
+   {
+    "title": "Área de trampolines",
+    "desc": "Si se incluye, planifíquela como un parque independiente con sus propias normas, acolchado y documentación aplicable, y no como parte de la estructura de juego."
+   },
+   {
+    "title": "Juegos interactivos y de puntería",
+    "desc": "Las actividades cronometradas o con puntuación añaden competición sin sumar altura. Compruebe la alimentación eléctrica, el acceso para mantenimiento y el ruido hacia las zonas vecinas."
+   }
+  ],
+  "columns": [
+   "Atracción",
+   "Por qué encaja con los 5 a 8 años",
+   "Documentación que solicitar",
+   "No dé por supuesto"
+  ],
+  "rows": [
+   [
+    "Estructura de juego cerrada",
+    "Altura, recorridos y toboganes en un solo armazón cerrado",
+    "Edades previstas, plano e instrucciones",
+    "Que se aplican las dimensiones de la zona de niños pequeños"
+   ],
+   [
+    "Obstáculos ninja",
+    "Reto físico breve y repetible",
+    "Instrucciones del producto y detalles del pavimento",
+    "Que las separaciones de un circuito para adultos sirven para niños"
+   ],
+   [
+    "Parque de trampolines",
+    "Uso de mucha energía en un área delimitada",
+    "Alcance de la norma de trampolines aplicable",
+    "Que un informe de la estructura de juego lo cubre"
+   ],
+   [
+    "Juegos interactivos",
+    "Competición y respeto de turnos",
+    "Información eléctrica y de mantenimiento",
+    "Que no hace falta supervisión"
+   ]
+  ],
+  "tableTitle": "Atracciones para edad escolar y la documentación que requiere cada una",
+  "tableNote": "No se indica ninguna altura de caída, tamaño de abertura ni ancho de pasillo de validez universal. Confirme la norma aplicable, el plano del fabricante y los requisitos locales para el proyecto concreto.",
+  "faq": [
+   {
+    "title": "¿Es un niño de 6 años demasiado mayor para el juego blando?",
+    "desc": "No necesariamente. Muchas estructuras cerradas están previstas para un rango de edad amplio, pero los niños de seis años suelen querer más altura y más reto de los que ofrece una zona para niños pequeños. Consulte las edades previstas expuestas en cada área."
+   },
+   {
+    "title": "¿Deben usar la misma estructura los niños de 6 años y los más pequeños?",
+    "desc": "Las zonas separadas son la solución más clara. Donde las edades se mezclan, el operador fija la norma y la distribución debe proteger igualmente un área a nivel de suelo para los más pequeños."
+   },
+   {
+    "title": "¿Qué equipos hacen gastar más energía a esta edad?",
+    "desc": "Las actividades que combinan trepa, carrera y repetición, como las estructuras de varios niveles, los circuitos de obstáculos y los trampolines. La idoneidad depende de la edad prevista del producto y de las normas del local."
+   },
+   {
+    "title": "¿Siguen los circuitos ninja y los trampolines las mismas reglas que el juego blando?",
+    "desc": "No. Son tipos de atracción diferentes, con sus propias normas, instrucciones y reglas de operación. Pida documentos que correspondan a cada uno."
+   },
+   {
+    "title": "¿Qué debemos enviar para una cotización?",
+    "desc": "Un plano acotado con la altura libre, los grupos de edad que admite, el uso previsto en horas punta y por grupos, los tipos de atracción que desea y el país de instalación."
+   }
+  ],
+  "imageAlt": "Concepto 3D ilustrativo de estructura de juego de interior y obstáculos para niños en edad escolar",
+  "captions": [
+   "Referencia de estructura cerrada; confirme en el plano las edades previstas.",
+   "Referencia de circuito de obstáculos; las separaciones y el pavimento siguen las instrucciones del producto.",
+   "Solo referencia de detalle; no es una distribución verificada para edad escolar."
+  ],
+  "parents": [
+   {
+    "slug": "products/indoor-playground",
+    "label": "Equipos para parques infantiles de interior"
+   },
+   {
+    "slug": "products/ninja-course",
+    "label": "Equipos para circuitos ninja"
+   },
+   {
+    "slug": "preschool-playground-equipment-and-soft-play-design",
+    "label": "Diseño de la zona preescolar"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Manual de seguridad para parques infantiles públicos",
+    "publisher": "Comisión de Seguridad de Productos del Consumidor de EE. UU. (CPSC)",
+    "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+    "note": "Guía voluntaria de EE. UU. para equipos de parques infantiles públicos que agrupa a los usuarios en niños pequeños, edad preescolar y edad escolar. Indica que los equipos de juego blando cerrado quedan fuera de su alcance; aquí se usa solo como referencia para la agrupación por edades."
+   },
+   {
+    "label": "ASTM F1918: equipos de juego blando cerrado",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Página pública con el alcance de una norma de EE. UU. para equipos de juego blando cerrado. Se cita para mostrar por qué norma puede preguntar un comprador; no es un certificado que posea ningún producto de esta página."
+   },
+   {
+    "label": "ASTM F2970: parques de trampolines",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f2970-22.html",
+    "note": "Página pública con el alcance de una norma de EE. UU. para parques de trampolines. Se incluye para mostrar que las zonas de trampolines se evalúan por separado de las estructuras de juego cerradas; no es un certificado."
+   }
+  ],
+  "checklistTitle": "Datos de la zona activa antes de cotizar",
+  "checklist": [
+   "Grupos de edad admitidos y cómo se separa la zona de las áreas de niños más pequeños.",
+   "Plano acotado con altura libre, pilares y salidas.",
+   "Tipos de atracción deseados y uso previsto por grupos o fiestas.",
+   "Documentos requeridos para cada tipo de atracción."
+  ],
+  "ui": {
+   "home": "Inicio",
+   "products": "Productos",
+   "design": "Solicitar una consulta de diseño 3D",
+   "whatsapp": "Escribir por WhatsApp",
+   "compare": "Comparar opciones",
+   "gallery": "Referencias de diseño",
+   "relatedTitle": "Guías de planificación relacionadas",
+   "faqTitle": "Preguntas de compradores",
+   "sourcesTitle": "Fuentes y alcance",
+   "sourcesIntro": "Las fuentes enlazadas explican su propio alcance en cuanto a equipos o jurisdicción. No son certificados de producto. Las recomendaciones de compra y de operación que siguen son orientaciones de planificación; solicite una revisión específica para su proyecto.",
+   "updated": "Actualizado el 22 de diciembre de 2026",
+   "author": "NinescapeLand · Planificación de juego comercial",
+   "imageNote": "Los renders conceptuales 3D existentes ilustran formatos de equipos, no proyectos terminados, distribuciones aprobadas por edad ni diseños certificados.",
+   "inquiryIntro": "Envíe los planos del local, el país, las edades previstas y el formato de operación para una consulta específica sobre su proyecto."
+  }
+ },
+ "soft-play-equipment-shopping-mall-solutions": {
+  "slug": "soft-play-equipment-shopping-mall-solutions",
+  "title": "Equipos de juego blando para centros comerciales",
+  "metaTitle": "Juego blando para centros comerciales",
+  "metaDescription": "Planifique un área de juego en un centro comercial: gratuita o de pago, revisión del propietario y normativa, colas, cochecitos, limpieza y equipos.",
+  "publishedDate": "2026-07-16",
+  "kicker": "Centros comerciales · Locales arrendados · Juego en zonas comunes",
+  "intro": "Un área de juego en un centro comercial funciona dentro de un edificio ajeno: el propietario, la estrategia contra incendios y el horario de apertura condicionan los equipos más que la temática. Esta guía ayuda a propietarios y arrendatarios de centros comerciales a delimitar un área de juego blando según el modelo de operación y la vía de aprobación. Se han eliminado las cifras anteriores de afluencia, recuperación de la inversión y plazo de instalación porque no estaban respaldadas por datos de proyectos.",
+  "answerQuestion": "¿Cómo se planifica un área de juego de interior en un centro comercial?",
+  "answer": "Decida primero si será un servicio gratuito en una zona común o un local arrendado con entrada de pago, porque de ello dependen la supervisión, el control de acceso y la limpieza. Después confirme las normas de acondicionamiento del propietario y la revisión local de edificación e incendios para una estructura de juego en esa ubicación, prevea el espacio de colas, cochecitos y asientos fuera del paso peatonal, y especifique equipos que puedan inspeccionarse y limpiarse dentro del horario de funcionamiento del centro.",
+  "frameworkTitle": "Delimite el área de juego del centro comercial",
+  "framework": [
+   {
+    "title": "Elija el modelo de operación",
+    "desc": "Un servicio gratuito, un local con entrada de pago y un rincón de juego dentro de un restaurante o una cafetería tienen distintos esquemas de personal, acceso y responsabilidad. Indique el modelo antes de solicitar un diseño."
+   },
+   {
+    "title": "Inicie pronto la vía de aprobación",
+    "desc": "Pida al propietario las normas de acondicionamiento, los horarios de entrega y los límites estructurales y de instalaciones. Los requisitos de edificación e incendios para estructuras de juego varían según la jurisdicción y la ubicación dentro del centro; decide la autoridad local."
+   },
+   {
+    "title": "Mantenga despejado el paso peatonal",
+    "desc": "Prevea las colas, el estacionamiento de cochecitos, el guardado de calzado y los asientos para cuidadores dentro del local o en un área acordada, no en la ruta de circulación del centro comercial."
+   },
+   {
+    "title": "Diseñe para visitas breves y de edades mixtas",
+    "desc": "Los visitantes de un centro comercial llegan con edades mezcladas y permanecen periodos variables. Ofrezca un área protegida para los más pequeños y límites visibles que los cuidadores entiendan de un vistazo."
+   },
+   {
+    "title": "Planifique el acceso para limpieza e inspección",
+    "desc": "Acuerde cuándo pueden realizarse la limpieza, la inspección y las reparaciones, dónde se guardan los equipos y los productos y cómo se señalizan los elementos cerrados."
+   },
+   {
+    "title": "Separe el suministro de equipos del acondicionamiento",
+    "desc": "Enumere qué elementos suministra e instala el fabricante y cuáles corresponden a contratistas locales: base del pavimento, electricidad, rociadores, señalización y fachada del local."
+   }
+  ],
+  "equipmentTitle": "Formatos de equipos para centros comerciales",
+  "equipment": [
+   {
+    "title": "Isla abierta de juego blando",
+    "desc": "Elementos bajos de espuma forrada, a nivel de suelo, para una zona común. Revise los bordes, los límites y cómo se cierra el área para limpiarla."
+   },
+   {
+    "title": "Estructura cerrada en un local arrendado",
+    "desc": "Un armazón de varios niveles tras una entrada controlada. Confirme con el equipo del proyecto las instalaciones del techo, la cobertura de los rociadores y las salidas."
+   },
+   {
+    "title": "Rincón para niños pequeños",
+    "desc": "Un área separada a nivel de suelo, con asientos para cuidadores en su borde y entrada propia."
+   },
+   {
+    "title": "Rincón de juego para locales de restauración",
+    "desc": "Un área compacta junto al comedor. Compruebe las normas sobre comida y bebida, la responsabilidad de la limpieza y las líneas de visión desde las mesas."
+   }
+  ],
+  "columns": [
+   "Modelo",
+   "Acceso",
+   "Quién supervisa",
+   "Prioridad de distribución"
+  ],
+  "rows": [
+   [
+    "Servicio gratuito en zona común",
+    "Abierto en el horario del centro",
+    "Los cuidadores; el centro fija las normas y la inspección",
+    "Equipos bajos, límites claros, protección del paso peatonal"
+   ],
+   [
+    "Local arrendado con entrada de pago",
+    "Entrada controlada",
+    "Personal del operador y cuidadores, según las normas del local",
+    "Registro de entrada, guardado, zonas por edad y salidas"
+   ],
+   [
+    "Rincón de juego en local de restauración",
+    "Clientes del arrendatario",
+    "Los cuidadores desde las mesas; el arrendatario inspecciona",
+    "Líneas de visión y separación de las rutas de servicio"
+   ],
+   [
+    "Montaje temporal o de temporada",
+    "Según el evento",
+    "El organizador, según lo acordado con el centro",
+    "Elementos móviles, almacenamiento e inspección repetida"
+   ]
+  ],
+  "tableTitle": "Modelos de operación de áreas de juego en centros comerciales",
+  "tableNote": "Solo orientación de planificación. No se indica ningún efecto sobre la afluencia, el tiempo de permanencia, los ingresos ni la recuperación de la inversión; las aprobaciones, el aforo y las dimensiones requieren una revisión específica del proyecto.",
+  "faq": [
+   {
+    "title": "¿Aumenta la afluencia un área de juego en un centro comercial?",
+    "desc": "Puede reforzar una oferta orientada a las familias, pero no se garantiza ningún aumento. Evalúelo con los datos de visitantes del propio centro, los costos de operación y la combinación de arrendatarios, no con un porcentaje general."
+   },
+   {
+    "title": "¿Necesitan aprobación de edificación las estructuras de juego en centros comerciales?",
+    "desc": "A menudo sí. Muchas jurisdicciones regulan las estructuras de juego dentro de edificios y en zonas comunes de centros comerciales, y el propietario tiene sus propias normas. Confírmelo con la autoridad local y con el equipo técnico del centro antes de hacer el pedido."
+   },
+   {
+    "title": "¿Debe ser gratuita o de pago un área de juego en un centro comercial?",
+    "desc": "Depende de quién la opere y de para qué sirva. Los servicios gratuitos necesitan equipos sencillos y bajos y una rutina de inspección clara; los locales de pago necesitan control de entrada, personal y más actividad."
+   },
+   {
+    "title": "¿Cuánto tarda la instalación?",
+    "desc": "Depende del tamaño de los equipos, del acceso para la entrega y del horario de trabajo permitido. Pida un calendario basado en el plano confirmado y en las normas de acondicionamiento del propietario."
+   },
+   {
+    "title": "¿Qué debemos enviar para una cotización?",
+    "desc": "El plano del local arrendado con dimensiones y altura libre, las directrices de acondicionamiento del propietario, el modelo de operación, las edades que admitirá y el país de instalación."
+   }
+  ],
+  "imageAlt": "Concepto 3D ilustrativo de un área de juego blando en un local comercial",
+  "captions": [
+   "Visualización conceptual de un local comercial; no es un proyecto terminado en un centro comercial.",
+   "Referencia de formato de juego blando; los límites y las entradas dependen del plano del local arrendado.",
+   "Referencia de estructura cerrada; las instalaciones del techo deben comprobarse en el lugar."
+  ],
+  "parents": [
+   {
+    "slug": "vacant-mall-unit-indoor-playground-conversion",
+    "label": "Conversión de locales vacíos en centros comerciales"
+   },
+   {
+    "slug": "products/soft-play",
+    "label": "Equipos de juego blando"
+   },
+   {
+    "slug": "safe-indoor-playground-equipment-for-small-spaces",
+    "label": "Equipos para espacios reducidos"
+   }
+  ],
+  "sources": [
+   {
+    "label": "International Building Code 2021, capítulo 4 (secciones 402 y 424)",
+    "publisher": "International Code Council",
+    "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+    "note": "Texto de un código modelo para centros comerciales cubiertos y para estructuras de juego infantil dentro de edificios. Solo se aplica donde se haya adoptado y en los términos en que se haya adoptado; decide la autoridad local."
+   },
+   {
+    "label": "Normas ADA de Diseño Accesible de 2010",
+    "publisher": "Departamento de Justicia de EE. UU.",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "Requisitos de accesibilidad de EE. UU., incluidas las áreas de juego. Otros países aplican reglas distintas; confírmelo a nivel local."
+   },
+   {
+    "label": "Mantenimiento e higiene de áreas de juego de interior",
+    "publisher": "Departamento de Salud de Minnesota",
+    "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+    "note": "Orientaciones de mantenimiento e higiene de un estado de EE. UU. para áreas de juego de interior en establecimientos de alimentación; no es una regla universal."
+   }
+  ],
+  "checklistTitle": "Datos del área de juego del centro comercial antes de cotizar",
+  "checklist": [
+   "Modelo de operación: servicio gratuito, local con entrada de pago o rincón en local de restauración.",
+   "Plano del local arrendado, altura libre y normas de acondicionamiento y de entrega del propietario.",
+   "Estado de la revisión local de edificación e incendios.",
+   "Reparto entre el suministro de equipos y las obras locales de acondicionamiento."
+  ],
+  "ui": {
+   "home": "Inicio",
+   "products": "Productos",
+   "design": "Solicitar una consulta de diseño 3D",
+   "whatsapp": "Escribir por WhatsApp",
+   "compare": "Comparar opciones",
+   "gallery": "Referencias de diseño",
+   "relatedTitle": "Guías de planificación relacionadas",
+   "faqTitle": "Preguntas de compradores",
+   "sourcesTitle": "Fuentes y alcance",
+   "sourcesIntro": "Las fuentes enlazadas explican su propio alcance en cuanto a equipos o jurisdicción. No son certificados de producto. Las recomendaciones de compra y de operación que siguen son orientaciones de planificación; solicite una revisión específica para su proyecto.",
+   "updated": "Actualizado el 22 de diciembre de 2026",
+   "author": "NinescapeLand · Planificación de juego comercial",
+   "imageNote": "Los renders conceptuales 3D existentes ilustran formatos de equipos, no proyectos terminados, distribuciones aprobadas por edad ni diseños certificados.",
+   "inquiryIntro": "Envíe los planos del local, el país, las edades previstas y el formato de operación para una consulta específica sobre su proyecto."
+  }
+ },
+ "hotel-resort-indoor-play-amenity-design": {
+  "slug": "hotel-resort-indoor-play-amenity-design",
+  "title": "Espacios de juego de interior para hoteles y resorts",
+  "metaTitle": "Zona de juego de hotel y club infantil",
+  "metaDescription": "Planifique una zona de juego de hotel o un club infantil de resort: supervisión, acceso de huéspedes, zonas por edad, reacondicionamiento y equipos.",
+  "publishedDate": "2026-10-30",
+  "kicker": "Hoteles · Resorts · Clubes infantiles · Acceso de huéspedes",
+  "intro": "Los huéspedes de un hotel usan una sala de juego de forma distinta a los visitantes de un parque infantil de pago: las estancias son cortas, las edades cambian cada semana y la misma sala puede acoger el excedente del desayuno o un evento nocturno. Esta actualización incorpora los criterios para definir un club infantil con personal frente a una sala de juego sin personal, los picos por mal tiempo y el reacondicionamiento de la sala. Sigue sin prometer nada sobre ocupación ni ingresos.",
+  "answerQuestion": "¿Qué debe planificar un hotel o un resort para un área de juego de interior?",
+  "answer": "Decida si el espacio será una sala de juego sin personal que se usa con cuidadores o un club infantil con personal, porque las normas de cuidado infantil, el control de acceso y los equipos son distintos. Después defina el acceso de los huéspedes, las zonas para las edades que el establecimiento recibe realmente, la limpieza y el reacondicionamiento entre sesiones y la separación acústica respecto de las habitaciones. Los requisitos locales de cuidado infantil, edificación e incendios deben confirmarse para el establecimiento.",
+  "frameworkTitle": "Empiece por el modelo de operación",
+  "framework": [
+   {
+    "title": "Indique quién supervisa",
+    "desc": "Señale si los cuidadores permanecen con los niños o si el personal se hace cargo de ellos. Los programas con personal pueden estar sujetos a normas de cuidado infantil; revíselas con asesores locales."
+   },
+   {
+    "title": "Defina el acceso de los huéspedes",
+    "desc": "Decida cómo entran los huéspedes alojados, los visitantes de día y los grupos de eventos, y cómo se cierra la sala fuera del horario con personal o del horario permitido."
+   },
+   {
+    "title": "Planifique para las edades que recibe",
+    "desc": "La composición de las familias cambia según la temporada. Ofrezca un área protegida a nivel de suelo y un área activa separada, en lugar de una única estructura para todas las edades."
+   },
+   {
+    "title": "Prepárese para los picos por mal tiempo",
+    "desc": "Los días de lluvia o de mucho calor concentran el uso. Especifique para cuántos niños están previstos los equipos seleccionados y cómo se gestiona la espera."
+   },
+   {
+    "title": "Diseñe el reacondicionamiento",
+    "desc": "Acuerde la limpieza, la inspección y el almacenamiento entre sesiones y antes de que la sala cambie de uso, con la participación del servicio de limpieza del hotel desde el principio."
+   },
+   {
+    "title": "Proteja a los vecinos que necesitan silencio",
+    "desc": "Identifique las habitaciones, el spa y las salas de reuniones situados junto al espacio o debajo de él y busque asesoramiento acústico. Los equipos blandos no son un tratamiento acústico."
+   }
+  ],
+  "equipmentTitle": "Equipos e interfaces con la operación hotelera",
+  "equipment": [
+   {
+    "title": "Juego cerrado compacto",
+    "desc": "Una estructura visible donde la altura del techo, las instalaciones y las salidas lo permitan. Confirme las edades previstas y el acceso de adultos."
+   },
+   {
+    "title": "Zona a nivel de suelo para los más pequeños",
+    "desc": "Juego blando separado, con asientos para cuidadores en su borde; especifique las edades previstas elemento por elemento."
+   },
+   {
+    "title": "Rincones de actividades y de juego simbólico",
+    "desc": "Opciones más tranquilas que se adaptan a las sesiones con personal y a las edades mixtas. Incluya el almacenamiento del material y la reposición diaria."
+   },
+   {
+    "title": "Elementos móviles",
+    "desc": "Utilícelos solo cuando las instrucciones permitan reubicarlos y registre la inspección después de cada traslado."
+   }
+  ],
+  "columns": [
+   "Modelo de operación",
+   "Acceso",
+   "Cuestión de personal",
+   "Prioridad de distribución"
+  ],
+  "rows": [
+   [
+    "Sala de juego sin personal",
+    "Huéspedes alojados, con normas expuestas",
+    "¿Quién comprueba el acceso y el estado, y cuándo?",
+    "Asientos para cuidadores, visibilidad, equipos sencillos"
+   ],
+   [
+    "Club infantil con personal",
+    "Con reserva y registro de entrada",
+    "¿Qué normas y ratios de cuidado infantil se aplican a nivel local?",
+    "Registro de entrada, recogida, aseos y líneas de visión del personal"
+   ],
+   [
+    "Huéspedes del hotel y visitantes de día",
+    "Derechos de acceso diferenciados",
+    "¿Cómo se gestiona el número de visitantes?",
+    "Entrada controlada y espacio de espera"
+   ],
+   [
+    "Sala flexible de temporada",
+    "Según el programa",
+    "¿Quién inspecciona después de cada reconfiguración?",
+    "Almacenamiento y montaje repetible"
+   ]
+  ],
+  "tableTitle": "Modelos de operación de espacios de juego en hoteles",
+  "tableNote": "Solo orientación de planificación. Las dimensiones finales, el aforo, las aprobaciones y la idoneidad de los productos requieren una revisión específica del proyecto; no se indica ningún efecto sobre la ocupación ni sobre los ingresos.",
+  "faq": [
+   {
+    "title": "¿Puede funcionar un área de juego de hotel sin personal de cuidado infantil?",
+    "desc": "Depende del modelo de operación y de las normas locales. No la describa como cuidado infantil supervisado salvo que el personal y las aprobaciones respalden esa afirmación."
+   },
+   {
+    "title": "¿Qué diferencia hay entre un club infantil y una sala de juego?",
+    "desc": "Una sala de juego la usan normalmente los niños con sus cuidadores presentes. Un club infantil se hace cargo de los niños durante una sesión, lo que suele conllevar requisitos de registro, de personal y de cuidado infantil."
+   },
+   {
+    "title": "¿Aumentará la ocupación de habitaciones un espacio de juego de interior?",
+    "desc": "Puede reforzar una oferta orientada a las familias, pero no se garantiza ningún aumento. Evalúe las opiniones de los huéspedes, los costos de operación y la demanda local."
+   },
+   {
+    "title": "¿Cómo reducimos el ruido para las habitaciones cercanas?",
+    "desc": "Revise con un profesional de la acústica la ubicación de la sala, la construcción del suelo y de las paredes, las puertas y las instalaciones. Los equipos acolchados por sí solos no constituyen una especificación acústica."
+   },
+   {
+    "title": "¿Qué debemos enviar para una cotización?",
+    "desc": "El plano de la sala con la altura libre, el modelo de operación, las edades de los huéspedes que espera, los usos de las salas contiguas y el país de instalación."
+   }
+  ],
+  "imageAlt": "Concepto 3D ilustrativo de un espacio de juego de interior para un hotel",
+  "captions": [
+   "Visualización conceptual; no es un proyecto hotelero terminado.",
+   "Referencia de formato de juego blando; las edades previstas deben confirmarse elemento por elemento.",
+   "Solo referencia de detalle; revise el acceso y el almacenamiento en el plano de la sala."
+  ],
+  "parents": [
+   {
+    "slug": "products/indoor-playground",
+    "label": "Equipos para parques infantiles de interior"
+   },
+   {
+    "slug": "toddler-soft-play-area-design",
+    "label": "Diseño de áreas de juego blando para niños pequeños"
+   },
+   {
+    "slug": "inclusive-play-center-design-for-children",
+    "label": "Diseño de centros de juego inclusivos"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ASTM F1918: equipos de juego blando cerrado",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Página pública con el alcance de una norma de EE. UU. para equipos de juego blando cerrado. Se cita para mostrar por qué norma puede preguntar un comprador; no es un certificado que posea ningún producto de esta página."
+   },
+   {
+    "label": "Normas ADA de Diseño Accesible de 2010",
+    "publisher": "Departamento de Justicia de EE. UU.",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "Requisitos de accesibilidad de EE. UU., incluidas las áreas de juego. Otros países aplican reglas distintas; confírmelo a nivel local."
+   },
+   {
+    "label": "Mantenimiento e higiene de áreas de juego de interior",
+    "publisher": "Departamento de Salud de Minnesota",
+    "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+    "note": "Orientaciones de mantenimiento e higiene de un estado de EE. UU. para áreas de juego de interior en establecimientos de alimentación; no es una regla universal."
+   }
+  ],
+  "checklistTitle": "Datos del espacio de juego del hotel antes de cotizar",
+  "checklist": [
+   "Modelo de operación y quién supervisa.",
+   "Plano de la sala, altura libre y usos de las salas contiguas.",
+   "Edades de huéspedes previstas y escenario de uso máximo.",
+   "Responsabilidades de limpieza, almacenamiento y reacondicionamiento."
+  ],
+  "ui": {
+   "home": "Inicio",
+   "products": "Productos",
+   "design": "Solicitar una consulta de diseño 3D",
+   "whatsapp": "Escribir por WhatsApp",
+   "compare": "Comparar opciones",
+   "gallery": "Referencias de diseño",
+   "relatedTitle": "Guías de planificación relacionadas",
+   "faqTitle": "Preguntas de compradores",
+   "sourcesTitle": "Fuentes y alcance",
+   "sourcesIntro": "Las fuentes enlazadas explican su propio alcance en cuanto a equipos o jurisdicción. No son certificados de producto. Las recomendaciones de compra y de operación que siguen son orientaciones de planificación; solicite una revisión específica para su proyecto.",
+   "updated": "Actualizado el 22 de diciembre de 2026",
+   "author": "NinescapeLand · Planificación de juego comercial",
+   "imageNote": "Los renders conceptuales 3D existentes ilustran formatos de equipos, no proyectos terminados, distribuciones aprobadas por edad ni diseños certificados.",
+   "inquiryIntro": "Envíe los planos del local, el país, las edades previstas y el formato de operación para una consulta específica sobre su proyecto."
+  }
+ },
+ "inclusive-play-center-design-for-children": {
+  "slug": "inclusive-play-center-design-for-children",
+  "title": "Diseño de centros de juego inclusivos para niños",
+  "metaTitle": "Diseño de juego inclusivo y sensorial",
+  "metaDescription": "Diseñe un centro de juego de interior inclusivo y de baja estimulación: rutas y entradas accesibles, sala tranquila, control de luz y sonido y equipos.",
+  "publishedDate": "2026-08-28",
+  "kicker": "Distribuciones inclusivas · Adaptación sensorial · Accesibilidad",
+  "intro": "Las familias de niños con necesidades sensoriales o de movilidad piden dos cosas a un centro de juego de interior: que su hijo pueda entrar y participar, y que haya un lugar tranquilo donde recuperarse. Esta guía ayuda a los operadores a definir rutas, entradas, una sala tranquila e iluminación y sonido regulables. Se han eliminado los anchos de pasillo, el número de rincones y los porcentajes de versiones anteriores; las dimensiones de accesibilidad proceden de las reglas que se aplican a nivel local.",
+  "answerQuestion": "¿Qué hace que un centro de juego de interior sea inclusivo y esté adaptado sensorialmente?",
+  "answer": "Prevea rutas accesibles hasta los equipos de juego y hacia su interior, ofrezca más de una forma de participar en cada actividad y disponga una sala tranquila alejada de las zonas más ruidosas. Haga que la iluminación y el sonido sean regulables para que el operador pueda organizar sesiones de menor estimulación. Los requisitos de accesibilidad difieren según el país, así que confírmelos con el equipo del proyecto; los equipos no pueden hacer que un local sea adecuado para todos los niños, y no son terapia.",
+  "frameworkTitle": "Defina la inclusión en la fase de distribución",
+  "framework": [
+   {
+    "title": "Trace la ruta de entrada",
+    "desc": "Muestre la ruta accesible desde la entrada hasta la recepción, los aseos, los asientos y las zonas de juego. Compruebe en el plano los umbrales, las puertas de paso y los cambios de superficie."
+   },
+   {
+    "title": "Planifique las entradas a los equipos",
+    "desc": "Pregunte qué puntos de entrada a una estructura cerrada se encuentran en una ruta accesible y cómo acompaña un cuidador a un niño en el interior. Los requisitos dependen de las reglas aplicables."
+   },
+   {
+    "title": "Ofrezca más de una forma de participar",
+    "desc": "Coloque actividades a nivel de suelo, elementos anchos o para uso en paralelo y recorridos más fáciles junto al reto principal, para que el grupo permanezca unido."
+   },
+   {
+    "title": "Disponga una sala tranquila",
+    "desc": "Sitúe un espacio cerrado y calmado lejos de altavoces, salas de fiestas y salidas de toboganes, visible para los cuidadores y fácil de limpiar."
+   },
+   {
+    "title": "Haga regulables la luz y el sonido",
+    "desc": "Especifique iluminación regulable, efectos desconectables y zonas de música independientes para que sean posibles las sesiones de menor estimulación. Es una cuestión de coordinación entre el edificio y los equipos, no un añadido."
+   },
+   {
+    "title": "Explique a las familias qué pueden esperar",
+    "desc": "Los operadores pueden publicar un mapa, fotos de cada zona y los horarios de las sesiones más tranquilas. La distribución debe hacer que esa descripción sea exacta."
+   }
+  ],
+  "equipmentTitle": "Opciones de equipos que favorecen la inclusión",
+  "equipment": [
+   {
+    "title": "Componentes de juego a nivel de suelo",
+    "desc": "Paneles, juego simbólico y elementos blandos a los que se llega sin trepar. Revise el alcance, el espacio de aproximación y la altura con las reglas de accesibilidad aplicables."
+   },
+   {
+    "title": "Elementos anchos y para uso en paralelo",
+    "desc": "Toboganes y recorridos que dos niños, o un niño y un cuidador, pueden usar juntos cuando el producto lo permite."
+   },
+   {
+    "title": "Mobiliario de la sala tranquila",
+    "desc": "Asientos blandos, iluminación tenue y unas pocas actividades calmadas. Evite saturar la sala de equipos."
+   },
+   {
+    "title": "Paneles sensoriales e iluminación",
+    "desc": "Elementos táctiles, visuales y sonoros con controles que el personal pueda apagar. Confirme la alimentación eléctrica, el mantenimiento y la limpieza."
+   }
+  ],
+  "columns": [
+   "Necesidad",
+   "Respuesta de la distribución",
+   "Respuesta de los equipos",
+   "Decisión del operador"
+  ],
+  "rows": [
+   [
+    "Acceso con movilidad reducida",
+    "Ruta accesible hasta las zonas y hacia su interior",
+    "Entradas situadas en la ruta, componentes a nivel de suelo",
+    "Normas de asistencia y de entrada de cuidadores"
+   ],
+   [
+    "Sensibilidad al ruido",
+    "Sala tranquila alejada de las zonas ruidosas",
+    "Efectos de sonido desconectables",
+    "Horarios de sesiones más tranquilas"
+   ],
+   [
+    "Sensibilidad visual",
+    "Zonas con iluminación más suave",
+    "Efectos de iluminación regulables y desconectables",
+    "Ajustes de iluminación por sesión"
+   ],
+   [
+    "Permanecer con el grupo",
+    "Recorridos más fáciles junto al reto principal",
+    "Elementos anchos y para uso en paralelo",
+    "Organización de grupos y fiestas"
+   ]
+  ],
+  "tableTitle": "Necesidades de diseño inclusivo y respuestas",
+  "tableNote": "No se indica ningún ancho de pasillo, tamaño de sala tranquila ni proporción de componentes accesibles de validez universal. Confirme las reglas de accesibilidad aplicables al proyecto y las instrucciones de los equipos seleccionados.",
+  "faq": [
+   {
+    "title": "¿Qué es un parque infantil de interior adaptado sensorialmente?",
+    "desc": "Un local o una sesión con menos ruido, iluminación más suave y menos visitantes, además de un espacio tranquilo al que retirarse. La distribución y las instalaciones del edificio deben hacer posibles esos ajustes."
+   },
+   {
+    "title": "¿Necesita una sala tranquila un centro de juego de interior?",
+    "desc": "No es obligatoria en todas partes, pero las familias suelen buscarla. Consulte los requisitos locales y decídalo durante la fase de distribución, porque una ubicación tranquila es difícil de añadir más adelante."
+   },
+   {
+    "title": "¿Tienen que ser accesibles en silla de ruedas las estructuras de juego blando?",
+    "desc": "Las reglas de accesibilidad para áreas de juego difieren según el país. En Estados Unidos, por ejemplo, las Normas ADA tratan las rutas accesibles y los puntos de entrada de las estructuras de juego blando cerrado. Confirme qué se aplica a nivel local."
+   },
+   {
+    "title": "¿Son los equipos sensoriales una forma de terapia?",
+    "desc": "No. Los equipos de juego pueden ofrecer experiencias sensoriales, pero no son un dispositivo médico ni terapéutico. Las familias y los profesionales deciden qué conviene a cada niño."
+   },
+   {
+    "title": "¿Qué debemos enviar para una revisión de distribución inclusiva?",
+    "desc": "El plano acotado, la posición de la entrada y de los aseos, los grupos de edad que admite, los requisitos de accesibilidad ya identificados y el país de instalación."
+   }
+  ],
+  "imageAlt": "Concepto 3D ilustrativo de una nave de juego de interior utilizado para tratar la distribución inclusiva",
+  "captions": [
+   "Referencia de concepto de nave; las rutas accesibles no se muestran ni se han verificado.",
+   "Referencia de formato de juego blando; las entradas deben revisarse conforme a las reglas locales.",
+   "Solo referencia de detalle; no es un diseño accesible certificado."
+  ],
+  "parents": [
+   {
+    "slug": "accessible-indoor-playground-design-for-disabilities",
+    "label": "Diseño de parques infantiles de interior accesibles"
+   },
+   {
+    "slug": "sensory-inclusive-play-equipment",
+    "label": "Equipos de juego sensorial e inclusivo"
+   },
+   {
+    "slug": "products/indoor-playground",
+    "label": "Equipos para parques infantiles de interior"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Guía de las Normas ADA, capítulo 10: áreas de juego",
+    "publisher": "Junta de Acceso de EE. UU.",
+    "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+    "note": "Guía explicativa de EE. UU. sobre rutas accesibles, componentes de juego y puntos de entrada a estructuras de juego blando cerrado. No es una aprobación de diseño."
+   },
+   {
+    "label": "Normas ADA de Diseño Accesible de 2010",
+    "publisher": "Departamento de Justicia de EE. UU.",
+    "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+    "note": "Requisitos de accesibilidad de EE. UU., incluidas las áreas de juego. Otros países aplican reglas distintas; confírmelo a nivel local."
+   },
+   {
+    "label": "ASTM F1918: equipos de juego blando cerrado",
+    "publisher": "ASTM International",
+    "url": "https://store.astm.org/f1918-21.html",
+    "note": "Página pública con el alcance de una norma de EE. UU. para equipos de juego blando cerrado. Se cita para mostrar por qué norma puede preguntar un comprador; no es un certificado que posea ningún producto de esta página."
+   }
+  ],
+  "checklistTitle": "Datos de la distribución inclusiva antes de cotizar",
+  "checklist": [
+   "Plano acotado con la entrada, los aseos y los cambios de nivel.",
+   "Reglas de accesibilidad identificadas para la ubicación del proyecto.",
+   "Posición de la sala tranquila y usos contiguos.",
+   "Controles de iluminación y sonido que deben coordinarse con el edificio."
+  ],
+  "ui": {
+   "home": "Inicio",
+   "products": "Productos",
+   "design": "Solicitar una consulta de diseño 3D",
+   "whatsapp": "Escribir por WhatsApp",
+   "compare": "Comparar opciones",
+   "gallery": "Referencias de diseño",
+   "relatedTitle": "Guías de planificación relacionadas",
+   "faqTitle": "Preguntas de compradores",
+   "sourcesTitle": "Fuentes y alcance",
+   "sourcesIntro": "Las fuentes enlazadas explican su propio alcance en cuanto a equipos o jurisdicción. No son certificados de producto. Las recomendaciones de compra y de operación que siguen son orientaciones de planificación; solicite una revisión específica para su proyecto.",
+   "updated": "Actualizado el 22 de diciembre de 2026",
+   "author": "NinescapeLand · Planificación de juego comercial",
+   "imageNote": "Los renders conceptuales 3D existentes ilustran formatos de equipos, no proyectos terminados, distribuciones aprobadas por edad ni diseños certificados.",
+   "inquiryIntro": "Envíe los planos del local, el país, las edades previstas y el formato de operación para una consulta específica sobre su proyecto."
+  }
+ }
+}

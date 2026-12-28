@@ -743,7 +743,7 @@ const IndoorPlayground = () => {
               >
                 <img 
                   src={galleryImages[2]}
-                  alt="ASTM and TUV Safety Certified Indoor Playground Equipment by NinescapeLand"
+                  alt="EN 1176 and CE certified indoor playground equipment by NinescapeLand"
                   className="rounded-2xl shadow-2xl"
                   loading="lazy"
                 />

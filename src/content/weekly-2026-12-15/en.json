@@ -1,0 +1,872 @@
+{
+  "private-indoor-playground-party-room-design": {
+    "slug": "private-indoor-playground-party-room-design",
+    "title": "Indoor Playground Party Room Design",
+    "metaTitle": "Playground Party Room Planning",
+    "metaDescription": "Plan private playground party rooms with booking boundaries, guest-count inputs, cleanable furniture, food routes and a site-specific equipment brief.",
+    "kicker": "Commercial Play · Design & Procurement",
+    "intro": "A private party room is not automatically a private playground. This guide helps commercial operators connect the booking promise to the room, equipment and service routes. Before approving a layout, separate package guest numbers from locally approved occupancy and record who supplies food, decorations and furniture.",
+    "answerQuestion": "What must be agreed before designing a playground party room?",
+    "answer": "Agree which rooms and attractions are exclusive, the child and adult guest mix, and the furniture positions during use. Map arrival, food service and departure without obstructing exits. A package headcount is a commercial allowance, not a room-capacity calculation; the project team must review occupancy and accessible routes for the actual site.",
+    "frameworkTitle": "Build the Room and Booking Brief",
+    "framework": [
+      {
+        "title": "Define the booking boundary",
+        "desc": "Record exclusive rooms, shared attractions, accompanying adults and sibling access. Show which doorway or controlled point separates the group from general admissions. Do not describe a room booking as exclusive venue hire."
+      },
+      {
+        "title": "Map arrival, activity and food",
+        "desc": "Plan check-in, belongings, supervised play, the meal, departure and reset as separate tasks. Identify the responsible person at each handoff and protect exits from furniture, catering trolleys and waiting guests. Check local accessibility and food requirements. Use a service route from the catering entry or preparation point to the party tables, then a separate collection point for waste and used dishes. Keep those movements outside active play, admission queues and group handover; if routes must cross, document a controlled handoff with the operator."
+      },
+      {
+        "title": "Test the two-hour scenario",
+        "desc": "Use a sample two-hour self-service slot to walk through those tasks with the operator. Record setup access, actual activity time, catering responsibility and late departure handling. Measure reset needs before setting booking gaps; no universal buffer is assumed."
+      },
+      {
+        "title": "Handle overlapping groups",
+        "desc": "Plot the previous group leaving while the next checks in. Provide holding and cleaning access without routing arrivals across active play or food clearance. Send the supplier room dimensions, doors, services, age mix and the proposed operating model."
+      },
+      {
+        "title": "Record the room-use brief",
+        "desc": "Ask the operator for the booking model, child and adult guest mix, furniture arrangements, food-service entry and decoration restrictions. A movable table must be checked in both its occupied and parked position."
+      },
+      {
+        "title": "Keep decoration attachments off equipment",
+        "desc": "Identify permitted display surfaces separately from protective nets, padding, gates and signage. Do not attach decorations to play components without written supplier approval or conceal exits and inspection points."
+      }
+    ],
+    "equipmentTitle": "Compare Booking and Space Models",
+    "equipment": [
+      {
+        "title": "Private room, shared play",
+        "desc": "A separate room gives the group a meeting point while public play remains shared. Coordinate guest identification and adult observation."
+      },
+      {
+        "title": "Shared party zone",
+        "desc": "A flexible zone needs clear storage and group boundaries. Test noise, catering access and displaced everyday seating."
+      },
+      {
+        "title": "Full venue hire",
+        "desc": "Exclusive use changes access control and staffing scope, not equipment suitability. Document which attractions and services are included."
+      },
+      {
+        "title": "Self-service package",
+        "desc": "Specify what guests bring, what staff do and who cleans. Equipment supply does not include catering or operating supervision unless contracted."
+      }
+    ],
+    "columns": [
+      "Model",
+      "Space boundary",
+      "Operator task",
+      "Buyer evidence"
+    ],
+    "rows": [
+      [
+        "Private room",
+        "Room only; play may be shared",
+        "Group check-in and observation",
+        "Room/play route and written package"
+      ],
+      [
+        "Shared zone",
+        "Marked tables or movable area",
+        "Group separation and reset",
+        "Furniture/storage trial"
+      ],
+      [
+        "Full hire",
+        "Defined venue areas",
+        "Access control and staffing",
+        "Included-attraction schedule"
+      ],
+      [
+        "Self-service",
+        "As stated in the booking",
+        "Named supervision and cleaning owners",
+        "Task-by-task service scope"
+      ]
+    ],
+    "faq": [
+      {
+        "title": "Does a party room mean private playground hire?",
+        "desc": "No. Define room exclusivity, shared attractions and venue exclusivity separately in the booking and layout."
+      },
+      {
+        "title": "Is two hours the recommended party length?",
+        "desc": "It is the scenario raised in the keyword brief, not a standard. Set usable activity time and handover gaps using your actual tasks and records."
+      },
+      {
+        "title": "Does self-service mean staff are unnecessary?",
+        "desc": "No. Customer-provided food or decorations do not eliminate observation, access control, emergency or cleaning responsibilities."
+      },
+      {
+        "title": "What should the equipment supplier receive?",
+        "desc": "A measured site drawing, intended users, guest routes, room furniture, services and the written boundary between supplied equipment and venue operations."
+      },
+      {
+        "title": "Does a party package guest number establish room capacity?",
+        "desc": "No. Package allowances, the total number of people in the building and equipment-use limits are different. Ask the local project team to review the actual room and routes."
+      }
+    ],
+    "tableTitle": "Compare Booking and Space Models — Decision Matrix",
+    "tableNote": "Planning guidance, not a safety certificate or contractual promise. Verify dimensions, intended use, local requirements and written responsibilities for your project.",
+    "imageAlt": "Indoor Playground Party Room Design — illustrative site 3D render",
+    "captions": [
+      "Concept render of a dedicated party gathering space.",
+      "Play structure reference for shared guest routes.",
+      "Full themed venue concept render; a separate younger-sibling zone requires a project-specific layout."
+    ],
+    "ui": {
+      "home": "Home",
+      "products": "Products",
+      "design": "Request Free 3D Design",
+      "whatsapp": "Chat on WhatsApp",
+      "compare": "Compare Options",
+      "gallery": "Design References",
+      "relatedTitle": "Related Planning Guides",
+      "faqTitle": "Buyer Questions",
+      "sourcesTitle": "Sources & Scope",
+      "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement and operating recommendations below are planning guidance; obtain a project-specific review.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Commercial Play Planning",
+      "imageNote": "Existing 3D concept renders illustrate equipment, not completed projects, material samples or verified floor construction.",
+      "inquiryIntro": "Send your site drawings, country and procurement requirements for a project-specific discussion."
+    },
+    "parents": [
+      {
+        "slug": "products/indoor-playground",
+        "label": "Indoor Playground Equipment"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Complete Play Center Scope"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F1918 — Soft Contained Play Equipment",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/standards/f1918",
+        "note": "Scope 1.1–1.4 concerns soft-contained equipment, not every attraction or accessibility requirement. Use the applicable edition and item-specific evidence."
+      },
+      {
+        "label": "2010 ADA Standards for Accessible Design",
+        "publisher": "U.S. Department of Justice",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "note": "US accessibility requirements, including accessible routes and play areas (sections 240 and 1008). Not a worldwide approval."
+      },
+      {
+        "label": "Birthday-party booking examples",
+        "publisher": "La Petite Playhouse",
+        "url": "https://lapetiteplay.com/birthday-parties-faqs/",
+        "note": "One venue’s published booking and setup policy illustrates operator decisions; not a safety standard or NinescapeLand service promise."
+      }
+    ],
+    "publishedDate": "2026-10-30",
+    "checklist": [
+      "Measured room drawing, doors, columns, services and locally reviewed occupancy.",
+      "Written room-only, shared-play or exclusive-venue booking boundary.",
+      "Child and adult guest mix; occupied and stored furniture layouts.",
+      "Food delivery, waste removal and approved decoration locations."
+    ],
+    "checklistTitle": "Party-Room Procurement Inputs"
+  },
+  "first-birthday-soft-play-equipment-for-venues": {
+    "slug": "first-birthday-soft-play-equipment-for-venues",
+    "title": "First Birthday Soft Play for Venues",
+    "metaTitle": "First Birthday Soft Play for Venues",
+    "metaDescription": "Specify first-birthday soft play kits with intended-use records, caregiver access, separated food and decorations, inspection and clean storage.",
+    "kicker": "First Birthday · Caregiver Access · Event Setup",
+    "intro": "First-birthday event equipment needs a repeatable setup for babies, siblings and adults. This guide concerns commercial event kits, not a permanent toddler-zone design or a blanket statement that every baby can use soft play. Coordinate the supplier instructions with the operator’s food, decoration and guest policies.",
+    "answerQuestion": "What should a venue verify before setting out first-birthday soft play?",
+    "answer": "Match each module to its documented intended users, arrange stable floor-level activities with caregiver access, and keep food, loose decorations and faster play outside the baby area. Inspect the kit after movement and confirm the cleaning and drying steps before release. Neither a first birthday nor a soft cover proves suitability for an individual child.",
+    "frameworkTitle": "Design for Babies and Caregivers",
+    "framework": [
+      {
+        "title": "Start with the declared age range",
+        "desc": "Request the manufacturer's intended-use statement, age range and supervision instructions for every item. Reject generic claims that all products suit all ages."
+      },
+      {
+        "title": "Separate siblings",
+        "desc": "Provide a distinct older-child route or supervised activity, rather than sending older children through a crawling area."
+      },
+      {
+        "title": "Keep modules reachable",
+        "desc": "Arrange low modules with open access for caregivers. Avoid enclosed routes that make observation or assistance difficult."
+      },
+      {
+        "title": "Treat every event as a new setup",
+        "desc": "Inspect covers, seams, fixings and floor conditions after transport or movement. Keep a signed setup record before guests arrive."
+      },
+      {
+        "title": "Separate party items from play items",
+        "desc": "Keep food, gifts, loose balloons and decoration fixings away from the crawling surface and component closures. Obtain the operator’s permitted-item rules rather than treating party accessories as tested equipment."
+      },
+      {
+        "title": "Create a release record for the kit",
+        "desc": "Identify each module and record its location, cover condition, permitted assembly, cleaning completion and staff release. Store items awaiting repair or treatment separately from the next event kit."
+      }
+    ],
+    "equipmentTitle": "Build a Repeatable Event Kit",
+    "equipment": [
+      {
+        "title": "Low padded shapes",
+        "desc": "Specify stable modules and covered closures, with documented age suitability and cleaning instructions."
+      },
+      {
+        "title": "Open crawling surface",
+        "desc": "Choose an appropriately specified surface for the intended activities; padding is not proof of tested impact performance."
+      },
+      {
+        "title": "Caregiver seating",
+        "desc": "Position seats near the baby zone without blocking access, exits or staff observation."
+      },
+      {
+        "title": "Clean storage",
+        "desc": "Separate inspected ready-to-use modules from items awaiting cleaning or repair; label each kit for traceability."
+      }
+    ],
+    "columns": [
+      "Item",
+      "Buyer question",
+      "Evidence to request",
+      "Setup decision"
+    ],
+    "rows": [
+      [
+        "Padded shapes",
+        "Which ages and uses are intended?",
+        "Item-specific instructions",
+        "Stable floor-level arrangement"
+      ],
+      [
+        "Covers and seams",
+        "How are surfaces cleaned?",
+        "Approved cleaning method",
+        "Dry before guest access"
+      ],
+      [
+        "Floor surface",
+        "What activities does it support?",
+        "Relevant product specification",
+        "No lifted edges or gaps"
+      ],
+      [
+        "Sibling boundary",
+        "How is faster play separated?",
+        "Venue supervision plan",
+        "Visible controlled entry"
+      ]
+    ],
+    "faq": [
+      {
+        "title": "Is soft play automatically safe for one-year-olds?",
+        "desc": "No. Suitability depends on the item, intended age, arrangement and supervision. Ask for written guidance and inspect the actual setup."
+      },
+      {
+        "title": "Should older siblings use the same zone?",
+        "desc": "Do not assume they should. Provide a separated activity appropriate to their needs and supervise the boundary."
+      },
+      {
+        "title": "Can the equipment be moved between party rooms?",
+        "desc": "Only if the manufacturer permits the move and assembly method. Include transport, storage, inspection and cleaning in the venue workflow."
+      },
+      {
+        "title": "How does this differ from a permanent toddler area?",
+        "desc": "The existing toddler-zone guide covers a fixed everyday layout. This page focuses on event kits, caregiver access and setup records for first-birthday bookings."
+      },
+      {
+        "title": "Can birthday decorations be fixed to soft-play modules?",
+        "desc": "Not by assumption. Check supplier restrictions and the venue’s permitted decoration locations. Decorative items must not compromise covers, fixings, visibility or access."
+      }
+    ],
+    "tableTitle": "Build a Repeatable Event Kit — Decision Matrix",
+    "tableNote": "Planning guidance only. Final dimensions, capacity, approvals and product suitability require project-specific review.",
+    "imageAlt": "First Birthday Soft Play for Venues — illustrative 3D equipment render",
+    "captions": [
+      "Equipment format to review against the actual site survey.",
+      "Check transitions, supervision and service access in the assembled design.",
+      "Include supporting spaces in the equipment brief."
+    ],
+    "ui": {
+      "home": "Home",
+      "products": "Products",
+      "design": "Request Free 3D Design",
+      "whatsapp": "Chat on WhatsApp",
+      "compare": "Compare Options",
+      "gallery": "Design References",
+      "relatedTitle": "Related Planning Guides",
+      "faqTitle": "Buyer Questions",
+      "sourcesTitle": "Sources & Scope",
+      "sourcesIntro": "Confirm the current standard edition and local building, fire and accessibility requirements with your qualified project team. These references are not product certificates.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Commercial Play Planning",
+      "imageNote": "Existing 3D concept renders illustrate equipment, not completed projects, material samples or verified floor construction.",
+      "inquiryIntro": "Share your country, site dimensions, intended ages and operating format for a project-specific proposal."
+    },
+    "publishedDate": "2026-10-30",
+    "checklist": [
+      "Module identifiers and intended-user instructions.",
+      "Approved arrangement with caregiver access and separate food space.",
+      "Transport or movement check, clean storage and treatment records.",
+      "Named operator responsible for releasing the kit before guest use."
+    ],
+    "checklistTitle": "Event-Kit Handover Checklist",
+    "parents": [
+      {
+        "slug": "private-indoor-playground-party-room-design",
+        "label": "Indoor Playground Party Room Design"
+      },
+      {
+        "slug": "toddler-soft-play-area-design",
+        "label": "Toddler Soft Play Area Design"
+      },
+      {
+        "slug": "hygienic-indoor-playground-for-infants",
+        "label": "Infant Indoor Play Area Hygiene Planning"
+      },
+      {
+        "slug": "soft-play-foam-and-material-specifications",
+        "label": "Soft Play Foam and Material Specifications"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Disinfectant labels and directions",
+        "publisher": "U.S. Environmental Protection Agency",
+        "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+        "note": "US disinfectant registration and label directions; does not certify playground materials or replace local requirements."
+      },
+      {
+        "label": "Birthday-party booking examples",
+        "publisher": "La Petite Playhouse",
+        "url": "https://lapetiteplay.com/birthday-parties-faqs/",
+        "note": "One venue’s published booking and setup policy illustrates operator decisions; not a safety standard or NinescapeLand service promise."
+      }
+    ]
+  },
+  "indoor-playground-maintenance-and-cleaning-guide": {
+    "slug": "indoor-playground-maintenance-and-cleaning-guide",
+    "title": "Indoor Playground Maintenance and Cleaning",
+    "metaTitle": "Indoor Playground Cleaning & Maintenance",
+    "metaDescription": "Plan indoor playground cleaning with surface access, defect records, label-based treatment, inspection after spills and documented reopening.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Commercial Play · Procurement & Operations",
+    "intro": "Commercial playground cleaning must reach the actual surfaces, not only visible tops. Pair surface treatment with inspection, accessible equipment design and a named release decision. This update focuses on seams, undersides, spills and evidence for reopening; it does not repeat the separate air-quality or disinfectant-compatibility articles.",
+    "answerQuestion": "How can an operator tell whether a cleaning routine reaches the whole play area?",
+    "answer": "Map high-touch surfaces, seams, mat undersides, pit interiors and enclosed routes, then confirm how staff access each one using the equipment instructions. Clean before any required sanitizing or disinfection, follow the product label and record completed steps. Looking clean or smelling strongly of chemicals does not verify treatment or remove a damaged component from the defect list.",
+    "frameworkTitle": "Build the Cleaning and Air-Management Routine",
+    "framework": [
+      {
+        "title": "Separate the tasks and owners",
+        "desc": "List cleaning, any required sanitizing or disinfection, mechanical inspection and air-system review separately. Assign an operator for records, a trained adult for chemical application and a qualified building contact for ventilation. Equipment supply does not automatically include these services."
+      },
+      {
+        "title": "Set frequency from the actual task",
+        "desc": "Use manufacturer instructions, local health requirements, traffic and contamination events to decide the schedule. Record what triggered additional work and when it was completed. A body-fluid incident or damaged surface requires its own controlled response; do not continue use while staff improvise a method."
+      },
+      {
+        "title": "Match the label and material",
+        "desc": "Identify the surface, product, target claim, permitted method, contact time and any rinse or drying requirement. Follow the label and equipment supplier’s compatibility instructions. Children must not apply disinfectants. Fogging or electrostatic spraying is not a default method; EPA requires relevant label directions."
+      },
+      {
+        "title": "Review air and reopening separately",
+        "desc": "Ask the building operator to review ventilation against the facility’s applicable requirements and proposed occupancy. Keep entrances, exits and air-service access usable. Record reopening only after required surface steps and defect controls are complete; a chemical smell or an open window is not an airflow test."
+      },
+      {
+        "title": "Inspect hidden interfaces",
+        "desc": "Review removable covers, mat joints, base surfaces and pit interiors with the supplier. Do not dismantle a fixed component merely to reach dirt unless the instructions permit that method."
+      },
+      {
+        "title": "Respond to spills without a universal countdown",
+        "desc": "Restrict the affected area, identify the contamination and apply the appropriate documented procedure. Record required contact, rinse and drying steps alongside any repair. Reopen on completed conditions, not a generic fifteen-minute reset."
+      }
+    ],
+    "equipmentTitle": "Compare the Project Decisions",
+    "equipment": [
+      {
+        "title": "Padding and covers",
+        "desc": "Record cover material, seams and accessible cleaning surfaces. A tear that exposes foam belongs in the defect log; wiping it does not restore the cover."
+      },
+      {
+        "title": "Balls, nets and enclosed areas",
+        "desc": "Document how staff reach and remove items, clean the pit interior, check fixings and dry components according to instructions. No single calendar suits every pit or net."
+      },
+      {
+        "title": "Slides and moving surfaces",
+        "desc": "Use the equipment-specific care method and inspect joints, supports and protective interfaces. Do not use a chemical or polish simply because it is suitable for another surface."
+      },
+      {
+        "title": "Building services",
+        "desc": "Maintain the ventilation service contact, maintenance records and escalation path. An equipment inspection or surface-disinfection record cannot stand in for this file."
+      }
+    ],
+    "columns": [
+      "Task",
+      "Trigger or input",
+      "Record",
+      "Responsible role"
+    ],
+    "rows": [
+      [
+        "Surface care",
+        "Use, contamination, label and material instructions",
+        "Product, method and completion",
+        "Trained cleaning staff"
+      ],
+      [
+        "Mechanical inspection",
+        "Equipment manual, damage or reported concern",
+        "Component, defect and restriction",
+        "Venue maintenance lead"
+      ],
+      [
+        "Air-system review",
+        "Building requirements and proposed use",
+        "Service review and action owner",
+        "Building operator / qualified specialist"
+      ],
+      [
+        "Reopening",
+        "Required treatment and defect controls completed",
+        "Release decision and unresolved restrictions",
+        "Named venue manager"
+      ]
+    ],
+    "tableTitle": "Indoor Playground Maintenance and Cleaning — Buyer Decision Matrix",
+    "tableNote": "Planning guidance, not universal capacity, medical advice, a licensing rule or a certificate. Record project-specific requirements and named responsibilities before procurement.",
+    "faq": [
+      {
+        "title": "How often should equipment be disinfected?",
+        "desc": "There is no universal frequency on this page. Use local requirements, actual contamination, the product label and equipment instructions. Cleaning and mechanical checks have different triggers."
+      },
+      {
+        "title": "Is spraying the whole venue sufficient?",
+        "desc": "No. An application method must be permitted by the product label, and surface treatment does not replace air management, equipment inspection or staff controls."
+      },
+      {
+        "title": "Does an antimicrobial cover remove the need to clean?",
+        "desc": "No. Obtain the exact product evidence and follow its care instructions. Do not extend a material claim into a guarantee of protection for visitors."
+      },
+      {
+        "title": "When can a closed component reopen?",
+        "desc": "After the documented treatment and any repair or specialist check are complete, with the named operator’s release. Do not invent a universal waiting period."
+      },
+      {
+        "title": "Can a visible wipe-down prove the ball pit or mat base is clean?",
+        "desc": "No. The routine must identify interior and underside surfaces and a permitted way to reach them. A visual check does not confirm microbial conditions or completed label-based treatment."
+      }
+    ],
+    "imageAlt": "Indoor Playground Maintenance and Cleaning — illustrative site 3D concept render",
+    "captions": [
+      "Soft-play concept reference; no cleaning performance is demonstrated.",
+      "Structure concept reference; actual maintenance access needs a site-specific review.",
+      "Trampoline concept reference; care instructions must match the actual equipment."
+    ],
+    "ui": {
+      "home": "Home",
+      "products": "Products",
+      "design": "Request a 3D Design Discussion",
+      "whatsapp": "Chat on WhatsApp",
+      "compare": "Compare Options",
+      "gallery": "Design References",
+      "relatedTitle": "Related Planning Guides",
+      "faqTitle": "Buyer Questions",
+      "sourcesTitle": "Sources & Scope",
+      "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement and operating recommendations below are planning guidance; obtain a project-specific review.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Commercial Play Planning",
+      "imageNote": "Existing 3D concept renders illustrate equipment, not completed projects, material samples or verified floor construction.",
+      "inquiryIntro": "Send your site drawings, country and procurement requirements for a project-specific discussion."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Soft Play Equipment"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Complete Play Center Responsibilities"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Disinfectant labels and directions",
+        "publisher": "U.S. Environmental Protection Agency",
+        "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+        "note": "US disinfectant registration and label directions; does not certify playground materials or replace local requirements."
+      },
+      {
+        "label": "Cleaner air for respiratory virus prevention",
+        "publisher": "Centers for Disease Control and Prevention",
+        "url": "https://cdc.gov/respiratory-viruses/prevention/air-quality.html",
+        "note": "US public-health guidance on cleaner air and lowering exposure risk; not a playground ventilation design or a guarantee against infection."
+      },
+      {
+        "label": "Application methods and disinfectant labels",
+        "publisher": "U.S. Environmental Protection Agency",
+        "url": "https://www.epa.gov/coronavirus-and-disinfectants/can-i-use-fogging-fumigation-or-electrostatic-spraying-or-drones-help",
+        "note": "Methods such as fogging or electrostatic spraying need explicit label directions; no routine whole-venue spraying recommendation."
+      },
+      {
+        "label": "Disinfectants and children",
+        "publisher": "U.S. Environmental Protection Agency",
+        "url": "https://www.epa.gov/coronavirus-and-disinfectants/are-disinfectants-harmful-children-can-children-apply-disinfectants",
+        "note": "Children should not apply disinfectants. Products require safe storage and use according to their labels; this is not an admission or return-to-play rule."
+      },
+      {
+        "label": "Indoor Play Area Maintenance and Sanitation",
+        "publisher": "Minnesota Department of Health",
+        "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+        "note": "US state guidance on indoor-play inspection and cleaning; not a universal timetable or product certificate."
+      }
+    ],
+    "checklistTitle": "Surface Access and Release Record",
+    "checklist": [
+      "Component and surface map including joints, undersides and enclosed areas.",
+      "Permitted access method and staff responsible for each task.",
+      "Contamination trigger, product label, treatment and required drying.",
+      "Defects, unresolved restrictions and a named reopening decision."
+    ]
+  },
+  "soft-play-foam-and-material-specifications": {
+    "slug": "soft-play-foam-and-material-specifications",
+    "title": "Soft Play Foam and Material Specifications",
+    "metaTitle": "Soft Play Materials: Seams & Evidence",
+    "metaDescription": "Specify soft-play foam, covers and seams with traceable samples, repair access and report scope matching the quoted components.",
+    "publishedDate": "2026-10-22",
+    "kicker": "Commercial Play · Procurement & Operations",
+    "intro": "A useful soft-play specification connects the quoted assembly, physical sample and supporting report. This update focuses on seams, closures, replacement access and sample traceability rather than repeating general chemical compatibility. Colour, foam density and an easy-clean label cannot establish how the complete item performs.",
+    "answerQuestion": "What evidence should connect a soft-play sample to the equipment quotation?",
+    "answer": "Use matching item identifiers, foam and cover descriptions, seam and closure details, and the report’s sample and test scope. Record any change between the sample and supplied assembly. EN 1176 and CE documents and selected material fire-test reports can be provided for relevant quoted items; a material fire test is not whole-playground certification.",
+    "frameworkTitle": "Specify Materials by Use and Evidence",
+    "framework": [
+      {
+        "title": "Define the component and use",
+        "desc": "Record whether the item is a panel, slide, deck, padding or movable module. Specify intended users, support method and expected cleaning conditions. Do not treat a residential playset and a commercial structure as interchangeable merely because both use wood or plastic."
+      },
+      {
+        "title": "Describe the whole assembly",
+        "desc": "Request wood species or board construction and finish, plastic resin and moulded construction, foam type and density, cover material, seams, fixings and edges as relevant. Review the interfaces together; a favourable sample of one layer does not verify the complete item."
+      },
+      {
+        "title": "Confirm cleaning compatibility",
+        "desc": "Provide the actual cleaning product and intended method to the supplier. Record permitted surfaces, contact time, rinse/dry conditions and supplier restrictions. EPA registration supports the label’s disinfectant claim, not the durability of a playground cover under that treatment."
+      },
+      {
+        "title": "Match evidence to the delivered item",
+        "desc": "Compare report number, laboratory, date, product identification, scope and sample description to the order. Ask which differences require new evidence. Use applicable equipment and local fire/chemical requirements; a toy report does not automatically establish compliance of the entire commercial structure."
+      },
+      {
+        "title": "Review seams and replacement access",
+        "desc": "Ask how seams, zips and closures are protected during use, how covers can be replaced and how staff inspect the underlying item. Compare the assembled sample, not only a loose fabric swatch."
+      },
+      {
+        "title": "Record the certificate-package boundary",
+        "desc": "Request the relevant EN 1176 or CE documents and material fire-test reports with the quotation. Check named sample, applicant, report status and supplied item. A draft or material-only report must not be presented as final whole-unit certification."
+      }
+    ],
+    "equipmentTitle": "Compare the Project Decisions",
+    "equipment": [
+      {
+        "title": "Wood components",
+        "desc": "Specify substrate, finish, joints and access for inspection. Confirm care restrictions and condition of edges; appearance is not chemical or structural evidence."
+      },
+      {
+        "title": "Moulded plastic components",
+        "desc": "Specify resin, assembled construction, supports and care instructions. A resin acronym alone does not establish impact behaviour or lifetime."
+      },
+      {
+        "title": "Foam and covers",
+        "desc": "Record foam, cover, seams and replaceable parts together. Density is one characteristic, not a substitute for assembled protection evidence."
+      },
+      {
+        "title": "Frames, decks and fixings",
+        "desc": "Request dimensions, coating, connections, installation instructions and inspection access. Check protective interfaces rather than relying on hidden parts in a render."
+      }
+    ],
+    "columns": [
+      "Component",
+      "Written specification",
+      "Evidence to match",
+      "Do not infer"
+    ],
+    "rows": [
+      [
+        "Wood panel",
+        "Substrate, finish, joints and care",
+        "Item description and relevant finish/assembly evidence",
+        "All wood is more inclusive"
+      ],
+      [
+        "Plastic slide",
+        "Resin, supports, joints and care",
+        "Specified item and applicable test scope",
+        "A resin name guarantees safety"
+      ],
+      [
+        "Padded module",
+        "Foam, cover, seams and replacement",
+        "Assembly details and care compatibility",
+        "Density alone proves protection"
+      ],
+      [
+        "Frame and deck",
+        "Sections, connections, finish and installation",
+        "Drawings, manual and relevant assessment",
+        "A material sample verifies the whole structure"
+      ]
+    ],
+    "tableTitle": "Soft Play Foam and Material Specifications — Buyer Decision Matrix",
+    "tableNote": "Planning guidance, not universal capacity, medical advice, a licensing rule or a certificate. Record project-specific requirements and named responsibilities before procurement.",
+    "faq": [
+      {
+        "title": "Is high-density foam always the safest option?",
+        "desc": "No. Evaluate the foam within its cover, thickness, support and intended use. Density alone does not establish cushioning performance or commercial suitability."
+      },
+      {
+        "title": "Is wood more sensory-friendly than plastic?",
+        "desc": "Not universally. Texture, smell, finish, sound and personal preferences matter. Assess the actual component with the intended users rather than assigning a therapeutic property to its material."
+      },
+      {
+        "title": "Does a material test certify the whole playground?",
+        "desc": "No. Check the report’s sample, standard and scope. Component evidence and assessment of the assembled equipment answer different questions."
+      },
+      {
+        "title": "What if a disinfectant and cover instruction conflict?",
+        "desc": "Do not improvise a mixture or method. Obtain a compatible permitted approach and written clarification before use; supplier compatibility and the chemical label both matter."
+      },
+      {
+        "title": "Does an ASTM material fire test certify the entire play structure?",
+        "desc": "No. It supports only its stated sample and test scope. Request applicable equipment documents separately and do not interpret the report as ASTM F1918 whole-unit certification."
+      }
+    ],
+    "imageAlt": "Soft Play Foam and Material Specifications — illustrative site 3D concept render",
+    "captions": [
+      "Soft-play concept showing configurations, not a verified foam or cover sample.",
+      "Play-structure concept; internal construction requires written specifications.",
+      "Themed concept render; colours do not demonstrate material or chemical compliance."
+    ],
+    "ui": {
+      "home": "Home",
+      "products": "Products",
+      "design": "Request a 3D Design Discussion",
+      "whatsapp": "Chat on WhatsApp",
+      "compare": "Compare Options",
+      "gallery": "Design References",
+      "relatedTitle": "Related Planning Guides",
+      "faqTitle": "Buyer Questions",
+      "sourcesTitle": "Sources & Scope",
+      "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement and operating recommendations below are planning guidance; obtain a project-specific review.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Commercial Play Planning",
+      "imageNote": "Existing 3D concept renders illustrate equipment, not completed projects, material samples or verified floor construction.",
+      "inquiryIntro": "Send your site drawings, country and procurement requirements for a project-specific discussion."
+    },
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Soft Play Equipment"
+      },
+      {
+        "slug": "indoor-playground-maintenance-and-cleaning-guide",
+        "label": "Maintenance and Cleaning"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Complete Play Center Scope"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Disinfectant labels and directions",
+        "publisher": "U.S. Environmental Protection Agency",
+        "url": "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants",
+        "note": "US disinfectant registration and label directions; does not certify playground materials or replace local requirements."
+      },
+      {
+        "label": "ASTM F1918: soft-contained play equipment",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/standards/f1918",
+        "note": "Public ASTM F1918-21 scope covers soft-contained equipment and users from the 5th percentile two-year-old to the 95th percentile twelve-year-old; it excludes home/public playground equipment and other listed categories. Confirm item-specific applicability; not every attraction or accessibility requirement is covered."
+      },
+      {
+        "label": "Accessible environments",
+        "publisher": "National Autistic Society",
+        "url": "https://www.autism.org.uk/learn/knowledge-hub/guides-and-resources/accessible-environments",
+        "note": "UK practical adjustments for light, noise, crowds and queues; individual needs differ. Not a therapeutic prescription or equipment certificate."
+      }
+    ],
+    "checklistTitle": "Sample-to-Order Evidence Checklist",
+    "checklist": [
+      "Quoted component ID and complete sample description.",
+      "Foam, cover, seam, closure and permitted replacement details.",
+      "Report number, applicant, sample, test scope and final or draft status.",
+      "Written review of any material or assembly change before supply."
+    ]
+  },
+  "commercial-indoor-playground-flooring-and-mats": {
+    "slug": "commercial-indoor-playground-flooring-and-mats",
+    "title": "Commercial Indoor Playground Flooring and Mats",
+    "metaTitle": "Indoor Playground Flooring & Mats",
+    "metaDescription": "Compare indoor playground floors and mats by activity, tested assembly, accessible transitions, seam care and clearly assigned installation scope.",
+    "publishedDate": "2026-08-20",
+    "kicker": "Commercial Play · Surfacing & Procurement",
+    "intro": "Select indoor-play flooring with the activity, full assembly and maintenance route in view. This guide replaces generic thickness and fall-height charts with a project-specific evidence checklist. A padded look, rubber tile or carpet alone does not prove impact performance; flooring supply, substrate work and local approval must be agreed separately.",
+    "answerQuestion": "How should buyers specify indoor playground flooring without a generic thickness chart?",
+    "answer": "Map the intended activities and relevant use areas, then ask for evidence matching the complete surface, support layers and installation. Review edges, transitions, accessibility and cleaning access alongside impact requirements. Thickness alone cannot establish performance. Confirm the applicable test scope and local requirements with the qualified project team before accepting a build-up.",
+    "frameworkTitle": "Specify the Surface as an Assembly",
+    "framework": [
+      {
+        "title": "Map activity and use areas",
+        "desc": "Identify soft-contained play, floor-level activities, slide exits and ordinary circulation separately. Record the equipment instructions and the applicable assessment rather than treating all indoor activities as an outdoor playground."
+      },
+      {
+        "title": "Match test evidence to the build-up",
+        "desc": "Ask which surface, support layers, substrate and installation conditions were assessed. ASTM F1292 addresses impact attenuation of playground surfacing within its scope; it is not a certificate for every indoor attraction or a universal thickness table."
+      },
+      {
+        "title": "Review transitions and maintenance access",
+        "desc": "Check edges, joints, door thresholds, wheelchair routes and access under removable mats. An impact report does not itself establish accessible circulation or cleaning performance."
+      },
+      {
+        "title": "Assign installation and release",
+        "desc": "Agree who prepares the substrate, supplies each layer, installs the surface and verifies the completed work. Record moisture or level requirements from the selected system instructions, not a blanket tolerance copied from a different product."
+      }
+    ],
+    "equipmentTitle": "Flooring Decisions for the Quotation",
+    "equipment": [
+      {
+        "title": "Covered foam mats",
+        "desc": "Request the foam, cover, seam and supporting-surface specification for the intended activity. Confirm permissible removal, cleaning and replacement."
+      },
+      {
+        "title": "Rubber surface options",
+        "desc": "Where proposed by the project team, compare the actual assembly and applicable assessment. Do not assume all rubber products have the same impact or fire performance."
+      },
+      {
+        "title": "Circulation and service floors",
+        "desc": "Review cleaning, slip conditions and accessible transitions separately from play-surface cushioning. Local fit-out work may be outside the equipment order."
+      },
+      {
+        "title": "Joints and edge details",
+        "desc": "Show connections, thresholds and inspection points on the drawing. Keep damaged or lifted edges in the defect and release record."
+      }
+    ],
+    "columns": [
+      "Decision",
+      "Evidence to request",
+      "Site check",
+      "Do not assume"
+    ],
+    "rows": [
+      [
+        "Play surface",
+        "Complete assembly and applicable test scope",
+        "Match intended activity and installation",
+        "Thickness proves protection"
+      ],
+      [
+        "Substrate",
+        "Selected-system preparation instructions",
+        "Named installer and actual condition",
+        "One tolerance suits every system"
+      ],
+      [
+        "Transitions",
+        "Edge detail and accessibility review",
+        "Doors, routes and occupied furniture",
+        "Impact rating proves accessibility"
+      ],
+      [
+        "Care and repair",
+        "Permitted cleaning and replacement method",
+        "Seams, undersides and damaged edges",
+        "A visible wipe reaches every surface"
+      ]
+    ],
+    "tableTitle": "Flooring Procurement Decision Matrix",
+    "tableNote": "No universal thickness, fall-height coverage, slab tolerance or lifespan is stated. Confirm the selected assembly, installation and local review for the actual project.",
+    "faq": [
+      {
+        "title": "Is there a standard mat thickness for every indoor playground?",
+        "desc": "No. Ask for the selected assembly, intended use and applicable performance evidence. A thickness number without those details is not an acceptance criterion."
+      },
+      {
+        "title": "Can carpet or EVA foam automatically replace a tested play surface?",
+        "desc": "No. A material name does not establish suitability. Review the actual activity, assembly and relevant assessment with the equipment supplier and project team."
+      },
+      {
+        "title": "Does an impact report also prove accessible routes?",
+        "desc": "No. Impact performance and accessible route requirements answer different questions. Review the actual transitions, doors and surface conditions separately."
+      },
+      {
+        "title": "What should a flooring quotation include?",
+        "desc": "Component and layer descriptions, installation scope, substrate responsibilities, applicable evidence, care instructions and replacement details. Confirm which items are supplied and which are local fit-out work."
+      }
+    ],
+    "imageAlt": "Illustrative 3D indoor play equipment configuration; flooring construction is not shown or verified",
+    "captions": [
+      "Equipment concept reference; not a verified floor-layer detail.",
+      "Soft-play reference; the actual mat assembly needs a written specification.",
+      "Structure reference; review floor transitions with the measured drawing."
+    ],
+    "ui": {
+      "home": "Home",
+      "products": "Products",
+      "design": "Request a 3D Design Discussion",
+      "whatsapp": "Chat on WhatsApp",
+      "compare": "Compare Options",
+      "gallery": "Design References",
+      "relatedTitle": "Related Planning Guides",
+      "faqTitle": "Buyer Questions",
+      "sourcesTitle": "Sources & Scope",
+      "sourcesIntro": "The linked sources explain their own equipment or jurisdictional scope. They are not product certificates. Procurement and operating recommendations below are planning guidance; obtain a project-specific review.",
+      "updated": "Updated December 15, 2026",
+      "author": "NinescapeLand · Commercial Play Planning",
+      "imageNote": "Existing 3D concept renders illustrate equipment, not completed projects, material samples or verified floor construction.",
+      "inquiryIntro": "Send your site drawings, country and procurement requirements for a project-specific discussion."
+    },
+    "parents": [
+      {
+        "slug": "products/indoor-playground",
+        "label": "Indoor Playground Equipment"
+      },
+      {
+        "slug": "products/soft-play",
+        "label": "Soft Play Equipment"
+      },
+      {
+        "slug": "indoor-playground-maintenance-and-cleaning-guide",
+        "label": "Maintenance and Cleaning"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F1292: impact attenuation of surfacing",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1292-26.html",
+        "note": "Surfacing impact-test reference only; confirm applicable scope and the assessed assembly, not a whole-attraction certificate."
+      },
+      {
+        "label": "2010 ADA Standards for Accessible Design",
+        "publisher": "U.S. Department of Justice",
+        "url": "https://www.ada.gov/law-and-regs/design-standards/2010-stds/",
+        "note": "US accessibility requirements; local requirements differ. Impact evidence is separate from accessible-route review."
+      },
+      {
+        "label": "Indoor Play Area Maintenance and Sanitation",
+        "publisher": "Minnesota Department of Health",
+        "url": "https://www.health.state.mn.us/communities/environment/food/indoorplay/indoorplayms.html",
+        "note": "Indoor-play maintenance and surface-care guidance in a US jurisdiction; not an installation specification."
+      }
+    ],
+    "checklistTitle": "Flooring Brief Before Quotation",
+    "checklist": [
+      "Measured activity layout and relevant equipment instructions.",
+      "Assembly identification and applicable performance evidence.",
+      "Substrate, installation and local-work responsibilities.",
+      "Edge, transition, cleaning and replacement details."
+    ]
+  }
+}

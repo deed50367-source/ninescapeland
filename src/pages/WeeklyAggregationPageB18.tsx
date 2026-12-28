@@ -12,18 +12,21 @@ import { SourcesReferences } from "@/components/SourcesReferences";
 import { ProductInquiryForm } from "@/components/product-detail/ProductInquiryForm";
 import { LazySection } from "@/components/LazySection";
 import { productImages } from "@/config/galleryImages";
-import { b18Slugs, b18Content, b18Language, b18Path, b18Metadata, B18_BASE_URL, B18_DATE, B18_LANGUAGES } from "@/config/weeklyAggregationB18Registry";
+import { b18Slugs as defaultSlugs, b18Content, b18Language, b18Path, b18Metadata, B18_BASE_URL, B18_DATE as defaultDate, B18_LANGUAGES } from "@/config/weeklyAggregationB18Registry";
 import english from "@/content/weekly-2026-12-09/en.json";
 import { b18Media } from "@/config/weeklyAggregationB18Media";
 import { WeeklyPlanningLinks } from "@/components/WeeklyPlanningLinks";
 import { fecInquiryCopy } from "@/config/fecInquiryCopy";
 
-type Content = typeof english;
+type Content = Record<string, typeof english[keyof typeof english]>;
+type RefreshBatch = { content: Content; media: Record<string, string[]>; date: string };
 
 const icons = [ClipboardCheck, Layers, ShieldCheck, CheckCircle2];
 
-export default function WeeklyAggregationPageB18({ slug }: { slug: keyof Content }) {
+export default function WeeklyAggregationPageB18({ slug, batch }: { slug: keyof Content; batch?: RefreshBatch }) {
   const { pathname } = useLocation();
+  const b18Slugs = batch ? Object.keys(batch.content) : defaultSlugs;
+  const B18_DATE = batch?.date ?? defaultDate;
   const language = b18Language(pathname);
   useEffect(() => {
     // Static SPA fallbacks must not compete with this route's prerendered head.
@@ -34,13 +37,13 @@ export default function WeeklyAggregationPageB18({ slug }: { slug: keyof Content
       if (!element.href.startsWith(B18_BASE_URL)) element.remove();
     });
   }, [pathname]);
-  const content = b18Content(pathname);
+  const content: Content = batch?.content ?? b18Content(pathname);
   const page = content[slug];
   if (!page) return null;
   const ui = page.ui;
   const metadata = b18Metadata(page.metaTitle, page.metaDescription);
   const canonical = `${B18_BASE_URL}${b18Path(slug, language)}`;
-  const gallery = b18Media[slug] ?? [productImages.indoorPlayground];
+  const gallery = (batch?.media ?? b18Media)[slug] ?? [productImages.indoorPlayground];
   const hero = gallery[0] ?? productImages.indoorPlayground;
   const sources = page.sources;
   const schemaImage = hero.startsWith("http") ? hero : `${B18_BASE_URL}${hero}`;
@@ -62,6 +65,8 @@ export default function WeeklyAggregationPageB18({ slug }: { slug: keyof Content
       <meta name="robots" content="index, follow, max-image-preview:large" />
       <link rel="canonical" href={canonical} />
       <meta property="og:title" content={metadata.title} /><meta property="og:description" content={metadata.description} />
+      <meta property="og:image" content={schemaImage} /><meta property="og:image:alt" content={page.imageAlt} />
+      <meta name="twitter:image" content={schemaImage} />
       <meta property="og:url" content={canonical} /><meta property="og:type" content="article" /><meta property="og:locale" content={language} />
       <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content={metadata.title} /><meta name="twitter:description" content={metadata.description} />
       <meta property="article:published_time" content={page.publishedDate} /><meta property="article:modified_time" content={B18_DATE} />

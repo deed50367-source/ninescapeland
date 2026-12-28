@@ -1,4 +1,8 @@
 {
+  "taape": {
+    "metaTitle": "TAAPE 2026 Bangkok · Booth H33",
+    "metaDesc": "TAAPE 2026 Bangkok exhibition information: IMPACT, October 29–31, booth H33. Indoor playground, trampoline and FEC design discussions."
+  },
   "nav": {
     "home": "Home",
     "aboutUs": "About Us",
@@ -109,7 +113,7 @@
     "products": {
       "title": "Commercial Playground",
       "titleHighlight": "Equipment & Solutions",
-      "description": "From thrilling <strong>trampoline parks</strong> to imaginative <strong>indoor playgrounds</strong>, ninja warrior courses to safe soft play areas - discover our complete range of ASTM & TUV certified commercial playground equipment designed for maximum fun and safety."
+      "description": "From thrilling <strong>trampoline parks</strong> to imaginative <strong>indoor playgrounds</strong>, ninja warrior courses to safe soft play areas - discover our complete range of EN 1176 and CE certified commercial playground equipment designed for maximum fun and safety."
     },
     "process": {
       "title": "Playground Manufacturing",
@@ -141,7 +145,7 @@
     "badge": "🏭 Leading Indoor Playground Manufacturer & Wholesale Supplier Since 2008",
     "title": "Custom Commercial Indoor Playground",
     "titleHighlight": "Manufacturer & Supplier",
-    "description": "NinescapeLand is a leading wholesale indoor playground equipment manufacturer and global supplier with 15+ years of B2B expertise. We design, manufacture, and install complete turnkey solutions for commercial indoor playgrounds, trampoline parks, ninja warrior courses, soft play areas, and family entertainment centers (FECs). Our 50,000 sqm factory delivers ASTM & TUV certified equipment at competitive factory-direct wholesale pricing. From free 3D design consultation to professional manufacturing, global shipping, and on-site installation support — we handle your entire project. With 2,000+ successful installations across 50+ countries including the USA, UK, Australia, UAE, and Germany, we're the trusted commercial playground equipment manufacturer for entrepreneurs and businesses worldwide.",
+    "description": "NinescapeLand is a leading wholesale indoor playground equipment manufacturer and global supplier with 15+ years of B2B expertise. We design, manufacture, and install complete turnkey solutions for commercial indoor playgrounds, trampoline parks, ninja warrior courses, soft play areas, and family entertainment centers (FECs). Our 50,000 sqm factory delivers EN 1176 and CE certified equipment at competitive factory-direct wholesale pricing. From free 3D design consultation to professional manufacturing, global shipping, and on-site installation support — we handle your entire project. With 2,000+ successful installations across 50+ countries including the USA, UK, Australia, UAE, and Germany, we're the trusted commercial playground equipment manufacturer for entrepreneurs and businesses worldwide.",
     "benefits": {
       "customDesign": "Free Custom 3D Design",
       "certified": "EN 1176 · CE · ASTM Tested",
@@ -159,7 +163,7 @@
     "sectionLabel": "Premium Products",
     "title": "Commercial Playground",
     "titleHighlight": "Solutions",
-    "description": "From initial design consultation to final installation, NinescapeLand provides complete turnkey solutions for indoor entertainment centers, family entertainment centers, trampoline parks, and amusement facilities worldwide. Our comprehensive product range is manufactured in our modern 50,000 sqm factory using premium eco-friendly materials, advanced production technology, and strict quality control processes. Every piece of equipment undergoes rigorous safety testing and comes with full ASTM, TUV, CE, and EN certification.",
+    "description": "From initial design consultation to final installation, NinescapeLand provides complete turnkey solutions for indoor entertainment centers, family entertainment centers, trampoline parks, and amusement facilities worldwide. Our comprehensive product range is manufactured in our modern 50,000 sqm factory using premium eco-friendly materials, advanced production technology, and strict quality control processes. Every piece of equipment undergoes rigorous safety testing and is backed by EN 1176 and CE certificates, with material flame-test reports provided with your quotation.",
     "viewDetails": "View Details",
     "customCta": "Looking for something unique? Our design team creates custom themed attractions tailored to your space, budget, and brand identity.",
     "discussProject": "Start Your Free Consultation",
@@ -221,7 +225,7 @@
       },
       "safetyCertified": {
         "title": "Safety Certified",
-        "description": "Every product meets or exceeds ASTM F1918, TUV, CE, EN 1176, and international safety standards. We use only premium, eco-friendly materials that pass rigorous testing for durability, fire resistance, and child safety."
+        "description": "Our play equipment holds EN 1176 and CE certificates, and selected materials have third-party flame-retardancy test reports. Report copies are provided with your quotation."
       },
       "globalShipping": {
         "title": "Worldwide Shipping",
@@ -427,7 +431,7 @@
     },
     "milestone3": {
       "title": "Certifications Obtained",
-      "description": "Obtained ISO, CE, TUV and other international safety certifications"
+      "description": "Obtained EN 1176 and CE certificates and third-party material test reports"
     },
     "milestone4": {
       "title": "Global Business",
@@ -455,7 +459,7 @@
       },
       "safety": {
         "question": "What safety certifications do your products have?",
-        "answer": "All our products comply with international safety standards including ASTM F1918 (USA), EN 1176 (Europe), AS 4685 (Australia), and more. We hold ISO 9001, ISO 14001, ISO 45001 certifications, and are members of IAAPA. TUV and CE certificates are provided with each project."
+        "answer": "Our play equipment holds EN 1176 and CE certificates, and our trampoline equipment holds European- and US-standard certificates. Selected materials have third-party flame-retardancy test reports. Report copies are provided with your quotation; tell us your destination market so we can confirm which documents apply. We are also a member of IAAPA."
       },
       "warranty": {
         "question": "What warranty do you offer?",
@@ -754,7 +758,7 @@
     "indoorPlayground": {
       "title": "Indoor Playground",
       "titleHighlight": "Equipment",
-      "description": "Multi-level play structures with slides, ball pits, climbing nets, and interactive elements for children of all ages. Custom themes and ASTM & TUV certified for maximum safety.",
+      "description": "Multi-level play structures with slides, ball pits, climbing nets, and interactive elements for children of all ages. Custom themes, with EN 1176 and CE certificates.",
       "featuresLabel": "Key Features",
       "featuresTitle": "Why Choose Our",
       "featuresTitleHighlight": "Indoor Playgrounds",
@@ -765,7 +769,7 @@
         },
         "safety": {
           "title": "Safety Certified",
-          "description": "All equipment meets ASTM, TUV, CE, and international safety standards for worry-free play."
+          "description": "Equipment holds EN 1176 and CE certificates, with third-party flame tests on selected materials."
         },
         "allAges": {
           "title": "All Ages",
@@ -831,7 +835,7 @@
       "advantages": {
         "certified": {
           "title": "Internationally Certified",
-          "description": "All products meet ASTM, TUV, CE, EN 1176 safety standards with complete certification documentation."
+          "description": "EN 1176 and CE certificates and material flame-test reports are provided with your quotation."
         },
         "fastDelivery": {
           "title": "Fast Production",
@@ -957,12 +961,12 @@
       "safetyCertified": "100% Certified",
       "safety": {
         "astm": {
-          "title": "ASTM F1918",
-          "description": "US standard for public playground equipment safety."
+          "title": "Material Flame Tests",
+          "description": "Third-party flame-retardancy test reports for selected materials."
         },
         "tuv": {
-          "title": "TUV Certified",
-          "description": "German quality and safety certification mark."
+          "title": "Report Copies",
+          "description": "Certificate and test report copies are provided with your quotation."
         },
         "ce": {
           "title": "CE Marking",
@@ -1037,7 +1041,7 @@
       "advantages": {
         "certified": {
           "title": "Internationally Certified",
-          "description": "ASTM, TUV, CE certified equipment meeting global safety standards."
+          "description": "Trampoline equipment holds European- and US-standard certificates."
         },
         "production": {
           "title": "Fast Production",
@@ -1133,7 +1137,7 @@
         },
         "certification": {
           "title": "International Certifications",
-          "description": "All equipment meets ASTM F2970, TUV, CE, and EN standards for trampoline parks."
+          "description": "Trampoline equipment holds European- and US-standard certificates; copies are provided with your quotation."
         },
         "materials": {
           "title": "Commercial-Grade Materials",
@@ -1283,7 +1287,7 @@
       "advantages": {
         "certified": {
           "title": "Internationally Certified",
-          "description": "ASTM, TUV, CE certified equipment meeting global safety standards."
+          "description": "EN 1176 and CE certified equipment, with material flame-test reports."
         },
         "production": {
           "title": "Fast Production",
@@ -1411,7 +1415,7 @@
         },
         "certification": {
           "title": "International Certified",
-          "description": "All equipment meets ASTM, TUV, CE, and EN safety standards with full documentation."
+          "description": "EN 1176 and CE certificates and material flame-test reports are provided with your quotation."
         }
       },
       "ageGroups": {
@@ -1584,7 +1588,7 @@
       "safety": {
         "standards": {
           "title": "International Certifications",
-          "description": "All products meet ASTM F1487, EN 1176, and TÜV safety standards for commercial play equipment."
+          "description": "Soft play equipment holds EN 1176 and CE certificates, with third-party impact and flame-test reports for padding materials."
         },
         "materials": {
           "title": "Non-Toxic Materials",
@@ -1601,7 +1605,7 @@
       "advantages": {
         "certified": {
           "title": "Safety Certified",
-          "description": "All products meet ASTM, EN, and TÜV international safety standards."
+          "description": "EN 1176 and CE certificates, with third-party material test reports."
         },
         "fast": {
           "title": "Fast Production",
@@ -1689,7 +1693,7 @@
     },
     "manufacturing": {
       "title": "Precision Manufacturing",
-      "description": "Production begins in our state-of-the-art 50,000 sqm facility with ISO 9001 certification. Every component is manufactured using premium materials, advanced CNC machinery, and rigorous quality control processes. Our skilled craftsmen ensure every weld, stitch, and finish meets our exacting standards before shipping.",
+      "description": "Production begins in our state-of-the-art 50,000 sqm facility. Every component is manufactured using premium materials, advanced CNC machinery, and rigorous quality control processes. Our skilled craftsmen ensure every weld, stitch, and finish meets our exacting standards before shipping.",
       "feature1": "Premium eco-friendly materials",
       "feature2": "Automated quality inspection systems",
       "feature3": "Real-time production updates with photos",
@@ -2040,7 +2044,7 @@
         },
         "q3": {
           "question": "What safety certifications do your indoor playgrounds meet?",
-          "answer": "All our indoor playground equipment is certified to ASTM F1918 (USA), TUV, CE, and EN 1176 (European) standards. We use only premium, lead-free, non-toxic materials that have passed rigorous safety testing for child equipment."
+          "answer": "Our indoor playground equipment holds EN 1176 and CE certificates, and selected materials have third-party flame-retardancy test reports. Report copies are provided with your quotation."
         },
         "q4": {
           "question": "Can you create custom themed indoor playgrounds?",
@@ -2072,7 +2076,7 @@
         },
         "q3": {
           "question": "What safety features are included with trampoline park equipment?",
-          "answer": "Safety is paramount. Our trampolines feature padded frame covers, safety nets, impact-absorbing landing zones, and commercial-grade springs rated for intensive use. All equipment meets ASTM F2970 trampoline park standards, TUV certification, and international safety requirements."
+          "answer": "Safety is paramount. Our trampolines feature padded frame covers, safety nets, impact-absorbing landing zones, and commercial-grade springs rated for intensive use. Our trampoline equipment holds European- and US-standard certificates; copies are provided with your quotation."
         },
         "q4": {
           "question": "How often do trampoline park components need replacement?",
@@ -2302,20 +2306,20 @@
     "title": "Globally Certified, Locally Trusted",
     "certifications": {
       "iso": {
-        "name": "ISO 9001:2015",
-        "description": "Quality Management System"
+        "name": "CE",
+        "description": "Conformity Certificate"
       },
       "astm": {
-        "name": "ASTM F1918",
-        "description": "US Safety Standards"
+        "name": "Material Flame Tests",
+        "description": "Third-Party Test Reports"
       },
       "en": {
         "name": "EN 1176 & 1177",
         "description": "European Playground Safety"
       },
       "tuv": {
-        "name": "TÜV Certified",
-        "description": "German Quality Assurance"
+        "name": "Trampoline Certificates",
+        "description": "European and US Standards"
       }
     },
     "clients": [
@@ -2347,7 +2351,7 @@
     },
     "safetyCertified": {
       "title": "Safety Certified",
-      "description": "ASTM, TÜV, EN, CE certified equipment for peace of mind"
+      "description": "EN 1176 and CE certified equipment for peace of mind"
     },
     "globalShipping": {
       "title": "Global Shipping",
@@ -2390,7 +2394,83 @@
     "whatsappCTA": "Chat on WhatsApp for faster response"
   },
   "seo": {
-    "defaultKeywords": "indoor playground equipment manufacturer, indoor playground equipment for sale, commercial playground equipment for sale, trampoline park equipment supplier, trampoline park for sale, commercial playground manufacturer China, indoor play structures, ninja warrior course equipment, soft play equipment manufacturer, family entertainment center FEC equipment, children playground equipment factory, ASTM TUV certified playground, custom playground design, playground installation worldwide, buy playground equipment online, playground equipment wholesale",
+    "accessible-indoor-playground-design-for-disabilities": {
+      "title": "Accessible Indoor Playground Design",
+      "description": "Plan accessible indoor play: step-free routes, transfer points, ground-level activities and equipment options for children with different access needs."
+    },
+    "after-school-program-indoor-play-equipment": {
+      "title": "After-School Indoor Play Equipment",
+      "description": "Plan after-school play equipment: mixed-age zones, activity rotations, staff sightlines and storage for shared indoor venues."
+    },
+    "home-playroom-design-for-toddlers": {
+      "title": "Toddler Playroom Design at Home",
+      "description": "Plan a toddler playroom: measure the room, doors and ceiling, separate activities and review equipment choices and supervision sightlines."
+    },
+    "homeschool-coop-indoor-play-solutions": {
+      "title": "Indoor Play for Homeschool Co-ops",
+      "description": "Review modular indoor play for homeschool co-ops: shared-space layouts, parent supervision, mixed-age activities, setup and storage."
+    },
+    "how-to-design-an-educational-indoor-play-area": {
+      "title": "Educational Indoor Play Area Design",
+      "description": "Design an educational indoor play area: connect each zone to a learning objective, plan circulation and sightlines, then select equipment."
+    },
+    "indoor-pe-equipment-for-schools": {
+      "title": "Indoor PE Equipment for Schools",
+      "description": "Plan indoor PE equipment for schools: movement stations, challenge levels, supervised circulation, lesson transitions and storage."
+    },
+    "indoor-playground-business-plan": {
+      "title": "Indoor Playground Business Planning",
+      "description": "Build an indoor playground business plan: review local demand, equipment and fit-out costs, admissions, parties, staffing and operating assumptions."
+    },
+    "indoor-playground-equipment-for-early-childhood-centers": {
+      "title": "Early Childhood Indoor Play Equipment",
+      "description": "Specify play equipment for early childhood centres: intended ages, material documents, cleaning, inspections, warranty scope and replacement parts."
+    },
+    "indoor-playground-total-cost-of-ownership": {
+      "title": "Indoor Playground Ownership Costs",
+      "description": "Compare indoor playground ownership costs: purchase, wear parts, surfacing, inspections, refresh cycles, downtime and maintenance."
+    },
+    "indoor-summer-camp-playground-ideas": {
+      "title": "Indoor Summer Camp Play Ideas",
+      "description": "Plan indoor summer camp play: rain-day layouts, activity rotations, themed challenges, group circulation and daily reset."
+    },
+    "interactive-play-equipment-for-learning-centers": {
+      "title": "Interactive Play for Learning Centres",
+      "description": "Specify interactive play for learning centres: projection, sensors, ambient light, equipment space, power and content licences."
+    },
+    "montessori-indoor-playground-design": {
+      "title": "Montessori Indoor Play Design",
+      "description": "Plan Montessori indoor play: child-led circulation, scaled challenges, natural colours, quiet activities and practical cleaning requirements."
+    },
+    "screen-free-play-alternatives-for-kids": {
+      "title": "Screen-Free Play for Children",
+      "description": "Plan screen-free play for children: physical challenges, cooperative games, clear activity feedback and equipment layouts for indoor venues."
+    },
+    "tuv-certified-playground-equipment-supplier": {
+      "title": "Playground Supplier Certificate Checks",
+      "description": "Check playground supplier documents: certificate scope, model coverage, test report references, manufacturing entity and project handover records."
+    },
+    "maintenanceWarranty": {
+      "title": "Maintenance, Warranty & Spare Parts",
+      "description": "Review indoor playground maintenance, warranty scope, inspections and spare-parts support. Confirm project-specific terms with your equipment quotation."
+    },
+    "customerTestimonials": {
+      "title": "Playground Client Reviews",
+      "description": "Read client feedback on indoor playground design, equipment and project support. Discuss references relevant to your venue with NinescapeLand."
+    },
+    "gamifiedAttractions": {
+      "title": "Interactive FEC Equipment",
+      "description": "Explore interactive climbing, projection play and sensor-based attractions for FECs. Review layout, integration and project requirements with NinescapeLand."
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "description": "Read NinescapeLand website, quotation, payment, delivery and warranty terms for equipment buyers. Confirm the terms applicable to your project."
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "description": "Read how NinescapeLand handles business contact information submitted through quotation requests, WhatsApp and the website."
+    },
+    "defaultKeywords": "indoor playground equipment manufacturer, indoor playground equipment for sale, commercial playground equipment for sale, trampoline park equipment supplier, trampoline park for sale, commercial playground manufacturer China, indoor play structures, ninja warrior course equipment, soft play equipment manufacturer, family entertainment center FEC equipment, children playground equipment factory, EN 1176 certified playground, custom playground design, playground installation worldwide, buy playground equipment online, playground equipment wholesale",
     "home": {
       "title": "Indoor Playground Manufacturer | NinescapeLand",
       "description": "Custom commercial indoor playground equipment, trampoline parks, ninja courses and soft play. Share your site dimensions for a free 3D design and quote.",
@@ -2398,8 +2478,8 @@
     },
     "aboutUs": {
       "title": "About NinescapeLand — 15+ Years, 2000+ Projects",
-      "description": "Meet NinescapeLand: 15+ years, 50,000 sqm factory, 200+ experts & 2,000+ projects in 50+ countries. ISO, ASTM & TUV certified. Partner with us today!",
-      "keywords": "NinescapeLand company, indoor playground manufacturer, playground equipment factory China, commercial playground company, playground manufacturer experience, ISO certified playground factory, playground equipment supplier, play equipment manufacturer, amusement equipment factory, children play equipment producer"
+      "description": "Meet NinescapeLand: 15+ years, 50,000 sqm factory, 200+ experts & 2,000+ projects in 50+ countries. EN 1176 & CE certified. Partner with us today!",
+      "keywords": "NinescapeLand company, indoor playground manufacturer, playground equipment factory China, commercial playground company, playground manufacturer experience, EN 1176 certified playground factory, playground equipment supplier, play equipment manufacturer, amusement equipment factory, children play equipment producer"
     },
     "products": {
       "title": "Commercial Playground Equipment Catalog | NinescapeLand",
@@ -2443,7 +2523,7 @@
     },
     "faq": {
       "title": "FAQ | Playground Pricing, Shipping & Warranty",
-      "description": "Get answers on playground equipment pricing, production (25-35 days), global shipping, 3-year warranty & ASTM/TUV certifications. Ask us anything today!",
+      "description": "Get answers on playground equipment pricing, production (25-35 days), global shipping, 3-year warranty & EN 1176/CE certificates. Ask us anything today!",
       "keywords": "indoor playground FAQ, playground equipment pricing, playground shipping time, playground warranty, playground installation questions, FEC cost estimates, trampoline park FAQ, playground safety certifications"
     },
     "blog": {
@@ -2457,13 +2537,13 @@
       "keywords": "indoor playground project gallery, FEC business success stories, playground case studies, trampoline park projects, global playground installations, playground ROI examples, indoor play center gallery, commercial playground portfolio"
     },
     "activePlayRunning": {
-      "title": "Active Play Equipment for Running Facilities",
-      "description": "Adventure park & ninja course equipment for high-energy running facilities. Durable, safe & custom-designed. Get your free layout design consultation!",
+      "title": "Active Play & Ninja Equipment",
+      "description": "Explore active play and ninja-course equipment for high-energy venues. Review activity zoning, site constraints and custom layouts with NinescapeLand.",
       "keywords": "soft play equipment USA, ninja warrior course, adventure park equipment, active play equipment, running facility equipment, indoor playground solution"
     },
     "officeWellness": {
-      "title": "Workplace Play & Custom Structures | NinescapeLand",
-      "description": "Transform your office with custom play structures for corporate wellness. Reduce stress, boost creativity & morale with safe, professional indoor play zones.",
+      "title": "Workplace Play Structures",
+      "description": "Explore custom play structures for workplace recreation areas. Review space, equipment options and project requirements with NinescapeLand.",
       "keywords": "custom play structures, office playground, corporate wellness, indoor playground equipment, workplace play area, office play structures"
     },
     "softPlayMallSolutions": {
@@ -2472,8 +2552,8 @@
       "keywords": "soft play equipment shopping mall, mall play area, commercial soft play, indoor playground shopping center"
     },
     "trampolineParkFEC": {
-      "title": "Trampoline Park Solutions for FECs",
-      "description": "Turnkey trampoline park solutions for Family Entertainment Centers. High-performance, safety-certified equipment with 12+ activity zones for maximum ROI.",
+      "title": "Trampoline Park Equipment for FECs",
+      "description": "Explore trampoline park equipment for family entertainment centres. Review activity zones, layout, inspection documents and quotation scope.",
       "keywords": "trampoline park FEC, family entertainment center trampoline, commercial trampoline park, FEC attractions"
     },
     "roiUK": {
@@ -2493,7 +2573,7 @@
     },
     "customPlaygroundCost": {
       "title": "Custom Indoor Playground Cost & Free 3D Design 2026",
-      "description": "Indoor playground equipment cost breakdown: $30k–$650k. 6 cost drivers, free 3D rendering in 10 days. ASTM/TÜV certified manufacturer.",
+      "description": "Indoor playground equipment cost breakdown: $30k–$650k. 6 cost drivers, free 3D rendering in 10 days. EN 1176 & CE certified manufacturer.",
       "keywords": "indoor playground cost, custom playground equipment price, free 3D playground design, playground equipment quote, indoor playground budget 2026"
     },
     "indoorPEForSchools": {
@@ -2522,9 +2602,9 @@
       "keywords": "themed indoor playground, playground theme design, multi-level playground, small indoor playground design, 3D playground design"
     },
     "safetyCertifications": {
-      "title": "ASTM TUV Certified Playground Equipment | Safety Standards",
-      "description": "ASTM F1918 vs TÜV vs EN 1176 vs AS/NZS — full comparison, certified materials and compliance docs for every shipment. ISO 9001 manufacturer since 2008.",
-      "keywords": "ASTM TUV certified playground equipment, indoor playground safety standards, ASTM F1918, EN 1176, TUV playground, CSA Z614, soft play safety"
+      "title": "Playground Safety Standards: EN 1176, CE & ASTM Tests",
+      "description": "EN 1176, CE and ASTM standards compared, plus the certificates and material flame-test reports we provide with each quotation. Manufacturer since 2008.",
+      "keywords": "indoor playground safety standards, EN 1176 certified playground equipment, CE playground equipment, ASTM F1918, CSA Z614, soft play safety"
     },
     "investmentOpportunity": {
       "title": "Indoor Playground Investment & ROI Guide 2026",
@@ -3007,7 +3087,7 @@
       "q3": "Do you provide 3D design services?",
       "a3": "Yes! We offer complimentary 3D design and CAD layout services. Simply share your floor plan and preferences, and our design team will create photorealistic renderings of your custom playground — absolutely free, with unlimited revisions.",
       "q4": "What safety certifications do your products meet?",
-      "a4": "All our products comply with international safety standards including ASTM F1918 (USA), EN1176 (Europe), AS4685 (Australia), and CSA Z614 (Canada). We also hold TUV and SGS certifications. Safety documentation is provided with every order.",
+      "a4": "Our play equipment holds EN 1176 and CE certificates, and selected materials have third-party flame-retardancy test reports. Report copies are provided with your quotation.",
       "q5": "Can you ship to my country?",
       "a5": "Absolutely! We ship to 80+ countries worldwide with door-to-door delivery, including full insurance coverage. Our logistics team handles customs clearance, and we provide all necessary documentation for smooth importation.",
       "q6": "Do you offer installation services?",
@@ -3024,8 +3104,8 @@
   "industryPages": {
     "realEstate": {
       "seo": {
-        "title": "Indoor Playground Solutions for Real Estate Developers",
-        "description": "Boost property value with premium indoor playground amenities. Custom play spaces for residential complexes, mixed-use developments & hospitality projects. ASTM certified.",
+        "title": "Real Estate Indoor Play Areas",
+        "description": "Plan indoor play areas for residential and mixed-use developments. Review layouts, site requirements, equipment documents and quotation scope.",
         "keywords": "indoor playground real estate, residential playground equipment, property amenity playground, commercial real estate play area, mixed-use development playground"
       },
       "breadcrumb": "Real Estate Solutions",
@@ -3063,7 +3143,7 @@
         "features": {
           "f1": "Increase property valuations by 10-15% with premium play amenities",
           "f2": "Custom themed designs that complement your architectural vision",
-          "f3": "ASTM & TUV certified equipment meeting international safety standards",
+          "f3": "EN 1176 and CE certified equipment",
           "f4": "Create anchor amenities that drive foot traffic to commercial spaces"
         }
       },
@@ -3130,8 +3210,8 @@
           "label": "Parent Satisfaction"
         },
         "s4": {
-          "value": "ISO 9001",
-          "label": "Quality Certified"
+          "value": "EN 1176",
+          "label": "Certified Equipment"
         }
       },
       "section1": {
@@ -3155,7 +3235,7 @@
           "f1": "Compliance with hospital infection control protocols",
           "f2": "Flame-retardant and non-toxic certified materials",
           "f3": "Modular designs for easy deep-cleaning access",
-          "f4": "ASTM F1918, EN 1176 & TUV SÜD certified"
+          "f4": "EN 1176 & CE certified"
         },
         "cta": "Request Healthcare Consultation"
       },
@@ -3182,8 +3262,8 @@
     },
     "education": {
       "seo": {
-        "title": "Indoor Playground Solutions for Schools & Preschools",
-        "description": "Enhance physical development with educational indoor playground equipment. Age-appropriate designs for schools, preschools & daycare centers. ASTM & EN 1176 certified.",
+        "title": "School Indoor Play Equipment",
+        "description": "Plan school and preschool indoor play areas. Review intended ages, equipment choices, supervision sightlines and project-specific documents.",
         "keywords": "school indoor playground, preschool playground equipment, educational play equipment, daycare playground, school gym playground"
       },
       "breadcrumb": "Education Solutions",
@@ -3419,8 +3499,8 @@
     },
     "legal": {
       "seo": {
-        "title": "Indoor Playground Solutions for Law Firms & Legal Offices",
-        "description": "Premium indoor playground solutions for law firm lobbies and legal offices. Professional, safe play areas that enhance client experience. ASTM & TUV certified.",
+        "title": "Play Areas for Legal Offices",
+        "description": "Plan a children’s waiting area for a law office. Review space, supervision sightlines, equipment choices and installation requirements.",
         "keywords": "law firm playground, legal office play area, attorney office children area, professional lobby playground, law firm client amenity"
       },
       "breadcrumb": "Legal Industry Solutions",
@@ -3469,7 +3549,7 @@
         "content": "We understand that legal professionals demand the highest standards. Every playground we build for legal environments meets or exceeds international safety certifications and carries comprehensive liability documentation, giving your firm complete peace of mind.",
         "features": {
           "f1": "Full documentation package for liability and insurance purposes",
-          "f2": "ASTM F1918 & EN 1176 certified equipment",
+          "f2": "EN 1176 & CE certified equipment",
           "f3": "Professional-grade materials with antimicrobial properties",
           "f4": "Comprehensive maintenance and inspection protocols"
         },
@@ -3488,7 +3568,7 @@
         "titleHighlight": "Questions",
         "q1": {
           "question": "What liability documentation do you provide?",
-          "answer": "We provide comprehensive documentation including safety certification certificates (ASTM, TUV, EN 1176), material safety data sheets, installation compliance records, and recommended insurance guidelines — everything your firm needs for risk management."
+          "answer": "We provide comprehensive documentation including safety certification certificates (EN 1176, CE and material flame-test reports), material safety data sheets, installation compliance records, and recommended insurance guidelines — everything your firm needs for risk management."
         },
         "q2": {
           "question": "How much space is needed for a law office play area?",
@@ -3627,7 +3707,7 @@
         "content": "Our corporate playground solutions meet the highest safety standards required for workplace environments. Every installation includes comprehensive documentation for HR compliance, insurance requirements, and occupational health & safety regulations.",
         "features": {
           "f1": "Complete HR compliance documentation package",
-          "f2": "Insurance-friendly safety certifications (ASTM, TUV)",
+          "f2": "Insurance-friendly safety certificates (EN 1176, CE)",
           "f3": "Low-noise designs suitable for office environments",
           "f4": "Easy-clean, hypoallergenic materials for corporate settings"
         },
@@ -3736,7 +3816,7 @@
     "manufacturing": {
       "seo": {
         "title": "Indoor Playground for Manufacturing & Factory Facilities",
-        "description": "Safety-first indoor playground solutions for manufacturing plants and factory facilities. Durable equipment meeting industrial safety standards. ASTM & TUV certified.",
+        "description": "Safety-first indoor playground solutions for manufacturing plants and factory facilities. Durable equipment meeting industrial safety standards. EN 1176 & CE certified.",
         "keywords": "factory indoor playground, manufacturing plant playground, industrial facility play area, factory employee childcare, manufacturing safety playground"
       },
       "breadcrumb": "Manufacturing Solutions",
@@ -3762,8 +3842,8 @@
           "label": "Worker Satisfaction"
         },
         "s4": {
-          "value": "ISO 9001",
-          "label": "Quality Certified"
+          "value": "EN 1176",
+          "label": "Certified Equipment"
         }
       },
       "section1": {
@@ -3787,7 +3867,7 @@
           "f1": "Third-party safety audits and certification documentation",
           "f2": "Quarterly inspection protocol recommendations",
           "f3": "Material traceability and safety data sheets",
-          "f4": "ASTM F1918, EN 1176 & ISO 9001 certified"
+          "f4": "EN 1176 & CE certified"
         },
         "cta": "Request Factory Consultation"
       },
@@ -3854,13 +3934,13 @@
     "finalSub": "Only 12 private 45-minute consultation slots per day. Reserve yours now and we'll send a calendar invite with your assigned host.",
     "finalCta": "Reserve My Slot",
     "whatsappMsg": "Hi NinescapeLand! I'd like to book a meeting at IAAPA Asia 2026 — Booth 2328.",
-    "metaTitle": "IAAPA Asia 2026 Hong Kong · Booth 2328 | NinescapeLand",
-    "metaDesc": "Visit NinescapeLand at IAAPA Asia 2026 in Hong Kong, Jun 10-12, Booth 2328. Live demos of indoor playgrounds, trampoline parks & gamified attractions."
+    "metaTitle": "IAAPA Asia 2026 Hong Kong · Booth 2328",
+    "metaDesc": "IAAPA Asia 2026 Hong Kong exhibition information: June 10–12, booth 2328. Indoor playground, trampoline and interactive FEC equipment."
   },
   "eeat": {
     "role": "Senior Design Lead · NinescapeLand",
     "updated": "August 2026",
-    "bio": "16+ years (since 2008) leading 2,000+ commercial indoor playground, trampoline park and FEC builds across 50+ countries. ASTM F1918 & EN 1176 certified.",
+    "bio": "16+ years (since 2008) leading 2,000+ commercial indoor playground, trampoline park and FEC builds across 50+ countries. EN 1176 & CE certified equipment.",
     "story": "On our last 1,200 m² Dubai FEC, I personally walked every foam-pit anchor and impact-attenuation pad twice before sign-off — that's the margin our B2B clients ship with.",
     "storyContext": "On our last {{context}} build, I walked every foam-pit anchor and impact-attenuation pad twice before sign-off — that's the margin our B2B clients ship with.",
     "sectionLabel": "Designer signature & experience",
@@ -3879,7 +3959,7 @@
       },
       "standards": {
         "q": "Which safety standards must commercial playground equipment meet?",
-        "a": "Equipment for public use is manufactured to ASTM F1487 (USA) and EN 1176 (Europe); trampoline courts follow ASTM F2970. Padding foam is CMHR fire-rated, steel is powder-coated and galvanised, and all soft-play fabrics are phthalate-free. TÜV and SGS reports are issued per order."
+        "a": "Equipment for public use is manufactured to ASTM F1487 (USA) and EN 1176 (Europe); trampoline courts follow ASTM F2970. Padding foam is CMHR fire-rated, steel is powder-coated and galvanised, and all soft-play fabrics are phthalate-free. Certificate and test report copies are provided with your quotation."
       },
       "space": {
         "q": "How much space do you need for an indoor playground or trampoline park?",

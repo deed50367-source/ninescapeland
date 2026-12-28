@@ -17,8 +17,10 @@ describe("November 18 approved blogs", () => {
       expect(articles.map((article: {slug: string}) => article.slug)).toEqual([...november18BlogSlugs]);
       for (const [index, article] of articles.entries()) {
         expect(article.author).toBe("Gerry");
-        expect(article.sections).toHaveLength(6);
-        expect(article.faq).toHaveLength(3);
+        // Quiet hours gained a pre-visit sheet section and two questions in the December 23 refresh.
+        const refreshed = article.slug === "indoor-playground-quiet-hours";
+        expect(article.sections).toHaveLength(refreshed ? 7 : 6);
+        expect(article.faq).toHaveLength(refreshed ? 5 : 3);
         expect(article.figures).toHaveLength(2);
         expect(article.cover).toBe(english[index].cover);
         expect(article.figures.map((figure: {src: string}) => figure.src)).toEqual(english[index].figures.map((figure: {src: string}) => figure.src));
@@ -39,7 +41,7 @@ describe("November 18 approved blogs", () => {
   test("each distinct operational article links back to its existing planning topic", () => {
     const parents = ["indoor-playground-maintenance-and-cleaning-guide", "soft-play-foam-and-material-specifications", "sensory-inclusive-play-equipment", "daycare-indoor-playground-equipment", "church-indoor-playground-equipment"];
     november18BlogSlugs.forEach((slug, index) => {
-      expect(november18BlogParents[slug]).toEqual([parents[index]]);
+      expect(november18BlogParents[slug][0]).toBe(parents[index]);
       expect(november18BlogInbound(parents[index])).toEqual([slug]);
     });
   });
