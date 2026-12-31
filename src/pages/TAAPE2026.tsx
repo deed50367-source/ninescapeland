@@ -31,7 +31,7 @@ const EVENT = {
   booth: "H33",
   startISO: "2026-10-29T10:00:00+07:00",
   endISO: "2026-10-31T18:00:00+07:00",
-  whatsapp: "18969753002",
+  whatsapp: "8619884716623",
 };
 
 function useCountdown(targetISO: string) {

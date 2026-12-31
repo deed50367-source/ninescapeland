@@ -146,8 +146,8 @@ const PrivacyPolicy = () => (
                 sale@indoorplaygroundsolution.com
               </a>{" "}
               or WhatsApp{" "}
-              <a href="https://wa.me/8618969753002" target="_blank" rel="noopener" className="text-primary underline underline-offset-4">
-                +86 189 6975 3002
+              <a href="https://wa.me/8619884716623" target="_blank" rel="noopener" className="text-primary underline underline-offset-4">
+                +86 19884716623
               </a>
               .
             </p>

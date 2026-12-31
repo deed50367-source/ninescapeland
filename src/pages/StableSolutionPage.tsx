@@ -88,7 +88,7 @@ export type StableSolutionPageProps = {
 const siteName = "NinescapeLand";
 const baseUrl = "https://indoorplaygroundsolution.com";
 const defaultOgImage = `${baseUrl}/og-image.jpg`;
-const whatsappUrl = "https://wa.me/18969753002";
+const whatsappUrl = "https://wa.me/8619884716623";
 
 export const StableSolutionPage = ({
   slug,
