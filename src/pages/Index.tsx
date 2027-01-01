@@ -18,6 +18,7 @@ import { LazySection } from "@/components/LazySection";
 import { TrustHubLinks } from "@/components/TrustHubLinks";
 import { EEATSignature } from "@/components/EEATSignature";
 import { GeoAnswerBlock } from "@/components/GeoAnswerBlock";
+import { HomeContentGroup, HomeDisclosure } from "@/components/HomeContentGroup";
 import { HomeMotion } from "@/components/HomeMotion";
 import { reviewedProcurementAnswer } from "@/config/reviewedProcurementFAQ";
 import { useLocalizedPath } from "@/hooks/useLocalizedPath";
@@ -107,73 +108,70 @@ const Index = () => {
         />
       )}
       <Header />
-      <main>
-        {/* Above-the-fold: loaded eagerly */}
-        <HeroSection />
-        <GlobalActivityTicker />
-        <LazySection minHeight="500px"><PartnersSection /></LazySection>
-        <CoreSolutionsSection />
-        <LazySection minHeight="800px" id="products"><ProductsSection /></LazySection>
-
-        {/* GEO: eagerly rendered Q&A + table + citations so prerendered HTML carries them */}
-        <GeoAnswerBlock />
-
-        {/* Below-the-fold: deferred DOM mounting via IntersectionObserver */}
+      <main className="play-home">
+        <HomeContentGroup name="hero" tone="plain">
+          <HeroSection />
+          <GlobalActivityTicker />
+        </HomeContentGroup>
+        <HomeContentGroup name="solutions" tone="cream">
+          <CoreSolutionsSection />
+          <Suspense fallback={null}>
+            <LazySection minHeight="100px"><PopularCategoriesSection /></LazySection>
+          </Suspense>
+        </HomeContentGroup>
         <Suspense fallback={null}>
-          <LazySection minHeight="400px">
-            <FeaturesGridSection />
-          </LazySection>
-          <LazySection minHeight="400px">
-            <TrampolineFeaturesSection />
-          </LazySection>
-          <LazySection minHeight="400px">
-            <NinjaFeaturesSection />
-          </LazySection>
-          <LazySection minHeight="500px" id="quote-calculator">
-            <QuoteCalculator />
-          </LazySection>
-          <LazySection minHeight="400px">
-            <WhyUsSection />
-          </LazySection>
-          <LazySection minHeight="300px">
-            <TrustHubLinks />
-          </LazySection>
-          <LazySection minHeight="400px">
-            <CoreValuesSection />
-          </LazySection>
-          <LazySection minHeight="400px">
-            <ProcessSection />
-          </LazySection>
-          <LazySection minHeight="300px">
-            <ProjectsStatsSection />
-          </LazySection>
-          <LazySection minHeight="500px">
-            <InteractiveWorldMap />
-          </LazySection>
-          <LazySection minHeight="400px">
-            <ProjectsSection />
-          </LazySection>
-          <LazySection minHeight="300px">
-            <TestimonialsSection />
-          </LazySection>
-          <LazySection minHeight="300px">
-            <EEATSignature />
-          </LazySection>
-          <LazySection minHeight="400px">
-            <FAQSection />
-          </LazySection>
-          <LazySection minHeight="300px">
-            <CTABannerSection />
-          </LazySection>
-          <LazySection minHeight="400px">
-            <FeaturedShowcaseSection />
-          </LazySection>
-          <LazySection minHeight="300px">
-            <PopularCategoriesSection />
-          </LazySection>
-          <LazySection minHeight="500px" id="contact">
-            <ContactSection />
-          </LazySection>
+          <HomeContentGroup name="equipment" tone="plain" scallop>
+            <LazySection minHeight="600px" id="products">
+              <ProductsSection />
+              <HomeDisclosure title={t("products.title") + " " + t("products.titleHighlight")} value="showcase">
+                <FeaturedShowcaseSection />
+              </HomeDisclosure>
+            </LazySection>
+          </HomeContentGroup>
+          <HomeContentGroup name="features" tone="mint">
+            <LazySection minHeight="400px">
+              <FeaturesGridSection />
+              <HomeDisclosure title={t("trampolineFeatures.title") + " " + t("trampolineFeatures.titleHighlight")} value="trampoline">
+                <TrampolineFeaturesSection />
+              </HomeDisclosure>
+              <HomeDisclosure title={t("ninjaFeatures.title") + " " + t("ninjaFeatures.titleHighlight")} value="ninja">
+                <NinjaFeaturesSection />
+              </HomeDisclosure>
+            </LazySection>
+          </HomeContentGroup>
+        </Suspense>
+        <HomeContentGroup name="procurement" tone="plain">
+          <GeoAnswerBlock />
+          <Suspense fallback={null}>
+            <LazySection minHeight="350px" id="quote-calculator"><QuoteCalculator /></LazySection>
+          </Suspense>
+        </HomeContentGroup>
+        <Suspense fallback={null}>
+          <HomeContentGroup name="capabilities" tone="peach">
+            <LazySection minHeight="400px">
+              <WhyUsSection />
+              <TrustHubLinks />
+              <HomeDisclosure title={t("coreValues.title") + " " + t("coreValues.titleHighlight")} value="values"><CoreValuesSection /></HomeDisclosure>
+            </LazySection>
+          </HomeContentGroup>
+          <HomeContentGroup name="process" tone="cream" scallop>
+            <LazySection minHeight="400px"><ProcessSection /></LazySection>
+          </HomeContentGroup>
+          <HomeContentGroup name="reach" tone="plain">
+            <LazySection minHeight="600px"><ProjectsStatsSection /><InteractiveWorldMap /></LazySection>
+          </HomeContentGroup>
+          <HomeContentGroup name="projects" tone="mint">
+            <LazySection minHeight="450px"><ProjectsSection /></LazySection>
+          </HomeContentGroup>
+          <HomeContentGroup name="trust" tone="plain">
+            <LazySection minHeight="400px"><PartnersSection /><TestimonialsSection /><EEATSignature /></LazySection>
+          </HomeContentGroup>
+          <HomeContentGroup name="faq" tone="cream">
+            <LazySection minHeight="400px"><FAQSection /></LazySection>
+          </HomeContentGroup>
+          <HomeContentGroup name="contact" tone="peach" scallop>
+            <LazySection minHeight="500px" id="contact"><CTABannerSection /><ContactSection /></LazySection>
+          </HomeContentGroup>
         </Suspense>
       </main>
       <Footer />

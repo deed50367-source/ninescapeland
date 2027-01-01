@@ -60,7 +60,7 @@ export const CoreSolutionsSection = () => {
   ];
 
   return (
-    <section className="section-padding bg-muted/50">
+    <section className="play-solutions section-padding bg-muted/50">
       <div className="container-wide">
         {/* Header */}
         <motion.div

@@ -62,7 +62,7 @@ export const ProcessSection = () => {
   ];
 
   return (
-    <section id="process" className="section-padding bg-background relative overflow-hidden">
+    <section id="process" className="play-process section-padding bg-background relative overflow-hidden">
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5">
         <div className="absolute top-20 left-10 w-72 h-72 bg-primary rounded-full blur-3xl" />
@@ -110,7 +110,7 @@ export const ProcessSection = () => {
             </svg>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="play-process-route grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {steps.map((step, index) => (
               <motion.div
                 key={index}
@@ -118,7 +118,7 @@ export const ProcessSection = () => {
                 className="relative group"
               >
                 {/* Card */}
-                <div className="relative bg-card rounded-2xl p-6 shadow-soft hover:shadow-medium transition-all duration-300 h-full">
+                <div className="play-process-step relative bg-card rounded-2xl p-6 shadow-soft hover:shadow-medium transition-all duration-300 h-full">
                   {/* Number Badge */}
                   <div className={`absolute -top-4 ${isRTL ? '-right-4' : '-left-4'} w-12 h-12 rounded-full hero-gradient text-accent-foreground font-heading font-bold text-xl flex items-center justify-center shadow-glow`}>
                     {step.number}

@@ -129,7 +129,7 @@ export const LanguageWrapper = ({ defaultLang }: LanguageWrapperProps) => {
         <link rel="alternate" hrefLang="x-default" href={`${baseUrl}${pathWithoutLang}`} />
       </Helmet>
       <Suspense fallback={<PageLoader />}>
-        <Outlet />
+        <div className="play-world"><Outlet /></div>
       </Suspense>
     </>
   );

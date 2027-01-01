@@ -94,7 +94,7 @@ export const ProductsSection = () => {
   ];
 
   return (
-    <section id="products" className="section-padding bg-background">
+    <section id="products" className="play-equipment section-padding bg-background">
       <div className="container-wide">
         {/* Section Header */}
         <motion.div
@@ -130,7 +130,7 @@ export const ProductsSection = () => {
               {...getPreloadProps(product.image)}
             >
               {/* Image */}
-              <div className="relative h-48 sm:h-56 lg:h-64 overflow-hidden">
+              <div className="play-equipment-image relative h-48 sm:h-56 lg:h-64 overflow-hidden">
                 <img
                   src={product.image}
                   alt={`${product.title} by NinescapeLand`}

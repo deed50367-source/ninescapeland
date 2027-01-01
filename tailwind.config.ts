@@ -18,6 +18,7 @@ export default {
         body: ["DM Sans", "Noto Sans Arabic", "sans-serif"],
       },
       colors: {
+        play: { ink: "hsl(var(--play-ink))", cream: "hsl(var(--play-cream))", mint: "hsl(var(--play-mint))", peach: "hsl(var(--play-peach))" },
         footer: {
           DEFAULT: "hsl(var(--footer-surface))",
           foreground: "hsl(var(--footer-foreground))",
