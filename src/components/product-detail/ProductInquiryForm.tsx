@@ -222,7 +222,7 @@ export const ProductInquiryForm = ({ productName, productSlug, copy }: Props) =>
                 </div>
                 <div className="flex items-start gap-3 text-sm">
                   <Phone className="w-4 h-4 text-primary mt-0.5 shrink-0" />
-                  <span className="text-muted-foreground">+86 189-6975-3002</span>
+                  <span className="text-muted-foreground">+86 19884716623</span>
                 </div>
                 <div className="flex items-start gap-3 text-sm">
                   <MapPin className="w-4 h-4 text-primary mt-0.5 shrink-0" />

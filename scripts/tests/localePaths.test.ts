@@ -18,7 +18,7 @@ test("language changes replace the old prefix rather than nesting two language p
 });
 
 test("contact destinations and section anchors remain untouched by language navigation", () => {
-  for (const path of ["#inquiry-form", "https://wa.me/18969753002", "mailto:sale@indoorplaygroundsolution.com", "tel:+8618969753002", "//example.com/media"]) {
+  for (const path of ["#inquiry-form", "https://wa.me/8619884716623", "mailto:sale@indoorplaygroundsolution.com", "tel:+8619884716623", "//example.com/media"]) {
     expect(localizedRoutePath(path, "es")).toBe(path);
   }
 });

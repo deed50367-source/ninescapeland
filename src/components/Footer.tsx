@@ -173,7 +173,7 @@ export const Footer = () => {
                       openWhatsApp("footer");
                     }}
                   >
-                    +86 189 6975 3002
+                    +86 19884716623
                   </a>
                 </div>
               </li>

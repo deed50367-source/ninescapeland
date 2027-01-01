@@ -108,7 +108,7 @@ export const ContactSection = () => {
     {
       icon: Phone,
       label: t("contact.info.phone"),
-      value: "+86 189 6975 3002",
+      value: "+86 19884716623",
       href: getWhatsAppUrl("contact_section"),
       isWhatsApp: true,
     },
