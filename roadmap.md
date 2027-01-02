@@ -156,3 +156,6 @@
 - [ ] Deploy the December 13 blog batch and sitemap to the formal domain; native-speaker review of the five translations not done
 
 - [x] Correct four policy blogs to approved December 20–23 display dates in all 24 language records; preserve quiet-hours original November 18 date.
+
+- [x] January 2 blogs: four new articles (used equipment, airport play area, apartment playroom, gym kids club) plus playground-replacement-parts warranty refresh; six languages, cover and inline figures, backend rows saved, 30 pages browser-checked.
+- [ ] Formal-domain release for the January 2 blog batch (static HTML and release sitemap); native-speaker review of the five translations not done.
