@@ -203,14 +203,14 @@ def verify(manifest_file, report_file):
             if not result['passed']:
                 report['failures'].append(result)
                 print('FAIL', result['path'], result['error'])
-    for prefix in ('', '/ar'):
+    for prefix in ('', '/ar', '/de', '/es', '/pt', '/fr'):
         path = prefix + '/deployment-nonexistent-' + revision[:12]
         try:
             status, _, _ = request(ORIGIN + path)
         except HTTPError as exc: status = exc.code
         except Exception: status = 0
-        # Unknown URLs fall back to the app, which renders a noindex 404 page.
-        result = dict(kind='404', path=path, passed=status in (200, 404), status=status)
+        # Only CMS blog/product detail paths retain SPA fallback; unknown pages must be 404.
+        result = dict(kind='404', path=path, passed=status == 404, status=status)
         report['results'].append(result)
         if not result['passed']: report['failures'].append(result)
     Path(report_file).write_text(json.dumps(report, ensure_ascii=False, indent=2))

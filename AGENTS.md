@@ -29,7 +29,7 @@
 - Regional investment routes share one reviewed six-language planning template; publish no market size, margin, payback or default customs claims without project evidence, and keep country first in search titles so truncation cannot duplicate them.
 - Weekly planning links use unique destination keys so repeated parents never duplicate links.
 - Hostinger releases verify revision, page SEO/content/schema, asset checksums, image delivery (CDN re-encodes), origin sitemap and unknown-URL fallback; keep reports.
-- Formal-domain routing falls back to index.html for extensionless paths (missing files stay HTTP 404); the app renders a noindex 404 page, so newly published CMS content opens without a redeploy.
+- Formal-domain routing serves registered/static pages and retains six-language single-slug blog/product detail fallback for new CMS content; retired URLs, missing assets and all other unknown paths return HTTP 404 so homepage HTML cannot mask nonexistent pages.
 - Storage-image sizing uses a shared delivery helper to preserve image identity and leave unrelated asset origins untouched.
 - Priority discovery links use a six-language path registry on the product hub so audited destinations remain within two homepage clicks.
 - Homepage entry motion is owned by HomeMotion using translation-only observation with lazy-child registration; disable nested transform entrances and keep text visible so animation cannot hide SEO content or duplicate motion.

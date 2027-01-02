@@ -60,11 +60,16 @@ AddType text/plain .txt
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule \.[A-Za-z0-9]+$ - [R=404,L]
 
-  # Every other page goes to the app: newly published CMS posts/products open
-  # without a redeploy, and unknown URLs render the app's noindex 404 page.
+  # New CMS detail pages can open without a redeploy in the six supported languages.
+  # Keep this below retired-route and missing-file rules; never allow arbitrary paths.
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule ^ /index.html [L]
+  RewriteRule ^(?:(?:ar|de|es|pt|fr)/)?(?:blog|products)/[a-z0-9]+(?:-[a-z0-9]+)*/?$ /index.html [L]
+
+  # All other unregistered pages are genuine HTTP 404s, not homepage responses.
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ - [R=404,L]
 
 </IfModule>
 

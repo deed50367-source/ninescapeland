@@ -1,6 +1,9 @@
 import importlib.util
 from pathlib import Path
 import unittest
+import json
+import tempfile
+from unittest.mock import patch
 spec = importlib.util.spec_from_file_location('production_acceptance', Path(__file__).resolve().parents[1] / 'production_acceptance.py')
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)
@@ -33,5 +36,32 @@ class ProductionAcceptanceTests(unittest.TestCase):
         self.assertFalse(module.image_ok('/__l5e/a/trampoline.jpg', 'text/html', b'<!doctype html>' + b'0' * 600))
     def test_truncated_image_fails(self):
         self.assertFalse(module.image_ok('/__l5e/a/ninja.jpg', 'image/jpeg', b'\xff\xd8\xff'))
+
+    def check_unknown_status(self, status):
+        revision = 'routing-test-revision'
+        def response(url):
+            if 'deployment-version.json' in url:
+                return 200, 'application/json', json.dumps({'revision': revision}).encode()
+            return status, 'text/html', b'<meta name="robots" content="noindex">'
+        with tempfile.TemporaryDirectory() as temp:
+            manifest = Path(temp) / 'manifest.json'
+            report = Path(temp) / 'report.json'
+            manifest.write_text(json.dumps({'revision': revision, 'pages': {}, 'assets': {}}))
+            with patch.object(module, 'request', side_effect=response):
+                if status == 404:
+                    module.verify(manifest, report)
+                else:
+                    with self.assertRaises(ValueError):
+                        module.verify(manifest, report)
+            return json.loads(report.read_text())
+
+    def test_unknown_page_http_200_fails_even_with_noindex(self):
+        report = self.check_unknown_status(200)
+        self.assertEqual(len(report['failures']), 6)
+
+    def test_unknown_page_http_404_passes_all_six_languages(self):
+        report = self.check_unknown_status(404)
+        self.assertEqual(report['failures'], [])
+        self.assertEqual(len([result for result in report['results'] if result['kind'] == '404']), 6)
 
 if __name__ == '__main__': unittest.main()
