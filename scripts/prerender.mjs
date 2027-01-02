@@ -67,6 +67,10 @@ const CORE_ROUTES = [
   "/blog/indoor-playground-membership",
   "/blog/indoor-playground-waiver",
   "/blog/soft-play-booking",
+  "/blog/used-indoor-playground-equipment",
+  "/blog/airport-play-area-design",
+  "/blog/apartment-indoor-playroom-equipment",
+  "/blog/gym-kids-club-equipment-planning",
 
   "/ninja-warrior-course-for-kids-indoor-playground",
   "/complete-indoor-play-center-solutions",

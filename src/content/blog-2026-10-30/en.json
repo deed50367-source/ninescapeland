@@ -104,14 +104,14 @@
   },
   {
     "slug": "playground-replacement-parts",
-    "title": "Playground Replacement Parts: Compatibility & Warranty",
-    "seo_title": "Playground Replacement Parts: Compatibility & Warranty",
-    "seo_description": "Identify playground parts, compare compatibility evidence and written warranty terms, and document installation before reopening equipment.",
+    "title": "Playground Replacement Parts: Identification, Warranty and Ordering",
+    "seo_title": "Playground Replacement Parts: Identification & Warranty",
+    "seo_description": "Identify playground replacement parts, separate wear from warranty defects and confirm who pays for parts, freight and labour before you order.",
     "excerpt": "An evidence-led procurement checklist for compatible padding, nets, fixings and other commercial playground components.",
     "keywords": [
       "guides",
       "playground replacement parts",
-      "indoor playground spare parts",
+      "indoor playground warranty",
       "playground equipment warranty"
     ],
     "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/dcbc5ed3-1863-4db6-bacf-59919b3abec6/1768294400190-bx9gha.jpg",
@@ -146,9 +146,14 @@
         "html": "<p>Warranty coverage is determined by the applicable written terms and relevant law, not a universal playground warranty definition. Check which components and defects are covered, the time period, use and maintenance conditions, exclusions and required claim process. Ask whether a proposed replacement or modification affects only a particular component or other coverage.</p><p>Prepare the purchase reference, dated photographs, defect description and maintenance records that the provider requests. Do not promise a decision time or acceptance outcome. Keep contractual warranty questions separate from the immediate responsibility to prevent use of potentially unsafe equipment.</p>"
       },
       {
+        "id": "cost-split",
+        "title": "Separate wear from defects, and parts from freight and labour",
+        "html": "<p>An indoor playground warranty is a set of written terms, and suppliers write them differently. Before ordering a part, find these points in your own contract rather than assuming them.</p><table><thead><tr><th>Question</th><th>What to find in the written terms</th><th>Keep on file</th></tr></thead><tbody><tr><td>When does cover start?</td><td>The stated start event, such as delivery or completed installation</td><td>Delivery note or handover record with its date.</td></tr><tr><td>How long for this component?</td><td>The period for the component’s category; structure, plastics, padding and nets are often listed separately</td><td>The part’s position, drawing reference and batch or label.</td></tr><tr><td>Wear or defect?</td><td>The exclusions, for example normal wear, cosmetic change, misuse or missed maintenance</td><td>Dated photographs and the inspection and cleaning log.</td></tr><tr><td>Who pays freight?</td><td>Whether shipping of a replacement part is included</td><td>The freight quotation and delivery terms.</td></tr><tr><td>Who pays labour?</td><td>Whether removal and fitting are included or charged</td><td>The installer’s scope and the fitting record.</td></tr><tr><td>How is a claim made?</td><td>The contact, the required evidence and any time limit for reporting</td><td>The written claim and the reply.</td></tr></tbody></table><p>Published terms from other suppliers show how much these points vary; some, for example, exclude freight and fitting labour. They are examples only. The terms that apply to NinescapeLand equipment are those in your quotation and contract.</p>"
+      },
+      {
         "id": "acceptance",
         "title": "Document installation and the decision to reopen",
-        "html": "<p>On arrival, verify the part against the confirmed specification before installing it. Follow the approved installation instructions and use qualified personnel for work outside the venue team’s training. Record the installed part, date, technician, procedure and checks carried out.</p><p>Link the repair record to the original defect report. Reopening should follow the equipment provider’s procedure and any applicable inspection requirements; receiving a new part alone does not close the issue. Ask NinescapeLand about component identification and a project-specific supply scope, without assuming availability or compatibility before review.</p>"
+        "html": "<p>On arrival, verify the part against the confirmed specification before installing it. Follow the approved installation instructions and use qualified personnel for work outside the venue team’s training. Record the installed part, date, technician, procedure and checks carried out.</p><p>Link the repair record to the original defect report. Reopening should follow the equipment provider’s procedure and any applicable inspection requirements; receiving a new part alone does not close the issue. Ask NinescapeLand about component identification and a project-specific supply scope, without assuming availability or compatibility before review.</p><p>Buying second-hand raises the same identification questions; see <a href=\"/blog/used-indoor-playground-equipment\">used indoor playground equipment</a>. For how parts, freight and labour appear as separate quotation lines, see the <a href=\"/soft-play-equipment-supplier-cost-breakdown\">supplier cost breakdown</a>.</p>"
       }
     ],
     "faq": [
@@ -163,6 +168,14 @@
       {
         "q": "What should I send for a replacement-parts quotation?",
         "a": "Supply the project/model reference, part identification, location, photos, required dimensions and quantity, then ask the supplier what further technical information is needed."
+      },
+      {
+        "q": "What does a playground equipment warranty usually exclude?",
+        "a": "It depends on the written terms. Published examples from suppliers exclude items such as normal wear, cosmetic change, misuse and damage from missed maintenance; read the exclusions in your own contract."
+      },
+      {
+        "q": "Who pays freight and labour for a warranty replacement part?",
+        "a": "The written terms decide. Some published supplier terms cover the part but not shipping, removal or fitting. Confirm each of the three before ordering."
       }
     ],
     "sources": [
@@ -173,6 +186,14 @@
       {
         "url": "https://store.astm.org/standards/f2970",
         "label": "ASTM F2970: institutional trampoline maintenance and modification scope"
+      },
+      {
+        "url": "https://www.createnplay.com.au/terms-and-conditions",
+        "label": "Create ‘N’ Play: one supplier’s published warranty terms by component category (example of how terms are structured; not NinescapeLand terms)"
+      },
+      {
+        "url": "https://coolindoorplay.com/indoor-playground-equipment-warranty/",
+        "label": "Coolplay: one supplier’s published warranty terms and exclusions (example only; not NinescapeLand terms)"
       }
     ],
     "figures": [
@@ -182,9 +203,9 @@
         "caption": "Use component locations and project records to identify parts. Site 3D concept render; not an inspection record, certification or completed-project claim."
       },
       {
-        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/adaf5265-c979-48b7-b4c1-808e1e4b87b8/1768294592888-x69bgi.jpg",
-        "alt": "Mixed playground concept with platforms and barrier sections",
-        "caption": "Different equipment assemblies require separate compatibility checks. Site 3D concept render; not an inspection record, certification or completed-project claim."
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2027-01-02%2Fparts-labelled-components.jpg",
+        "alt": "Concept illustration of labelled replacement padding, net panels and connectors laid out beside a soft play frame",
+        "caption": "Label each part with its position and drawing reference before ordering. Site 3D concept render; not an inspection record, certification or completed-project claim."
       }
     ],
     "relatedLabels": [

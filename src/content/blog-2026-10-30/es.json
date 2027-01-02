@@ -104,15 +104,15 @@
   },
   {
     "slug": "playground-replacement-parts",
-    "title": "Piezas de repuesto para parques infantiles: Compatibilidad y garantía",
-    "seo_title": "Repuestos de parques infantiles: Ajuste y garantía",
-    "seo_description": "Identifica piezas, verifica compatibilidad y garantía por escrito, y documenta la instalación y la reapertura del equipo.",
+    "title": "Repuestos de parque infantil: identificación, garantía y pedido",
+    "seo_title": "Repuestos de parque infantil: identificación y garantía",
+    "seo_description": "Identifique los repuestos de parque infantil, distinga el desgaste de los defectos en garantía y confirme quién paga piezas, transporte y mano de obra.",
     "excerpt": "Una lista de comprobación basada en evidencia para la adquisición de componentes compatibles como almohadillas, redes, fijaciones y otros elementos de parques infantiles comerciales.",
     "keywords": [
       "guides",
-      "playground replacement parts",
-      "indoor playground spare parts",
-      "playground equipment warranty"
+      "repuestos de parque infantil",
+      "garantía de parque infantil de interior",
+      "garantía de equipos de parque infantil"
     ],
     "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/dcbc5ed3-1863-4db6-bacf-59919b3abec6/1768294400190-bx9gha.jpg",
     "parents": [
@@ -146,9 +146,14 @@
         "html": "<p>La cobertura de garantía está determinada por los términos escritos aplicables y la ley relevante, no por una definición universal de garantía para parques infantiles. Verifique qué componentes y defectos están cubiertos, el período de tiempo, condiciones de uso y mantenimiento, exclusiones y el proceso de reclamo requerido. Pregunte si un reemplazo o modificación propuesta afecta solo a un componente particular u otra cobertura.</p><p>Prepare la referencia de compra, fotografías fechadas, descripción del defecto y registros de mantenimiento que solicite el proveedor. No prometa un tiempo de decisión o resultado de aceptación. Mantenga las preguntas contractuales de garantía separadas de la responsabilidad inmediata de prevenir el uso de equipos potencialmente inseguros.</p>"
       },
       {
+        "id": "cost-split",
+        "title": "Distinga el desgaste de los defectos, y las piezas del transporte y la mano de obra",
+        "html": "<p>La garantía de un parque infantil de interior es un conjunto de condiciones escritas, y cada proveedor las redacta de forma distinta. Antes de pedir una pieza, busque estos puntos en su propio contrato en lugar de darlos por supuestos.</p><table><thead><tr><th>Pregunta</th><th>Qué buscar en las condiciones escritas</th><th>Conserve en el expediente</th></tr></thead><tbody><tr><td>¿Cuándo empieza la cobertura?</td><td>El hecho de inicio indicado, como la entrega o la finalización de la instalación</td><td>Albarán de entrega o acta de recepción con su fecha.</td></tr><tr><td>¿Cuánto dura para este componente?</td><td>El periodo correspondiente a la categoría del componente; la estructura, los plásticos, los acolchados y las redes suelen figurar por separado</td><td>La posición de la pieza, la referencia del plano y el lote o la etiqueta.</td></tr><tr><td>¿Desgaste o defecto?</td><td>Las exclusiones, por ejemplo el desgaste normal, los cambios estéticos, el uso indebido o la falta de mantenimiento</td><td>Fotografías fechadas y el registro de inspección y limpieza.</td></tr><tr><td>¿Quién paga el transporte?</td><td>Si está incluido el envío de una pieza de repuesto</td><td>La cotización del transporte y las condiciones de entrega.</td></tr><tr><td>¿Quién paga la mano de obra?</td><td>Si el desmontaje y la colocación están incluidos o se cobran</td><td>El alcance del trabajo del instalador y el registro de la colocación.</td></tr><tr><td>¿Cómo se presenta una reclamación?</td><td>El contacto, las pruebas exigidas y cualquier plazo para comunicarla</td><td>La reclamación escrita y la respuesta.</td></tr></tbody></table><p>Las condiciones publicadas por otros proveedores muestran cuánto varían estos puntos; algunas, por ejemplo, excluyen el transporte y la mano de obra de colocación. Son solo ejemplos. Las condiciones que se aplican a los equipos de NinescapeLand son las que figuran en su cotización y en su contrato.</p>"
+      },
+      {
         "id": "acceptance",
         "title": "Documente la instalación y la decisión de reabrir",
-        "html": "<p>Al llegar, verifique la pieza contra la especificación confirmada antes de instalarla. Siga las instrucciones de instalación aprobadas y utilice personal calificado para trabajos fuera del entrenamiento del equipo del lugar. Registre la pieza instalada, fecha, técnico, procedimiento y verificaciones realizadas.</p><p>Vincule el registro de reparación al informe de defecto original. La reapertura debe seguir el procedimiento del proveedor del equipo y cualquier requisito de inspección aplicable; recibir una nueva pieza por sí sola no cierra el problema. Consulte a NinescapeLand sobre identificación de componentes y un alcance de suministro específico del proyecto, sin asumir disponibilidad o compatibilidad antes de la revisión.</p>"
+        "html": "<p>Al llegar, verifique la pieza contra la especificación confirmada antes de instalarla. Siga las instrucciones de instalación aprobadas y utilice personal calificado para trabajos fuera del entrenamiento del equipo del lugar. Registre la pieza instalada, fecha, técnico, procedimiento y verificaciones realizadas.</p><p>Vincule el registro de reparación al informe de defecto original. La reapertura debe seguir el procedimiento del proveedor del equipo y cualquier requisito de inspección aplicable; recibir una nueva pieza por sí sola no cierra el problema. Consulte a NinescapeLand sobre identificación de componentes y un alcance de suministro específico del proyecto, sin asumir disponibilidad o compatibilidad antes de la revisión.</p><p>Comprar de segunda mano plantea las mismas cuestiones de identificación; consulte <a href=\"/blog/used-indoor-playground-equipment\">equipos de parque infantil de interior usados</a>. Para ver cómo las piezas, el transporte y la mano de obra aparecen como partidas separadas de la cotización, consulte el <a href=\"/soft-play-equipment-supplier-cost-breakdown\">desglose de costos del proveedor</a>.</p>"
       }
     ],
     "faq": [
@@ -163,6 +168,14 @@
       {
         "q": "¿Qué debo enviar para una cotización de piezas de repuesto?",
         "a": "Proporcione la referencia del proyecto/modelo, identificación de la pieza, ubicación, fotos, dimensiones requeridas y cantidad, luego pregunte al proveedor qué información técnica adicional se necesita."
+      },
+      {
+        "q": "¿Qué suele excluir la garantía de equipos de parque infantil?",
+        "a": "Depende de las condiciones escritas. Los ejemplos publicados por proveedores excluyen conceptos como el desgaste normal, los cambios estéticos, el uso indebido y los daños por falta de mantenimiento; lea las exclusiones de su propio contrato."
+      },
+      {
+        "q": "¿Quién paga el transporte y la mano de obra de una pieza de repuesto en garantía?",
+        "a": "Lo deciden las condiciones escritas. Algunas condiciones publicadas por proveedores cubren la pieza, pero no el envío, el desmontaje ni la colocación. Confirme cada uno de los tres puntos antes de hacer el pedido."
       }
     ],
     "sources": [
@@ -173,6 +186,14 @@
       {
         "url": "https://store.astm.org/standards/f2970",
         "label": "ASTM F2970: Alcance de instalaciones institucionales de trampolín"
+      },
+      {
+        "url": "https://www.createnplay.com.au/terms-and-conditions",
+        "label": "Create ‘N’ Play: condiciones de garantía publicadas por un proveedor, por categoría de componente (ejemplo de cómo se estructuran las condiciones; no son las condiciones de NinescapeLand)"
+      },
+      {
+        "url": "https://coolindoorplay.com/indoor-playground-equipment-warranty/",
+        "label": "Coolplay: condiciones de garantía y exclusiones publicadas por un proveedor (solo un ejemplo; no son las condiciones de NinescapeLand)"
       }
     ],
     "figures": [
@@ -182,9 +203,9 @@
         "caption": "Use ubicaciones de componentes y registros del proyecto para identificar piezas. Renderizado 3D del sitio; no es un registro de inspección, certificación o reclamo de proyecto completado."
       },
       {
-        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/adaf5265-c979-48b7-b4c1-808e1e4b87b8/1768294592888-x69bgi.jpg",
-        "alt": "Concepto de parque infantil mixto con plataformas y secciones de barrera",
-        "caption": "Diferentes ensamblajes de equipo requieren verificaciones de compatibilidad separadas. Renderizado 3D del sitio; no es un registro de inspección, certificación o reclamo de proyecto completado."
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2027-01-02%2Fparts-labelled-components.jpg",
+        "alt": "Ilustración conceptual de acolchados de repuesto, paneles de red y conectores etiquetados, dispuestos junto a una estructura de soft play",
+        "caption": "Etiquete cada pieza con su posición y la referencia del plano antes de hacer el pedido. Render conceptual 3D del sitio web; no es un registro de inspección, una certificación ni una declaración de proyecto terminado."
       }
     ],
     "relatedLabels": [

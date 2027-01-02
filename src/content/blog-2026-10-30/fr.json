@@ -104,15 +104,15 @@
   },
   {
     "slug": "playground-replacement-parts",
-    "title": "Pièces de rechange pour aires de jeux : Compatibilité et garantie",
-    "seo_title": "Pièces pour aires de jeux : Compatibilité et garantie",
-    "seo_description": "Identifiez les pièces, vérifiez compatibilité et garantie par écrit, puis documentez installation et remise en service.",
+    "title": "Pièces de rechange d’aire de jeux : identification, garantie et commande",
+    "seo_title": "Pièces de rechange d’aire de jeux : repérage et garantie",
+    "seo_description": "Identifiez les pièces de rechange d’aire de jeux, distinguez l’usure des défauts sous garantie et vérifiez qui paie pièces, transport et main-d’œuvre.",
     "excerpt": "Une checklist d'approvisionnement basée sur des preuves pour les rembourrages, filets, fixations et autres composants commerciaux d'aires de jeux.",
     "keywords": [
       "guides",
-      "playground replacement parts",
-      "indoor playground spare parts",
-      "playground equipment warranty"
+      "pièces de rechange d’aire de jeux",
+      "garantie aire de jeux intérieure",
+      "garantie équipement aire de jeux"
     ],
     "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/dcbc5ed3-1863-4db6-bacf-59919b3abec6/1768294400190-bx9gha.jpg",
     "parents": [
@@ -146,9 +146,14 @@
         "html": "<p>La couverture de garantie est déterminée par les termes écrits applicables et la loi pertinente, pas par une définition universelle de garantie pour aires de jeux. Vérifiez quels composants et défauts sont couverts, la période, les conditions d'utilisation et de maintenance, les exclusions et la procédure de réclamation requise. Demandez si un remplacement ou une modification proposé affecte uniquement un composant particulier ou d'autres couvertures.</p><p>Préparez la référence d'achat, les photos datées, la description du défaut et les registres de maintenance que le fournisseur demande. Ne promettez pas un temps de décision ou un résultat d'acceptation. Gardez les questions contractuelles de garantie séparées de la responsabilité immédiate d'empêcher l'utilisation d'équipements potentiellement dangereux.</p>"
       },
       {
+        "id": "cost-split",
+        "title": "Distinguez l’usure des défauts, et les pièces du transport et de la main-d’œuvre",
+        "html": "<p>La garantie d’une aire de jeux intérieure est un ensemble de conditions écrites, et chaque fournisseur les rédige à sa manière. Avant de commander une pièce, retrouvez ces points dans votre propre contrat au lieu de les supposer.</p><table><thead><tr><th>Question</th><th>Ce qu’il faut trouver dans les conditions écrites</th><th>À conserver au dossier</th></tr></thead><tbody><tr><td>Quand la couverture commence-t-elle ?</td><td>L’événement de départ indiqué, par exemple la livraison ou la fin de l’installation</td><td>Bon de livraison ou procès-verbal de remise, avec sa date.</td></tr><tr><td>Quelle durée pour ce composant ?</td><td>La durée prévue pour la catégorie du composant ; la structure, les plastiques, les rembourrages et les filets sont souvent listés séparément</td><td>L’emplacement de la pièce, la référence du plan et le lot ou l’étiquette.</td></tr><tr><td>Usure ou défaut ?</td><td>Les exclusions, par exemple l’usure normale, les altérations esthétiques, le mauvais usage ou un entretien non effectué</td><td>Photographies datées et registre d’inspection et de nettoyage.</td></tr><tr><td>Qui paie le transport ?</td><td>Si l’expédition d’une pièce de rechange est incluse</td><td>Le devis de transport et les conditions de livraison.</td></tr><tr><td>Qui paie la main-d’œuvre ?</td><td>Si la dépose et la pose sont incluses ou facturées</td><td>Le périmètre d’intervention de l’installateur et le compte rendu de pose.</td></tr><tr><td>Comment présenter une réclamation ?</td><td>L’interlocuteur, les justificatifs exigés et tout délai de déclaration</td><td>La réclamation écrite et la réponse.</td></tr></tbody></table><p>Les conditions publiées par d’autres fournisseurs montrent à quel point ces points varient ; certaines, par exemple, excluent le transport et la main-d’œuvre de pose. Ce ne sont que des exemples. Les conditions applicables aux équipements NinescapeLand sont celles de votre devis et de votre contrat.</p>"
+      },
+      {
         "id": "acceptance",
         "title": "Documentez l'installation et la décision de remise en service",
-        "html": "<p>À l'arrivée, vérifiez la pièce par rapport à la spécification confirmée avant de l'installer. Suivez les instructions d'installation approuvées et utilisez du personnel qualifié pour les travaux hors de la formation de l'équipe du site. Enregistrez la pièce installée, la date, le technicien, la procédure et les vérifications effectuées.</p><p>Liez l'enregistrement de réparation au rapport de défaut original. La remise en service doit suivre la procédure du fournisseur d'équipement et toute exigence d'inspection applicable ; recevoir une nouvelle pièce seule ne clôt pas le problème. Demandez à NinescapeLand des informations sur l'identification des composants et une étendue d'approvisionnement spécifique au projet, sans supposer la disponibilité ou la compatibilité avant examen.</p>"
+        "html": "<p>À l'arrivée, vérifiez la pièce par rapport à la spécification confirmée avant de l'installer. Suivez les instructions d'installation approuvées et utilisez du personnel qualifié pour les travaux hors de la formation de l'équipe du site. Enregistrez la pièce installée, la date, le technicien, la procédure et les vérifications effectuées.</p><p>Liez l'enregistrement de réparation au rapport de défaut original. La remise en service doit suivre la procédure du fournisseur d'équipement et toute exigence d'inspection applicable ; recevoir une nouvelle pièce seule ne clôt pas le problème. Demandez à NinescapeLand des informations sur l'identification des composants et une étendue d'approvisionnement spécifique au projet, sans supposer la disponibilité ou la compatibilité avant examen.</p><p>L’achat d’occasion soulève les mêmes questions d’identification ; consultez <a href=\"/blog/used-indoor-playground-equipment\">aire de jeux intérieure d’occasion</a>. Pour voir comment les pièces, le transport et la main-d’œuvre apparaissent sur des lignes de devis distinctes, consultez la <a href=\"/soft-play-equipment-supplier-cost-breakdown\">décomposition des coûts fournisseur</a>.</p>"
       }
     ],
     "faq": [
@@ -163,6 +168,14 @@
       {
         "q": "Que dois-je envoyer pour un devis de pièces de rechange ?",
         "a": "Fournissez la référence du projet/modèle, l'identification de la pièce, l'emplacement, les photos, les dimensions requises et la quantité, puis demandez au fournisseur quelles informations techniques supplémentaires sont nécessaires."
+      },
+      {
+        "q": "Qu’exclut généralement la garantie d’un équipement d’aire de jeux ?",
+        "a": "Cela dépend des conditions écrites. Les exemples publiés par des fournisseurs excluent notamment l’usure normale, les altérations esthétiques, le mauvais usage et les dommages dus à un entretien non effectué ; lisez les exclusions de votre propre contrat."
+      },
+      {
+        "q": "Qui paie le transport et la main-d’œuvre pour une pièce de rechange sous garantie ?",
+        "a": "Ce sont les conditions écrites qui le déterminent. Certaines conditions publiées par des fournisseurs couvrent la pièce, mais pas l’expédition, la dépose ni la pose. Vérifiez chacun de ces trois points avant de commander."
       }
     ],
     "sources": [
@@ -173,6 +186,14 @@
       {
         "url": "https://store.astm.org/standards/f2970",
         "label": "ASTM F2970: Champ des installations institutionnelles de trampoline"
+      },
+      {
+        "url": "https://www.createnplay.com.au/terms-and-conditions",
+        "label": "Create ‘N’ Play : conditions de garantie publiées par un fournisseur, par catégorie de composant (exemple de la façon dont les conditions sont structurées ; ce ne sont pas les conditions de NinescapeLand)"
+      },
+      {
+        "url": "https://coolindoorplay.com/indoor-playground-equipment-warranty/",
+        "label": "Coolplay : conditions de garantie et exclusions publiées par un fournisseur (exemple uniquement ; ce ne sont pas les conditions de NinescapeLand)"
       }
     ],
     "figures": [
@@ -182,9 +203,9 @@
         "caption": "Utilisez les emplacements des composants et les dossiers de projet pour identifier les pièces. Rendu 3D de concept de site ; pas un enregistrement d'inspection, de certification ou de revendication de projet terminé."
       },
       {
-        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/adaf5265-c979-48b7-b4c1-808e1e4b87b8/1768294592888-x69bgi.jpg",
-        "alt": "Concept d'aire de jeux mixte avec plateformes et sections de barrière",
-        "caption": "Différents assemblages d'équipement nécessitent des vérifications de compatibilité séparées. Rendu 3D de concept de site ; pas un enregistrement d'inspection, de certification ou de revendication de projet terminé."
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2027-01-02%2Fparts-labelled-components.jpg",
+        "alt": "Illustration conceptuelle de rembourrages de rechange, de panneaux de filet et de connecteurs étiquetés, disposés à côté d’une structure de soft play",
+        "caption": "Étiquetez chaque pièce avec son emplacement et la référence du plan avant de commander. Rendu 3D conceptuel du site ; il ne s’agit ni d’un rapport d’inspection, ni d’une certification, ni de l’affirmation d’un projet réalisé."
       }
     ],
     "relatedLabels": [

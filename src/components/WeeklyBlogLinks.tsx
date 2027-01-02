@@ -10,12 +10,13 @@ import { november28BlogInbound } from "@/config/november28BlogMatrix";
 import { december03BlogInbound } from "@/config/december03BlogMatrix";
 import { december08BlogInbound } from "@/config/december08BlogMatrix";
 import { december13BlogInbound } from "@/config/december13BlogMatrix";
+import { january02BlogInbound } from "@/config/january02BlogMatrix";
 import { reviewedBlogArticles } from "@/config/reviewedBlogContent";
 
 export function WeeklyBlogLinks({ slug }: { slug: string }) {
   const { pathname } = useLocation();
   const language = b13Language(pathname);
-  const slugs = [...weeklyBlogInbound(slug), ...novemberBlogInbound(slug), ...november11BlogInbound(slug), ...november18BlogInbound(slug), ...november28BlogInbound(slug), ...december03BlogInbound(slug), ...december08BlogInbound(slug), ...december13BlogInbound(slug)];
+  const slugs = [...weeklyBlogInbound(slug), ...novemberBlogInbound(slug), ...november11BlogInbound(slug), ...november18BlogInbound(slug), ...november28BlogInbound(slug), ...december03BlogInbound(slug), ...december08BlogInbound(slug), ...december13BlogInbound(slug), ...january02BlogInbound(slug)];
   if (!slugs.length) return null;
   const articles = reviewedBlogArticles(language);
   return <section className="border-y border-border py-10"><div className="container-wide">

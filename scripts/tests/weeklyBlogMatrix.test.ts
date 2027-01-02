@@ -12,8 +12,10 @@ describe("October 30 blog requirements", () => {
       const posts = JSON.parse(readFileSync(`src/content/blog-2026-10-30/${language}.json`, "utf8"));
       expect(posts.map((post: { slug: string }) => post.slug)).toEqual([...weeklyBlogSlugs]);
       for (const post of posts) {
-        expect(post.sections.length).toBe(6);
-        expect(post.faq.length).toBe(3);
+        // playground-replacement-parts was refreshed on 2027-01-02 with a warranty cost-split section and two FAQs.
+        const refreshed = post.slug === "playground-replacement-parts";
+        expect(post.sections.length).toBe(refreshed ? 7 : 6);
+        expect(post.faq.length).toBe(refreshed ? 5 : 3);
         expect(post.figures.length).toBe(2);
         expect(post.parents).toEqual(weeklyBlogParents[post.slug]);
       }

@@ -104,15 +104,15 @@
   },
   {
     "slug": "playground-replacement-parts",
-    "title": "Peças de Reposição para Playground: Compatibilidade e Garantia",
-    "seo_title": "Peças de playground: Compatibilidade e garantia",
-    "seo_description": "Identifique peças, confirme compatibilidade e garantia por escrito, e registre instalação e reabertura do equipamento.",
+    "title": "Peças de reposição para playground: identificação, garantia e pedido",
+    "seo_title": "Peças de reposição para playground: garantia e pedido",
+    "seo_description": "Identifique as peças de reposição para playground, separe desgaste de defeito em garantia e confirme quem paga peças, frete e mão de obra antes do pedido.",
     "excerpt": "Uma lista de verificação de compras baseada em evidências para revestimentos, redes, fixações e outros componentes comerciais de playground.",
     "keywords": [
       "guides",
-      "playground replacement parts",
-      "indoor playground spare parts",
-      "playground equipment warranty"
+      "peças de reposição para playground",
+      "garantia de playground indoor",
+      "garantia de equipamentos de playground"
     ],
     "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/dcbc5ed3-1863-4db6-bacf-59919b3abec6/1768294400190-bx9gha.jpg",
     "parents": [
@@ -146,9 +146,14 @@
         "html": "<p>A cobertura da garantia é determinada pelos termos escritos aplicáveis e pela lei relevante, não por uma definição universal de garantia para playgrounds. Verifique quais componentes e defeitos são cobertos, o período de tempo, condições de uso e manutenção, exclusões e o processo de reclamação necessário. Pergunte se uma reposição ou modificação proposta afeta apenas um componente específico ou outras coberturas.</p><p>Prepare a referência de compra, fotografias datadas, descrição do defeito e registros de manutenção que o fornecedor solicitar. Não prometa um tempo de decisão ou resultado de aceitação. Mantenha questões contratuais de garantia separadas da responsabilidade imediata de prevenir o uso de equipamentos potencialmente inseguros.</p>"
       },
       {
+        "id": "cost-split",
+        "title": "Separe desgaste de defeito, e peças de frete e mão de obra",
+        "html": "<p>A garantia de um playground indoor é um conjunto de condições escritas, e cada fornecedor as redige de um jeito. Antes de pedir uma peça, localize estes pontos no seu próprio contrato, em vez de presumi-los.</p><table><thead><tr><th>Pergunta</th><th>O que localizar nas condições escritas</th><th>Manter em arquivo</th></tr></thead><tbody><tr><td>Quando a cobertura começa?</td><td>O evento de início indicado, como a entrega ou a conclusão da instalação</td><td>Nota de entrega ou registro de entrega da obra, com a data.</td></tr><tr><td>Qual é o prazo para este componente?</td><td>O prazo da categoria do componente; estrutura, plásticos, estofamento e redes costumam ser listados separadamente</td><td>A posição da peça, a referência do desenho e o lote ou a etiqueta.</td></tr><tr><td>Desgaste ou defeito?</td><td>As exclusões, por exemplo desgaste normal, alteração estética, uso indevido ou manutenção não realizada</td><td>Fotografias datadas e o registro de inspeção e limpeza.</td></tr><tr><td>Quem paga o frete?</td><td>Se o envio de uma peça de reposição está incluído</td><td>A cotação do frete e as condições de entrega.</td></tr><tr><td>Quem paga a mão de obra?</td><td>Se a remoção e a montagem estão incluídas ou são cobradas</td><td>O escopo do instalador e o registro de montagem.</td></tr><tr><td>Como se faz uma reclamação?</td><td>O contato, as evidências exigidas e eventual prazo para a comunicação</td><td>A reclamação por escrito e a resposta.</td></tr></tbody></table><p>As condições divulgadas por outros fornecedores mostram o quanto esses pontos variam; algumas, por exemplo, excluem o frete e a mão de obra de montagem. São apenas exemplos. As condições que se aplicam aos equipamentos da NinescapeLand são as que constam do seu orçamento e do seu contrato.</p>"
+      },
+      {
         "id": "acceptance",
         "title": "Documente a instalação e a decisão de reabrir",
-        "html": "<p>Ao chegar, verifique a peça em relação à especificação confirmada antes de instalá-la. Siga as instruções de instalação aprovadas e use pessoal qualificado para trabalhos fora do treinamento da equipe do local. Registre a peça instalada, data, técnico, procedimento e verificações realizadas.</p><p>Vincule o registro do reparo ao relatório de defeito original. A reabertura deve seguir o procedimento do fornecedor do equipamento e quaisquer requisitos de inspeção aplicáveis; receber uma nova peça sozinha não encerra o problema. Consulte a NinescapeLand sobre identificação de componentes e um escopo de fornecimento específico do projeto, sem presumir disponibilidade ou compatibilidade antes da revisão.</p>"
+        "html": "<p>Ao chegar, verifique a peça em relação à especificação confirmada antes de instalá-la. Siga as instruções de instalação aprovadas e use pessoal qualificado para trabalhos fora do treinamento da equipe do local. Registre a peça instalada, data, técnico, procedimento e verificações realizadas.</p><p>Vincule o registro do reparo ao relatório de defeito original. A reabertura deve seguir o procedimento do fornecedor do equipamento e quaisquer requisitos de inspeção aplicáveis; receber uma nova peça sozinha não encerra o problema. Consulte a NinescapeLand sobre identificação de componentes e um escopo de fornecimento específico do projeto, sem presumir disponibilidade ou compatibilidade antes da revisão.</p><p>Comprar de segunda mão levanta as mesmas questões de identificação; veja <a href=\"/blog/used-indoor-playground-equipment\">playground indoor usado</a>. Para saber como peças, frete e mão de obra aparecem em linhas separadas do orçamento, veja o <a href=\"/soft-play-equipment-supplier-cost-breakdown\">detalhamento de custos do fornecedor</a>.</p>"
       }
     ],
     "faq": [
@@ -163,6 +168,14 @@
       {
         "q": "O que devo enviar para uma cotação de peças de reposição?",
         "a": "Forneça a referência do projeto/modelo, identificação da peça, localização, fotos, dimensões necessárias e quantidade, depois pergunte ao fornecedor quais informações técnicas adicionais são necessárias."
+      },
+      {
+        "q": "O que a garantia de equipamentos de playground costuma excluir?",
+        "a": "Depende das condições escritas. Exemplos divulgados por fornecedores excluem itens como desgaste normal, alteração estética, uso indevido e danos decorrentes de manutenção não realizada; leia as exclusões no seu próprio contrato."
+      },
+      {
+        "q": "Quem paga o frete e a mão de obra de uma peça de reposição em garantia?",
+        "a": "As condições escritas é que definem. Algumas condições divulgadas por fornecedores cobrem a peça, mas não o envio, a remoção ou a montagem. Confirme cada um dos três pontos antes de fazer o pedido."
       }
     ],
     "sources": [
@@ -173,6 +186,14 @@
       {
         "url": "https://store.astm.org/standards/f2970",
         "label": "ASTM F2970: Escopo de quadras institucionais de trampolim"
+      },
+      {
+        "url": "https://www.createnplay.com.au/terms-and-conditions",
+        "label": "Create ‘N’ Play: condições de garantia divulgadas por um fornecedor, por categoria de componente (exemplo de como as condições são estruturadas; não são condições da NinescapeLand)"
+      },
+      {
+        "url": "https://coolindoorplay.com/indoor-playground-equipment-warranty/",
+        "label": "Coolplay: condições de garantia e exclusões divulgadas por um fornecedor (apenas exemplo; não são condições da NinescapeLand)"
       }
     ],
     "figures": [
@@ -182,9 +203,9 @@
         "caption": "Use locais de componentes e registros do projeto para identificar peças. Renderização 3D do local; não é um registro de inspeção, certificação ou afirmação de projeto concluído."
       },
       {
-        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/adaf5265-c979-48b7-b4c1-808e1e4b87b8/1768294592888-x69bgi.jpg",
-        "alt": "Conceito de playground misto com plataformas e seções de barreira",
-        "caption": "Diferentes montagens de equipamentos exigem verificações de compatibilidade separadas. Renderização 3D do local; não é um registro de inspeção, certificação ou afirmação de projeto concluído."
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2027-01-02%2Fparts-labelled-components.jpg",
+        "alt": "Ilustração conceitual de estofamentos de reposição, painéis de rede e conectores etiquetados, dispostos ao lado de uma estrutura de soft play",
+        "caption": "Etiquete cada peça com sua posição e a referência do desenho antes de fazer o pedido. Render conceitual 3D do site; não é registro de inspeção, certificação nem alegação de projeto concluído."
       }
     ],
     "relatedLabels": [

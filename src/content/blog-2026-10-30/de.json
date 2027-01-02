@@ -104,15 +104,15 @@
   },
   {
     "slug": "playground-replacement-parts",
-    "title": "Ersatzteile für Spielplätze: Kompatibilität & Garantie",
-    "seo_title": "Spielplatz-Ersatzteile: Passform & Garantie",
-    "seo_description": "Teile identifizieren, Kompatibilität und Garantie schriftlich prüfen sowie Einbau und Wiedereröffnung dokumentieren.",
+    "title": "Ersatzteile für Spielplatzgeräte: Identifizierung, Garantie und Bestellung",
+    "seo_title": "Ersatzteile für Spielplatzgeräte: Zuordnung und Garantie",
+    "seo_description": "Ersatzteile für Spielplatzgeräte identifizieren, Verschleiß von Garantiemängeln trennen und vor der Bestellung klären, wer Teile, Fracht und Arbeit zahlt.",
     "excerpt": "Eine evidenzbasierte Einkaufscheckliste für kompatible Polsterungen, Netze, Befestigungen und andere kommerzielle Spielplatzkomponenten.",
     "keywords": [
       "guides",
-      "playground replacement parts",
-      "indoor playground spare parts",
-      "playground equipment warranty"
+      "Ersatzteile für Spielplatzgeräte",
+      "Garantie Indoor-Spielplatz",
+      "Garantie für Spielplatzgeräte"
     ],
     "cover": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/dcbc5ed3-1863-4db6-bacf-59919b3abec6/1768294400190-bx9gha.jpg",
     "parents": [
@@ -146,9 +146,14 @@
         "html": "<p>Die Garantieabdeckung wird durch die geltenden schriftlichen Bedingungen und das relevante Recht bestimmt, nicht durch eine universelle Spielplatzgarantiedefinition. Prüfen Sie, welche Komponenten und Mängel abgedeckt sind, den Zeitraum, Nutzungs- und Wartungsbedingungen, Ausschlüsse und das geforderte Reklamationsverfahren. Fragen Sie, ob ein vorgeschlagener Ersatz oder eine Modifikation nur eine bestimmte Komponente oder andere Abdeckungen betrifft.</p><p>Bereiten Sie die Kaufreferenz, datierten Fotos, Mängelbeschreibung und Wartungsunterlagen vor, die der Anbieter anfordert. Versprechen Sie keine Entscheidungszeit oder Akzeptanz. Halten Sie vertragliche Garantiefragen getrennt von der unmittelbaren Verantwortung, die Nutzung potenziell unsicherer Ausrüstung zu verhindern.</p>"
       },
       {
+        "id": "cost-split",
+        "title": "Verschleiß von Mängeln und Teile von Fracht und Arbeit trennen",
+        "html": "<p>Die Garantie für einen Indoor-Spielplatz besteht aus schriftlichen Bedingungen, und Lieferanten formulieren sie unterschiedlich. Suchen Sie die folgenden Punkte vor der Bestellung eines Teils in Ihrem eigenen Vertrag, statt sie vorauszusetzen.</p><table><thead><tr><th>Frage</th><th>Was in den schriftlichen Bedingungen zu suchen ist</th><th>Zu den Akten nehmen</th></tr></thead><tbody><tr><td>Wann beginnt die Garantie?</td><td>Das genannte Startereignis, etwa die Lieferung oder die abgeschlossene Montage</td><td>Lieferschein oder Übergabeprotokoll mit Datum.</td></tr><tr><td>Wie lange gilt sie für dieses Bauteil?</td><td>Die Frist für die Kategorie des Bauteils; Tragstruktur, Kunststoffe, Polster und Netze sind oft getrennt aufgeführt</td><td>Position des Teils, Zeichnungsnummer und Charge oder Etikett.</td></tr><tr><td>Verschleiß oder Mangel?</td><td>Die Ausschlüsse, zum Beispiel normaler Verschleiß, optische Veränderungen, unsachgemäße Nutzung oder versäumte Wartung</td><td>Datierte Fotos und das Prüf- und Reinigungsprotokoll.</td></tr><tr><td>Wer zahlt die Fracht?</td><td>Ob der Versand eines Ersatzteils enthalten ist</td><td>Das Frachtangebot und die Lieferbedingungen.</td></tr><tr><td>Wer zahlt die Arbeit?</td><td>Ob Ausbau und Einbau enthalten sind oder berechnet werden</td><td>Der Leistungsumfang des Monteurs und das Einbauprotokoll.</td></tr><tr><td>Wie wird ein Anspruch geltend gemacht?</td><td>Der Ansprechpartner, die geforderten Nachweise und eine etwaige Meldefrist</td><td>Die schriftliche Reklamation und die Antwort.</td></tr></tbody></table><p>Veröffentlichte Bedingungen anderer Lieferanten zeigen, wie stark diese Punkte variieren; manche schließen zum Beispiel Fracht und Einbauarbeit aus. Sie sind nur Beispiele. Für Anlagen von NinescapeLand gelten die Bedingungen in Ihrem Angebot und Ihrem Vertrag.</p>"
+      },
+      {
         "id": "acceptance",
         "title": "Dokumentieren Sie die Installation und die Entscheidung zur Wiedereröffnung",
-        "html": "<p>Überprüfen Sie bei Ankunft das Teil gegen die bestätigte Spezifikation, bevor Sie es installieren. Befolgen Sie die genehmigten Installationsanweisungen und setzen Sie qualifiziertes Personal für Arbeiten außerhalb der Schulung des Standortteams ein. Dokumentieren Sie das installierte Teil, Datum, Techniker, Verfahren und durchgeführte Prüfungen.</p><p>Verknüpfen Sie den Reparaturbericht mit dem ursprünglichen Mängelbericht. Die Wiedereröffnung sollte dem Verfahren des Ausrüstungsanbieters und allen geltenden Inspektionsanforderungen folgen; der Erhalt eines neuen Teils allein schließt das Problem nicht. Fragen Sie NinescapeLand nach der Komponentenidentifikation und einem projektspezifischen Lieferumfang, ohne Verfügbarkeit oder Kompatibilität vor der Überprüfung anzunehmen.</p>"
+        "html": "<p>Überprüfen Sie bei Ankunft das Teil gegen die bestätigte Spezifikation, bevor Sie es installieren. Befolgen Sie die genehmigten Installationsanweisungen und setzen Sie qualifiziertes Personal für Arbeiten außerhalb der Schulung des Standortteams ein. Dokumentieren Sie das installierte Teil, Datum, Techniker, Verfahren und durchgeführte Prüfungen.</p><p>Verknüpfen Sie den Reparaturbericht mit dem ursprünglichen Mängelbericht. Die Wiedereröffnung sollte dem Verfahren des Ausrüstungsanbieters und allen geltenden Inspektionsanforderungen folgen; der Erhalt eines neuen Teils allein schließt das Problem nicht. Fragen Sie NinescapeLand nach der Komponentenidentifikation und einem projektspezifischen Lieferumfang, ohne Verfügbarkeit oder Kompatibilität vor der Überprüfung anzunehmen.</p><p>Beim Gebrauchtkauf stellen sich dieselben Fragen zur Identifizierung; siehe <a href=\"/blog/used-indoor-playground-equipment\">gebrauchte Indoor-Spielplatzgeräte</a>. Wie Teile, Fracht und Arbeit als getrennte Angebotspositionen erscheinen, zeigt die <a href=\"/soft-play-equipment-supplier-cost-breakdown\">Kostenaufschlüsselung für Lieferantenangebote</a>.</p>"
       }
     ],
     "faq": [
@@ -163,6 +168,14 @@
       {
         "q": "Was sollte ich für ein Ersatzteil-Angebot senden?",
         "a": "Geben Sie die Projekt-/Modellreferenz, Teileidentifikation, Position, Fotos, erforderliche Maße und Menge an, und fragen Sie den Lieferanten, welche weiteren technischen Informationen benötigt werden."
+      },
+      {
+        "q": "Was schließt eine Garantie für Spielplatzgeräte in der Regel aus?",
+        "a": "Das hängt von den schriftlichen Bedingungen ab. Veröffentlichte Beispiele von Lieferanten schließen etwa normalen Verschleiß, optische Veränderungen, unsachgemäße Nutzung und Schäden durch versäumte Wartung aus; lesen Sie die Ausschlüsse in Ihrem eigenen Vertrag."
+      },
+      {
+        "q": "Wer zahlt Fracht und Arbeit für ein Ersatzteil im Garantiefall?",
+        "a": "Das entscheiden die schriftlichen Bedingungen. Manche veröffentlichten Lieferantenbedingungen decken das Teil ab, nicht aber Versand, Ausbau oder Einbau. Klären Sie alle drei Punkte vor der Bestellung."
       }
     ],
     "sources": [
@@ -173,6 +186,14 @@
       {
         "url": "https://store.astm.org/standards/f2970",
         "label": "ASTM F2970: Geltungsbereich für institutionelle Trampolinanlagen"
+      },
+      {
+        "url": "https://www.createnplay.com.au/terms-and-conditions",
+        "label": "Create ‘N’ Play: veröffentlichte Garantiebedingungen eines Lieferanten nach Bauteilkategorie (Beispiel für den Aufbau solcher Bedingungen; keine Bedingungen von NinescapeLand)"
+      },
+      {
+        "url": "https://coolindoorplay.com/indoor-playground-equipment-warranty/",
+        "label": "Coolplay: veröffentlichte Garantiebedingungen und Ausschlüsse eines Lieferanten (nur ein Beispiel; keine Bedingungen von NinescapeLand)"
       }
     ],
     "figures": [
@@ -182,9 +203,9 @@
         "caption": "Nutzen Sie Komponentenpositionen und Projektunterlagen zur Teileidentifikation. Standort-3D-Konzeptdarstellung; kein Inspektionsbericht, Zertifikat oder abgeschlossenes Projekt."
       },
       {
-        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/adaf5265-c979-48b7-b4c1-808e1e4b87b8/1768294592888-x69bgi.jpg",
-        "alt": "Gemischtes Spielplatzkonzept mit Plattformen und Sperrabschnitten",
-        "caption": "Verschiedene Ausrüstungsbaugruppen erfordern separate Kompatibilitätsprüfungen. Standort-3D-Konzeptdarstellung; kein Inspektionsbericht, Zertifikat oder abgeschlossenes Projekt."
+        "src": "https://gianldlquknsdhfpqqfe.supabase.co/storage/v1/object/public/assets/blog-2027-01-02%2Fparts-labelled-components.jpg",
+        "alt": "Konzeptdarstellung beschrifteter Ersatzpolster, Netzfelder und Verbinder, ausgelegt neben einem Soft-Play-Gerüst",
+        "caption": "Beschriften Sie jedes Teil vor der Bestellung mit seiner Position und Zeichnungsnummer. 3D-Konzeptrendering der Website; kein Prüfprotokoll, keine Zertifizierung und keine Aussage über ein abgeschlossenes Projekt."
       }
     ],
     "relatedLabels": [
