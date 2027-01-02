@@ -1,0 +1,862 @@
+{
+  "daycare-indoor-playground-equipment": {
+    "slug": "daycare-indoor-playground-equipment",
+    "title": "Indoor-Spielgeräte für Kitas",
+    "metaTitle": "Kita-Spielgeräte für Innenräume",
+    "metaDescription": "Kita-Spielgeräte Raum für Raum auswählen: Formate für Krippe, Kleinkinder und Vorschule, Mehrzweckräume, Reinigungszugang und anzufordernde Unterlagen.",
+    "publishedDate": "2026-09-10",
+    "kicker": "Kita-Räume · Geräteformate · Vorgaben der Aufsichtsbehörde",
+    "intro": "Eine Kita kauft Spielgeräte für einzelne Räume, nicht für eine Halle. Jeder Raum hat seine eigene Altersgruppe, seinen eigenen Tagesablauf und eine Vorgabe der Aufsichtsbehörde, die die Einrichtung erfüllen muss – nicht der Lieferant. Dieser Leitfaden ordnet Indoor-Spielgeräte nach Raumtyp, damit die Leitung einen Anbieter auf einer Seite briefen und die Rückmeldungen vergleichen kann.",
+    "answerQuestion": "Welche Indoor-Spielgeräte braucht eine Kita?",
+    "answer": "Planen Sie Raum für Raum. In Säuglingsräumen kommen bodennahe Softelemente zum Einsatz; in Kleinkindräumen kommen ein niedriges Klettergerät und eine kurze Rutsche hinzu; Vorschulräume können eine kompakte geschlossene Spielanlage aufnehmen, sofern der Raum es zulässt. In einem gemeinsam genutzten Bewegungsraum bewähren sich mobile Elemente, die sich verstauen lassen. Fragen Sie den Anbieter bei jedem Artikel nach dem vorgesehenen Nutzeralter, dem erforderlichen Fallschutzbelag und der Reinigungsanleitung, und prüfen Sie vor der Bestellung die für Sie geltenden behördlichen Vorgaben.",
+    "frameworkTitle": "Den Anbieter Raum für Raum briefen",
+    "framework": [
+      {
+        "title": "Räume, Altersgruppen und Abläufe auflisten",
+        "desc": "Notieren Sie pro Raum eine Zeile: gemessene Größe, Türen und Fenster, Altersgruppe und was dort sonst stattfindet, etwa Mahlzeiten, Mittagsschlaf oder Gruppenzeit. Geräte, die die Schlafanordnung oder den Weg zum Wickelplatz versperren, bleiben nicht in Gebrauch."
+      },
+      {
+        "title": "Behördliche Vorgabe und Anbieterempfehlung trennen",
+        "desc": "Fläche pro Kind, Gruppengröße und Personalschlüssel gibt Ihre Aufsichtsbehörde vor. Nennen Sie dem Anbieter die für Sie geltende Vorgabe; akzeptieren Sie keinen Wert aus einem anderen Bundesstaat oder Land als Planungsgrundlage."
+      },
+      {
+        "title": "Das vorgesehene Alter für jeden Artikel erfragen",
+        "desc": "Eine für Vorschulkinder bemessene Anlage passt nicht schon deshalb in einen Kleinkindraum, weil sie klein wirkt. Verlangen Sie die Angabe des vorgesehenen Nutzeralters auf der Zeichnung und auf dem Produktetikett, und trennen Sie die Altersgruppen nach Zonen oder Zeitfenstern."
+      },
+      {
+        "title": "Reinigung und Lagerung vor dem Layout planen",
+        "desc": "Legen Sie fest, wohin verschmutzte Teile kommen, wo saubere Teile aufbewahrt werden und wie das Personal jede Oberfläche erreicht. Teilen Sie dem Anbieter mit, welche Reinigungsmittel Sie verwenden, damit die Materialverträglichkeit schriftlich bestätigt wird."
+      },
+      {
+        "title": "Festlegen, wer montiert und wer abnimmt",
+        "desc": "Halten Sie fest, wer Boden und Wände prüft, wer montiert, wer vor der ersten Nutzung inspiziert und wer das Handbuch aufbewahrt. Mit der Gerätebestellung gehen die Pflichten der Einrichtung aus Betriebserlaubnis und Aufsicht nicht auf den Lieferanten über."
+      }
+    ],
+    "equipmentTitle": "Geräteformate nach Kita-Raum",
+    "equipment": [
+      {
+        "title": "Säuglingsraum: bodennahe Softelemente",
+        "desc": "Niedrige Keile, Stufen, Tunnel und Matten, die mit einem Erwachsenen direkt neben dem Kind genutzt werden. Zu klären sind das vorgesehene Alter, das Bezugsmaterial und wie jedes Teil abgewischt wird."
+      },
+      {
+        "title": "Kleinkindraum: erstes Klettergerät und kurze Rutsche",
+        "desc": "Ein niedriges Klettergerät mit leichtem Aufstieg und kurzer Rutsche. Fragen Sie nach dem vorgesehenen Alter, dem erforderlichen Fallschutzbelag und dem Freiraum rundherum."
+      },
+      {
+        "title": "Vorschulraum: kompakte geschlossene Spielanlage",
+        "desc": "Ein kleines umschlossenes Gerüst mit Kriechwegen und einer Rutsche, soweit Deckenhöhe, Ausgänge und Zugang für das Personal es zulassen. Fragen Sie, wie ein Erwachsener ein Kind im Inneren erreicht."
+      },
+      {
+        "title": "Gemeinsamer Bewegungsraum: mobile Sets",
+        "desc": "Bausteine, Balancierelemente und Matten, die auf einem Rollwagen verstaut werden, sodass der Raum für andere Gruppen umgestellt werden kann. Zu prüfen sind der standsichere Aufbau und der benötigte Lagerplatz."
+      }
+    ],
+    "columns": [
+      "Raum",
+      "Typisches Format",
+      "Beim Anbieter erfragen",
+      "Vor Ort prüfen"
+    ],
+    "rows": [
+      [
+        "Säuglingsraum",
+        "Bodennahe Softelemente und Matten",
+        "Vorgesehenes Alter, Bezugsmaterial, Reinigungsverfahren",
+        "Behördliche Vorgabe für Säuglingsbereiche"
+      ],
+      [
+        "Kleinkindraum",
+        "Niedriges Klettergerät mit kurzer Rutsche",
+        "Vorgesehenes Alter, Fallschutzbelag und Freiraum",
+        "Gruppengröße und nutzbare Bodenfläche"
+      ],
+      [
+        "Vorschulraum",
+        "Kompakte geschlossene Spielanlage",
+        "Zugang für Erwachsene, Ausgänge und Befestigungsart",
+        "Bau- und Brandschutzprüfung, soweit erforderlich"
+      ],
+      [
+        "Gemeinsamer Bewegungsraum",
+        "Mobile Sets mit Lagerlösung",
+        "Standsicherer Aufbau und Lagervolumen",
+        "Fluchtwege bei jeder Raumaufteilung"
+      ]
+    ],
+    "tableTitle": "Kita-Räume und passende Geräteformate",
+    "tableNote": "Altersstufen sind Planungsbezeichnungen. Es wird kein allgemeingültiger Personalschlüssel, keine Bodenfläche pro Kind und keine Podesthöhe genannt; maßgeblich sind die Altersangabe des Herstellers für jeden Artikel und die behördliche Vorgabe, die für Ihre Einrichtung gilt.",
+    "faq": [
+      {
+        "title": "Welche Spielgeräte eignen sich am besten für eine Kita?",
+        "desc": "Geräte, die zur Altersgruppe und zum Ablauf des jeweiligen Raums passen: bodennahe Softelemente für Säuglinge, ein niedriges Klettergerät für Kleinkinder und eine kompakte Anlage oder ein mobiles Set für Vorschulkinder. Die beste Wahl ist die, die Ihr Personal jeden Tag beaufsichtigen und reinigen kann."
+      },
+      {
+        "title": "Bedeutet ein zertifiziertes Gerät, dass die Kita die behördliche Prüfung besteht?",
+        "desc": "Nein. Ein Produktzertifikat oder Prüfbericht betrifft das Produkt innerhalb des angegebenen Geltungsbereichs. Die Betriebserlaubnis betrifft die Einrichtung und ihren Betrieb; darüber entscheidet die für Ihren Standort zuständige Behörde."
+      },
+      {
+        "title": "Kann eine Spielanlage für Kleinkinder und Vorschulkinder zugleich dienen?",
+        "desc": "Nur wenn der Hersteller angibt, dass sie für beide Altersgruppen vorgesehen ist. Andernfalls erhält jede Gruppe eigene Geräte, oder der Raum wird zu unterschiedlichen Zeiten genutzt."
+      },
+      {
+        "title": "Wie viel Platz brauchen Spielgeräte in der Kita?",
+        "desc": "Das hängt vom Artikel, vom erforderlichen Freiraum und Fallschutzbelag sowie von der örtlichen Vorgabe zur nutzbaren Bodenfläche ab. Senden Sie vermaßte Raumzeichnungen, damit der Anbieter das Gerät und den Raum darum maßstäblich darstellen kann."
+      },
+      {
+        "title": "Was sollte eine Kita für ein Angebot einsenden?",
+        "desc": "Raumzeichnungen mit Maßen und Deckenhöhe, die Lage von Türen und Fenstern, die Altersgruppe jedes Raums, den Rechtsraum Ihrer Aufsichtsbehörde und die verwendeten Reinigungsmittel."
+      }
+    ],
+    "imageAlt": "Beispielhaftes 3D-Konzept für Soft-Play-Geräte in einem Kita-Raum",
+    "captions": [
+      "Referenz für ein Soft-Play-Format; kein realisiertes Kita-Projekt und kein behördlich genehmigtes Layout.",
+      "Referenz für eine geschlossene Spielanlage; die Eignung hängt vom vorgesehenen Alter und von der Raumhöhe ab.",
+      "Konzeptvisualisierung zur Abstimmung der Raumzonierung, kein genehmigter Plan."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Soft-Play-Geräte"
+      },
+      {
+        "slug": "preschool-playground-equipment-and-soft-play-design",
+        "label": "Spielgeräte und Soft-Play-Planung für Vorschulkinder"
+      },
+      {
+        "slug": "hygienic-indoor-playground-for-infants",
+        "label": "Hygienische Planung für Indoor-Spielbereiche für Säuglinge"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Handbuch zur Sicherheit öffentlicher Spielplätze",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+        "note": "Freiwilliger US-Leitfaden für öffentliche Spielplatzgeräte, auch in Kinderbetreuungseinrichtungen. Er gliedert die Nutzer nach Alter und erläutert die Alterstrennung; er ist weder eine behördliche Zulassungsvorgabe noch ein Produktzertifikat."
+      },
+      {
+        "label": "Zulassung und Vorschriften für die Kinderbetreuung",
+        "publisher": "ChildCare.gov, U.S. Department of Health and Human Services",
+        "url": "https://childcare.gov/consumer-education/child-care-licensing-and-regulations",
+        "note": "Erläutert, dass die US-Bundesstaaten und -Territorien ihre Zulassungsanforderungen für die Kinderbetreuung selbst festlegen. In anderen Ländern gelten eigene Regeln; bitte bei der örtlichen Behörde klären."
+      },
+      {
+        "label": "ASTM F1918: geschlossene Soft-Play-Spielanlagen",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Norm für geschlossene Soft-Play-Spielanlagen. Sie ist aufgeführt, um zu zeigen, nach welcher Norm ein Käufer fragen kann; sie ist kein Nachweis, dass ein bestimmtes Produkt geprüft wurde."
+      }
+    ],
+    "checklistTitle": "Kita-Geräte-Briefing vor dem Angebot",
+    "checklist": [
+      "Vermaßte Zeichnung, Deckenhöhe und Altersgruppe für jeden Raum.",
+      "Rechtsraum der Aufsichtsbehörde und die Vorgabe zu Fläche und Gruppengröße.",
+      "Verwendete Reinigungsmittel und Lagerort der Geräte.",
+      "Wer montiert, wer vor der ersten Nutzung inspiziert und wer das Handbuch aufbewahrt."
+    ],
+    "ui": {
+      "home": "Startseite",
+      "products": "Produkte",
+      "design": "3D-Planungsgespräch anfragen",
+      "whatsapp": "Per WhatsApp chatten",
+      "compare": "Optionen vergleichen",
+      "gallery": "Planungsreferenzen",
+      "relatedTitle": "Weitere Planungsleitfäden",
+      "faqTitle": "Fragen von Einkäufern",
+      "sourcesTitle": "Quellen & Geltungsbereich",
+      "sourcesIntro": "Die verlinkten Quellen erläutern jeweils selbst, für welche Geräte oder Rechtsräume sie gelten. Sie sind keine Produktzertifikate. Die nachstehenden Empfehlungen zu Beschaffung und Betrieb sind Planungshinweise; eine projektspezifische Prüfung ist einzuholen.",
+      "updated": "Aktualisiert am 2. Januar 2027",
+      "author": "NinescapeLand · Planung gewerblicher Spielanlagen",
+      "imageNote": "Die vorhandenen 3D-Konzeptvisualisierungen zeigen Geräteformate, keine realisierten Projekte, altersgeprüften Layouts oder zertifizierten Entwürfe.",
+      "inquiryIntro": "Senden Sie uns Ihre Grundrisse, das Land, die vorgesehenen Nutzer und den Umfang, den Sie angeboten haben möchten – als Grundlage für ein projektspezifisches Gespräch."
+    }
+  },
+  "church-indoor-playground-equipment": {
+    "slug": "church-indoor-playground-equipment",
+    "title": "Indoor-Spielgeräte für Kirchengemeinden",
+    "metaTitle": "Spielgeräte für Kirchen und Gemeinderäume",
+    "metaDescription": "Indoor-Spielbereich in der Kirche planen: eigener Raum, Gemeindesaal oder Foyerecke, feste oder mobile Geräte, Ehrenamtliche und ein Briefing für das Gremium.",
+    "publishedDate": "2026-09-10",
+    "kicker": "Kirchengebäude · Mehrzwecksäle · Briefing für das Gremium",
+    "intro": "Ein Spielbereich in einer Kirchengemeinde wird in der Regel von einem Gremium beschlossen, aus einem Baufonds bezahlt und von Ehrenamtlichen betrieben. Er liegt womöglich in einem Raum, in dem unter der Woche Mahlzeiten oder Sitzungen stattfinden. Dieser Leitfaden vergleicht die drei Orte, an denen Gemeinden Indoor-Spielgeräte üblicherweise aufstellen, und die Fragen, die ein Gremium klären sollte, bevor es einen Entwurf anfragt.",
+    "answerQuestion": "Was sollte eine Kirchengemeinde vor dem Kauf von Indoor-Spielgeräten bedenken?",
+    "answer": "Entscheiden Sie zuerst über den Standort: ein eigener Kinderraum, ein gemeinsam genutzter Saal oder eine Ecke im Foyer. Ein eigener Raum kann eine fest eingebaute geschlossene Spielanlage aufnehmen; ein Mehrzwecksaal braucht mobile Elemente mit Lagermöglichkeit; für eine Foyerecke eignet sich niedriges, bodennahes Spiel mit freien Laufwegen. Klären Sie danach, wer beaufsichtigt, wie Kinder angemeldet und abgeholt werden und ob eine Kinderbetreuung unter der Woche den Raum nutzen wird, denn das kann eigene Zulassungsvorgaben mit sich bringen.",
+    "frameworkTitle": "Vier Punkte vor der Entwurfsanfrage klären",
+    "framework": [
+      {
+        "title": "Den Standort und seine weiteren Nutzungen wählen",
+        "desc": "Halten Sie fest, was im Laufe der Woche sonst in dem Raum stattfindet. Eine feste Anlage bietet mehr Spielwert, entzieht die Fläche aber anderen Nutzungen. Messen Sie den Raum, die Decke und die Türen, durch die die Geräte gebracht werden müssen."
+      },
+      {
+        "title": "Benennen, wer beaufsichtigt und wer den Raum öffnet",
+        "desc": "Listen Sie die Aufgaben für Anmeldung, Beobachtung des Spielbereichs, Hilfe für ein Kind und Abholung auf, jeweils mit einer Vertretung. Ehrenamtliche brauchen kurze schriftliche Abläufe und eine benannte Person, der sie Mängel melden."
+      },
+      {
+        "title": "Die Altersgruppen festlegen und trennen",
+        "desc": "Kinder im Krippenalter und ältere Kinder brauchen unterschiedliche Geräte. Fragen Sie den Anbieter nach dem vorgesehenen Alter für jeden Artikel und planen Sie getrennte Zonen oder getrennte Zeiten."
+      },
+      {
+        "title": "Den Kauf auf die Finanzierung abstimmen",
+        "desc": "Wenn die Mittel in Etappen eingehen, fragen Sie nach Bauabschnitten, die jeweils für sich vollständig sind – mit Fallschutzbelag, Zugang und Regeln. Eine nur teilweise fertiggestellte Anlage sollte nicht geöffnet werden."
+      },
+      {
+        "title": "Nutzung unter der Woche und Baugenehmigung prüfen",
+        "desc": "Ein Vorschul- oder Betreuungsangebot unter der Woche kann zulassungspflichtig sein. Eine dauerhaft eingebaute Anlage kann eine Bau- oder Brandschutzprüfung erfordern. Fragen Sie frühzeitig bei der örtlichen Behörde nach und legen Sie die Antwort in der Projektakte ab."
+      }
+    ],
+    "equipmentTitle": "Geräteformate für Kirchengebäude",
+    "equipment": [
+      {
+        "title": "Fest eingebaute geschlossene Spielanlage",
+        "desc": "Ein umschlossenes Gerüst mit Kletteraufstiegen, Tunneln und Rutschen für einen eigenen Kinderraum. Zu klären sind Deckenhöhe, Ausgänge, vorgesehene Altersgruppen und der Zugang für Erwachsene."
+      },
+      {
+        "title": "Mobiles Soft-Play-Set",
+        "desc": "Bausteine, Stufen und Matten, die sich verstauen lassen, damit der Saal wieder anders genutzt werden kann. Zu prüfen sind Lagerplatz, Gewicht beim Tragen und standsicherer Aufbau."
+      },
+      {
+        "title": "Niedrige Spielecke im Foyer",
+        "desc": "Bodennahe Softelemente und Spielpaneele neben einem Sitzbereich. Laufwege und Türen bleiben frei; eine sichtbare Begrenzung ist vorzusehen."
+      },
+      {
+        "title": "Zone für Kinder im Krippenalter",
+        "desc": "Ein abgetrennter, niedriger, leicht zu reinigender Bereich für die Jüngsten, nahe bei den Begleitpersonen und abseits vom schnelleren Spiel."
+      }
+    ],
+    "columns": [
+      "Standort",
+      "Geräteformat",
+      "Aufsicht",
+      "Wichtigste Prüfung"
+    ],
+    "rows": [
+      [
+        "Eigener Kinderraum",
+        "Fest eingebaute geschlossene Spielanlage",
+        "Eingeteilte Ehrenamtliche während der Gottesdienste",
+        "Deckenhöhe, Ausgänge und örtliche Prüfung"
+      ],
+      [
+        "Mehrzwecksaal",
+        "Mobiles Soft-Play-Set",
+        "Ehrenamtliche; Auf- und Abbau bei jeder Nutzung",
+        "Lagerung, Handhabung und Umstellung des Raums"
+      ],
+      [
+        "Foyerecke",
+        "Niedriges, bodennahes Spiel und Paneele",
+        "Begleitpersonen in der Nähe",
+        "Freie Laufwege und eine sichtbare Begrenzung"
+      ],
+      [
+        "Raum für Kinderbetreuung unter der Woche",
+        "Raumspezifische Geräte",
+        "Personal des Angebots nach dessen eigenen Regeln",
+        "Zulassungsanforderungen für das Angebot"
+      ]
+    ],
+    "tableTitle": "Wo eine Kirchengemeinde Indoor-Spielgeräte aufstellt",
+    "tableNote": "Nur Planungshinweise. Es wird kein Betreuungsschlüssel für Ehrenamtliche, keine Kapazität und keine Umrüstzeit genannt; Personaleinsatz, Genehmigungen und Produkteignung hängen vom Gebäude, vom Angebot und von den örtlichen Anforderungen ab.",
+    "faq": [
+      {
+        "title": "Kann eine Kirche einen Indoor-Spielplatz haben?",
+        "desc": "Ja, sofern Raum, Ausgänge und Deckenhöhe zu den Geräten passen und die Anforderungen der örtlichen Behörde erfüllt sind. Viele Gemeinden beginnen mit einem eigenen Kinderraum oder einem mobilen Set in einem Mehrzwecksaal."
+      },
+      {
+        "title": "Sind feste oder mobile Geräte für einen Gemeindesaal besser?",
+        "desc": "Feste Geräte bieten mehr Spielwert in einem Raum, der nur von Kindern genutzt wird. Mobile Sets passen zu einem Saal, in dem auch Mahlzeiten und Sitzungen stattfinden – vorausgesetzt, es gibt Lagerplatz und Personen für den Aufbau."
+      },
+      {
+        "title": "Wer beaufsichtigt einen Spielbereich in der Kirche?",
+        "desc": "Die Gemeinde entscheidet das und hält es schriftlich fest: Ehrenamtliche während der Gottesdienste, Begleitpersonen in einer offenen Foyerecke oder das Personal des Angebots bei einer Kinderbetreuung unter der Woche. Das Gerätelayout unterstützt die Aufsicht, ersetzt sie aber nicht."
+      },
+      {
+        "title": "Braucht ein Spielbereich in der Kirche eine Genehmigung?",
+        "desc": "Das hängt vom Land, vom Gebäude und von den Geräten ab. Eine dauerhaft eingebaute Anlage kann eine Bau- oder Brandschutzprüfung erfordern; fragen Sie vor der Bestellung bei der örtlichen Behörde nach."
+      },
+      {
+        "title": "Was braucht ein Anbieter, um einen Entwurf zu erstellen?",
+        "desc": "Eine vermaßte Raumzeichnung mit Deckenhöhe und Türen, das Alter der Kinder, die weiteren Nutzungen des Raums und die Angabe, ob die Geräte zwischen den Nutzungen verstaut werden müssen."
+      }
+    ],
+    "imageAlt": "Beispielhaftes 3D-Konzept für Indoor-Spielgeräte im Kinderraum einer Kirche",
+    "captions": [
+      "Referenz für ein Soft-Play-Format; kein realisiertes Kirchenprojekt.",
+      "Referenz für eine geschlossene Spielanlage; Deckenhöhe und Ausgänge sind vor Ort zu prüfen.",
+      "Konzeptvisualisierung zur Abstimmung der Zonierung für verschiedene Altersgruppen."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Soft-Play-Geräte"
+      },
+      {
+        "slug": "modular-reconfigurable-indoor-play-equipment",
+        "label": "Modulare Indoor-Spielelemente"
+      },
+      {
+        "slug": "daycare-indoor-playground-equipment",
+        "label": "Indoor-Spielgeräte für Kitas"
+      }
+    ],
+    "sources": [
+      {
+        "label": "International Building Code 2021, Kapitel 4 (Abschnitt 424)",
+        "publisher": "International Code Council",
+        "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+        "note": "Text eines Musterregelwerks für Kinderspielanlagen in Gebäuden. Er gilt nur dort und nur in der Form, in der er übernommen wurde; die örtliche Behörde entscheidet, was ein Kirchengebäude benötigt."
+      },
+      {
+        "label": "Handbuch zur Sicherheit öffentlicher Spielplätze",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+        "note": "Freiwilliger US-Leitfaden, der Spielplatznutzer nach Alter gliedert und Aufsicht sowie Alterstrennung erläutert. Er ist weder eine Bauvorschrift noch ein Produktzertifikat."
+      },
+      {
+        "label": "Leitfaden zu den ADA Standards, Kapitel 10: Spielbereiche",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "Erläuternder US-Leitfaden zu barrierefreien Wegen und Spielkomponenten. Wie das Recht zur Barrierefreiheit auf eine Religionsgemeinschaft anzuwenden ist, ist unterschiedlich geregelt; bitte vor Ort klären."
+      }
+    ],
+    "checklistTitle": "Spielbereich-Briefing für das Kirchengremium",
+    "checklist": [
+      "Raum, seine weiteren wöchentlichen Nutzungen und ob die Geräte verstaut werden müssen.",
+      "Alter der Kinder und die Aufsichtsaufgaben.",
+      "Finanzierungsetappen und was jede Etappe umfassen muss.",
+      "Pläne für eine Kinderbetreuung unter der Woche und Stand der örtlichen Genehmigung."
+    ],
+    "ui": {
+      "home": "Startseite",
+      "products": "Produkte",
+      "design": "3D-Planungsgespräch anfragen",
+      "whatsapp": "Per WhatsApp chatten",
+      "compare": "Optionen vergleichen",
+      "gallery": "Planungsreferenzen",
+      "relatedTitle": "Weitere Planungsleitfäden",
+      "faqTitle": "Fragen von Einkäufern",
+      "sourcesTitle": "Quellen & Geltungsbereich",
+      "sourcesIntro": "Die verlinkten Quellen erläutern jeweils selbst, für welche Geräte oder Rechtsräume sie gelten. Sie sind keine Produktzertifikate. Die nachstehenden Empfehlungen zu Beschaffung und Betrieb sind Planungshinweise; eine projektspezifische Prüfung ist einzuholen.",
+      "updated": "Aktualisiert am 2. Januar 2027",
+      "author": "NinescapeLand · Planung gewerblicher Spielanlagen",
+      "imageNote": "Die vorhandenen 3D-Konzeptvisualisierungen zeigen Geräteformate, keine realisierten Projekte, altersgeprüften Layouts oder zertifizierten Entwürfe.",
+      "inquiryIntro": "Senden Sie uns Ihre Grundrisse, das Land, die vorgesehenen Nutzer und den Umfang, den Sie angeboten haben möchten – als Grundlage für ein projektspezifisches Gespräch."
+    }
+  },
+  "ninja-warrior-course-for-kids-indoor-playground": {
+    "slug": "ninja-warrior-course-for-kids-indoor-playground",
+    "title": "Ninja-Warrior-Parcours für Kinder",
+    "metaTitle": "Ninja-Parcours für Kinder: Geräte & Anbieter",
+    "metaDescription": "Ninja-Parcours für Kinder planen: Hindernisgruppen, leichte und schwere Routen, Landeflächen, Wartebereiche und die beim Anbieter anzufordernden Unterlagen.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Hindernisgruppen · Schwierigkeitsstufen · Nachweise des Anbieters",
+    "intro": "Ein Ninja-Parcours für Kinder ist eine Abfolge von Hindernissen, die Kinder nacheinander bewältigen: balancieren, schwingen, klettern, hangeln und springen. Betreiber kaufen ihn als kostenpflichtige Attraktion, als Aktivität für Geburtstagsfeiern oder für ein Kursprogramm. Dieser Leitfaden benennt die Hindernisgruppen, zeigt, wie sich eine leichte und eine schwere Route anbieten lassen, und listet auf, was ein Anbieter von Ninja-Parcours vor dem Preisvergleich beantworten sollte.",
+    "answerQuestion": "Welche Geräte gehören zu einem Ninja-Parcours für Kinder?",
+    "answer": "Die meisten Parcours kombinieren Balancierhindernisse, Hangel- und Schwinghindernisse, Kletterwände oder Netze und ein Abschlusshindernis wie eine Warped Wall, angeordnet in Bahnen über einer schützenden Landefläche. Einzuplanen sind mindestens zwei Schwierigkeitsstufen, eine Möglichkeit, aus jedem Hindernis auszusteigen, und ein Wartepunkt außerhalb der Bahn. Fragen Sie den Anbieter nach dem vorgesehenen Alter und der vorgesehenen Körpergröße der Nutzer, der Spezifikation der Landefläche, den Zeichnungen des Gerüsts und der Inspektionsanleitung für jedes Hindernis.",
+    "frameworkTitle": "Den Parcours planen, bevor Anbieter verglichen werden",
+    "framework": [
+      {
+        "title": "Festlegen, für wen der Parcours gedacht ist",
+        "desc": "Freies Spiel, Geburtstagsfeiern und angeleitete Kurse nutzen einen Parcours unterschiedlich. Geben Sie die Altersspanne an und ob auch Erwachsene ihn nutzen werden, denn das verändert die Abstände der Hindernisse, die Lasten auf dem Gerüst und die Angabe des Anbieters zur bestimmungsgemäßen Nutzung."
+      },
+      {
+        "title": "Eine leichte und eine schwere Route anlegen",
+        "desc": "Kinder gleichen Alters unterscheiden sich stark in Griffkraft und Zutrauen. Zwei Bahnen oder eine leichtere Variante an jedem Hindernis halten Anfänger in Bewegung und geben stärkeren Kindern einen Grund wiederzukommen."
+      },
+      {
+        "title": "Jedem Hindernis eine Landefläche und einen Ausstieg geben",
+        "desc": "Fragen Sie, welcher Belag unter jedem Hindernis liegt und wie weit er reicht. Ein Kind, das loslässt oder aufgibt, braucht eine eindeutige Stelle zum Landen und einen Weg hinaus, ohne eine andere Bahn zu kreuzen."
+      },
+      {
+        "title": "Warteschlangen und Zuschauer außerhalb der Bahnen halten",
+        "desc": "Kennzeichnen Sie, wo Kinder warten, wo das nächste Kind startet und von wo aus Eltern zusehen. Jüngere Geschwister brauchen einen eigenen Bereich abseits der Schwinghindernisse."
+      },
+      {
+        "title": "Kombinierte Attraktionen getrennt einordnen",
+        "desc": "Ein Ninja-Parcours neben Trampolinen oder einer geschlossenen Soft-Play-Anlage bedeutet drei Gerätetypen. Fragen Sie, welche Norm oder welche Prüfnachweise der Anbieter für jeden Typ vorlegt, und lassen Sie nicht ein Dokument für alle gelten."
+      }
+    ],
+    "equipmentTitle": "Hindernisgruppen im Vergleich",
+    "equipment": [
+      {
+        "title": "Balancierhindernisse",
+        "desc": "Balken, Trittinseln und wackelige Brücken in Bodennähe. Ein gutes erstes Hindernis für Anfänger; der Belag darunter ist zu klären."
+      },
+      {
+        "title": "Hangel- und Schwinghindernisse",
+        "desc": "Ringe, Stangen, Seile und Netzquerungen. Fragen Sie nach den Griffgrößen, der vorgesehenen Körpergröße der Nutzer und danach, wie die Befestigungen inspiziert werden."
+      },
+      {
+        "title": "Kletterhindernisse",
+        "desc": "Schräge Wände, Netze und Leitern. Zu klären sind die Kletterhöhe, der Belag darunter und wie das Personal ein Kind erreicht, das nicht weiterkommt."
+      },
+      {
+        "title": "Abschlusshindernisse",
+        "desc": "Eine Warped Wall oder ein letzter Aufstieg mit Buzzer. Fragen Sie nach dem Anlaufbereich, der Absturzsicherung der oberen Plattform und dem Weg nach unten."
+      }
+    ],
+    "columns": [
+      "Nutzung",
+      "Parcours-Layout",
+      "Betrieblicher Schwerpunkt",
+      "Beim Anbieter erfragen"
+    ],
+    "rows": [
+      [
+        "Freies Spiel",
+        "Zwei Bahnen mit gemischtem Schwierigkeitsgrad",
+        "Zugangskontrolle und sichtbare Regeln",
+        "Vorgesehene Altersgruppen und Spezifikation der Landefläche"
+      ],
+      [
+        "Geburtstagsfeiern",
+        "Kurzer Parcours mit Abschlusshindernis",
+        "Gruppenwechsel und Wartepunkt",
+        "Layoutzeichnung mit Warte- und Ausgangswegen"
+      ],
+      [
+        "Angeleitete Kurse",
+        "Verstellbare oder austauschbare Hindernisse",
+        "Ablauf der Trainer und Lernfortschritt",
+        "Wie Hindernisse gewechselt und erneut geprüft werden"
+      ],
+      [
+        "Ninja mit Trampolinen",
+        "Getrennte Zonen und Eingänge",
+        "Eigene Regeln für jede Attraktion",
+        "Getrennte Nachweise für jeden Gerätetyp"
+      ]
+    ],
+    "tableTitle": "Nutzungen und Layouts von Ninja-Parcours für Kinder",
+    "tableNote": "Es wird keine allgemeingültige Hindernishöhe, Parcourslänge, Kapazität und kein Personalschlüssel genannt. Klären Sie für Ihr Projekt die bestimmungsgemäße Nutzung jedes Hindernisses, den Fallschutzbelag und die örtlichen Anforderungen.",
+    "faq": [
+      {
+        "title": "Für welches Alter ist ein Ninja-Parcours für Kinder gedacht?",
+        "desc": "Das hängt von den Hindernissen ab. Anbieter geben für jeden Parcours eine vorgesehene Alters- oder Größenspanne an; viele Betreiber richten getrennte Zeiten oder Bahnen für jüngere und ältere Kinder ein."
+      },
+      {
+        "title": "Wie viel Platz braucht ein Ninja-Parcours?",
+        "desc": "Eine einzelne Zahl gibt es nicht. Der Platzbedarf hängt von der Anzahl der Bahnen, den gewählten Hindernissen, der Landefläche um sie herum und der Deckenhöhe ab. Senden Sie eine vermaßte Zeichnung, damit der Anbieter den Parcours maßstäblich darstellen kann."
+      },
+      {
+        "title": "Fällt ein Ninja-Parcours unter die Normen für Trampolinparks?",
+        "desc": "Nicht automatisch. ASTM F2970 behandelt Trampolinanlagen. Fragen Sie den Anbieter, welche Norm oder welche Prüfnachweise für die Ninja-Hindernisse, das Gerüst und die Landefläche gelten."
+      },
+      {
+        "title": "Was sollte ich einen Anbieter von Ninja-Parcours fragen?",
+        "desc": "Fragen Sie nach dem vorgesehenen Nutzerkreis, den Zeichnungen für Gerüst und Befestigung, der Spezifikation der Landefläche, der Montageanleitung, der Inspektions- und Wartungsanleitung sowie der Liste der Verschleißteile."
+      },
+      {
+        "title": "Lassen sich Hindernisse später austauschen?",
+        "desc": "Manche Systeme arbeiten mit einem Gerüst und austauschbaren Hindernissen. Fragen Sie, welche Positionen welche Hindernisse aufnehmen und was nach einem Wechsel erneut zu prüfen ist."
+      }
+    ],
+    "imageAlt": "Beispielhaftes 3D-Konzept eines Ninja-Hindernisparcours für Kinder",
+    "captions": [
+      "Visualisierung einer Ninja-Parcours-Konfiguration; kein realisiertes Projekt.",
+      "Referenz für eine geschlossene Spielanlage in einer separaten Geschwisterzone.",
+      "Trampolin-Referenz für eine Attraktion, die getrennt geprüft wird."
+    ],
+    "parents": [
+      {
+        "slug": "products/ninja-course",
+        "label": "Ninja-Parcours-Geräte"
+      },
+      {
+        "slug": "safe-indoor-play-areas-for-6-year-olds",
+        "label": "Sichere Indoor-Spielbereiche für Sechsjährige"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Komplette Indoor-Spielplatz-Lösungen"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F2970: Trampolinanlagen",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f2970-22.html",
+        "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Standardpraxis für Trampolinanlagen. Sie ist aufgeführt, um ihren Anwendungsbereich zu zeigen; sie deckt für sich genommen nicht jedes Ninja-Hindernis ab."
+      },
+      {
+        "label": "ASTM F1918: geschlossene Soft-Play-Spielanlagen",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Norm für geschlossene Soft-Play-Spielanlagen. Ein Ninja-Parcours neben einer geschlossenen Anlage ist ein anderer Gerätetyp; fragen Sie, welche Nachweise für welchen Typ gelten."
+      },
+      {
+        "label": "ASTM F1292: Stoßdämpfung von Bodenbelägen",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1292-22.html",
+        "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Prüfspezifikation für Bodenbeläge im Nutzungsbereich von Spielplatzgeräten. Sie ist als Referenz aufgeführt, nach der ein Käufer fragen kann, nicht als Nachweis einer Produktprüfung."
+      }
+    ],
+    "checklistTitle": "Ninja-Parcours-Briefing vor dem Angebot",
+    "checklist": [
+      "Nutzung: freies Spiel, Geburtstagsfeiern, Kurse oder eine Mischung.",
+      "Altersspanne und ob Erwachsene den Parcours nutzen werden.",
+      "Vermaßte Zeichnung mit Deckenhöhe und Stützen.",
+      "Benachbarte Attraktionen und wo Wartende und Zuschauer stehen."
+    ],
+    "ui": {
+      "home": "Startseite",
+      "products": "Produkte",
+      "design": "3D-Planungsgespräch anfragen",
+      "whatsapp": "Per WhatsApp chatten",
+      "compare": "Optionen vergleichen",
+      "gallery": "Planungsreferenzen",
+      "relatedTitle": "Weitere Planungsleitfäden",
+      "faqTitle": "Fragen von Einkäufern",
+      "sourcesTitle": "Quellen & Geltungsbereich",
+      "sourcesIntro": "Die verlinkten Quellen erläutern jeweils selbst, für welche Geräte oder Rechtsräume sie gelten. Sie sind keine Produktzertifikate. Die nachstehenden Empfehlungen zu Beschaffung und Betrieb sind Planungshinweise; eine projektspezifische Prüfung ist einzuholen.",
+      "updated": "Aktualisiert am 2. Januar 2027",
+      "author": "NinescapeLand · Planung gewerblicher Spielanlagen",
+      "imageNote": "Die vorhandenen 3D-Konzeptvisualisierungen zeigen Geräteformate, keine realisierten Projekte, altersgeprüften Layouts oder zertifizierten Entwürfe.",
+      "inquiryIntro": "Senden Sie uns Ihre Grundrisse, das Land, die vorgesehenen Nutzer und den Umfang, den Sie angeboten haben möchten – als Grundlage für ein projektspezifisches Gespräch."
+    }
+  },
+  "turnkey-indoor-playground-installation-services": {
+    "slug": "turnkey-indoor-playground-installation-services",
+    "title": "Schlüsselfertige Montage von Indoor-Spielplätzen",
+    "metaTitle": "Schlüsselfertige Indoor-Spielplatz-Montage",
+    "metaDescription": "Was die schlüsselfertige Montage eines Indoor-Spielplatzes umfasst: Baustellenbereitschaft, Lieferung, Aufbau, Abnahme, Übergabe – und wer wofür zuständig ist.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Baustellenbereitschaft · Aufbau · Abnahme · Übergabe",
+    "intro": "Der Begriff schlüsselfertig wird unscharf verwendet. Für den einen Anbieter bedeutet er Geräte plus Montageanleitung, für den anderen ein Montageteam vor Ort bis zur Übergabe. Der Unterschied zeigt sich, nachdem die Container angekommen sind. Dieser Leitfaden beschreibt die Schritte einer Indoor-Spielplatz-Montage und einen Weg, vor Vertragsunterzeichnung schriftlich festzuhalten, wer welchen Schritt übernimmt.",
+    "answerQuestion": "Was umfasst die schlüsselfertige Montage eines Indoor-Spielplatzes?",
+    "answer": "Ein schlüsselfertiger Leistungsumfang umfasst in der Regel Planungszeichnungen, Fertigung, Verpackung, Lieferbedingungen, Aufbau vor Ort oder Montageleitung, Abnahme und eine Übergabedokumentation. Bauleistungen wie Bodenbelag, Stromversorgung, Brandschutzanlagen und Genehmigungen bleiben meist beim Käufer und bei örtlichen Gewerken. Da der Begriff nicht fest definiert ist, sollten Sie eine Zuständigkeitstabelle verlangen, die für jeden Schritt den Lieferanten, den Käufer oder ein örtliches Gewerk benennt.",
+    "frameworkTitle": "Fünf Schritte von der leeren Fläche bis zur Übergabe",
+    "framework": [
+      {
+        "title": "Den Standort vor der Fertigung bestätigen",
+        "desc": "Senden Sie vermaßte Zeichnungen mit Deckenhöhe, Stützen, Sprinklern, Lüftungskanälen und Türmaßen. Änderungen sind auf der Zeichnung günstig und nach der Fertigung teuer. Vereinbaren Sie, wer verantwortlich ist, wenn der Standort von der Zeichnung abweicht."
+      },
+      {
+        "title": "Das Gebäude vorbereiten",
+        "desc": "Boden, Strom, Beleuchtung, Lüftung und Brandschutzanlagen sind Bauleistungen. Fragen Sie den Lieferanten frühzeitig nach den Anforderungen an Boden und Befestigung, damit das örtliche Gewerk vor der Lieferung fertig wird."
+      },
+      {
+        "title": "Lieferbedingungen und Entladung vereinbaren",
+        "desc": "Die im Vertrag genannte Incoterms-Klausel legt fest, wer Fracht, Versicherung und Einfuhrabfertigung organisiert. Planen Sie Entladegerät, eine trockene Lagerfläche und den Weg in die Fläche ein."
+      },
+      {
+        "title": "Das Montagemodell wählen",
+        "desc": "Infrage kommen ein Montageteam des Lieferanten, ein Montageleiter des Lieferanten, der örtliche Arbeitskräfte anleitet, oder das Team des Käufers, das nach der Anleitung mit Fernunterstützung arbeitet. Jedes Modell bringt andere Kosten, einen anderen Visabedarf und eine andere Verantwortung für die Ausführungsqualität mit sich."
+      },
+      {
+        "title": "Abnehmen, schulen und übergeben",
+        "desc": "Gehen Sie die fertige Anlage anhand der Zeichnungen ab, halten Sie Mängel und deren Behebung fest und schulen Sie das Personal in den täglichen Kontrollen. Bewahren Sie Handbuch, Zeichnungen und Prüfberichte in einer Übergabedokumentation auf."
+      }
+    ],
+    "equipmentTitle": "Was in die Übergabedokumentation gehört",
+    "equipment": [
+      {
+        "title": "Montagezeichnungen",
+        "desc": "Layout-, Gerüst- und Befestigungszeichnungen, die dem tatsächlich Gebauten entsprechen, damit künftige Inspektionen und Reparaturen eine Bezugsgrundlage haben."
+      },
+      {
+        "title": "Montage- und Wartungshandbuch",
+        "desc": "Aufbauschritte, Inspektionsintervalle und Reinigungsanleitung für die gelieferten Geräte."
+      },
+      {
+        "title": "Unterlagen zu den Geräten",
+        "desc": "Die für Produkte und Materialien angebotenen Zertifikate oder Prüfberichte, jeweils mit ihrem angegebenen Geltungsbereich. Sie sind keine Baugenehmigung."
+      },
+      {
+        "title": "Ersatzteil- und Mängelliste",
+        "desc": "Eine Liste der mitgelieferten Ersatzteile, offene Mängel mit Termin für die Behebung und die Gewährleistungsbedingungen in Schriftform."
+      }
+    ],
+    "columns": [
+      "Schritt",
+      "Lieferant",
+      "Käufer",
+      "Örtliches Gewerk oder Behörde"
+    ],
+    "rows": [
+      [
+        "Planung und Zeichnungen",
+        "Layout- und Befestigungszeichnungen",
+        "Vermaßte Standortdaten und Freigabe der Zeichnungen",
+        "Bau- und Brandschutzprüfung, soweit erforderlich"
+      ],
+      [
+        "Vorbereitung des Standorts",
+        "Anforderungen an Boden und Befestigung",
+        "Zugang zum Standort und Terminplan",
+        "Bodenbelag, Strom, Beleuchtung, Brandschutzanlagen"
+      ],
+      [
+        "Lieferung",
+        "Verpackung und Versand gemäß vereinbarter Klausel",
+        "Einfuhrabfertigung, soweit die Klausel es verlangt",
+        "Entladegerät und Arbeitskräfte"
+      ],
+      [
+        "Aufbau und Übergabe",
+        "Montageteam, Montageleiter oder Fernunterstützung laut Angebot",
+        "Sicherheitsregeln am Standort und Personal für die Schulung",
+        "Abnahme oder Genehmigungsfreigabe, soweit erforderlich"
+      ]
+    ],
+    "tableTitle": "Wer macht was bei einer schlüsselfertigen Montage",
+    "tableNote": "Eine typische Aufteilung als Gesprächsgrundlage, kein Vertrag. Es wird keine Montagezeit, Teamgröße oder lichte Höhe genannt; sie hängen von den Geräten, vom Standort und vom für das Projekt angebotenen Montagemodell ab.",
+    "faq": [
+      {
+        "title": "Wie lange dauert die Montage eines Indoor-Spielplatzes?",
+        "desc": "Das hängt von Größe und Art der Geräte, vom Montageteam und davon ab, wie weit der Standort vorbereitet ist. Bitten Sie den Lieferanten um einen Terminplan für Ihr Layout und um die Annahmen zur Baustellenbereitschaft, auf denen er beruht."
+      },
+      {
+        "title": "Umfasst schlüsselfertig auch Bodenbelag, Elektrik und Genehmigungen?",
+        "desc": "In der Regel nicht. Das sind Bauleistungen und Genehmigungen, die vor Ort erledigt werden. Prüfen Sie die Zuständigkeitstabelle im Angebot, statt sich auf das Wort schlüsselfertig zu verlassen."
+      },
+      {
+        "title": "Kann ein örtliches Team die Geräte montieren?",
+        "desc": "Oft ja, mit dem Handbuch und einem Montageleiter des Lieferanten oder mit Fernunterstützung. Vereinbaren Sie schriftlich, wer für die Ausführungsqualität verantwortlich ist und wie bei der Abnahme festgestellte Mängel behoben werden."
+      },
+      {
+        "title": "Wer prüft die Geräte vor der Eröffnung?",
+        "desc": "Lieferant und Käufer sollten bei der Übergabe anhand der Zeichnungen prüfen. In manchen Rechtsräumen ist zusätzlich eine Prüfung durch eine Behörde oder eine unabhängige Stelle vorgeschrieben; fragen Sie vor Ort nach."
+      },
+      {
+        "title": "Was braucht der Lieferant, um die Montage anzubieten?",
+        "desc": "Vermaßte Zeichnungen, Fotos des Standorts, Land und Stadt, den geplanten Eröffnungstermin, Zugang und Arbeitszeiten sowie die Angabe, ob örtliche Arbeitskräfte verfügbar sind."
+      }
+    ],
+    "imageAlt": "Beispielhafte 3D-Indoor-Spielanlage zur Abstimmung des Montageumfangs",
+    "captions": [
+      "Referenz für eine geschlossene Spielanlage; der Montageumfang wird projektbezogen angeboten.",
+      "Soft-Play-Referenz; die Bodenvorbereitung ist eine Bauleistung, die vor dem Aufbau abgeschlossen wird.",
+      "Konzeptvisualisierung, keine Dokumentation einer abgeschlossenen Montage."
+    ],
+    "parents": [
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Komplette Indoor-Spielplatz-Lösungen"
+      },
+      {
+        "slug": "products/indoor-playground",
+        "label": "Indoor-Spielplatzgeräte"
+      },
+      {
+        "slug": "soft-play-equipment-supplier-cost-breakdown",
+        "label": "Kostenaufschlüsselung für Soft-Play-Angebote"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incoterms 2020",
+        "publisher": "International Chamber of Commerce",
+        "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+        "note": "Die ICC-Regeln, die Lieferaufgaben, Kosten und Risiko zwischen Verkäufer und Käufer aufteilen. Maßgeblich ist die im Vertrag genannte Klausel; diese Seite empfiehlt keine bestimmte."
+      },
+      {
+        "label": "International Building Code 2021, Kapitel 4 (Abschnitt 424)",
+        "publisher": "International Code Council",
+        "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+        "note": "Text eines Musterregelwerks für Kinderspielanlagen in Gebäuden. Er gilt nur dort und nur in der Form, in der er übernommen wurde; die örtliche Behörde entscheidet, welche Genehmigungen ein Projekt benötigt."
+      },
+      {
+        "label": "ASTM F1918: geschlossene Soft-Play-Spielanlagen",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Norm für geschlossene Soft-Play-Spielanlagen, die auch Themen zu Montage, Inspektion und Wartung umfasst. Sie ist als Referenz aufgeführt, nicht als Nachweis einer Produktprüfung."
+      }
+    ],
+    "checklistTitle": "Montage-Briefing vor Vertragsabschluss",
+    "checklist": [
+      "Vermaßte Zeichnungen, Fotos des Standorts und Zugangsweg.",
+      "Lieferklausel und wer die Einfuhr abfertigt.",
+      "Montagemodell: Montageteam, Montageleiter oder örtliches Team.",
+      "Wer abnimmt, was die Übergabedokumentation enthält und wie Mängel behoben werden."
+    ],
+    "ui": {
+      "home": "Startseite",
+      "products": "Produkte",
+      "design": "3D-Planungsgespräch anfragen",
+      "whatsapp": "Per WhatsApp chatten",
+      "compare": "Optionen vergleichen",
+      "gallery": "Planungsreferenzen",
+      "relatedTitle": "Weitere Planungsleitfäden",
+      "faqTitle": "Fragen von Einkäufern",
+      "sourcesTitle": "Quellen & Geltungsbereich",
+      "sourcesIntro": "Die verlinkten Quellen erläutern jeweils selbst, für welche Geräte oder Rechtsräume sie gelten. Sie sind keine Produktzertifikate. Die nachstehenden Empfehlungen zu Beschaffung und Betrieb sind Planungshinweise; eine projektspezifische Prüfung ist einzuholen.",
+      "updated": "Aktualisiert am 2. Januar 2027",
+      "author": "NinescapeLand · Planung gewerblicher Spielanlagen",
+      "imageNote": "Die vorhandenen 3D-Konzeptvisualisierungen zeigen Geräteformate, keine realisierten Projekte, altersgeprüften Layouts oder zertifizierten Entwürfe.",
+      "inquiryIntro": "Senden Sie uns Ihre Grundrisse, das Land, die vorgesehenen Nutzer und den Umfang, den Sie angeboten haben möchten – als Grundlage für ein projektspezifisches Gespräch."
+    }
+  },
+  "soft-play-equipment-supplier-cost-breakdown": {
+    "slug": "soft-play-equipment-supplier-cost-breakdown",
+    "title": "Kostenaufschlüsselung für Soft-Play-Angebote",
+    "metaTitle": "Indoor-Spielplatz Kosten: Angebotspositionen",
+    "metaDescription": "Ein Angebot für Indoor-Spielplatz oder Soft-Play-Geräte Zeile für Zeile lesen: Gerüst, Softteile, Fracht, Montage und die Kosten, die ein Angebot auslässt.",
+    "publishedDate": "2026-09-23",
+    "kicker": "Angebotspositionen · Gleiches mit Gleichem vergleichen · Kosten außerhalb des Angebots",
+    "intro": "Zwei Angebote für denselben Raum können weit auseinanderliegen und beide redlich sein, weil sie nicht dasselbe abdecken. Das eine enthält Fracht und Montage, das andere endet am Werkstor. Dieser Leitfaden führt die Positionen auf, die ein Angebot für einen Indoor-Spielplatz oder für Soft-Play-Geräte ausweisen sollte, was die jeweilige Position verändert und welche Kosten außerhalb jedes Lieferantenangebots liegen.",
+    "answerQuestion": "Was ist in den Kosten für Indoor-Spielplatzgeräte enthalten?",
+    "answer": "Ein Geräteangebot umfasst in der Regel die Spielanlage, Softteile wie Polsterung und Netze, Rutschen und Attraktionen, Bodenbelag, Verpackung sowie Fracht und Montage, soweit angegeben. Nicht enthalten sind Miete, Bauleistungen, Genehmigungen, Einfuhrzölle und Steuern, Personal oder Versicherung. Um Lieferanten zu vergleichen, verlangen Sie von jedem denselben Leistungsumfang, einen nach Positionen aufgeschlüsselten Preis und die Spezifikation hinter jeder Zeile. Diese Seite nennt keine Preise, weil die Kosten von Layout, Spezifikation und Lieferbedingungen abhängen.",
+    "frameworkTitle": "Zwei Angebote vergleichbar machen",
+    "framework": [
+      {
+        "title": "Jedem Lieferanten dasselbe Briefing senden",
+        "desc": "Verwenden Sie eine vermaßte Zeichnung, dieselben Altersgruppen und dieselbe Liste der Zonen. Angebote, die auf unterschiedlichen Annahmen beruhen, lassen sich nicht vergleichen."
+      },
+      {
+        "title": "Einen aufgeschlüsselten Preis verlangen",
+        "desc": "Fordern Sie für jede Position Menge, Spezifikation und Preis an statt einer einzigen Gesamtsumme. Ein Pauschalpreis verdeckt, was fehlt."
+      },
+      {
+        "title": "Die Spezifikation vergleichen, nicht das Bild",
+        "desc": "Fragen Sie nach Rohrmaß und Beschichtung des Gerüsts, Schaumstofftyp und Bezugsmaterial, Netztyp und den für die Materialien angebotenen Prüfberichten. Zwei Anlagen, die im Rendering gleich aussehen, können unterschiedlich gebaut sein."
+      },
+      {
+        "title": "Die Lieferklausel prüfen",
+        "desc": "Die Incoterms-Klausel entscheidet, ob Fracht, Versicherung, Einfuhrabfertigung und Zölle im Preis enthalten sind. Ein niedrigerer Preis unter einer anderen Klausel bedeutet nicht niedrigere Kosten."
+      },
+      {
+        "title": "Ergänzen, was das Angebot auslässt",
+        "desc": "Führen Sie Bauleistungen, Genehmigungen, Einfuhrabgaben, örtliche Arbeitskräfte, Ersatzteile und Erstausstattung in Ihrem eigenen Budget auf, damit die Summe des Lieferanten nicht mit den Projektkosten verwechselt wird."
+      }
+    ],
+    "equipmentTitle": "Positionen, die ein vollständiges Angebot ausweisen sollte",
+    "equipment": [
+      {
+        "title": "Gerüst und Plattformen",
+        "desc": "Rahmen, Ebenen und Befestigungen. Bestimmt durch Grundfläche, Anzahl der Ebenen sowie Rohr- und Beschichtungsspezifikation."
+      },
+      {
+        "title": "Softteile und Netze",
+        "desc": "Polsterung, Bezüge, Matten und Sicherheitsnetze. Bestimmt durch Schaumstoff und Bezugsmaterial und dadurch, wie viel vom Gerüst ummantelt ist."
+      },
+      {
+        "title": "Rutschen und Attraktionen",
+        "desc": "Rutschen, Bällebäder, interaktive Elemente, Trampoline oder Ninja-Hindernisse, jeweils als eigene Position bepreist."
+      },
+      {
+        "title": "Bodenbelag, Fracht und Montage",
+        "desc": "Bodenmatten, Verpackung, Versand gemäß der angegebenen Klausel und das Montagemodell. Oft der größte Unterschied zwischen zwei Angeboten."
+      }
+    ],
+    "columns": [
+      "Angebotsposition",
+      "Was den Preis verändert",
+      "Anzufordern",
+      "Fehlt häufig"
+    ],
+    "rows": [
+      [
+        "Gerüst",
+        "Fläche, Ebenen, Rohrmaß und Beschichtung",
+        "Gerüstzeichnung und Materialspezifikation",
+        "Befestigungen und Anker"
+      ],
+      [
+        "Softteile",
+        "Schaumstofftyp, Bezugsmaterial, ummantelte Fläche",
+        "Materialbeschreibung und angebotene Prüfberichte",
+        "Ersatzbezüge und Netze"
+      ],
+      [
+        "Attraktionen",
+        "Art, Menge und individuelle Anpassung",
+        "Eine eigene Position für jede Attraktion",
+        "Themenpaneele und Beschilderung"
+      ],
+      [
+        "Fracht und Montage",
+        "Lieferklausel, Volumen, Montagemodell",
+        "Benannte Incoterms-Klausel und Umfang der Arbeitsleistung",
+        "Einfuhrzölle, Entladung, örtliche Arbeitskräfte"
+      ]
+    ],
+    "tableTitle": "Angebotspositionen für Indoor-Spielplätze und ihre Kostentreiber",
+    "tableNote": "Es werden keine Preise, kein Preis pro Quadratmeter und keine Amortisationswerte genannt. Zölle, Steuern und örtliche Kosten hängen vom Land und vom Projekt ab; fragen Sie einen Zollagenten oder einen Berater vor Ort.",
+    "faq": [
+      {
+        "title": "Was kosten Indoor-Spielplatzgeräte?",
+        "desc": "Das hängt von Grundfläche, Anzahl der Ebenen, den gewählten Attraktionen, der Materialspezifikation und den Lieferbedingungen ab. Senden Sie eine vermaßte Zeichnung und die Altersgruppen für ein aufgeschlüsseltes Angebot, statt sich auf einen allgemeinen Wert zu verlassen."
+      },
+      {
+        "title": "Warum unterscheiden sich zwei Angebote für denselben Raum so stark?",
+        "desc": "Meist liegt es an Leistungsumfang und Spezifikation: Das eine enthält Bodenbelag, Fracht oder Montage und das andere nicht, oder Gerüst, Schaumstoff und Bezugsmaterial unterscheiden sich. Vergleichen Sie Zeile für Zeile."
+      },
+      {
+        "title": "Ist die Fracht im Gerätepreis enthalten?",
+        "desc": "Nur wenn das Angebot es ausweist. Prüfen Sie die im Angebot genannte Incoterms-Klausel; sie legt fest, wer Fracht, Versicherung und Einfuhrabfertigung bezahlt."
+      },
+      {
+        "title": "Welche Kosten stehen nicht im Angebot eines Lieferanten?",
+        "desc": "Miete, Bauleistungen, Genehmigungen, Einfuhrzölle und Steuern, örtliche Arbeitskräfte, Personal, Versicherung und Erstausstattung. Planen Sie diese gesondert im Budget ein."
+      },
+      {
+        "title": "Was braucht ein Lieferant für ein genaues Angebot?",
+        "desc": "Eine vermaßte Zeichnung mit Deckenhöhe und Stützen, die Altersgruppen, die gewünschten Zonen, Bestimmungsland und -hafen sowie das bevorzugte Montagemodell."
+      }
+    ],
+    "imageAlt": "Beispielhafte 3D-Soft-Play-Anlage zur Erläuterung von Angebotspositionen",
+    "captions": [
+      "Referenz für ein Soft-Play-Format; der Preis hängt von der angebotenen Spezifikation ab.",
+      "Referenz für eine geschlossene Spielanlage; Ebenen und Attraktionen sind eigene Angebotspositionen.",
+      "Konzeptvisualisierung, kein bepreistes Projekt."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Soft-Play-Geräte"
+      },
+      {
+        "slug": "soft-play-foam-and-material-specifications",
+        "label": "Soft-Play-Schaum- und Materialangaben"
+      },
+      {
+        "slug": "turnkey-indoor-playground-installation-services",
+        "label": "Schlüsselfertige Montage von Indoor-Spielplätzen"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incoterms 2020",
+        "publisher": "International Chamber of Commerce",
+        "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+        "note": "Die ICC-Regeln, die Lieferaufgaben, Kosten und Risiko zwischen Verkäufer und Käufer aufteilen. Die im Angebot genannte Klausel entscheidet, was der Preis umfasst."
+      },
+      {
+        "label": "Incoterms im Überblick",
+        "publisher": "U.S. International Trade Administration",
+        "url": "https://www.trade.gov/know-your-incoterms",
+        "note": "Ein Überblick der US-Regierung über die Incoterms-Regeln für Exporteure und Importeure. Allgemeine Hinweise, keine Beratung zu einer bestimmten Sendung."
+      },
+      {
+        "label": "ASTM F1918: geschlossene Soft-Play-Spielanlagen",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Öffentlich einsehbare Seite zum Anwendungsbereich einer US-Norm für geschlossene Soft-Play-Spielanlagen. Sie ist aufgeführt, um eine Norm zu zeigen, die ein Käufer in einer Spezifikation nennen kann; sie ist kein Nachweis einer Produktprüfung."
+      }
+    ],
+    "checklistTitle": "Briefing für den Angebotsvergleich",
+    "checklist": [
+      "Eine vermaßte Zeichnung und eine Zonenliste, die an jeden Lieferanten gehen.",
+      "Aufgeschlüsselter Preis mit der Spezifikation zu jeder Position.",
+      "Lieferklausel, Bestimmungsort und Montagemodell.",
+      "Ihre eigene Liste der Kosten außerhalb des Lieferantenangebots."
+    ],
+    "ui": {
+      "home": "Startseite",
+      "products": "Produkte",
+      "design": "3D-Planungsgespräch anfragen",
+      "whatsapp": "Per WhatsApp chatten",
+      "compare": "Optionen vergleichen",
+      "gallery": "Planungsreferenzen",
+      "relatedTitle": "Weitere Planungsleitfäden",
+      "faqTitle": "Fragen von Einkäufern",
+      "sourcesTitle": "Quellen & Geltungsbereich",
+      "sourcesIntro": "Die verlinkten Quellen erläutern jeweils selbst, für welche Geräte oder Rechtsräume sie gelten. Sie sind keine Produktzertifikate. Die nachstehenden Empfehlungen zu Beschaffung und Betrieb sind Planungshinweise; eine projektspezifische Prüfung ist einzuholen.",
+      "updated": "Aktualisiert am 2. Januar 2027",
+      "author": "NinescapeLand · Planung gewerblicher Spielanlagen",
+      "imageNote": "Die vorhandenen 3D-Konzeptvisualisierungen zeigen Geräteformate, keine realisierten Projekte, altersgeprüften Layouts oder zertifizierten Entwürfe.",
+      "inquiryIntro": "Senden Sie uns Ihre Grundrisse, das Land, die vorgesehenen Nutzer und den Umfang, den Sie angeboten haben möchten – als Grundlage für ein projektspezifisches Gespräch."
+    }
+  }
+}

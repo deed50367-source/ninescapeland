@@ -106,8 +106,8 @@ export const CONTENT_DATES: Record<string, string> = {
 
   // Weekly aggregation pages (batch 6)
   "/after-school-program-indoor-play-equipment": "2026-09-10",
-  "/daycare-indoor-playground-equipment": "2026-11-18",
-  "/church-indoor-playground-equipment": "2026-11-18",
+  "/daycare-indoor-playground-equipment": "2027-01-02",
+  "/church-indoor-playground-equipment": "2027-01-02",
   "/sensory-inclusive-play-equipment": "2026-11-18",
   "/screen-free-play-alternatives-for-kids": "2026-09-10",
   "/indoor-playground-total-cost-of-ownership": "2026-09-10",
@@ -126,9 +126,9 @@ export const CONTENT_DATES: Record<string, string> = {
   "/commercial-indoor-playground-profit-margin": "2026-09-23",
   "/kids-education-combo-play-center-layout-ideas": "2026-09-23",
   "/gross-motor-play-equipment-for-preschoolers": "2026-10-02",
-  "/turnkey-indoor-playground-installation-services": "2026-10-08",
+  "/turnkey-indoor-playground-installation-services": "2027-01-02",
   "/indoor-playground-maintenance-and-cleaning-guide": "2026-12-15",
-  "/ninja-warrior-course-for-kids-indoor-playground": "2026-11-11",
+  "/ninja-warrior-course-for-kids-indoor-playground": "2027-01-02",
   "/indoor-trampoline-park-layout-design": "2026-10-08",
   "/indoor-playground-cafe-business-model": "2026-12-09",
   "/restaurant-indoor-playground-layout-design": "2026-12-09",
@@ -145,7 +145,7 @@ export const CONTENT_DATES: Record<string, string> = {
   "/sensory-playground-equipment-by-sensory-system": "2026-10-02",
   "/active-play-curriculum-for-indoor-play-centers": "2026-10-02",
   "/trampoline-park-and-ninja-course-builder": "2026-09-23",
-  "/soft-play-equipment-supplier-cost-breakdown": "2026-09-23",
+  "/soft-play-equipment-supplier-cost-breakdown": "2027-01-02",
   "/custom-playground-manufacturer-certification-checklist": "2026-09-23",
   "/astm-certified-indoor-playground-structures": "2026-09-23",
 

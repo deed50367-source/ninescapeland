@@ -1,0 +1,862 @@
+{
+  "daycare-indoor-playground-equipment": {
+    "slug": "daycare-indoor-playground-equipment",
+    "title": "Equipamentos de playground indoor para creches",
+    "metaTitle": "Equipamentos de playground para creches",
+    "metaDescription": "Escolha equipamentos de playground para creche sala por sala: berçário, crianças pequenas, pré-escola, sala multiúso, limpeza e documentos a solicitar.",
+    "publishedDate": "2026-09-10",
+    "kicker": "Salas da creche · Formatos de equipamento · Dados de licenciamento",
+    "intro": "Uma creche compra equipamentos de recreação para salas, não para um salão. Cada sala tem a sua faixa etária, a sua rotina e uma regra de licenciamento que cabe à instituição, e não ao fornecedor, cumprir. Este guia organiza os equipamentos indoor por tipo de sala, para que a direção consiga passar o briefing ao fornecedor em uma página e comparar as propostas recebidas.",
+    "answerQuestion": "De quais equipamentos de playground indoor uma creche precisa?",
+    "answer": "Planeje por sala. O berçário usa formas de espuma no nível do piso; a sala de crianças pequenas acrescenta um escalador baixo e um escorregador curto; a sala de pré-escola pode receber uma estrutura fechada compacta, quando o ambiente permite. Uma sala de atividades compartilhada funciona melhor com peças móveis que possam ser guardadas. Para cada item, peça ao fornecedor a idade prevista dos usuários, o piso de proteção necessário e as instruções de limpeza, e consulte a regra de licenciamento local antes de fazer o pedido.",
+    "frameworkTitle": "Passe o briefing ao fornecedor sala por sala",
+    "framework": [
+      {
+        "title": "Liste as salas, as idades e as rotinas",
+        "desc": "Escreva uma linha por sala: dimensões medidas, portas e janelas, faixa etária e o que mais acontece ali, como refeições, soneca ou roda de atividades. Um equipamento que atrapalha a disposição da soneca ou o caminho até o trocador não continuará em uso."
+      },
+      {
+        "title": "Separe a regra de licenciamento da orientação do fornecedor",
+        "desc": "Espaço por criança, tamanho das turmas e quadro de pessoal são definidos pelo órgão licenciador. Informe ao fornecedor a regra que se aplica a você; não aceite como base de projeto um número de outro estado ou de outro país."
+      },
+      {
+        "title": "Peça a idade prevista de cada item",
+        "desc": "Uma estrutura dimensionada para a pré-escola não serve para a sala de crianças pequenas só porque parece pequena. Peça que a idade prevista dos usuários conste no desenho e na etiqueta do produto, e mantenha as faixas etárias em zonas ou horários separados."
+      },
+      {
+        "title": "Planeje a limpeza e o armazenamento antes do layout",
+        "desc": "Marque para onde vão os itens sujos, onde ficam os itens limpos e como a equipe alcança todas as superfícies. Informe ao fornecedor quais produtos de limpeza você usa, para que a compatibilidade dos materiais seja confirmada por escrito."
+      },
+      {
+        "title": "Defina quem instala e quem aprova",
+        "desc": "Registre quem verifica o piso e as paredes, quem instala, quem inspeciona antes do primeiro uso e quem guarda o manual. O pedido de equipamentos não transfere as obrigações de licenciamento nem de supervisão da creche."
+      }
+    ],
+    "equipmentTitle": "Formatos de equipamento por sala da creche",
+    "equipment": [
+      {
+        "title": "Berçário: formas de espuma no nível do piso",
+        "desc": "Rampas, degraus, túneis e colchonetes baixos, usados com um adulto ao lado da criança. Confirme a idade prevista, o material do revestimento e como cada peça é higienizada."
+      },
+      {
+        "title": "Sala de crianças pequenas: primeiro escalador e escorregador curto",
+        "desc": "Uma unidade baixa de escalada, com subida fácil e um escorregador curto. Peça a idade prevista, o piso exigido e a área livre ao redor."
+      },
+      {
+        "title": "Sala de pré-escola: estrutura fechada compacta",
+        "desc": "Uma pequena estrutura fechada com percursos para engatinhar e um escorregador, onde o pé-direito, as saídas e o acesso da equipe permitirem. Pergunte como um adulto alcança uma criança lá dentro."
+      },
+      {
+        "title": "Sala de atividades compartilhada: conjuntos móveis",
+        "desc": "Blocos, peças de equilíbrio e colchonetes guardados em um carrinho, para que a sala seja liberada para outras turmas. Verifique a estabilidade das peças no piso e o espaço de armazenamento necessário."
+      }
+    ],
+    "columns": [
+      "Sala",
+      "Formato típico",
+      "Pergunte ao fornecedor",
+      "Verifique localmente"
+    ],
+    "rows": [
+      [
+        "Berçário",
+        "Formas de espuma e colchonetes no nível do piso",
+        "Idade prevista, material do revestimento, método de limpeza",
+        "Regra de licenciamento para espaços de bebês"
+      ],
+      [
+        "Sala de crianças pequenas",
+        "Escalador baixo com escorregador curto",
+        "Idade prevista, piso e área livre",
+        "Tamanho da turma e área útil de piso"
+      ],
+      [
+        "Sala de pré-escola",
+        "Estrutura fechada compacta",
+        "Acesso de adultos, saídas e método de fixação",
+        "Análise da edificação e de segurança contra incêndio, quando exigida"
+      ],
+      [
+        "Sala de atividades compartilhada",
+        "Conjuntos móveis com armazenamento",
+        "Estabilidade no piso e volume de armazenamento",
+        "Rotas de emergência em cada configuração da sala"
+      ]
+    ],
+    "tableTitle": "Salas da creche e formatos de equipamento correspondentes",
+    "tableNote": "As faixas etárias são rótulos de planejamento. Não se indica nenhuma proporção universal de profissionais por criança, área de piso por criança ou altura de plataforma; use a declaração de idade prevista de cada item e a regra de licenciamento aplicável à sua creche.",
+    "faq": [
+      {
+        "title": "Qual é o melhor equipamento de playground para uma creche?",
+        "desc": "O equipamento compatível com a faixa etária e a rotina de cada sala: formas de espuma no nível do piso para bebês, um escalador baixo para crianças pequenas e uma estrutura compacta ou um conjunto móvel para a pré-escola. A melhor escolha é aquela que a sua equipe consegue supervisionar e limpar todos os dias."
+      },
+      {
+        "title": "Equipamento certificado significa que a creche é aprovada no licenciamento?",
+        "desc": "Não. Um certificado de produto ou relatório de ensaio cobre o produto dentro do escopo declarado. O licenciamento diz respeito à instituição e à forma como ela funciona, e quem decide é a autoridade da sua região."
+      },
+      {
+        "title": "Uma mesma estrutura pode atender crianças pequenas e da pré-escola?",
+        "desc": "Somente se o fabricante declarar que ela se destina às duas faixas etárias. Caso contrário, dê a cada grupo o seu próprio equipamento ou use a sala em horários diferentes."
+      },
+      {
+        "title": "Quanto espaço os equipamentos de recreação de uma creche exigem?",
+        "desc": "Depende do item, da área livre e do piso que ele exige e da regra local de área útil de piso. Envie plantas das salas com medidas, para que o fornecedor mostre em escala o equipamento e o espaço ao redor."
+      },
+      {
+        "title": "O que a creche deve enviar para receber um orçamento?",
+        "desc": "Plantas das salas com dimensões e pé-direito, posição de portas e janelas, a faixa etária de cada sala, a jurisdição de licenciamento e os produtos de limpeza utilizados."
+      }
+    ],
+    "imageAlt": "Conceito 3D ilustrativo de equipamentos de soft play para uma sala de creche",
+    "captions": [
+      "Referência de formato de soft play; não é um projeto de creche concluído nem um layout licenciado.",
+      "Referência de estrutura fechada; a adequação depende da idade prevista e do pé-direito da sala.",
+      "Visualização conceitual usada para discutir o zoneamento da sala, não uma planta aprovada."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Equipamentos de soft play"
+      },
+      {
+        "slug": "preschool-playground-equipment-and-soft-play-design",
+        "label": "Equipamentos de playground para a pré-escola e projeto de áreas de espumados"
+      },
+      {
+        "slug": "hygienic-indoor-playground-for-infants",
+        "label": "Higiene de Áreas de Recreação para Bebês"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Public Playground Safety Handbook (manual de segurança para playgrounds públicos)",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+        "note": "Orientação voluntária dos EUA para equipamentos de playgrounds públicos, inclusive em instituições de cuidado infantil. Agrupa os usuários por idade e explica a separação por faixa etária; não é uma regra de licenciamento nem um certificado de produto."
+      },
+      {
+        "label": "Child Care Licensing and Regulations (licenciamento e regulamentação de cuidado infantil)",
+        "publisher": "ChildCare.gov, U.S. Department of Health and Human Services",
+        "url": "https://childcare.gov/consumer-education/child-care-licensing-and-regulations",
+        "note": "Explica que os estados e territórios dos EUA definem os próprios requisitos de licenciamento de cuidado infantil. Outros países aplicam as próprias regras; confirme com a autoridade local."
+      },
+      {
+        "label": "ASTM F1918: equipamentos de soft play em estrutura fechada",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Página pública de escopo de uma norma dos EUA para equipamentos de soft play em estrutura fechada. Citada para mostrar sobre qual norma o comprador pode perguntar; não comprova que um produto específico foi ensaiado."
+      }
+    ],
+    "checklistTitle": "Briefing de equipamentos da creche antes do orçamento",
+    "checklist": [
+      "Planta com medidas, pé-direito e faixa etária de cada sala.",
+      "Jurisdição de licenciamento e a regra de espaço e de tamanho das turmas.",
+      "Produtos de limpeza em uso e local onde os equipamentos são guardados.",
+      "Quem instala, quem inspeciona antes do primeiro uso e quem guarda o manual."
+    ],
+    "ui": {
+      "home": "Início",
+      "products": "Produtos",
+      "design": "Solicitar conversa sobre projeto 3D",
+      "whatsapp": "Conversar pelo WhatsApp",
+      "compare": "Comparar opções",
+      "gallery": "Referências de projeto",
+      "relatedTitle": "Guias de planejamento relacionados",
+      "faqTitle": "Dúvidas de compradores",
+      "sourcesTitle": "Fontes e escopo",
+      "sourcesIntro": "As fontes indicadas explicam o próprio escopo, seja quanto aos equipamentos, seja quanto à jurisdição. Não são certificados de produto. As recomendações de compra e de operação abaixo são orientações de planejamento; solicite uma análise específica para o seu projeto.",
+      "updated": "Atualizado em 2 de janeiro de 2027",
+      "author": "NinescapeLand · Planejamento de espaços comerciais de recreação",
+      "imageNote": "As imagens 3D conceituais existentes ilustram formatos de equipamento, e não projetos concluídos, layouts aprovados por faixa etária ou projetos certificados.",
+      "inquiryIntro": "Envie as plantas do local, o país, os usuários previstos e o escopo que deseja ver orçado para uma conversa específica sobre o seu projeto."
+    }
+  },
+  "church-indoor-playground-equipment": {
+    "slug": "church-indoor-playground-equipment",
+    "title": "Equipamentos de playground indoor para igrejas",
+    "metaTitle": "Equipamentos de playground para igrejas",
+    "metaDescription": "Planeje um playground indoor para igreja: sala exclusiva, salão compartilhado ou canto do hall, equipamento fixo ou móvel, voluntários e briefing da comissão.",
+    "publishedDate": "2026-09-10",
+    "kicker": "Edifícios de igreja · Salões compartilhados · Briefing para a comissão",
+    "intro": "Um espaço de recreação em igreja costuma ser aprovado por uma comissão, pago com um fundo de obras e conduzido por voluntários. Pode ficar em uma sala que recebe refeições ou reuniões durante a semana. Este guia compara os três locais em que uma igreja normalmente instala equipamentos de recreação indoor e as questões que a comissão deve resolver antes de pedir um projeto.",
+    "answerQuestion": "O que uma igreja deve considerar antes de comprar equipamentos de playground indoor?",
+    "answer": "Decida primeiro onde ele ficará: em uma sala exclusiva para crianças, em um salão compartilhado ou em um canto do hall de entrada. Uma sala exclusiva pode receber uma estrutura fechada fixa; um salão compartilhado precisa de peças móveis com armazenamento; um canto do hall combina com brincadeiras baixas, no nível do piso, com circulações livres. Depois, defina quem supervisiona, como as crianças são registradas na entrada e retiradas na saída, e se haverá atendimento infantil durante a semana no espaço, porque isso pode trazer regras próprias de licenciamento.",
+    "frameworkTitle": "Resolva estes pontos antes de pedir o projeto",
+    "framework": [
+      {
+        "title": "Escolha o local e os seus outros usos",
+        "desc": "Anote o que mais acontece na sala ao longo da semana. Uma estrutura fixa oferece mais valor lúdico, mas retira o piso dos outros usos. Meça a sala, o pé-direito e as portas por onde o equipamento precisa passar."
+      },
+      {
+        "title": "Defina quem supervisiona e quem abre a sala",
+        "desc": "Liste as funções de registro de entrada, observação da área de brincar, ajuda a uma criança e retirada, com um substituto para cada uma. Os voluntários precisam de rotinas curtas por escrito e de uma pessoa indicada a quem comunicar defeitos."
+      },
+      {
+        "title": "Defina as idades e mantenha-as separadas",
+        "desc": "Crianças em idade de berçário e crianças maiores precisam de equipamentos diferentes. Peça ao fornecedor a idade prevista de cada item e planeje zonas separadas ou horários separados."
+      },
+      {
+        "title": "Ajuste a compra ao financiamento",
+        "desc": "Se os recursos chegam em etapas, peça fases que sejam completas por si só, com piso, acesso e regras já implantados. Não abra uma estrutura parcialmente concluída."
+      },
+      {
+        "title": "Verifique o uso durante a semana e a aprovação da edificação",
+        "desc": "Um programa de pré-escola ou de cuidado infantil durante a semana pode estar sujeito a licenciamento. Uma estrutura permanente pode exigir análise da edificação ou de segurança contra incêndio. Consulte a autoridade local logo no início e guarde a resposta no arquivo do projeto."
+      }
+    ],
+    "equipmentTitle": "Formatos de equipamento para edifícios de igreja",
+    "equipment": [
+      {
+        "title": "Estrutura fechada fixa",
+        "desc": "Uma estrutura fechada com escaladas, túneis e escorregadores para uma sala exclusiva para crianças. Confirme o pé-direito, as saídas, as idades previstas e o acesso de adultos."
+      },
+      {
+        "title": "Conjunto móvel de soft play",
+        "desc": "Blocos, degraus e colchonetes que podem ser guardados para que o salão volte aos outros usos. Verifique o espaço de armazenamento, o peso para manuseio e a estabilidade no piso."
+      },
+      {
+        "title": "Canto de brincar baixo no hall",
+        "desc": "Elementos de espuma no nível do piso e painéis lúdicos ao lado de uma área de assentos. Mantenha circulações e portas livres e estabeleça um limite visível."
+      },
+      {
+        "title": "Zona para idade de berçário",
+        "desc": "Uma área separada, baixa e fácil de limpar para as crianças menores, perto dos responsáveis e longe das brincadeiras mais agitadas."
+      }
+    ],
+    "columns": [
+      "Local",
+      "Formato de equipamento",
+      "Supervisão",
+      "Principal verificação"
+    ],
+    "rows": [
+      [
+        "Sala exclusiva para crianças",
+        "Estrutura fechada fixa",
+        "Voluntários designados durante os cultos",
+        "Pé-direito, saídas e análise local"
+      ],
+      [
+        "Salão compartilhado",
+        "Conjunto móvel de soft play",
+        "Voluntários; montado e guardado a cada uso",
+        "Armazenamento, manuseio e troca de uso da sala"
+      ],
+      [
+        "Canto do hall",
+        "Brincadeiras baixas no nível do piso e painéis",
+        "Responsáveis por perto",
+        "Circulações livres e limite visível"
+      ],
+      [
+        "Sala de cuidado infantil durante a semana",
+        "Equipamento específico para a sala",
+        "Equipe do programa, conforme as próprias regras",
+        "Requisitos de licenciamento do programa"
+      ]
+    ],
+    "tableTitle": "Onde a igreja instala equipamentos de recreação indoor",
+    "tableNote": "Apenas orientação de planejamento. Não se indica nenhuma proporção de voluntários, capacidade ou tempo de troca de uso; equipe, aprovações e adequação do produto dependem do edifício, do programa e dos requisitos locais.",
+    "faq": [
+      {
+        "title": "Uma igreja pode ter um playground indoor?",
+        "desc": "Sim, quando a sala, as saídas e o pé-direito são compatíveis com o equipamento e os requisitos da autoridade local são atendidos. Muitas igrejas começam com uma sala exclusiva para crianças ou com um conjunto móvel em um salão compartilhado."
+      },
+      {
+        "title": "Equipamento fixo ou móvel: o que é melhor para o salão de uma igreja?",
+        "desc": "O equipamento fixo oferece mais valor lúdico em uma sala usada apenas por crianças. Os conjuntos móveis combinam com um salão que também recebe refeições e reuniões, desde que haja armazenamento e pessoas para a montagem."
+      },
+      {
+        "title": "Quem supervisiona a área de brincar de uma igreja?",
+        "desc": "A igreja decide e registra por escrito: voluntários durante os cultos, responsáveis em um canto aberto do hall ou a equipe do programa no cuidado infantil durante a semana. O layout dos equipamentos favorece a supervisão, mas não a substitui."
+      },
+      {
+        "title": "O playground de uma igreja precisa de licença?",
+        "desc": "Depende do país, do edifício e do equipamento. Uma estrutura permanente pode exigir análise da edificação ou de segurança contra incêndio; consulte a autoridade local antes de fazer o pedido."
+      },
+      {
+        "title": "Do que o fornecedor precisa para preparar um projeto?",
+        "desc": "Uma planta da sala com medidas, pé-direito e portas, as idades das crianças, os outros usos da sala e a informação sobre se o equipamento precisa ser guardado entre um uso e outro."
+      }
+    ],
+    "imageAlt": "Conceito 3D ilustrativo de equipamentos de recreação indoor para a sala infantil de uma igreja",
+    "captions": [
+      "Referência de formato de soft play; não é um projeto de igreja concluído.",
+      "Referência de estrutura fechada; o pé-direito e as saídas devem ser verificados no local.",
+      "Visualização conceitual usada para discutir o zoneamento por idades."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Equipamentos de soft play"
+      },
+      {
+        "slug": "modular-reconfigurable-indoor-play-equipment",
+        "label": "Equipamento Modular para Playgrounds Internos"
+      },
+      {
+        "slug": "daycare-indoor-playground-equipment",
+        "label": "Equipamentos de playground indoor para creches"
+      }
+    ],
+    "sources": [
+      {
+        "label": "International Building Code 2021, Capítulo 4 (Seção 424)",
+        "publisher": "International Code Council",
+        "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+        "note": "Texto de código-modelo sobre estruturas de recreação infantil dentro de edificações. Aplica-se somente onde foi adotado e na forma em que foi adotado; a autoridade local decide o que o edifício de uma igreja precisa."
+      },
+      {
+        "label": "Public Playground Safety Handbook (manual de segurança para playgrounds públicos)",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+        "note": "Orientação voluntária dos EUA que agrupa os usuários de playgrounds por idade e explica a supervisão e a separação por faixa etária. Não é um código de edificações nem um certificado de produto."
+      },
+      {
+        "label": "Guia das normas ADA, Capítulo 10: áreas de recreação",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "Guia explicativo dos EUA sobre rotas acessíveis e componentes de brincar. A forma como a legislação de acessibilidade se aplica a uma organização religiosa varia; confirme localmente."
+      }
+    ],
+    "checklistTitle": "Briefing da área de brincar da igreja para a comissão",
+    "checklist": [
+      "A sala, os seus outros usos na semana e se o equipamento precisa ser guardado.",
+      "As idades das crianças e as funções de supervisão.",
+      "As etapas de financiamento e o que cada etapa deve incluir.",
+      "Os planos de cuidado infantil durante a semana e a situação da aprovação local."
+    ],
+    "ui": {
+      "home": "Início",
+      "products": "Produtos",
+      "design": "Solicitar conversa sobre projeto 3D",
+      "whatsapp": "Conversar pelo WhatsApp",
+      "compare": "Comparar opções",
+      "gallery": "Referências de projeto",
+      "relatedTitle": "Guias de planejamento relacionados",
+      "faqTitle": "Dúvidas de compradores",
+      "sourcesTitle": "Fontes e escopo",
+      "sourcesIntro": "As fontes indicadas explicam o próprio escopo, seja quanto aos equipamentos, seja quanto à jurisdição. Não são certificados de produto. As recomendações de compra e de operação abaixo são orientações de planejamento; solicite uma análise específica para o seu projeto.",
+      "updated": "Atualizado em 2 de janeiro de 2027",
+      "author": "NinescapeLand · Planejamento de espaços comerciais de recreação",
+      "imageNote": "As imagens 3D conceituais existentes ilustram formatos de equipamento, e não projetos concluídos, layouts aprovados por faixa etária ou projetos certificados.",
+      "inquiryIntro": "Envie as plantas do local, o país, os usuários previstos e o escopo que deseja ver orçado para uma conversa específica sobre o seu projeto."
+    }
+  },
+  "ninja-warrior-course-for-kids-indoor-playground": {
+    "slug": "ninja-warrior-course-for-kids-indoor-playground",
+    "title": "Circuito Ninja Warrior para crianças",
+    "metaTitle": "Circuito ninja infantil: itens e fornecedor",
+    "metaDescription": "Planeje um circuito ninja infantil: famílias de obstáculos, rotas fácil e difícil, pisos de queda, filas e os documentos a pedir ao fornecedor do circuito.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Famílias de obstáculos · Níveis de rota · Evidências do fornecedor",
+    "intro": "Um circuito ninja infantil é uma sequência de obstáculos que as crianças tentam vencer um após o outro: equilibrar, balançar, escalar, pendurar-se e saltar. Os operadores o compram como atração paga, atividade para festas ou programa de aulas. Este guia apresenta as famílias de obstáculos, mostra como oferecer uma rota fácil e uma difícil e lista o que perguntar a um fornecedor de circuitos ninja antes de comparar preços.",
+    "answerQuestion": "Quais equipamentos um circuito ninja para crianças inclui?",
+    "answer": "A maioria dos circuitos combina obstáculos de equilíbrio, obstáculos de suspensão e balanço, paredes ou redes de escalada e uma chegada, como a parede curva (warped wall), dispostos em raias sobre um piso de proteção para quedas. Planeje pelo menos dois níveis de dificuldade, uma forma de sair de qualquer obstáculo e um ponto de espera fora da raia. Peça ao fornecedor a idade e a altura previstas dos usuários, a especificação do piso de queda, os desenhos da estrutura e as instruções de inspeção de cada obstáculo.",
+    "frameworkTitle": "Planeje o circuito antes de comparar fornecedores",
+    "framework": [
+      {
+        "title": "Decida para quem é o circuito",
+        "desc": "Recreação livre, festas e aulas com instrutor usam o circuito de maneiras diferentes. Informe a faixa etária e se adultos vão usá-lo, porque isso altera o espaçamento dos obstáculos, as cargas na estrutura e a declaração de uso previsto do fornecedor."
+      },
+      {
+        "title": "Monte uma rota fácil e uma rota difícil",
+        "desc": "Crianças da mesma idade variam muito em força de pegada e confiança. Duas raias, ou uma opção mais fácil em cada obstáculo, mantêm os iniciantes em movimento e dão às crianças mais fortes um motivo para voltar."
+      },
+      {
+        "title": "Dê a cada obstáculo uma área de queda e uma saída",
+        "desc": "Pergunte qual piso fica sob cada obstáculo e até onde ele se estende. Uma criança que solta ou desiste precisa de um lugar claro para cair e sair andando sem cruzar outra raia."
+      },
+      {
+        "title": "Mantenha filas e espectadores fora das raias",
+        "desc": "Marque onde as crianças esperam, onde a próxima criança larga e de onde os pais assistem. Os irmãos menores precisam de uma área própria, longe dos obstáculos de balanço."
+      },
+      {
+        "title": "Classifique separadamente as atrações combinadas",
+        "desc": "Um circuito ninja ao lado de trampolins ou de uma estrutura fechada de soft play soma três tipos de equipamento. Pergunte qual norma ou evidência de ensaio o fornecedor oferece para cada um, e não deixe que um único documento valha por todos."
+      }
+    ],
+    "equipmentTitle": "Famílias de obstáculos para comparar",
+    "equipment": [
+      {
+        "title": "Obstáculos de equilíbrio",
+        "desc": "Traves, apoios de pisada e pontes instáveis perto do piso. Um bom primeiro obstáculo para iniciantes; confirme o piso que fica por baixo."
+      },
+      {
+        "title": "Obstáculos de suspensão e balanço",
+        "desc": "Argolas, barras, cordas e travessias em rede. Peça as dimensões das pegadas, a altura prevista dos usuários e como as fixações são inspecionadas."
+      },
+      {
+        "title": "Obstáculos de escalada",
+        "desc": "Paredes inclinadas, redes e escadas. Confirme a altura de escalada, o piso abaixo e como a equipe alcança uma criança que para no meio."
+      },
+      {
+        "title": "Obstáculos de chegada",
+        "desc": "Uma parede curva (warped wall) ou escalada final com campainha. Pergunte sobre o espaço de corrida, a proteção da plataforma superior e a descida."
+      }
+    ],
+    "columns": [
+      "Uso",
+      "Layout do circuito",
+      "Foco operacional",
+      "Pergunte ao fornecedor"
+    ],
+    "rows": [
+      [
+        "Recreação livre",
+        "Duas raias de dificuldade mista",
+        "Controle de entrada e regras visíveis",
+        "Idades previstas e especificação do piso de queda"
+      ],
+      [
+        "Festas de aniversário",
+        "Circuito curto com obstáculo de chegada",
+        "Rodízio de grupos e ponto de espera",
+        "Desenho de layout com rotas de fila e de saída"
+      ],
+      [
+        "Aulas com instrutor",
+        "Obstáculos ajustáveis ou intercambiáveis",
+        "Rotina do instrutor e progressão",
+        "Como os obstáculos são trocados e reverificados"
+      ],
+      [
+        "Ninja com trampolins",
+        "Zonas e entradas separadas",
+        "Regras diferentes para cada atração",
+        "Evidências separadas para cada tipo de equipamento"
+      ]
+    ],
+    "tableTitle": "Usos e layouts de circuito ninja infantil",
+    "tableNote": "Não se indica nenhuma altura de obstáculo, extensão de circuito, proporção de equipe ou capacidade universal. Confirme o uso previsto de cada obstáculo, o piso de proteção e os requisitos locais do seu projeto.",
+    "faq": [
+      {
+        "title": "Para qual idade é um circuito ninja infantil?",
+        "desc": "Depende dos obstáculos. Os fornecedores declaram uma faixa de idade ou de altura prevista para cada circuito; muitos operadores mantêm sessões ou raias separadas para crianças menores e maiores."
+      },
+      {
+        "title": "Quanto espaço um circuito ninja exige?",
+        "desc": "Não existe um número único. O espaço depende do número de raias, dos obstáculos escolhidos, do piso de queda ao redor deles e do pé-direito. Envie uma planta com medidas para que o fornecedor mostre o circuito em escala."
+      },
+      {
+        "title": "O circuito ninja é coberto pelas normas de parques de trampolins?",
+        "desc": "Não automaticamente. A ASTM F2970 trata de quadras de trampolins. Pergunte ao fornecedor qual norma ou evidência de ensaio se aplica aos obstáculos ninja, à estrutura e ao piso de queda."
+      },
+      {
+        "title": "O que devo perguntar a um fornecedor de circuito ninja?",
+        "desc": "Peça a faixa de usuários prevista, os desenhos da estrutura e das fixações, a especificação do piso de queda, as instruções de instalação, as instruções de inspeção e manutenção e a lista de peças de desgaste."
+      },
+      {
+        "title": "Os obstáculos podem ser trocados depois?",
+        "desc": "Alguns sistemas usam uma estrutura com obstáculos intercambiáveis. Pergunte quais posições aceitam quais obstáculos e o que precisa ser reverificado após uma troca."
+      }
+    ],
+    "imageAlt": "Conceito 3D ilustrativo de um circuito de obstáculos ninja para crianças",
+    "captions": [
+      "Imagem 3D de configuração de circuito ninja; não é um projeto concluído.",
+      "Referência de estrutura fechada de recreação para uma zona separada para irmãos.",
+      "Referência de trampolim para uma atração analisada separadamente."
+    ],
+    "parents": [
+      {
+        "slug": "products/ninja-course",
+        "label": "Equipamentos de circuito ninja"
+      },
+      {
+        "slug": "safe-indoor-play-areas-for-6-year-olds",
+        "label": "Áreas de recreação indoor seguras para crianças de 6 anos"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Soluções Completas para Centros de Play Indoor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F2970: quadras de trampolins",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f2970-22.html",
+        "note": "Página pública de escopo de uma prática normativa dos EUA para quadras de trampolins. Citada para mostrar o seu escopo; por si só, não cobre todos os obstáculos ninja."
+      },
+      {
+        "label": "ASTM F1918: equipamentos de soft play em estrutura fechada",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Página pública de escopo de uma norma dos EUA para equipamentos de soft play em estrutura fechada. Um circuito ninja ao lado de uma estrutura fechada é outro tipo de equipamento; pergunte qual evidência se aplica a cada um."
+      },
+      {
+        "label": "ASTM F1292: atenuação de impacto de materiais de piso",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1292-22.html",
+        "note": "Página pública de escopo de uma especificação de ensaio dos EUA para pisos dentro da zona de uso de equipamentos de playground. Citada como referência sobre a qual o comprador pode perguntar, não como prova de ensaio de um produto."
+      }
+    ],
+    "checklistTitle": "Briefing do circuito ninja antes do orçamento",
+    "checklist": [
+      "Uso: recreação livre, festas, aulas ou uma combinação.",
+      "Faixa etária e se adultos vão usar o circuito.",
+      "Planta com medidas, pé-direito e pilares.",
+      "Atrações vizinhas e onde ficam as filas e os espectadores."
+    ],
+    "ui": {
+      "home": "Início",
+      "products": "Produtos",
+      "design": "Solicitar conversa sobre projeto 3D",
+      "whatsapp": "Conversar pelo WhatsApp",
+      "compare": "Comparar opções",
+      "gallery": "Referências de projeto",
+      "relatedTitle": "Guias de planejamento relacionados",
+      "faqTitle": "Dúvidas de compradores",
+      "sourcesTitle": "Fontes e escopo",
+      "sourcesIntro": "As fontes indicadas explicam o próprio escopo, seja quanto aos equipamentos, seja quanto à jurisdição. Não são certificados de produto. As recomendações de compra e de operação abaixo são orientações de planejamento; solicite uma análise específica para o seu projeto.",
+      "updated": "Atualizado em 2 de janeiro de 2027",
+      "author": "NinescapeLand · Planejamento de espaços comerciais de recreação",
+      "imageNote": "As imagens 3D conceituais existentes ilustram formatos de equipamento, e não projetos concluídos, layouts aprovados por faixa etária ou projetos certificados.",
+      "inquiryIntro": "Envie as plantas do local, o país, os usuários previstos e o escopo que deseja ver orçado para uma conversa específica sobre o seu projeto."
+    }
+  },
+  "turnkey-indoor-playground-installation-services": {
+    "slug": "turnkey-indoor-playground-installation-services",
+    "title": "Serviços de instalação turnkey de playground indoor",
+    "metaTitle": "Instalação turnkey de playground indoor",
+    "metaDescription": "Veja o que a instalação turnkey de playground indoor abrange: preparo do local, entrega, montagem, inspeção e entrega final, e quem responde por cada etapa.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Preparo do local · Montagem · Inspeção · Entrega final",
+    "intro": "O termo turnkey (chave na mão) é usado de forma vaga. Para um fornecedor, significa equipamento mais um manual de instalação; para outro, uma equipe no local até a entrega final. A diferença aparece depois que os contêineres chegam. Este guia apresenta as etapas da instalação de um playground indoor e uma forma de registrar quem faz cada uma antes da assinatura do contrato.",
+    "answerQuestion": "O que a instalação turnkey de um playground indoor inclui?",
+    "answer": "Um escopo turnkey normalmente abrange desenhos de projeto, fabricação, embalagem, condições de entrega, montagem ou supervisão no local, inspeção e um dossiê de entrega. Obras civis como piso, alimentação elétrica, sistemas de combate a incêndio e licenças costumam ficar com o comprador e com empreiteiros locais. Como a palavra não tem definição fixa, peça uma tabela de responsabilidades que indique o fornecedor, o comprador ou um empreiteiro local para cada etapa.",
+    "frameworkTitle": "Cinco etapas do imóvel vazio à entrega final",
+    "framework": [
+      {
+        "title": "Confirme o local antes da produção",
+        "desc": "Envie plantas com medidas, pé-direito, pilares, sprinklers, dutos e dimensões das portas. Mudanças custam pouco no desenho e caro depois da fabricação. Defina quem é responsável se o local for diferente do desenho."
+      },
+      {
+        "title": "Prepare a edificação",
+        "desc": "Piso, energia, iluminação, ventilação e sistemas de combate a incêndio são obras civis. Peça cedo ao fornecedor os requisitos de piso e de fixação, para que o empreiteiro local termine antes da entrega."
+      },
+      {
+        "title": "Defina as condições de entrega e a descarga",
+        "desc": "A regra Incoterms do contrato define quem contrata o frete, o seguro e o desembaraço de importação. Planeje os equipamentos de descarga, uma área seca de armazenamento e o trajeto até o interior do imóvel."
+      },
+      {
+        "title": "Escolha o modelo de instalação",
+        "desc": "As opções incluem uma equipe do fornecedor, um supervisor do fornecedor liderando trabalhadores locais ou a equipe do comprador seguindo o manual com suporte remoto. Cada uma tem custo, necessidade de visto e responsabilidade pela execução diferentes."
+      },
+      {
+        "title": "Inspecione, treine e faça a entrega",
+        "desc": "Percorra o equipamento pronto conferindo com os desenhos, registre os defeitos e como serão resolvidos e treine a equipe nas verificações diárias. Guarde o manual, os desenhos e os relatórios de ensaio em um único dossiê de entrega."
+      }
+    ],
+    "equipmentTitle": "O que esperar do dossiê de entrega",
+    "equipment": [
+      {
+        "title": "Desenhos de instalação",
+        "desc": "Desenhos de layout, estrutura e fixação que correspondam ao que foi construído, para que futuras inspeções e reparos tenham uma referência."
+      },
+      {
+        "title": "Manual de instalação e manutenção",
+        "desc": "Etapas de montagem, intervalos de inspeção e instruções de limpeza do equipamento fornecido."
+      },
+      {
+        "title": "Documentos do equipamento",
+        "desc": "Os certificados ou relatórios de ensaio oferecidos para os produtos e materiais, cada um com o seu escopo declarado. Não são uma aprovação da edificação."
+      },
+      {
+        "title": "Peças de reposição e lista de defeitos",
+        "desc": "Uma lista das peças de reposição fornecidas, os defeitos em aberto com data de encerramento e os termos de garantia por escrito."
+      }
+    ],
+    "columns": [
+      "Etapa",
+      "Fornecedor",
+      "Comprador",
+      "Empreiteiro ou autoridade local"
+    ],
+    "rows": [
+      [
+        "Projeto e desenhos",
+        "Desenhos de layout e de fixação",
+        "Dados medidos do local e aprovação dos desenhos",
+        "Análise da edificação e de segurança contra incêndio, quando exigida"
+      ],
+      [
+        "Preparação do local",
+        "Requisitos de piso e de fixação",
+        "Acesso ao local e cronograma",
+        "Piso, energia, iluminação, sistemas de combate a incêndio"
+      ],
+      [
+        "Entrega",
+        "Embalagem e embarque conforme a condição acordada",
+        "Desembaraço de importação, quando a condição o exigir",
+        "Equipamentos e mão de obra de descarga"
+      ],
+      [
+        "Montagem e entrega final",
+        "Equipe, supervisor ou suporte remoto, conforme orçado",
+        "Regras de segurança do local e equipe para o treinamento",
+        "Inspeção ou aprovação de licença, quando exigida"
+      ]
+    ],
+    "tableTitle": "Quem faz o quê em uma instalação turnkey",
+    "tableNote": "Divisão típica para discussão, não um contrato. Não se indica nenhum prazo de instalação, tamanho de equipe ou altura livre; isso depende do equipamento, do local e do modelo de instalação orçado para o projeto.",
+    "faq": [
+      {
+        "title": "Quanto tempo leva a instalação de um playground indoor?",
+        "desc": "Depende do tamanho e do tipo de equipamento, da equipe e de quão pronto está o local. Peça ao fornecedor um cronograma para o seu layout e o que ele pressupõe sobre o preparo do local."
+      },
+      {
+        "title": "O turnkey inclui piso, elétrica e licenças?",
+        "desc": "Normalmente não. São obras civis e aprovações tratadas localmente. Confira a tabela de responsabilidades do orçamento em vez de confiar na palavra turnkey."
+      },
+      {
+        "title": "Uma equipe local pode instalar o equipamento?",
+        "desc": "Muitas vezes sim, com o manual e um supervisor do fornecedor ou suporte remoto. Defina por escrito quem responde pela execução e como são resolvidos os defeitos encontrados na inspeção."
+      },
+      {
+        "title": "Quem inspeciona o equipamento antes da inauguração?",
+        "desc": "O fornecedor e o comprador devem inspecionar conferindo com os desenhos na entrega final. Algumas jurisdições também exigem inspeção por uma autoridade ou por um organismo independente; consulte localmente."
+      },
+      {
+        "title": "Do que o fornecedor precisa para orçar a instalação?",
+        "desc": "Plantas com medidas, fotos do local, o país e a cidade, a data prevista de inauguração, o acesso e os horários de trabalho e se há mão de obra local disponível."
+      }
+    ],
+    "imageAlt": "Estrutura 3D ilustrativa de playground indoor usada para discutir o escopo de instalação",
+    "captions": [
+      "Referência de estrutura fechada; o escopo de instalação é orçado por projeto.",
+      "Referência de soft play; a preparação do piso é obra civil concluída antes da montagem.",
+      "Visualização conceitual, não o registro de uma instalação concluída."
+    ],
+    "parents": [
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Soluções Completas para Centros de Play Indoor"
+      },
+      {
+        "slug": "products/indoor-playground",
+        "label": "Equipamentos de playground indoor"
+      },
+      {
+        "slug": "soft-play-equipment-supplier-cost-breakdown",
+        "label": "Composição de custos do fornecedor de equipamentos de soft play"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incoterms 2020",
+        "publisher": "International Chamber of Commerce",
+        "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+        "note": "As regras da ICC que distribuem tarefas de entrega, custos e riscos entre vendedor e comprador. Vale a regra indicada no contrato; esta página não recomenda nenhuma."
+      },
+      {
+        "label": "International Building Code 2021, Capítulo 4 (Seção 424)",
+        "publisher": "International Code Council",
+        "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+        "note": "Texto de código-modelo sobre estruturas de recreação infantil dentro de edificações. Aplica-se somente onde foi adotado e na forma em que foi adotado; a autoridade local decide de quais aprovações um projeto precisa."
+      },
+      {
+        "label": "ASTM F1918: equipamentos de soft play em estrutura fechada",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Página pública de escopo de uma norma dos EUA para equipamentos de soft play em estrutura fechada, que inclui temas de instalação, inspeção e manutenção. Citada como referência, não como comprovação de ensaio de um produto."
+      }
+    ],
+    "checklistTitle": "Briefing de instalação antes do contrato",
+    "checklist": [
+      "Plantas com medidas, fotos do local e rota de acesso.",
+      "Condição de entrega e quem faz o desembaraço de importação.",
+      "Modelo de instalação: equipe do fornecedor, supervisor ou equipe local.",
+      "Quem inspeciona, o que consta do dossiê de entrega e como os defeitos são resolvidos."
+    ],
+    "ui": {
+      "home": "Início",
+      "products": "Produtos",
+      "design": "Solicitar conversa sobre projeto 3D",
+      "whatsapp": "Conversar pelo WhatsApp",
+      "compare": "Comparar opções",
+      "gallery": "Referências de projeto",
+      "relatedTitle": "Guias de planejamento relacionados",
+      "faqTitle": "Dúvidas de compradores",
+      "sourcesTitle": "Fontes e escopo",
+      "sourcesIntro": "As fontes indicadas explicam o próprio escopo, seja quanto aos equipamentos, seja quanto à jurisdição. Não são certificados de produto. As recomendações de compra e de operação abaixo são orientações de planejamento; solicite uma análise específica para o seu projeto.",
+      "updated": "Atualizado em 2 de janeiro de 2027",
+      "author": "NinescapeLand · Planejamento de espaços comerciais de recreação",
+      "imageNote": "As imagens 3D conceituais existentes ilustram formatos de equipamento, e não projetos concluídos, layouts aprovados por faixa etária ou projetos certificados.",
+      "inquiryIntro": "Envie as plantas do local, o país, os usuários previstos e o escopo que deseja ver orçado para uma conversa específica sobre o seu projeto."
+    }
+  },
+  "soft-play-equipment-supplier-cost-breakdown": {
+    "slug": "soft-play-equipment-supplier-cost-breakdown",
+    "title": "Composição de custos do fornecedor de equipamentos de soft play",
+    "metaTitle": "Custo de playground indoor: itens da cotação",
+    "metaDescription": "Leia linha por linha a cotação de um playground indoor ou de equipamentos de soft play: estrutura, partes macias, frete, instalação e custos não incluídos.",
+    "publishedDate": "2026-09-23",
+    "kicker": "Itens da cotação · Comparação equivalente · Custos fora da cotação",
+    "intro": "Duas cotações para a mesma sala podem variar muito e ser ambas honestas, porque não cobrem as mesmas coisas. Uma inclui frete e instalação; outra termina no portão da fábrica. Este guia lista as linhas que a cotação de um playground indoor ou de equipamentos de soft play deve mostrar, o que altera cada linha e os custos que ficam fora da cotação de qualquer fornecedor.",
+    "answerQuestion": "O que está incluído no custo dos equipamentos de um playground indoor?",
+    "answer": "Uma cotação de equipamentos normalmente abrange a estrutura de brincar, as partes macias, como acolchoamento e redes, os escorregadores e as atrações, o piso, a embalagem e, quando indicado, o frete e a instalação. Não abrange aluguel, obras civis, licenças, impostos e taxas de importação, pessoal nem seguro. Para comparar fornecedores, peça a cada um o mesmo escopo, um preço discriminado e a especificação por trás de cada linha. Esta página não traz valores de preço, porque o custo depende do layout, da especificação e das condições de entrega.",
+    "frameworkTitle": "Torne duas cotações comparáveis",
+    "framework": [
+      {
+        "title": "Envie o mesmo briefing a todos os fornecedores",
+        "desc": "Use uma única planta com medidas, as mesmas faixas etárias e a mesma lista de zonas. Cotações baseadas em premissas diferentes não podem ser comparadas."
+      },
+      {
+        "title": "Peça um preço discriminado",
+        "desc": "Solicite quantidade, especificação e preço para cada linha, em vez de um único total. Um valor global esconde o que está faltando."
+      },
+      {
+        "title": "Compare a especificação, não a imagem",
+        "desc": "Peça a dimensão e o revestimento dos tubos da estrutura, o tipo de espuma e o material da capa, o tipo de rede e os relatórios oferecidos para os materiais. Duas estruturas parecidas em uma imagem 3D podem ser construídas de formas diferentes."
+      },
+      {
+        "title": "Verifique a condição de entrega",
+        "desc": "A regra Incoterms define se frete, seguro, desembaraço de importação e impostos estão dentro do preço. Um preço mais baixo sob outra condição não é um custo mais baixo."
+      },
+      {
+        "title": "Some o que a cotação deixa de fora",
+        "desc": "Liste obras civis, aprovações, impostos de importação, mão de obra local, peças de reposição e estoque de abertura no seu próprio orçamento, para que o total do fornecedor não seja confundido com o custo do projeto."
+      }
+    ],
+    "equipmentTitle": "Linhas que uma cotação completa deve mostrar",
+    "equipment": [
+      {
+        "title": "Estrutura e plataformas",
+        "desc": "Estrutura, pisos das plataformas e fixações. Determinadas pela área de piso, pelo número de níveis e pela especificação dos tubos e do revestimento."
+      },
+      {
+        "title": "Partes macias e redes",
+        "desc": "Acolchoamento, capas, colchonetes e redes de segurança. Determinados pelo material da espuma e da capa e por quanto da estrutura é revestido."
+      },
+      {
+        "title": "Escorregadores e atrações",
+        "desc": "Escorregadores, piscinas de bolinhas, itens interativos, trampolins ou obstáculos ninja, cada um cotado em uma linha própria."
+      },
+      {
+        "title": "Piso, frete e instalação",
+        "desc": "Tatames de piso, embalagem, embarque conforme a condição indicada e o modelo de instalação. Muitas vezes, a maior diferença entre duas cotações."
+      }
+    ],
+    "columns": [
+      "Linha da cotação",
+      "O que altera o preço",
+      "Peça",
+      "Costuma faltar"
+    ],
+    "rows": [
+      [
+        "Estrutura",
+        "Área, níveis, dimensão dos tubos e revestimento",
+        "Desenho da estrutura e especificação dos materiais",
+        "Fixações e chumbadores"
+      ],
+      [
+        "Partes macias",
+        "Tipo de espuma, material da capa, área revestida",
+        "Descrição dos materiais e relatórios oferecidos",
+        "Capas e redes de reposição"
+      ],
+      [
+        "Atrações",
+        "Tipo, quantidade e personalização",
+        "Uma linha separada para cada atração",
+        "Painéis temáticos e sinalização"
+      ],
+      [
+        "Frete e instalação",
+        "Condição de entrega, volume, modelo de instalação",
+        "Regra Incoterms indicada e escopo da mão de obra",
+        "Impostos de importação, descarga, mão de obra local"
+      ]
+    ],
+    "tableTitle": "Linhas da cotação de playground indoor e o que as determina",
+    "tableNote": "Não se indicam preços, preço por metro quadrado nem números de retorno do investimento. Impostos, taxas e custos locais dependem do país e do projeto; consulte um despachante aduaneiro ou um consultor local.",
+    "faq": [
+      {
+        "title": "Quanto custam os equipamentos de um playground indoor?",
+        "desc": "Depende da área de piso, do número de níveis, das atrações escolhidas, da especificação dos materiais e das condições de entrega. Envie uma planta com medidas e as faixas etárias para receber uma cotação discriminada, em vez de se basear em um número genérico."
+      },
+      {
+        "title": "Por que duas cotações para a mesma sala são tão diferentes?",
+        "desc": "Em geral, por causa do escopo e da especificação: uma inclui piso, frete ou instalação e a outra não, ou os materiais da estrutura, da espuma e da capa são diferentes. Compare linha por linha."
+      },
+      {
+        "title": "O frete está incluído no preço dos equipamentos?",
+        "desc": "Somente se a cotação disser isso. Confira a regra Incoterms indicada na cotação; ela define quem paga o frete, o seguro e o desembaraço de importação."
+      },
+      {
+        "title": "Quais custos não entram na cotação do fornecedor?",
+        "desc": "Aluguel, obras civis, licenças, impostos e taxas de importação, mão de obra local, pessoal, seguro e estoque de abertura. Inclua-os separadamente no seu orçamento."
+      },
+      {
+        "title": "Do que o fornecedor precisa para uma cotação precisa?",
+        "desc": "Uma planta com medidas, pé-direito e pilares, as faixas etárias, as zonas desejadas, o país e o porto de destino e o modelo de instalação de sua preferência."
+      }
+    ],
+    "imageAlt": "Estrutura 3D ilustrativa de soft play usada para explicar os itens de uma cotação",
+    "captions": [
+      "Referência de formato de soft play; o preço depende da especificação cotada.",
+      "Referência de estrutura fechada; níveis e atrações são linhas separadas da cotação.",
+      "Visualização conceitual, não um projeto com preço definido."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Equipamentos de soft play"
+      },
+      {
+        "slug": "soft-play-foam-and-material-specifications",
+        "label": "Especificações de Espuma e Materiais para Soft Play"
+      },
+      {
+        "slug": "turnkey-indoor-playground-installation-services",
+        "label": "Serviços de instalação turnkey de playground indoor"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incoterms 2020",
+        "publisher": "International Chamber of Commerce",
+        "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+        "note": "As regras da ICC que distribuem tarefas de entrega, custos e riscos entre vendedor e comprador. A regra indicada na cotação define o que o preço inclui."
+      },
+      {
+        "label": "Know Your Incoterms (conheça os Incoterms)",
+        "publisher": "U.S. International Trade Administration",
+        "url": "https://www.trade.gov/know-your-incoterms",
+        "note": "Visão geral do governo dos EUA sobre as regras Incoterms para exportadores e importadores. Orientação geral, não uma recomendação sobre um embarque específico."
+      },
+      {
+        "label": "ASTM F1918: equipamentos de soft play em estrutura fechada",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Página pública de escopo de uma norma dos EUA para equipamentos de soft play em estrutura fechada. Citada para mostrar uma norma que o comprador pode indicar em uma especificação; não comprova o ensaio de um produto."
+      }
+    ],
+    "checklistTitle": "Briefing para comparação de cotações",
+    "checklist": [
+      "Uma única planta com medidas e lista de zonas enviadas a todos os fornecedores.",
+      "Preço discriminado com a especificação de cada linha.",
+      "Condição de entrega, destino e modelo de instalação.",
+      "A sua própria lista de custos fora da cotação do fornecedor."
+    ],
+    "ui": {
+      "home": "Início",
+      "products": "Produtos",
+      "design": "Solicitar conversa sobre projeto 3D",
+      "whatsapp": "Conversar pelo WhatsApp",
+      "compare": "Comparar opções",
+      "gallery": "Referências de projeto",
+      "relatedTitle": "Guias de planejamento relacionados",
+      "faqTitle": "Dúvidas de compradores",
+      "sourcesTitle": "Fontes e escopo",
+      "sourcesIntro": "As fontes indicadas explicam o próprio escopo, seja quanto aos equipamentos, seja quanto à jurisdição. Não são certificados de produto. As recomendações de compra e de operação abaixo são orientações de planejamento; solicite uma análise específica para o seu projeto.",
+      "updated": "Atualizado em 2 de janeiro de 2027",
+      "author": "NinescapeLand · Planejamento de espaços comerciais de recreação",
+      "imageNote": "As imagens 3D conceituais existentes ilustram formatos de equipamento, e não projetos concluídos, layouts aprovados por faixa etária ou projetos certificados.",
+      "inquiryIntro": "Envie as plantas do local, o país, os usuários previstos e o escopo que deseja ver orçado para uma conversa específica sobre o seu projeto."
+    }
+  }
+}

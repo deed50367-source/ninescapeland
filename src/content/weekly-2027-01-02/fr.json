@@ -1,0 +1,862 @@
+{
+  "daycare-indoor-playground-equipment": {
+    "slug": "daycare-indoor-playground-equipment",
+    "title": "Équipements de jeux intérieurs pour crèches",
+    "metaTitle": "Équipements de jeux pour crèche en intérieur",
+    "metaDescription": "Choisir les équipements de jeux d’une crèche salle par salle : bébés, tout-petits, préscolaire, salle commune, accès pour le nettoyage et documents à demander.",
+    "publishedDate": "2026-09-10",
+    "kicker": "Salles de crèche · Formats d’équipements · Données d’agrément",
+    "intro": "Une crèche achète des équipements de jeux pour des salles, pas pour un hall. Chaque salle a sa tranche d’âge, son rythme de journée et une règle d’agrément que l’établissement, et non le fournisseur, doit respecter. Ce guide classe les équipements intérieurs par type de salle, afin qu’une directrice ou un directeur puisse transmettre un cahier des charges d’une page à un fournisseur et comparer les réponses reçues.",
+    "answerQuestion": "De quels équipements de jeux intérieurs une crèche a-t-elle besoin ?",
+    "answer": "Raisonnez salle par salle. Les salles des bébés utilisent des modules en mousse au ras du sol ; les salles des tout-petits y ajoutent une structure d’escalade basse et un petit toboggan ; les salles préscolaires peuvent accueillir une structure fermée compacte lorsque la pièce le permet. Une salle d’activités commune fonctionne mieux avec des éléments mobiles qui se rangent. Pour chaque article, demandez au fournisseur l’âge des utilisateurs prévus, le sol amortissant nécessaire et les consignes de nettoyage, et vérifiez la règle d’agrément locale avant de commander.",
+    "frameworkTitle": "Cadrer la demande au fournisseur salle par salle",
+    "framework": [
+      {
+        "title": "Lister les salles, les âges et les rythmes",
+        "desc": "Écrivez une ligne par salle : dimensions mesurées, portes et fenêtres, tranche d’âge et autres activités qui s’y déroulent, comme les repas, les siestes ou les temps de groupe. Un équipement qui gêne la disposition de la sieste ou le trajet vers le change ne restera pas utilisé."
+      },
+      {
+        "title": "Distinguer la règle d’agrément des conseils du fournisseur",
+        "desc": "La surface par enfant, la taille des groupes et l’encadrement relèvent de votre autorité d’agrément. Communiquez au fournisseur la règle qui s’applique à vous ; n’acceptez pas comme base de conception un chiffre venu d’un autre État ou d’un autre pays."
+      },
+      {
+        "title": "Demander l’âge prévu pour chaque article",
+        "desc": "Une structure dimensionnée pour des enfants d’âge préscolaire ne convient pas à une salle de tout-petits au seul motif qu’elle paraît petite. Demandez que l’âge des utilisateurs prévus figure sur le plan et sur l’étiquette du produit, et gardez les tranches d’âge dans des zones ou des créneaux horaires distincts."
+      },
+      {
+        "title": "Prévoir le nettoyage et le rangement avant l’implantation",
+        "desc": "Indiquez où vont les éléments souillés, où sont conservés les éléments propres et comment le personnel atteint chaque surface. Précisez au fournisseur les produits de nettoyage que vous utilisez, afin que la compatibilité des matériaux soit confirmée par écrit."
+      },
+      {
+        "title": "Convenir de qui installe et de qui valide",
+        "desc": "Notez qui contrôle le sol et les murs, qui installe, qui inspecte avant la première utilisation et qui conserve la notice. La commande d’équipements ne transfère pas les obligations d’agrément ni de surveillance de l’établissement."
+      }
+    ],
+    "equipmentTitle": "Formats d’équipements par salle de crèche",
+    "equipment": [
+      {
+        "title": "Salle des bébés : modules en mousse au ras du sol",
+        "desc": "Plans inclinés, marches, tunnels et tapis bas, utilisés avec un adulte à côté de l’enfant. Faites confirmer l’âge prévu, le matériau de la housse et la manière d’essuyer chaque élément."
+      },
+      {
+        "title": "Salle des tout-petits : première structure d’escalade et petit toboggan",
+        "desc": "Un module d’escalade bas, avec une montée facile et un toboggan court. Demandez l’âge prévu, le sol amortissant requis et l’espace libre autour."
+      },
+      {
+        "title": "Salle préscolaire : structure fermée compacte",
+        "desc": "Une petite ossature fermée avec des parcours à quatre pattes et un toboggan, lorsque la hauteur sous plafond, les issues et l’accès du personnel le permettent. Demandez comment un adulte rejoint un enfant à l’intérieur."
+      },
+      {
+        "title": "Salle d’activités commune : ensembles mobiles",
+        "desc": "Blocs, éléments d’équilibre et tapis qui se rangent sur un chariot, pour que la salle puisse être réaménagée pour d’autres groupes. Vérifiez la stabilité une fois en place et l’espace de rangement nécessaire."
+      }
+    ],
+    "columns": [
+      "Salle",
+      "Format habituel",
+      "À demander au fournisseur",
+      "À vérifier localement"
+    ],
+    "rows": [
+      [
+        "Salle des bébés",
+        "Modules en mousse au ras du sol et tapis",
+        "Âge prévu, matériau de la housse, méthode de nettoyage",
+        "Règle d’agrément pour les espaces des bébés"
+      ],
+      [
+        "Salle des tout-petits",
+        "Structure d’escalade basse avec petit toboggan",
+        "Âge prévu, sol amortissant et espace libre",
+        "Taille des groupes et surface utile au sol"
+      ],
+      [
+        "Salle préscolaire",
+        "Structure fermée compacte",
+        "Accès des adultes, issues et mode de fixation",
+        "Examen bâtiment et incendie lorsqu’il est exigé"
+      ],
+      [
+        "Salle d’activités commune",
+        "Ensembles mobiles avec rangement",
+        "Stabilité en place et volume de rangement",
+        "Cheminements d’évacuation dans chaque configuration de la salle"
+      ]
+    ],
+    "tableTitle": "Salles de crèche et formats d’équipements correspondants",
+    "tableNote": "Les tranches d’âge sont des repères de planification. Aucun taux d’encadrement, aucune surface par enfant ni aucune hauteur de plateforme de portée universelle n’est indiqué ; référez-vous à l’âge prévu déclaré pour chaque article et à la règle d’agrément qui s’applique à votre établissement.",
+    "faq": [
+      {
+        "title": "Quels équipements de jeux conviennent le mieux à une crèche ?",
+        "desc": "Des équipements adaptés à la tranche d’âge et au rythme de chaque salle : modules en mousse au ras du sol pour les bébés, structure d’escalade basse pour les tout-petits, structure compacte ou ensemble mobile pour les enfants d’âge préscolaire. Le meilleur choix est celui que votre personnel peut surveiller et nettoyer chaque jour."
+      },
+      {
+        "title": "Un équipement certifié signifie-t-il que la crèche obtient son agrément ?",
+        "desc": "Non. Un certificat de produit ou un rapport d’essai couvre le produit dans le périmètre qu’il indique. L’agrément porte sur l’établissement et sur son fonctionnement, et c’est l’autorité de votre territoire qui décide."
+      },
+      {
+        "title": "Une même structure de jeux peut-elle servir aux tout-petits et aux enfants d’âge préscolaire ?",
+        "desc": "Uniquement si le fabricant déclare qu’elle est prévue pour les deux tranches d’âge. Sinon, donnez à chaque groupe son propre équipement ou utilisez la salle à des moments différents."
+      },
+      {
+        "title": "Quel espace faut-il pour les équipements de jeux d’une crèche ?",
+        "desc": "Cela dépend de l’article, de l’espace libre et du sol amortissant qu’il exige, ainsi que de votre règle locale sur la surface utile au sol. Envoyez des plans cotés des salles pour que le fournisseur puisse représenter à l’échelle l’équipement et l’espace qui l’entoure."
+      },
+      {
+        "title": "Que doit envoyer une crèche pour obtenir un devis ?",
+        "desc": "Les plans des salles avec les dimensions et la hauteur sous plafond, la position des portes et des fenêtres, la tranche d’âge de chaque salle, le territoire dont relève votre agrément et les produits de nettoyage que vous utilisez."
+      }
+    ],
+    "imageAlt": "Concept 3D illustratif d’équipements de jeux en mousse pour une salle de crèche",
+    "captions": [
+      "Référence de format de jeux en mousse ; il ne s’agit ni d’un projet de crèche réalisé ni d’une implantation agréée.",
+      "Référence de structure fermée ; son adéquation dépend de l’âge prévu et de la hauteur de la salle.",
+      "Visualisation de concept servant à discuter du zonage de la salle, et non un plan approuvé."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Équipements de jeux en mousse"
+      },
+      {
+        "slug": "preschool-playground-equipment-and-soft-play-design",
+        "label": "Équipements de jeux pour l’âge préscolaire et conception d’espaces en mousse"
+      },
+      {
+        "slug": "hygienic-indoor-playground-for-infants",
+        "label": "Planification d'hygiène pour une aire de jeu intérieure pour nourrissons"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Public Playground Safety Handbook (guide de sécurité des aires de jeux publiques)",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+        "note": "Recommandations américaines d’application volontaire pour les équipements d’aires de jeux publiques, y compris dans les structures d’accueil de jeunes enfants. Le document regroupe les utilisateurs par âge et explique la séparation des âges ; ce n’est ni une règle d’agrément ni un certificat de produit."
+      },
+      {
+        "label": "Child Care Licensing and Regulations (agrément et réglementation de l’accueil de jeunes enfants)",
+        "publisher": "ChildCare.gov, U.S. Department of Health and Human Services",
+        "url": "https://childcare.gov/consumer-education/child-care-licensing-and-regulations",
+        "note": "Explique que les États et territoires des États-Unis fixent leurs propres exigences d’agrément pour l’accueil de jeunes enfants. Les autres pays appliquent leurs propres règles ; à confirmer auprès de l’autorité locale."
+      },
+      {
+        "label": "ASTM F1918 : équipements de jeu souples à structure fermée",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Page publique décrivant le domaine d’application d’une norme américaine relative aux équipements de jeu souples à structure fermée. Citée pour indiquer sur quelle norme un acheteur peut interroger le fournisseur ; elle ne prouve pas qu’un produit donné a été testé."
+      }
+    ],
+    "checklistTitle": "Cahier des charges des équipements de crèche avant devis",
+    "checklist": [
+      "Plan coté, hauteur sous plafond et tranche d’âge de chaque salle.",
+      "Territoire dont relève l’agrément et règle sur la surface et la taille des groupes.",
+      "Produits de nettoyage utilisés et lieu de rangement des équipements.",
+      "Qui installe, qui inspecte avant la première utilisation et qui conserve la notice."
+    ],
+    "ui": {
+      "home": "Accueil",
+      "products": "Produits",
+      "design": "Demander un échange sur une conception 3D",
+      "whatsapp": "Discuter sur WhatsApp",
+      "compare": "Comparer les options",
+      "gallery": "Références de conception",
+      "relatedTitle": "Guides de conception associés",
+      "faqTitle": "Questions d’acheteurs",
+      "sourcesTitle": "Sources et périmètre",
+      "sourcesIntro": "Les sources citées précisent elles-mêmes les équipements ou les territoires qu’elles couvrent. Ce ne sont pas des certificats de produit. Les recommandations d’achat et d’exploitation ci-dessous sont des repères de conception ; faites réaliser une étude propre à votre projet.",
+      "updated": "Mis à jour le 2 janvier 2027",
+      "author": "NinescapeLand · Conception d’espaces de jeux commerciaux",
+      "imageNote": "Les rendus 3D de concept existants illustrent des formats d’équipements, et non des projets réalisés, des implantations validées pour une tranche d’âge ou des conceptions certifiées.",
+      "inquiryIntro": "Envoyez les plans de votre site, le pays, les utilisateurs prévus et le périmètre à chiffrer pour un échange propre à votre projet."
+    }
+  },
+  "church-indoor-playground-equipment": {
+    "slug": "church-indoor-playground-equipment",
+    "title": "Équipements de jeux intérieurs pour églises",
+    "metaTitle": "Aire de jeux intérieure pour église : guide",
+    "metaDescription": "Préparer une aire de jeux intérieure dans une église : salle dédiée, salle partagée ou coin du hall, équipements fixes ou mobiles, bénévoles et note au comité.",
+    "publishedDate": "2026-09-10",
+    "kicker": "Bâtiments d’église · Salles partagées · Note au comité",
+    "intro": "Dans une église, un espace de jeux est le plus souvent approuvé par un comité, financé par un fonds immobilier et animé par des bénévoles. Il peut se trouver dans une salle qui accueille des repas ou des réunions en semaine. Ce guide compare les trois emplacements où une église installe habituellement des équipements de jeux intérieurs, ainsi que les questions qu’un comité devrait trancher avant de demander une conception.",
+    "answerQuestion": "Que doit examiner une église avant d’acheter des équipements de jeux intérieurs ?",
+    "answer": "Décidez d’abord de l’emplacement : une salle dédiée aux enfants, une salle partagée ou un coin du hall d’accueil. Une salle dédiée peut recevoir une structure fermée fixe ; une salle partagée demande des éléments mobiles avec un rangement ; un coin du hall convient à des jeux bas, au ras du sol, avec des passages dégagés. Déterminez ensuite qui surveille, comment les enfants sont enregistrés à l’arrivée puis récupérés, et si un accueil d’enfants en semaine utilisera l’espace, car cela peut entraîner des règles d’agrément propres.",
+    "frameworkTitle": "Quatre points à trancher avant la demande de conception",
+    "framework": [
+      {
+        "title": "Choisir l’emplacement et ses autres usages",
+        "desc": "Notez ce qui se passe d’autre dans la salle au fil de la semaine. Une structure fixe offre plus de valeur ludique, mais soustrait la surface au sol aux autres usages. Mesurez la salle, le plafond et les portes par lesquelles l’équipement doit passer."
+      },
+      {
+        "title": "Désigner qui surveille et qui ouvre la salle",
+        "desc": "Listez les rôles pour l’accueil, la surveillance de l’aire de jeux, l’aide à un enfant et la remise aux parents, avec un suppléant pour chacun. Les bénévoles ont besoin de consignes écrites courtes et d’une personne désignée à qui signaler les défauts."
+      },
+      {
+        "title": "Définir les âges et les séparer",
+        "desc": "Les tout-petits en âge de garderie et les enfants plus grands ont besoin d’équipements différents. Demandez au fournisseur l’âge prévu pour chaque article et prévoyez des zones distinctes ou des horaires distincts."
+      },
+      {
+        "title": "Adapter l’achat au financement",
+        "desc": "Si les fonds arrivent par étapes, demandez des phases dont chacune est complète en elle-même, avec le sol amortissant, les accès et le règlement en place. N’ouvrez pas une structure partiellement achevée."
+      },
+      {
+        "title": "Vérifier l’usage en semaine et l’autorisation du bâtiment",
+        "desc": "Un programme préscolaire ou d’accueil d’enfants en semaine peut relever d’un agrément. Une structure permanente peut nécessiter un examen au titre du bâtiment ou de la sécurité incendie. Interrogez tôt l’autorité locale et conservez la réponse dans le dossier du projet."
+      }
+    ],
+    "equipmentTitle": "Formats d’équipements pour les bâtiments d’église",
+    "equipment": [
+      {
+        "title": "Structure fermée fixe",
+        "desc": "Une ossature fermée avec des montées, des tunnels et des toboggans, pour une salle dédiée aux enfants. Faites confirmer la hauteur sous plafond, les issues, les âges prévus et l’accès des adultes."
+      },
+      {
+        "title": "Ensemble mobile de jeux en mousse",
+        "desc": "Blocs, marches et tapis qui se rangent, pour qu’une salle retrouve ses autres usages. Vérifiez l’espace de rangement, le poids à manipuler et la stabilité une fois en place."
+      },
+      {
+        "title": "Coin de jeux bas dans le hall",
+        "desc": "Éléments en mousse au ras du sol et panneaux de jeu à côté d’un espace assis. Gardez les passages et les portes dégagés et matérialisez une limite visible."
+      },
+      {
+        "title": "Zone des tout-petits",
+        "desc": "Un espace séparé, bas et facile à nettoyer pour les plus jeunes, près des accompagnants et à l’écart des jeux plus rapides."
+      }
+    ],
+    "columns": [
+      "Emplacement",
+      "Format d’équipement",
+      "Surveillance",
+      "Vérification principale"
+    ],
+    "rows": [
+      [
+        "Salle dédiée aux enfants",
+        "Structure fermée fixe",
+        "Bénévoles désignés pendant les offices",
+        "Hauteur sous plafond, issues et examen local"
+      ],
+      [
+        "Salle partagée",
+        "Ensemble mobile de jeux en mousse",
+        "Bénévoles ; installation et rangement à chaque fois",
+        "Rangement, manutention et réaménagement de la salle"
+      ],
+      [
+        "Coin du hall",
+        "Jeux bas au ras du sol et panneaux",
+        "Accompagnants à proximité",
+        "Passages dégagés et limite visible"
+      ],
+      [
+        "Salle d’accueil d’enfants en semaine",
+        "Équipements propres à la salle",
+        "Personnel du programme, selon ses propres règles",
+        "Exigences d’agrément applicables au programme"
+      ]
+    ],
+    "tableTitle": "Où une église installe ses équipements de jeux intérieurs",
+    "tableNote": "Repères de planification uniquement. Aucun taux de bénévoles, aucune capacité ni aucun temps de réaménagement n’est indiqué ; l’encadrement, les autorisations et l’adéquation des produits dépendent du bâtiment, du programme et des exigences locales.",
+    "faq": [
+      {
+        "title": "Une église peut-elle avoir une aire de jeux intérieure ?",
+        "desc": "Oui, lorsque la salle, les issues et la hauteur sous plafond conviennent à l’équipement et que les exigences de l’autorité locale sont respectées. De nombreuses églises commencent par une salle dédiée aux enfants ou par un ensemble mobile dans une salle partagée."
+      },
+      {
+        "title": "Équipement fixe ou mobile : que choisir pour une salle paroissiale ?",
+        "desc": "Un équipement fixe offre plus de valeur ludique dans une salle utilisée uniquement par les enfants. Les ensembles mobiles conviennent à une salle qui accueille aussi des repas et des réunions, à condition de disposer d’un rangement et de personnes pour les installer."
+      },
+      {
+        "title": "Qui surveille l’aire de jeux d’une église ?",
+        "desc": "L’église en décide et le consigne par écrit : des bénévoles pendant les offices, les accompagnants dans un coin ouvert du hall, ou le personnel du programme pour l’accueil d’enfants en semaine. L’implantation des équipements facilite la surveillance, mais ne la remplace pas."
+      },
+      {
+        "title": "Une aire de jeux d’église nécessite-t-elle une autorisation ?",
+        "desc": "Cela dépend du pays, du bâtiment et de l’équipement. Une structure permanente peut nécessiter un examen au titre du bâtiment ou de la sécurité incendie ; interrogez l’autorité locale avant de commander."
+      },
+      {
+        "title": "De quoi un fournisseur a-t-il besoin pour préparer une conception ?",
+        "desc": "Un plan coté de la salle avec la hauteur sous plafond et les portes, l’âge des enfants, les autres usages de la salle, et l’indication d’un éventuel rangement de l’équipement entre deux utilisations."
+      }
+    ],
+    "imageAlt": "Concept 3D illustratif d’équipements de jeux intérieurs pour la salle des enfants d’une église",
+    "captions": [
+      "Référence de format de jeux en mousse ; il ne s’agit pas d’un projet d’église réalisé.",
+      "Référence de structure fermée ; la hauteur sous plafond et les issues doivent être vérifiées sur place.",
+      "Visualisation de concept servant à discuter du zonage par âge."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Équipements de jeux en mousse"
+      },
+      {
+        "slug": "modular-reconfigurable-indoor-play-equipment",
+        "label": "Équipement de jeu intérieur modulaire"
+      },
+      {
+        "slug": "daycare-indoor-playground-equipment",
+        "label": "Équipements de jeux intérieurs pour crèches"
+      }
+    ],
+    "sources": [
+      {
+        "label": "International Building Code 2021, chapitre 4 (section 424)",
+        "publisher": "International Code Council",
+        "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+        "note": "Texte d’un code modèle relatif aux structures de jeux pour enfants à l’intérieur des bâtiments. Il ne s’applique que là où il a été adopté et dans la forme adoptée ; l’autorité locale décide de ce qu’exige un bâtiment d’église."
+      },
+      {
+        "label": "Public Playground Safety Handbook (guide de sécurité des aires de jeux publiques)",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+        "note": "Recommandations américaines d’application volontaire qui regroupent les utilisateurs d’aires de jeux par âge et expliquent la surveillance et la séparation des âges. Ce n’est ni un code du bâtiment ni un certificat de produit."
+      },
+      {
+        "label": "Guide des normes ADA, chapitre 10 : aires de jeux",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "Guide explicatif américain sur les cheminements accessibles et les composants de jeu. L’application du droit de l’accessibilité à une organisation religieuse varie ; à confirmer localement."
+      }
+    ],
+    "checklistTitle": "Note sur l’aire de jeux de l’église à l’attention du comité",
+    "checklist": [
+      "Salle, ses autres usages hebdomadaires et nécessité ou non de ranger l’équipement.",
+      "Âges des enfants et rôles de surveillance.",
+      "Étapes de financement et contenu obligatoire de chaque étape.",
+      "Projets d’accueil d’enfants en semaine et état de l’autorisation locale."
+    ],
+    "ui": {
+      "home": "Accueil",
+      "products": "Produits",
+      "design": "Demander un échange sur une conception 3D",
+      "whatsapp": "Discuter sur WhatsApp",
+      "compare": "Comparer les options",
+      "gallery": "Références de conception",
+      "relatedTitle": "Guides de conception associés",
+      "faqTitle": "Questions d’acheteurs",
+      "sourcesTitle": "Sources et périmètre",
+      "sourcesIntro": "Les sources citées précisent elles-mêmes les équipements ou les territoires qu’elles couvrent. Ce ne sont pas des certificats de produit. Les recommandations d’achat et d’exploitation ci-dessous sont des repères de conception ; faites réaliser une étude propre à votre projet.",
+      "updated": "Mis à jour le 2 janvier 2027",
+      "author": "NinescapeLand · Conception d’espaces de jeux commerciaux",
+      "imageNote": "Les rendus 3D de concept existants illustrent des formats d’équipements, et non des projets réalisés, des implantations validées pour une tranche d’âge ou des conceptions certifiées.",
+      "inquiryIntro": "Envoyez les plans de votre site, le pays, les utilisateurs prévus et le périmètre à chiffrer pour un échange propre à votre projet."
+    }
+  },
+  "ninja-warrior-course-for-kids-indoor-playground": {
+    "slug": "ninja-warrior-course-for-kids-indoor-playground",
+    "title": "Parcours Ninja Warrior pour enfants",
+    "metaTitle": "Parcours ninja enfants : équipement et achat",
+    "metaDescription": "Préparer un parcours ninja pour enfants : familles d’obstacles, voie facile et voie difficile, sols de réception, files d’attente et documents à demander.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Familles d’obstacles · Niveaux de parcours · Justificatifs du fournisseur",
+    "intro": "Un parcours ninja pour enfants est une suite d’obstacles que les enfants tentent l’un après l’autre : équilibre, balancement, escalade, suspension et saut. Les exploitants l’achètent comme attraction payante, comme activité d’anniversaire ou comme programme de cours. Ce guide nomme les familles d’obstacles, montre comment proposer une voie facile et une voie difficile, et liste ce qu’il faut demander à un fournisseur de parcours ninja avant de comparer les prix.",
+    "answerQuestion": "Quels équipements comprend un parcours ninja pour enfants ?",
+    "answer": "La plupart des parcours associent des obstacles d’équilibre, des obstacles de suspension et de balancement, des murs ou des filets d’escalade et un final tel qu’un mur incurvé, disposés en couloirs au-dessus d’un sol de réception amortissant. Prévoyez au moins deux niveaux de difficulté, une possibilité de quitter n’importe quel obstacle et un point d’attente hors du couloir. Demandez au fournisseur l’âge et la taille des utilisateurs prévus, la spécification du sol de réception, les plans de l’ossature et les consignes d’inspection de chaque obstacle.",
+    "frameworkTitle": "Concevoir le parcours avant de comparer les fournisseurs",
+    "framework": [
+      {
+        "title": "Décider à qui le parcours s’adresse",
+        "desc": "Le jeu libre, les anniversaires et les cours encadrés n’utilisent pas un parcours de la même façon. Indiquez la tranche d’âge et si des adultes l’utiliseront, car cela modifie l’espacement des obstacles, les charges sur l’ossature et la déclaration d’usage prévu du fournisseur."
+      },
+      {
+        "title": "Prévoir une voie facile et une voie difficile",
+        "desc": "Des enfants du même âge diffèrent beaucoup par leur force de préhension et leur assurance. Deux couloirs, ou une option plus facile à chaque obstacle, permettent aux débutants d’avancer et donnent aux enfants plus forts une raison de revenir."
+      },
+      {
+        "title": "Donner à chaque obstacle une réception et une sortie",
+        "desc": "Demandez quel sol se trouve sous chaque obstacle et jusqu’où il s’étend. Un enfant qui lâche prise ou qui renonce a besoin d’un endroit dégagé pour se réceptionner et sortir à pied sans traverser un autre couloir."
+      },
+      {
+        "title": "Garder les files d’attente et les spectateurs hors des couloirs",
+        "desc": "Marquez l’endroit où les enfants attendent, celui où l’enfant suivant prend le départ et celui d’où les parents regardent. Les petits frères et sœurs ont besoin de leur propre espace, à l’écart des obstacles de balancement."
+      },
+      {
+        "title": "Classer séparément les attractions combinées",
+        "desc": "Un parcours ninja voisin de trampolines ou d’une structure souple fermée, ce sont trois types d’équipements. Demandez quelle norme ou quels justificatifs d’essai le fournisseur propose pour chacun, et n’acceptez pas qu’un seul document vaille pour tous."
+      }
+    ],
+    "equipmentTitle": "Familles d’obstacles à comparer",
+    "equipment": [
+      {
+        "title": "Obstacles d’équilibre",
+        "desc": "Poutres, plots d’équilibre et ponts instables proches du sol. Un bon premier obstacle pour les débutants ; faites confirmer le sol situé dessous."
+      },
+      {
+        "title": "Obstacles de suspension et de balancement",
+        "desc": "Anneaux, barres, cordes et traversées sur filet. Demandez les dimensions des prises, la taille des utilisateurs prévus et la manière dont les fixations sont inspectées."
+      },
+      {
+        "title": "Obstacles d’escalade",
+        "desc": "Murs inclinés, filets et échelles. Faites confirmer la hauteur d’escalade, le sol situé dessous et la façon dont le personnel rejoint un enfant qui s’arrête."
+      },
+      {
+        "title": "Obstacles de fin de parcours",
+        "desc": "Un mur incurvé ou une dernière montée avec un buzzer. Renseignez-vous sur l’espace d’élan, la protection de la plateforme supérieure et le moyen de redescendre."
+      }
+    ],
+    "columns": [
+      "Usage",
+      "Configuration du parcours",
+      "Priorité d’exploitation",
+      "À demander au fournisseur"
+    ],
+    "rows": [
+      [
+        "Jeu libre",
+        "Deux couloirs de difficulté variée",
+        "Contrôle des entrées et règles visibles",
+        "Âges prévus et spécification du sol de réception"
+      ],
+      [
+        "Anniversaires",
+        "Parcours court avec un obstacle final",
+        "Rotation des groupes et point d’attente",
+        "Plan d’implantation avec files d’attente et cheminements de sortie"
+      ],
+      [
+        "Cours encadrés",
+        "Obstacles réglables ou interchangeables",
+        "Routine de l’instructeur et progression",
+        "Comment les obstacles sont changés puis recontrôlés"
+      ],
+      [
+        "Ninja avec trampolines",
+        "Zones et entrées séparées",
+        "Règles différentes pour chaque attraction",
+        "Justificatifs distincts pour chaque type d’équipement"
+      ]
+    ],
+    "tableTitle": "Usages et configurations d’un parcours ninja pour enfants",
+    "tableNote": "Aucune hauteur d’obstacle, longueur de parcours, taux d’encadrement ni capacité de portée universelle n’est indiqué. Faites confirmer l’usage prévu de chaque obstacle, le sol amortissant et les exigences locales applicables à votre projet.",
+    "faq": [
+      {
+        "title": "À quel âge s’adresse un parcours ninja pour enfants ?",
+        "desc": "Cela dépend des obstacles. Les fournisseurs indiquent pour chaque parcours une tranche d’âge ou de taille prévue ; de nombreux exploitants organisent des séances ou des couloirs distincts pour les plus jeunes et les plus grands."
+      },
+      {
+        "title": "Quel espace faut-il pour un parcours ninja ?",
+        "desc": "Il n’existe pas de chiffre unique. L’espace dépend du nombre de couloirs, des obstacles choisis, du sol de réception qui les entoure et de la hauteur sous plafond. Envoyez un plan coté pour que le fournisseur puisse représenter le parcours à l’échelle."
+      },
+      {
+        "title": "Un parcours ninja est-il couvert par les normes des parcs de trampolines ?",
+        "desc": "Pas automatiquement. La norme ASTM F2970 traite des aires de trampolines. Demandez au fournisseur quelle norme ou quels justificatifs d’essai s’appliquent aux obstacles ninja, à l’ossature et au sol de réception."
+      },
+      {
+        "title": "Que demander à un fournisseur de parcours ninja ?",
+        "desc": "Demandez la plage d’utilisateurs prévue, les plans de l’ossature et des fixations, la spécification du sol de réception, la notice d’installation, les consignes d’inspection et de maintenance, ainsi que la liste des pièces d’usure."
+      },
+      {
+        "title": "Peut-on changer les obstacles par la suite ?",
+        "desc": "Certains systèmes utilisent une ossature avec des obstacles interchangeables. Demandez quelles positions acceptent quels obstacles et ce qui doit être recontrôlé après un changement."
+      }
+    ],
+    "imageAlt": "Concept 3D illustratif d’un parcours d’obstacles ninja pour enfants",
+    "captions": [
+      "Rendu d’une configuration de parcours ninja ; il ne s’agit pas d’un projet réalisé.",
+      "Référence de structure de jeux fermée pour une zone séparée destinée aux frères et sœurs.",
+      "Référence de trampoline pour une attraction examinée séparément."
+    ],
+    "parents": [
+      {
+        "slug": "products/ninja-course",
+        "label": "Équipements de parcours ninja"
+      },
+      {
+        "slug": "safe-indoor-play-areas-for-6-year-olds",
+        "label": "Aires de jeux intérieures sûres pour les enfants de 6 ans"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Solutions complètes pour centres de jeux intérieurs"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F2970 : aires de trampolines",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f2970-22.html",
+        "note": "Page publique décrivant le domaine d’application d’une pratique normalisée américaine relative aux aires de trampolines. Citée pour montrer son périmètre ; elle ne couvre pas à elle seule tous les obstacles ninja."
+      },
+      {
+        "label": "ASTM F1918 : équipements de jeu souples à structure fermée",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Page publique décrivant le domaine d’application d’une norme américaine relative aux équipements de jeu souples à structure fermée. Un parcours ninja voisin d’une structure fermée est un type d’équipement différent ; demandez quels justificatifs s’appliquent à chacun."
+      },
+      {
+        "label": "ASTM F1292 : atténuation des chocs des matériaux de revêtement de sol",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1292-22.html",
+        "note": "Page publique décrivant le domaine d’application d’une spécification d’essai américaine pour les revêtements de sol situés dans la zone d’utilisation des équipements d’aires de jeux. Citée comme référence sur laquelle un acheteur peut interroger le fournisseur, et non comme preuve d’un essai de produit."
+      }
+    ],
+    "checklistTitle": "Cahier des charges du parcours ninja avant devis",
+    "checklist": [
+      "Usage : jeu libre, anniversaires, cours ou combinaison.",
+      "Tranche d’âge et utilisation ou non du parcours par des adultes.",
+      "Plan coté avec hauteur sous plafond et poteaux.",
+      "Attractions voisines et emplacement des files d’attente et des spectateurs."
+    ],
+    "ui": {
+      "home": "Accueil",
+      "products": "Produits",
+      "design": "Demander un échange sur une conception 3D",
+      "whatsapp": "Discuter sur WhatsApp",
+      "compare": "Comparer les options",
+      "gallery": "Références de conception",
+      "relatedTitle": "Guides de conception associés",
+      "faqTitle": "Questions d’acheteurs",
+      "sourcesTitle": "Sources et périmètre",
+      "sourcesIntro": "Les sources citées précisent elles-mêmes les équipements ou les territoires qu’elles couvrent. Ce ne sont pas des certificats de produit. Les recommandations d’achat et d’exploitation ci-dessous sont des repères de conception ; faites réaliser une étude propre à votre projet.",
+      "updated": "Mis à jour le 2 janvier 2027",
+      "author": "NinescapeLand · Conception d’espaces de jeux commerciaux",
+      "imageNote": "Les rendus 3D de concept existants illustrent des formats d’équipements, et non des projets réalisés, des implantations validées pour une tranche d’âge ou des conceptions certifiées.",
+      "inquiryIntro": "Envoyez les plans de votre site, le pays, les utilisateurs prévus et le périmètre à chiffrer pour un échange propre à votre projet."
+    }
+  },
+  "turnkey-indoor-playground-installation-services": {
+    "slug": "turnkey-indoor-playground-installation-services",
+    "title": "Services d’installation clé en main d’aires de jeux intérieures",
+    "metaTitle": "Installation clé en main d’une aire de jeux",
+    "metaDescription": "Ce que couvre l’installation clé en main d’une aire de jeux intérieure : préparation du site, livraison, montage, inspection, remise et responsabilités.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Préparation du site · Montage · Inspection · Remise",
+    "intro": "Le terme « clé en main » est employé de façon approximative. Pour un fournisseur, il désigne les équipements accompagnés d’une notice d’installation ; pour un autre, une équipe présente sur site jusqu’à la remise. La différence apparaît après l’arrivée des conteneurs. Ce guide présente les étapes de l’installation d’une aire de jeux intérieure et une manière de consigner par écrit qui réalise chacune d’elles avant la signature du contrat.",
+    "answerQuestion": "Que comprend l’installation clé en main d’une aire de jeux intérieure ?",
+    "answer": "Un périmètre clé en main couvre normalement les plans de conception, la fabrication, l’emballage, les conditions de livraison, le montage sur site ou sa supervision, l’inspection et un dossier de remise. Les travaux de bâtiment tels que le sol, l’alimentation électrique, les systèmes de sécurité incendie et les autorisations restent généralement à la charge de l’acheteur et des entreprises locales. Le terme n’ayant pas de définition fixe, demandez un tableau des responsabilités qui désigne, pour chaque étape, le fournisseur, l’acheteur ou une entreprise locale.",
+    "frameworkTitle": "Cinq étapes, du local vide à la remise",
+    "framework": [
+      {
+        "title": "Valider le site avant la production",
+        "desc": "Envoyez des plans cotés indiquant la hauteur sous plafond, les poteaux, les sprinklers, les gaines et les dimensions des portes. Une modification coûte peu sur un plan et cher après la fabrication. Convenez de qui est responsable si le site diffère du plan."
+      },
+      {
+        "title": "Préparer le bâtiment",
+        "desc": "Le sol, l’alimentation électrique, l’éclairage, la ventilation et les systèmes de sécurité incendie relèvent des travaux de bâtiment. Demandez tôt au fournisseur ses exigences concernant le sol et les fixations, afin que l’entreprise locale puisse terminer avant la livraison."
+      },
+      {
+        "title": "Convenir des conditions de livraison et du déchargement",
+        "desc": "La règle Incoterms inscrite au contrat détermine qui organise le transport, l’assurance et le dédouanement à l’importation. Prévoyez le matériel de déchargement, une zone de stockage au sec et le cheminement jusqu’à l’intérieur du local."
+      },
+      {
+        "title": "Choisir le mode d’installation",
+        "desc": "Les options comprennent une équipe du fournisseur, un superviseur du fournisseur dirigeant des ouvriers locaux, ou l’équipe de l’acheteur qui suit la notice avec une assistance à distance. Chacune implique un coût, des besoins de visa et une responsabilité quant à la qualité d’exécution différents."
+      },
+      {
+        "title": "Inspecter, former et remettre",
+        "desc": "Parcourez l’équipement terminé en le comparant aux plans, consignez les défauts et la manière dont ils seront levés, et formez le personnel aux contrôles quotidiens. Regroupez la notice, les plans et les rapports d’essai dans un seul dossier de remise."
+      }
+    ],
+    "equipmentTitle": "Ce que doit contenir le dossier de remise",
+    "equipment": [
+      {
+        "title": "Plans d’installation",
+        "desc": "Plans d’implantation, d’ossature et de fixation conformes à ce qui a été construit, afin que les inspections et réparations futures disposent d’une référence."
+      },
+      {
+        "title": "Notice d’installation et de maintenance",
+        "desc": "Étapes de montage, intervalles d’inspection et consignes de nettoyage pour les équipements fournis."
+      },
+      {
+        "title": "Documents relatifs aux équipements",
+        "desc": "Les certificats ou rapports d’essai proposés pour les produits et les matériaux, chacun avec le périmètre qu’il indique. Ils ne constituent pas une autorisation au titre du bâtiment."
+      },
+      {
+        "title": "Pièces de rechange et liste des défauts",
+        "desc": "La liste des pièces de rechange fournies, les défauts en suspens avec une date de levée et les conditions de garantie par écrit."
+      }
+    ],
+    "columns": [
+      "Étape",
+      "Fournisseur",
+      "Acheteur",
+      "Entreprise locale ou autorité"
+    ],
+    "rows": [
+      [
+        "Conception et plans",
+        "Plans d’implantation et de fixation",
+        "Relevé coté du site et validation des plans",
+        "Examen bâtiment et incendie lorsqu’il est exigé"
+      ],
+      [
+        "Préparation du site",
+        "Exigences concernant le sol et les fixations",
+        "Accès au site et planning",
+        "Sol, électricité, éclairage, systèmes de sécurité incendie"
+      ],
+      [
+        "Livraison",
+        "Emballage et expédition selon la condition convenue",
+        "Dédouanement à l’importation lorsque la condition l’exige",
+        "Matériel et main-d’œuvre de déchargement"
+      ],
+      [
+        "Montage et remise",
+        "Équipe, superviseur ou assistance à distance selon le devis",
+        "Règles de sécurité du site et personnel à former",
+        "Inspection ou validation de l’autorisation lorsqu’elle est exigée"
+      ]
+    ],
+    "tableTitle": "Qui fait quoi dans une installation clé en main",
+    "tableNote": "Une répartition type servant de base de discussion, et non un contrat. Aucune durée d’installation, taille d’équipe ni hauteur libre n’est indiquée ; elles dépendent de l’équipement, du site et du mode d’installation chiffré pour le projet.",
+    "faq": [
+      {
+        "title": "Combien de temps faut-il pour installer une aire de jeux intérieure ?",
+        "desc": "Cela dépend de la taille et du type d’équipement, de l’équipe et du degré de préparation du site. Demandez au fournisseur un planning pour votre implantation et les hypothèses qu’il retient sur l’état de préparation du site."
+      },
+      {
+        "title": "Le clé en main inclut-il le sol, l’électricité et les autorisations ?",
+        "desc": "En général, non. Il s’agit de travaux de bâtiment et d’autorisations traités localement. Vérifiez le tableau des responsabilités du devis plutôt que de vous fier au terme « clé en main »."
+      },
+      {
+        "title": "Une équipe locale peut-elle installer l’équipement ?",
+        "desc": "Souvent oui, avec la notice et un superviseur du fournisseur ou une assistance à distance. Convenez par écrit de qui est responsable de la qualité d’exécution et de la manière dont les défauts constatés à l’inspection sont levés."
+      },
+      {
+        "title": "Qui inspecte l’équipement avant l’ouverture ?",
+        "desc": "Le fournisseur et l’acheteur devraient inspecter l’équipement par rapport aux plans lors de la remise. Certains territoires exigent en outre une inspection par une autorité ou un organisme indépendant ; renseignez-vous localement."
+      },
+      {
+        "title": "De quoi le fournisseur a-t-il besoin pour chiffrer l’installation ?",
+        "desc": "Des plans cotés, des photos du site, le pays et la ville, la date d’ouverture prévue, les accès et les horaires de travail, et la disponibilité ou non d’une main-d’œuvre locale."
+      }
+    ],
+    "imageAlt": "Structure 3D illustrative d’aire de jeux intérieure servant à discuter du périmètre d’installation",
+    "captions": [
+      "Référence de structure fermée ; le périmètre d’installation est chiffré projet par projet.",
+      "Référence de jeux en mousse ; la préparation du sol relève des travaux de bâtiment achevés avant le montage.",
+      "Visualisation de concept, et non la trace d’une installation réalisée."
+    ],
+    "parents": [
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Solutions complètes pour centres de jeux intérieurs"
+      },
+      {
+        "slug": "products/indoor-playground",
+        "label": "Équipements d’aires de jeux intérieures"
+      },
+      {
+        "slug": "soft-play-equipment-supplier-cost-breakdown",
+        "label": "Décomposition des coûts d’un fournisseur d’équipements de jeux en mousse"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incoterms 2020",
+        "publisher": "International Chamber of Commerce",
+        "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+        "note": "Les règles de l’ICC qui répartissent les tâches de livraison, les coûts et les risques entre le vendeur et l’acheteur. C’est la règle désignée dans le contrat qui s’applique ; cette page n’en recommande aucune."
+      },
+      {
+        "label": "International Building Code 2021, chapitre 4 (section 424)",
+        "publisher": "International Code Council",
+        "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+        "note": "Texte d’un code modèle relatif aux structures de jeux pour enfants à l’intérieur des bâtiments. Il ne s’applique que là où il a été adopté et dans la forme adoptée ; l’autorité locale décide des autorisations qu’exige un projet."
+      },
+      {
+        "label": "ASTM F1918 : équipements de jeu souples à structure fermée",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Page publique décrivant le domaine d’application d’une norme américaine relative aux équipements de jeu souples à structure fermée, qui aborde notamment l’installation, l’inspection et la maintenance. Citée comme référence, et non comme preuve d’un essai de produit."
+      }
+    ],
+    "checklistTitle": "Cahier des charges de l’installation avant contrat",
+    "checklist": [
+      "Plans cotés, photos du site et cheminement d’accès.",
+      "Condition de livraison et partie chargée du dédouanement à l’importation.",
+      "Mode d’installation : équipe, superviseur ou équipe locale.",
+      "Qui inspecte, ce que contient le dossier de remise et comment les défauts sont levés."
+    ],
+    "ui": {
+      "home": "Accueil",
+      "products": "Produits",
+      "design": "Demander un échange sur une conception 3D",
+      "whatsapp": "Discuter sur WhatsApp",
+      "compare": "Comparer les options",
+      "gallery": "Références de conception",
+      "relatedTitle": "Guides de conception associés",
+      "faqTitle": "Questions d’acheteurs",
+      "sourcesTitle": "Sources et périmètre",
+      "sourcesIntro": "Les sources citées précisent elles-mêmes les équipements ou les territoires qu’elles couvrent. Ce ne sont pas des certificats de produit. Les recommandations d’achat et d’exploitation ci-dessous sont des repères de conception ; faites réaliser une étude propre à votre projet.",
+      "updated": "Mis à jour le 2 janvier 2027",
+      "author": "NinescapeLand · Conception d’espaces de jeux commerciaux",
+      "imageNote": "Les rendus 3D de concept existants illustrent des formats d’équipements, et non des projets réalisés, des implantations validées pour une tranche d’âge ou des conceptions certifiées.",
+      "inquiryIntro": "Envoyez les plans de votre site, le pays, les utilisateurs prévus et le périmètre à chiffrer pour un échange propre à votre projet."
+    }
+  },
+  "soft-play-equipment-supplier-cost-breakdown": {
+    "slug": "soft-play-equipment-supplier-cost-breakdown",
+    "title": "Décomposition des coûts d’un fournisseur d’équipements de jeux en mousse",
+    "metaTitle": "Prix d’une aire de jeux intérieure : devis",
+    "metaDescription": "Lire ligne par ligne un devis d’aire de jeux intérieure ou de jeux en mousse : structure, éléments souples, fret, installation et coûts absents du devis.",
+    "publishedDate": "2026-09-23",
+    "kicker": "Postes du devis · Comparaison à périmètre égal · Coûts hors devis",
+    "intro": "Deux devis pour une même salle peuvent être très éloignés et tous deux honnêtes, parce qu’ils ne couvrent pas les mêmes choses. L’un inclut le fret et l’installation ; l’autre s’arrête à la sortie de l’usine. Ce guide liste les lignes que devrait faire apparaître un devis d’aire de jeux intérieure ou d’équipements de jeux en mousse, ce qui fait varier chaque ligne, et les coûts qui restent en dehors du devis de tout fournisseur.",
+    "answerQuestion": "Que comprend le coût des équipements d’une aire de jeux intérieure ?",
+    "answer": "Un devis d’équipements couvre normalement la structure de jeux, les éléments souples tels que les protections en mousse et les filets, les toboggans et les attractions, le revêtement de sol, l’emballage, ainsi que le fret et l’installation lorsque cela est précisé. Il ne couvre pas le loyer, les travaux de bâtiment, les autorisations, les droits et taxes à l’importation, le personnel ni l’assurance. Pour comparer des fournisseurs, demandez à chacun le même périmètre, un prix détaillé poste par poste et la spécification correspondant à chaque ligne. Cette page ne donne aucun prix chiffré, car le coût dépend de l’implantation, de la spécification et des conditions de livraison.",
+    "frameworkTitle": "Rendre deux devis comparables",
+    "framework": [
+      {
+        "title": "Envoyer le même cahier des charges à chaque fournisseur",
+        "desc": "Utilisez un seul plan coté, les mêmes tranches d’âge et la même liste de zones. Des devis établis sur des hypothèses différentes ne peuvent pas être comparés."
+      },
+      {
+        "title": "Demander un prix détaillé poste par poste",
+        "desc": "Demandez une quantité, une spécification et un prix pour chaque ligne plutôt qu’un total unique. Un montant forfaitaire masque ce qui manque."
+      },
+      {
+        "title": "Comparer la spécification, pas l’image",
+        "desc": "Demandez la dimension et le revêtement des tubes de l’ossature, le type de mousse et le matériau de la housse, le type de filet et les rapports proposés pour les matériaux. Deux structures qui se ressemblent sur un rendu peuvent être construites différemment."
+      },
+      {
+        "title": "Vérifier la condition de livraison",
+        "desc": "La règle Incoterms détermine si le fret, l’assurance, le dédouanement à l’importation et les droits sont compris dans le prix. Un prix plus bas sous une condition différente n’est pas un coût plus bas."
+      },
+      {
+        "title": "Ajouter ce que le devis laisse de côté",
+        "desc": "Inscrivez dans votre propre budget les travaux de bâtiment, les autorisations, les taxes à l’importation, la main-d’œuvre locale, les pièces de rechange et le stock d’ouverture, afin que le total du fournisseur ne soit pas confondu avec le coût du projet."
+      }
+    ],
+    "equipmentTitle": "Les lignes qu’un devis complet devrait faire apparaître",
+    "equipment": [
+      {
+        "title": "Structure et plateformes",
+        "desc": "Ossature, planchers et fixations. Déterminé par la surface au sol, le nombre de niveaux et la spécification des tubes et de leur revêtement."
+      },
+      {
+        "title": "Éléments souples et filets",
+        "desc": "Protections en mousse, housses, tapis et filets de sécurité. Déterminé par la mousse et le matériau de la housse, ainsi que par la part de l’ossature qui est gainée."
+      },
+      {
+        "title": "Toboggans et attractions",
+        "desc": "Toboggans, piscines à balles, éléments interactifs, trampolines ou obstacles ninja, chacun chiffré sur sa propre ligne."
+      },
+      {
+        "title": "Revêtement de sol, fret et installation",
+        "desc": "Dalles de sol, emballage, expédition selon la condition indiquée et mode d’installation. Souvent le principal écart entre deux devis."
+      }
+    ],
+    "columns": [
+      "Ligne du devis",
+      "Ce qui fait varier le prix",
+      "À demander",
+      "Souvent absent"
+    ],
+    "rows": [
+      [
+        "Structure",
+        "Surface, niveaux, dimension et revêtement des tubes",
+        "Plan de l’ossature et spécification des matériaux",
+        "Fixations et ancrages"
+      ],
+      [
+        "Éléments souples",
+        "Type de mousse, matériau de la housse, surface gainée",
+        "Description des matériaux et rapports proposés",
+        "Housses et filets de rechange"
+      ],
+      [
+        "Attractions",
+        "Type, quantité et personnalisation",
+        "Une ligne distincte pour chaque attraction",
+        "Panneaux thématiques et signalétique"
+      ],
+      [
+        "Fret et installation",
+        "Condition de livraison, volume, mode d’installation",
+        "Règle Incoterms désignée et périmètre de la main-d’œuvre",
+        "Droits à l’importation, déchargement, main-d’œuvre locale"
+      ]
+    ],
+    "tableTitle": "Lignes d’un devis d’aire de jeux intérieure et leurs déterminants",
+    "tableNote": "Aucun prix, aucun prix au mètre carré ni aucun chiffre de retour sur investissement n’est indiqué. Les droits, les taxes et les coûts locaux dépendent du pays et du projet ; interrogez un commissionnaire en douane ou un conseiller local.",
+    "faq": [
+      {
+        "title": "Combien coûtent les équipements d’une aire de jeux intérieure ?",
+        "desc": "Cela dépend de la surface au sol, du nombre de niveaux, des attractions choisies, de la spécification des matériaux et des conditions de livraison. Envoyez un plan coté et les tranches d’âge pour obtenir un devis détaillé poste par poste plutôt que de vous fier à un chiffre général."
+      },
+      {
+        "title": "Pourquoi deux devis pour une même salle diffèrent-ils autant ?",
+        "desc": "Le plus souvent à cause du périmètre et de la spécification : l’un inclut le revêtement de sol, le fret ou l’installation et l’autre non, ou bien l’ossature, la mousse et les matériaux de housse diffèrent. Comparez ligne par ligne."
+      },
+      {
+        "title": "Le fret est-il inclus dans le prix des équipements ?",
+        "desc": "Uniquement si le devis le précise. Vérifiez la règle Incoterms désignée dans le devis ; elle détermine qui paie le fret, l’assurance et le dédouanement à l’importation."
+      },
+      {
+        "title": "Quels coûts ne figurent pas dans le devis d’un fournisseur ?",
+        "desc": "Le loyer, les travaux de bâtiment, les autorisations, les droits et taxes à l’importation, la main-d’œuvre locale, le personnel, l’assurance et le stock d’ouverture. Budgétez-les séparément."
+      },
+      {
+        "title": "De quoi un fournisseur a-t-il besoin pour établir un devis précis ?",
+        "desc": "Un plan coté avec la hauteur sous plafond et les poteaux, les tranches d’âge, les zones souhaitées, le pays et le port de destination, et le mode d’installation que vous préférez."
+      }
+    ],
+    "imageAlt": "Structure 3D illustrative de jeux en mousse servant à expliquer les lignes d’un devis",
+    "captions": [
+      "Référence de format de jeux en mousse ; le prix dépend de la spécification chiffrée.",
+      "Référence de structure fermée ; les niveaux et les attractions sont des lignes de devis distinctes.",
+      "Visualisation de concept, et non un projet chiffré."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Équipements de jeux en mousse"
+      },
+      {
+        "slug": "soft-play-foam-and-material-specifications",
+        "label": "Spécifications des Mousses et Matériaux pour Jeux Souples"
+      },
+      {
+        "slug": "turnkey-indoor-playground-installation-services",
+        "label": "Services d’installation clé en main d’aires de jeux intérieures"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incoterms 2020",
+        "publisher": "International Chamber of Commerce",
+        "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+        "note": "Les règles de l’ICC qui répartissent les tâches de livraison, les coûts et les risques entre le vendeur et l’acheteur. C’est la règle désignée dans le devis qui détermine ce que le prix comprend."
+      },
+      {
+        "label": "Know Your Incoterms (présentation des règles Incoterms)",
+        "publisher": "U.S. International Trade Administration",
+        "url": "https://www.trade.gov/know-your-incoterms",
+        "note": "Présentation générale des règles Incoterms par une administration américaine, à l’intention des exportateurs et des importateurs. Information générale, et non un conseil portant sur une expédition précise."
+      },
+      {
+        "label": "ASTM F1918 : équipements de jeu souples à structure fermée",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Page publique décrivant le domaine d’application d’une norme américaine relative aux équipements de jeu souples à structure fermée. Citée pour indiquer une norme qu’un acheteur peut mentionner dans une spécification ; elle ne prouve pas qu’un produit a été testé."
+      }
+    ],
+    "checklistTitle": "Cahier des charges pour comparer les devis",
+    "checklist": [
+      "Un seul plan coté et une seule liste de zones envoyés à chaque fournisseur.",
+      "Prix détaillé poste par poste, avec la spécification de chaque ligne.",
+      "Condition de livraison, destination et mode d’installation.",
+      "Votre propre liste des coûts hors devis du fournisseur."
+    ],
+    "ui": {
+      "home": "Accueil",
+      "products": "Produits",
+      "design": "Demander un échange sur une conception 3D",
+      "whatsapp": "Discuter sur WhatsApp",
+      "compare": "Comparer les options",
+      "gallery": "Références de conception",
+      "relatedTitle": "Guides de conception associés",
+      "faqTitle": "Questions d’acheteurs",
+      "sourcesTitle": "Sources et périmètre",
+      "sourcesIntro": "Les sources citées précisent elles-mêmes les équipements ou les territoires qu’elles couvrent. Ce ne sont pas des certificats de produit. Les recommandations d’achat et d’exploitation ci-dessous sont des repères de conception ; faites réaliser une étude propre à votre projet.",
+      "updated": "Mis à jour le 2 janvier 2027",
+      "author": "NinescapeLand · Conception d’espaces de jeux commerciaux",
+      "imageNote": "Les rendus 3D de concept existants illustrent des formats d’équipements, et non des projets réalisés, des implantations validées pour une tranche d’âge ou des conceptions certifiées.",
+      "inquiryIntro": "Envoyez les plans de votre site, le pays, les utilisateurs prévus et le périmètre à chiffrer pour un échange propre à votre projet."
+    }
+  }
+}

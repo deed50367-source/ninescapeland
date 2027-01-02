@@ -158,7 +158,7 @@ export const ProductsSection = () => {
                 {/* Mascot decoration */}
                 <img
                   src={product.mascot}
-                  alt=""
+                  alt={`${product.title} – NinescapeLand`}
                   width="80"
                   height="80"
                   className="absolute -top-12 right-2 w-16 h-16 sm:w-20 sm:h-20 object-contain drop-shadow-lg pointer-events-none"

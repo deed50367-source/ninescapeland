@@ -44,7 +44,6 @@ import IndoorPlaygroundEquipmentFactoryDirectPrice from "./pages/IndoorPlaygroun
 import CommercialIndoorPlaygroundProfitMargin from "./pages/CommercialIndoorPlaygroundProfitMargin";
 import KidsEducationComboPlayCenterLayoutIdeas from "./pages/KidsEducationComboPlayCenterLayoutIdeas";
 import GrossMotorPlayEquipmentForPreschoolers from "./pages/GrossMotorPlayEquipmentForPreschoolers";
-import TurnkeyIndoorPlaygroundInstallationServices from "./pages/TurnkeyIndoorPlaygroundInstallationServices";
 import IndoorTrampolineParkLayoutDesign from "./pages/IndoorTrampolineParkLayoutDesign";
 import IndoorPlaygroundCafeBusinessModel from "./pages/IndoorPlaygroundCafeBusinessModel";
 import RestaurantIndoorPlaygroundLayoutDesign from "./pages/RestaurantIndoorPlaygroundLayoutDesign";
@@ -60,7 +59,6 @@ import HomeschoolGymIndoorPlayFacility from "./pages/HomeschoolGymIndoorPlayFaci
 import SensoryPlaygroundEquipmentBySensorySystem from "./pages/SensoryPlaygroundEquipmentBySensorySystem";
 import ActivePlayCurriculumForIndoorPlayCenters from "./pages/ActivePlayCurriculumForIndoorPlayCenters";
 import TrampolineParkAndNinjaCourseBuilder from "./pages/TrampolineParkAndNinjaCourseBuilder";
-import SoftPlayEquipmentSupplierCostBreakdown from "./pages/SoftPlayEquipmentSupplierCostBreakdown";
 import CustomPlaygroundManufacturerCertificationChecklist from "./pages/CustomPlaygroundManufacturerCertificationChecklist";
 import AstmCertifiedIndoorPlaygroundStructures from "./pages/AstmCertifiedIndoorPlaygroundStructures";
 import { b14Pages } from "@/config/weeklyAggregationB14Registry";
@@ -69,6 +67,7 @@ import { b16Slugs } from "@/config/weeklyAggregationB16Registry";
 import { b17Slugs } from "@/config/weeklyAggregationB17Registry";
 import { b19Slugs } from "@/config/weeklyAggregationB19Registry";
 import { b20Slugs } from "@/config/weeklyAggregationB20Registry";
+import { b21Slugs } from "@/config/weeklyAggregationB21Registry";
 import { b13Pages } from "@/config/weeklyAggregationB13Registry";
 
 // Resilient lazy: if a chunk fails to load (e.g. Hostinger 429), render nothing
@@ -114,6 +113,7 @@ const GamifiedAttractionsManufacturer = lazy(() => import("./pages/GamifiedAttra
 const CustomIndoorPlaygroundCost = lazy(() => import("./pages/CustomIndoorPlaygroundCost"));
 const IAAPAAsia2026 = lazy(() => import("./pages/IAAPAAsia2026"));
 const TAAPE2026 = lazy(() => import("./pages/TAAPE2026"));
+const WeeklyAggregationPageB21 = lazy(() => import("./pages/WeeklyAggregationPageB21"));
 const WeeklyAggregationPageB20 = lazy(() => import("./pages/WeeklyAggregationPageB20"));
 const WeeklyAggregationPageB19 = lazy(() => import("./pages/WeeklyAggregationPageB19"));
 const WeeklyAggregationPageB15 = lazy(() => import("./pages/WeeklyAggregationPageB15"));
@@ -160,10 +160,11 @@ const EnglishRedirect = () => {
 // Shared page routes for reuse
 const pageRoutes = (
   <>
+    {b21Slugs.map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB21 slug={slug} />} />)}
     {b20Slugs.map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB20 slug={slug} />} />)}
     {b19Slugs.map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB19 slug={slug} />} />)}
     {b14Pages.map(page => <Route key={page.slug} path={page.slug} element={<WeeklyAggregationPageB14 slug={page.slug} />} />)}
-    {b15Slugs.filter(slug => !b19Slugs.includes(slug as typeof b19Slugs[number])).map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB15 slug={slug} />} />)}
+    {b15Slugs.filter(slug => !b19Slugs.includes(slug as typeof b19Slugs[number]) && !b21Slugs.includes(slug as typeof b21Slugs[number])).map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB15 slug={slug} />} />)}
     {b13Pages.filter(page => !b20Slugs.includes(page.slug as typeof b20Slugs[number]) && !b19Slugs.includes(page.slug as typeof b19Slugs[number]) && !b15Slugs.includes(page.slug as typeof b15Slugs[number])).map(page => <Route key={page.slug} path={page.slug} element={<WeeklyAggregationPageB13 slug={page.slug} />} />)}
     <Route index element={<Index />} />
     <Route path="about-us" element={<AboutUs />} />
@@ -185,7 +186,7 @@ const pageRoutes = (
     <Route path="trampoline-park-fec-solutions" element={<TrampolineParkFEC />} />
     <Route path="gamified-attractions-manufacturer" element={<GamifiedAttractionsManufacturer />} />
     <Route path="custom-indoor-playground-cost-free-3d-design" element={<CustomIndoorPlaygroundCost />} />
-    {b16Slugs.filter(slug => !b19Slugs.includes(slug as typeof b19Slugs[number])).map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB16 slug={slug} />} />)}
+    {b16Slugs.filter(slug => !b19Slugs.includes(slug as typeof b19Slugs[number]) && !b21Slugs.includes(slug as typeof b21Slugs[number])).map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB16 slug={slug} />} />)}
     {b17Slugs.map(slug => <Route key={slug} path={slug} element={<WeeklyAggregationPageB17 slug={slug} />} />)}
     <Route path="iaapa-asia-2026-hong-kong" element={<IAAPAAsia2026 />} />
     <Route path="taape-2026-bangkok" element={<TAAPE2026 />} />
@@ -226,7 +227,6 @@ const pageRoutes = (
     <Route path="commercial-indoor-playground-profit-margin" element={<CommercialIndoorPlaygroundProfitMargin />} />
     <Route path="kids-education-combo-play-center-layout-ideas" element={<KidsEducationComboPlayCenterLayoutIdeas />} />
     <Route path="gross-motor-play-equipment-for-preschoolers" element={<GrossMotorPlayEquipmentForPreschoolers />} />
-    <Route path="turnkey-indoor-playground-installation-services" element={<TurnkeyIndoorPlaygroundInstallationServices />} />
     <Route path="indoor-trampoline-park-layout-design" element={<IndoorTrampolineParkLayoutDesign />} />
     <Route path="indoor-playground-cafe-business-model" element={<IndoorPlaygroundCafeBusinessModel />} />
     <Route path="restaurant-indoor-playground-layout-design" element={<RestaurantIndoorPlaygroundLayoutDesign />} />
@@ -242,7 +242,6 @@ const pageRoutes = (
     <Route path="sensory-playground-equipment-by-sensory-system" element={<SensoryPlaygroundEquipmentBySensorySystem />} />
     <Route path="active-play-curriculum-for-indoor-play-centers" element={<ActivePlayCurriculumForIndoorPlayCenters />} />
     <Route path="trampoline-park-and-ninja-course-builder" element={<TrampolineParkAndNinjaCourseBuilder />} />
-    <Route path="soft-play-equipment-supplier-cost-breakdown" element={<SoftPlayEquipmentSupplierCostBreakdown />} />
     <Route path="custom-playground-manufacturer-certification-checklist" element={<CustomPlaygroundManufacturerCertificationChecklist />} />
     <Route path="astm-certified-indoor-playground-structures" element={<AstmCertifiedIndoorPlaygroundStructures />} />
     <Route path="investment-opportunity" element={<InvestmentOpportunity />} />

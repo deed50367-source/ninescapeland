@@ -119,6 +119,11 @@ Deno.serve(async (req) => {
     // ==================== STATIC PAGES ====================
     const staticPages = [
       // Existing topic refresh; retain the actual content revision, not request time.
+      { path: "/daycare-indoor-playground-equipment", lastmod: "2027-01-02", changefreq: "weekly", priority: "0.8" },
+      { path: "/church-indoor-playground-equipment", lastmod: "2027-01-02", changefreq: "weekly", priority: "0.8" },
+      { path: "/ninja-warrior-course-for-kids-indoor-playground", lastmod: "2027-01-02", changefreq: "weekly", priority: "0.8" },
+      { path: "/turnkey-indoor-playground-installation-services", lastmod: "2027-01-02", changefreq: "weekly", priority: "0.8" },
+      { path: "/soft-play-equipment-supplier-cost-breakdown", lastmod: "2027-01-02", changefreq: "weekly", priority: "0.8" },
       { path: "/preschool-playground-equipment-and-soft-play-design", lastmod: "2026-12-22", changefreq: "weekly", priority: "0.8" },
       { path: "/safe-indoor-play-areas-for-6-year-olds", lastmod: "2026-12-22", changefreq: "weekly", priority: "0.8" },
       { path: "/soft-play-equipment-shopping-mall-solutions", lastmod: "2026-12-22", changefreq: "weekly", priority: "0.8" },

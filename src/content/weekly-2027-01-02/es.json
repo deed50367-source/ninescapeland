@@ -1,0 +1,862 @@
+{
+  "daycare-indoor-playground-equipment": {
+    "slug": "daycare-indoor-playground-equipment",
+    "title": "Equipos de juego de interior para guarderías",
+    "metaTitle": "Equipos de juego para guarderías en interior",
+    "metaDescription": "Elija los equipos de juego para guarderías sala por sala: bebés, 1-3 años y preescolar, salas compartidas, acceso para limpieza y documentos que pedir.",
+    "publishedDate": "2026-09-10",
+    "kicker": "Salas de guardería · Formatos de equipos · Datos de licencia",
+    "intro": "Una guardería compra equipos de juego para salas, no para una nave. Cada sala tiene su grupo de edad, su rutina y una norma de licencia que debe cumplir el centro, no el proveedor. Esta guía ordena los equipos de interior por tipo de sala para que la dirección pueda informar al proveedor en una sola página y comparar lo que recibe.",
+    "answerQuestion": "¿Qué equipos de juego de interior necesita una guardería?",
+    "answer": "Planifique por salas. Las salas de bebés usan formas blandas a nivel del suelo; las de niños de 1 a 3 años añaden un trepador bajo y un tobogán corto; las de preescolar admiten una estructura cerrada compacta cuando la sala lo permite. Una sala de actividades compartida funciona mejor con piezas móviles que se guardan. Para cada artículo, pida al proveedor la edad de uso prevista, el pavimento de protección que necesita y las instrucciones de limpieza, y consulte la norma de licencia local antes de hacer el pedido.",
+    "frameworkTitle": "Informe al proveedor sala por sala",
+    "framework": [
+      {
+        "title": "Enumere salas, edades y rutinas",
+        "desc": "Escriba una línea por sala: medidas tomadas, puertas y ventanas, grupo de edad y qué más ocurre allí, como comidas, siestas o actividades en grupo. Un equipo que estorba la distribución de la siesta o el recorrido al cambiador dejará de usarse."
+      },
+      {
+        "title": "Separe la norma de licencia del consejo del proveedor",
+        "desc": "El espacio por niño, el tamaño del grupo y la dotación de personal los fija su autoridad de licencias. Entregue al proveedor la norma que le corresponde; no acepte como base de diseño una cifra de otro estado o país."
+      },
+      {
+        "title": "Pida la edad de uso prevista de cada artículo",
+        "desc": "Una estructura dimensionada para preescolares no sirve para una sala de niños de 1 a 3 años por el hecho de parecer pequeña. Pida que la edad de uso prevista figure en el plano y en la etiqueta del producto, y mantenga los grupos de edad en zonas o franjas horarias separadas."
+      },
+      {
+        "title": "Planifique la limpieza y el almacenamiento antes de la distribución",
+        "desc": "Marque dónde van los artículos sucios, dónde se guardan los limpios y cómo llega el personal a cada superficie. Indique al proveedor qué productos de limpieza utiliza para que la compatibilidad de los materiales se confirme por escrito."
+      },
+      {
+        "title": "Acuerde quién instala y quién da la conformidad",
+        "desc": "Deje constancia de quién revisa el suelo y las paredes, quién instala, quién inspecciona antes del primer uso y quién conserva el manual. El pedido de equipos no transfiere las obligaciones de licencia ni de supervisión del centro."
+      }
+    ],
+    "equipmentTitle": "Formatos de equipos por sala de guardería",
+    "equipment": [
+      {
+        "title": "Sala de bebés: formas blandas a nivel del suelo",
+        "desc": "Cuñas bajas, escalones, túneles y colchonetas que se usan con un adulto junto al niño. Confirme la edad de uso prevista, el material de la funda y cómo se limpia cada pieza."
+      },
+      {
+        "title": "Sala de 1 a 3 años: primer trepador y tobogán corto",
+        "desc": "Un módulo de trepa bajo con una subida fácil y un tobogán corto. Pida la edad de uso prevista, el pavimento necesario y el espacio libre alrededor."
+      },
+      {
+        "title": "Sala de preescolar: estructura cerrada compacta",
+        "desc": "Un bastidor cerrado pequeño con recorridos de gateo y un tobogán, donde la altura del techo, las salidas y el acceso del personal lo permitan. Pregunte cómo llega un adulto hasta un niño que está dentro."
+      },
+      {
+        "title": "Sala de actividades compartida: conjuntos móviles",
+        "desc": "Bloques, piezas de equilibrio y colchonetas que se guardan en un carro, de modo que la sala queda disponible para otros grupos. Compruebe que se colocan de forma estable y el espacio de almacenamiento necesario."
+      }
+    ],
+    "columns": [
+      "Sala",
+      "Formato habitual",
+      "Pregunte al proveedor",
+      "Compruebe a nivel local"
+    ],
+    "rows": [
+      [
+        "Sala de bebés",
+        "Formas blandas a nivel del suelo y colchonetas",
+        "Edad de uso prevista, material de la funda, método de limpieza",
+        "Norma de licencia para espacios de bebés"
+      ],
+      [
+        "Sala de 1 a 3 años",
+        "Trepador bajo con tobogán corto",
+        "Edad de uso prevista, pavimento y espacio libre",
+        "Tamaño del grupo y superficie útil"
+      ],
+      [
+        "Sala de preescolar",
+        "Estructura cerrada compacta",
+        "Acceso de adultos, salidas y método de fijación",
+        "Revisión de edificación y de incendios donde se exija"
+      ],
+      [
+        "Sala de actividades compartida",
+        "Conjuntos móviles con almacenamiento",
+        "Colocación estable y volumen de almacenamiento",
+        "Vías de evacuación en cada distribución de la sala"
+      ]
+    ],
+    "tableTitle": "Salas de guardería y formatos de equipos adecuados",
+    "tableNote": "Las franjas de edad son etiquetas de planificación. No se indica ninguna ratio de personal, superficie por niño ni altura de plataforma de carácter universal; utilice la declaración de edad de uso prevista de cada artículo y la norma de licencia aplicable a su centro.",
+    "faq": [
+      {
+        "title": "¿Qué equipos de juego son los mejores para una guardería?",
+        "desc": "Los que se ajustan al grupo de edad y a la rutina de cada sala: formas blandas a nivel del suelo para bebés, un trepador bajo para niños de 1 a 3 años y una estructura compacta o un conjunto móvil para preescolares. La mejor opción es la que su personal puede supervisar y limpiar todos los días."
+      },
+      {
+        "title": "¿Un equipo certificado significa que la guardería obtiene la licencia?",
+        "desc": "No. Un certificado de producto o un informe de ensayo cubre el producto dentro del alcance que declara. La licencia se refiere al centro y a cómo se gestiona, y decide la autoridad de su zona."
+      },
+      {
+        "title": "¿Puede una misma estructura de juego servir para niños de 1 a 3 años y para preescolares?",
+        "desc": "Solo si el fabricante declara que está destinada a ambos grupos de edad. En caso contrario, dé a cada grupo su propio equipo o use la sala en horarios distintos."
+      },
+      {
+        "title": "¿Cuánto espacio necesitan los equipos de juego de una guardería?",
+        "desc": "Depende del artículo, del espacio libre y el pavimento que requiere y de la norma local sobre superficie útil. Envíe planos de la sala con medidas para que el proveedor pueda mostrar a escala el equipo y el espacio que lo rodea."
+      },
+      {
+        "title": "¿Qué debe enviar una guardería para recibir un presupuesto?",
+        "desc": "Planos de las salas con dimensiones y altura del techo, posición de puertas y ventanas, el grupo de edad de cada sala, la jurisdicción de su licencia y los productos de limpieza que utiliza."
+      }
+    ],
+    "imageAlt": "Concepto 3D ilustrativo de equipos de juego blando para una sala de guardería",
+    "captions": [
+      "Referencia de formato de juego blando; no es un proyecto de guardería terminado ni una distribución con licencia.",
+      "Referencia de estructura cerrada; su idoneidad depende de la edad de uso prevista y de la altura de la sala.",
+      "Visualización conceptual para comentar la zonificación de la sala, no un plano aprobado."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Equipos de juego blando"
+      },
+      {
+        "slug": "preschool-playground-equipment-and-soft-play-design",
+        "label": "Equipos de juego para preescolares y diseño de juego blando"
+      },
+      {
+        "slug": "hygienic-indoor-playground-for-infants",
+        "label": "Higiene de Áreas de Juego para Bebés en Interiores"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Manual de seguridad para parques infantiles públicos (Public Playground Safety Handbook)",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+        "note": "Orientación voluntaria de EE. UU. para equipos de parques infantiles públicos, incluidos los centros de cuidado infantil. Agrupa a los usuarios por edad y explica la separación por edades; no es una norma de licencia ni un certificado de producto."
+      },
+      {
+        "label": "Licencias y normativa del cuidado infantil (Child Care Licensing and Regulations)",
+        "publisher": "ChildCare.gov, U.S. Department of Health and Human Services",
+        "url": "https://childcare.gov/consumer-education/child-care-licensing-and-regulations",
+        "note": "Explica que los estados y territorios de EE. UU. establecen sus propios requisitos de licencia para el cuidado infantil. Otros países aplican sus propias normas; confírmelo con la autoridad local."
+      },
+      {
+        "label": "ASTM F1918: equipos de juego blando cerrado",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Página pública sobre el alcance de una norma estadounidense para equipos de juego blando cerrado. Se cita para mostrar por qué norma puede preguntar un comprador; no demuestra que un producto concreto haya sido ensayado."
+      }
+    ],
+    "checklistTitle": "Datos de la guardería antes del presupuesto",
+    "checklist": [
+      "Plano con medidas, altura del techo y grupo de edad de cada sala.",
+      "Jurisdicción de la licencia y norma sobre espacio y tamaño del grupo.",
+      "Productos de limpieza en uso y lugar donde se guardan los equipos.",
+      "Quién instala, quién inspecciona antes del primer uso y quién conserva el manual."
+    ],
+    "ui": {
+      "home": "Inicio",
+      "products": "Productos",
+      "design": "Solicitar una consulta de diseño 3D",
+      "whatsapp": "Escribir por WhatsApp",
+      "compare": "Comparar opciones",
+      "gallery": "Referencias de diseño",
+      "relatedTitle": "Guías de planificación relacionadas",
+      "faqTitle": "Preguntas de compradores",
+      "sourcesTitle": "Fuentes y alcance",
+      "sourcesIntro": "Las fuentes enlazadas explican su propio alcance en cuanto a equipos o jurisdicción. No son certificados de producto. Las recomendaciones de compra y de operación que siguen son orientaciones de planificación; solicite una revisión específica para su proyecto.",
+      "updated": "Actualizado el 2 de enero de 2027",
+      "author": "NinescapeLand · Planificación de juego comercial",
+      "imageNote": "Los renders conceptuales 3D existentes ilustran formatos de equipos, no proyectos terminados, distribuciones aprobadas por edad ni diseños certificados.",
+      "inquiryIntro": "Envíe los planos del local, el país, los usuarios previstos y el alcance que desea cotizar para una consulta específica sobre su proyecto."
+    }
+  },
+  "church-indoor-playground-equipment": {
+    "slug": "church-indoor-playground-equipment",
+    "title": "Equipos de juego de interior para iglesias",
+    "metaTitle": "Equipos de juego para iglesias en interior",
+    "metaDescription": "Planifique una zona de juego interior en una iglesia: sala propia, salón compartido o rincón del vestíbulo, equipos fijos o móviles y voluntarios.",
+    "publishedDate": "2026-09-10",
+    "kicker": "Edificios de iglesia · Salones compartidos · Informe para el comité",
+    "intro": "En una iglesia, el espacio de juego suele aprobarlo un comité, pagarse con un fondo para el edificio y atenderlo voluntarios. Puede estar en una sala que entre semana acoge comidas o reuniones. Esta guía compara los tres lugares donde una iglesia suele colocar equipos de juego de interior y las cuestiones que el comité debe resolver antes de pedir un diseño.",
+    "answerQuestion": "¿Qué debe tener en cuenta una iglesia antes de comprar equipos de juego de interior?",
+    "answer": "Decida primero dónde irá: una sala infantil propia, un salón compartido o un rincón del vestíbulo. Una sala propia admite una estructura cerrada fija; un salón compartido necesita piezas móviles con almacenamiento; a un rincón del vestíbulo le conviene un juego bajo, a nivel del suelo, con los pasos despejados. Después, determine quién supervisa, cómo se registra la entrada y la recogida de los niños y si un servicio de cuidado infantil usará el espacio entre semana, porque eso puede conllevar normas de licencia propias.",
+    "frameworkTitle": "Resuelva cuatro cuestiones antes de pedir el diseño",
+    "framework": [
+      {
+        "title": "Elija el lugar y sus otros usos",
+        "desc": "Anote qué más ocurre en la sala a lo largo de la semana. Una estructura fija ofrece más valor de juego, pero deja ese suelo sin disponibilidad para otros usos. Mida la sala, el techo y las puertas por las que debe pasar el equipo."
+      },
+      {
+        "title": "Designe quién supervisa y quién abre la sala",
+        "desc": "Enumere las funciones de registro de entrada, vigilancia de la zona de juego, ayuda a un niño y recogida, con un sustituto para cada una. Los voluntarios necesitan rutinas breves por escrito y una persona designada a quien comunicar los defectos."
+      },
+      {
+        "title": "Fije las edades y manténgalas separadas",
+        "desc": "Los niños en edad de guardería y los mayores necesitan equipos distintos. Pida al proveedor la edad de uso prevista de cada artículo y planifique zonas u horarios separados."
+      },
+      {
+        "title": "Ajuste la compra a la financiación",
+        "desc": "Si el dinero llega por etapas, pida fases que estén completas por sí mismas, con el pavimento, los accesos y las normas de uso ya en su sitio. No abra una estructura a medio terminar."
+      },
+      {
+        "title": "Compruebe el uso entre semana y la aprobación del edificio",
+        "desc": "Un programa de preescolar o de cuidado infantil entre semana puede estar sujeto a licencia. Una estructura permanente puede requerir una revisión de edificación o de incendios. Consulte pronto a la autoridad local y guarde la respuesta en el expediente del proyecto."
+      }
+    ],
+    "equipmentTitle": "Formatos de equipos para edificios de iglesia",
+    "equipment": [
+      {
+        "title": "Estructura cerrada fija",
+        "desc": "Un bastidor cerrado con trepas, túneles y toboganes para una sala infantil propia. Confirme la altura del techo, las salidas, las edades de uso previstas y el acceso de adultos."
+      },
+      {
+        "title": "Conjunto móvil de juego blando",
+        "desc": "Bloques, escalones y colchonetas que se guardan para que el salón vuelva a sus otros usos. Compruebe el espacio de almacenamiento, el peso de manipulación y la colocación estable."
+      },
+      {
+        "title": "Rincón de juego bajo en el vestíbulo",
+        "desc": "Elementos blandos a nivel del suelo y paneles de juego junto a una zona de asientos. Mantenga despejados los pasos y las puertas y marque un límite visible."
+      },
+      {
+        "title": "Zona para los más pequeños",
+        "desc": "Un área separada, baja y fácil de limpiar para los niños de menor edad, cerca de sus cuidadores y lejos del juego más rápido."
+      }
+    ],
+    "columns": [
+      "Ubicación",
+      "Formato de equipo",
+      "Supervisión",
+      "Comprobación principal"
+    ],
+    "rows": [
+      [
+        "Sala infantil propia",
+        "Estructura cerrada fija",
+        "Voluntarios asignados durante los servicios religiosos",
+        "Altura del techo, salidas y revisión local"
+      ],
+      [
+        "Salón compartido",
+        "Conjunto móvil de juego blando",
+        "Voluntarios; se monta y se guarda cada vez",
+        "Almacenamiento, manipulación y cambio de uso de la sala"
+      ],
+      [
+        "Rincón del vestíbulo",
+        "Juego bajo a nivel del suelo y paneles",
+        "Cuidadores cerca",
+        "Pasos despejados y un límite visible"
+      ],
+      [
+        "Sala de cuidado infantil entre semana",
+        "Equipos específicos para la sala",
+        "Personal del programa, conforme a sus propias normas",
+        "Requisitos de licencia del programa"
+      ]
+    ],
+    "tableTitle": "Dónde coloca una iglesia los equipos de juego de interior",
+    "tableNote": "Solo orientación de planificación. No se indica ninguna ratio de voluntarios, aforo ni tiempo de cambio de uso; el personal, las aprobaciones y la idoneidad del producto dependen del edificio, del programa y de los requisitos locales.",
+    "faq": [
+      {
+        "title": "¿Puede una iglesia tener un parque infantil de interior?",
+        "desc": "Sí, cuando la sala, las salidas y la altura del techo son adecuadas para el equipo y se cumplen los requisitos de la autoridad local. Muchas iglesias empiezan con una sala infantil propia o con un conjunto móvil en un salón compartido."
+      },
+      {
+        "title": "¿Qué es mejor para un salón parroquial: equipo fijo o móvil?",
+        "desc": "El equipo fijo ofrece más valor de juego en una sala que solo usan los niños. Los conjuntos móviles convienen a un salón que también acoge comidas y reuniones, siempre que haya almacenamiento y personas para montarlos."
+      },
+      {
+        "title": "¿Quién supervisa la zona de juego de una iglesia?",
+        "desc": "La iglesia lo decide y lo deja por escrito: voluntarios durante los servicios religiosos, cuidadores en un rincón abierto del vestíbulo o personal del programa en el cuidado infantil entre semana. La distribución de los equipos facilita la supervisión, pero no la sustituye."
+      },
+      {
+        "title": "¿Necesita permiso el parque infantil de una iglesia?",
+        "desc": "Depende del país, del edificio y del equipo. Una estructura permanente puede requerir una revisión de edificación o de incendios; consulte a la autoridad local antes de hacer el pedido."
+      },
+      {
+        "title": "¿Qué necesita un proveedor para preparar un diseño?",
+        "desc": "Un plano de la sala con medidas, altura del techo y puertas, las edades de los niños, los otros usos de la sala y si el equipo debe guardarse entre un uso y otro."
+      }
+    ],
+    "imageAlt": "Concepto 3D ilustrativo de equipos de juego de interior para la sala infantil de una iglesia",
+    "captions": [
+      "Referencia de formato de juego blando; no es un proyecto de iglesia terminado.",
+      "Referencia de estructura cerrada; la altura del techo y las salidas deben comprobarse in situ.",
+      "Visualización conceptual para comentar la zonificación por edades."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Equipos de juego blando"
+      },
+      {
+        "slug": "modular-reconfigurable-indoor-play-equipment",
+        "label": "Equipo de Juego Modular para Interiores"
+      },
+      {
+        "slug": "daycare-indoor-playground-equipment",
+        "label": "Equipos de juego de interior para guarderías"
+      }
+    ],
+    "sources": [
+      {
+        "label": "International Building Code 2021, capítulo 4 (sección 424)",
+        "publisher": "International Code Council",
+        "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+        "note": "Texto del código modelo sobre estructuras de juego infantil dentro de edificios. Solo se aplica donde se haya adoptado y en la forma en que se haya adoptado; la autoridad local decide qué necesita el edificio de una iglesia."
+      },
+      {
+        "label": "Manual de seguridad para parques infantiles públicos (Public Playground Safety Handbook)",
+        "publisher": "U.S. Consumer Product Safety Commission",
+        "url": "https://www.cpsc.gov/s3fs-public/325.pdf",
+        "note": "Orientación voluntaria de EE. UU. que agrupa por edad a los usuarios de parques infantiles y explica la supervisión y la separación por edades. No es un código de edificación ni un certificado de producto."
+      },
+      {
+        "label": "Guía de las normas ADA, capítulo 10: áreas de juego",
+        "publisher": "U.S. Access Board",
+        "url": "https://www.access-board.gov/ada/guides/chapter-10-play-areas/",
+        "note": "Guía explicativa de EE. UU. sobre itinerarios accesibles y componentes de juego. La aplicación de la legislación de accesibilidad a una organización religiosa varía; confírmelo a nivel local."
+      }
+    ],
+    "checklistTitle": "Informe de la zona de juego para el comité de la iglesia",
+    "checklist": [
+      "Sala, sus otros usos semanales y si el equipo debe guardarse.",
+      "Edades de los niños y funciones de supervisión.",
+      "Etapas de financiación y qué debe incluir cada una.",
+      "Planes de cuidado infantil entre semana y estado de la aprobación local."
+    ],
+    "ui": {
+      "home": "Inicio",
+      "products": "Productos",
+      "design": "Solicitar una consulta de diseño 3D",
+      "whatsapp": "Escribir por WhatsApp",
+      "compare": "Comparar opciones",
+      "gallery": "Referencias de diseño",
+      "relatedTitle": "Guías de planificación relacionadas",
+      "faqTitle": "Preguntas de compradores",
+      "sourcesTitle": "Fuentes y alcance",
+      "sourcesIntro": "Las fuentes enlazadas explican su propio alcance en cuanto a equipos o jurisdicción. No son certificados de producto. Las recomendaciones de compra y de operación que siguen son orientaciones de planificación; solicite una revisión específica para su proyecto.",
+      "updated": "Actualizado el 2 de enero de 2027",
+      "author": "NinescapeLand · Planificación de juego comercial",
+      "imageNote": "Los renders conceptuales 3D existentes ilustran formatos de equipos, no proyectos terminados, distribuciones aprobadas por edad ni diseños certificados.",
+      "inquiryIntro": "Envíe los planos del local, el país, los usuarios previstos y el alcance que desea cotizar para una consulta específica sobre su proyecto."
+    }
+  },
+  "ninja-warrior-course-for-kids-indoor-playground": {
+    "slug": "ninja-warrior-course-for-kids-indoor-playground",
+    "title": "Circuito ninja warrior para niños",
+    "metaTitle": "Circuito ninja para niños: equipo, proveedor",
+    "metaDescription": "Planifique un circuito ninja para niños: familias de obstáculos, rutas fácil y difícil, superficies de caída, colas y documentos que pedir al proveedor.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Familias de obstáculos · Niveles de ruta · Documentación del proveedor",
+    "intro": "Un circuito ninja para niños es una línea de obstáculos que los niños intentan superar uno tras otro: equilibrio, balanceo, trepa, suspensión y salto. Los operadores lo compran como atracción de pago, actividad para fiestas o programa de clases. Esta guía nombra las familias de obstáculos, muestra cómo ofrecer una ruta fácil y otra difícil y enumera qué preguntar a un proveedor de circuitos ninja antes de comparar precios.",
+    "answerQuestion": "¿Qué equipos incluye un circuito ninja para niños?",
+    "answer": "La mayoría de los circuitos combinan obstáculos de equilibrio, obstáculos de suspensión y balanceo, paredes o redes de trepa y un final como una pared curva, dispuestos en carriles sobre una superficie de caída protectora. Prevea al menos dos niveles de dificultad, una forma de abandonar cualquier obstáculo y un punto de espera fuera del carril. Pida al proveedor la edad y la estatura de uso previstas, la especificación de la superficie de caída, los planos de la estructura y las instrucciones de inspección de cada obstáculo.",
+    "frameworkTitle": "Planifique el circuito antes de comparar proveedores",
+    "framework": [
+      {
+        "title": "Decida a quién va dirigido el circuito",
+        "desc": "El juego libre, las fiestas y las clases con monitor usan el circuito de forma distinta. Indique el rango de edad y si lo usarán adultos, porque eso cambia la separación entre obstáculos, las cargas de la estructura y la declaración de uso previsto del proveedor."
+      },
+      {
+        "title": "Cree una ruta fácil y otra difícil",
+        "desc": "Niños de la misma edad difieren mucho en fuerza de agarre y confianza. Dos carriles, o una opción más fácil en cada obstáculo, permiten que los principiantes sigan avanzando y dan a los más fuertes un motivo para volver."
+      },
+      {
+        "title": "Dé a cada obstáculo una zona de caída y una salida",
+        "desc": "Pregunte qué superficie hay bajo cada obstáculo y hasta dónde se extiende. Un niño que se suelta o abandona necesita un lugar claro donde caer y salir caminando sin cruzar otro carril."
+      },
+      {
+        "title": "Mantenga las colas y a los espectadores fuera de los carriles",
+        "desc": "Marque dónde esperan los niños, dónde empieza el siguiente y desde dónde miran los padres. Los hermanos pequeños necesitan un área propia, lejos de los obstáculos de balanceo."
+      },
+      {
+        "title": "Clasifique por separado las atracciones combinadas",
+        "desc": "Un circuito ninja junto a camas elásticas o a una estructura blanda cerrada son tres tipos de equipo. Pregunte qué norma o qué evidencia de ensayo ofrece el proveedor para cada uno y no permita que un solo documento valga para todos."
+      }
+    ],
+    "equipmentTitle": "Familias de obstáculos que comparar",
+    "equipment": [
+      {
+        "title": "Obstáculos de equilibrio",
+        "desc": "Barras, pasos elevados y puentes inestables cerca del suelo. Un buen primer obstáculo para principiantes; confirme la superficie que hay debajo."
+      },
+      {
+        "title": "Obstáculos de suspensión y balanceo",
+        "desc": "Anillas, barras, cuerdas y travesías de red. Pida los diámetros de agarre, la estatura de uso prevista y cómo se inspeccionan las fijaciones."
+      },
+      {
+        "title": "Obstáculos de trepa",
+        "desc": "Paredes inclinadas, redes y escaleras. Confirme la altura de trepa, la superficie que hay debajo y cómo llega el personal hasta un niño que se detiene."
+      },
+      {
+        "title": "Obstáculos de final",
+        "desc": "Una pared curva o una trepa final con pulsador. Pregunte por el espacio de carrera, la protección de la plataforma superior y la bajada."
+      }
+    ],
+    "columns": [
+      "Uso",
+      "Distribución del circuito",
+      "Enfoque operativo",
+      "Pregunte al proveedor"
+    ],
+    "rows": [
+      [
+        "Juego libre",
+        "Dos carriles de dificultad variada",
+        "Control de entrada y normas visibles",
+        "Edades de uso previstas y especificación de la superficie de caída"
+      ],
+      [
+        "Fiestas de cumpleaños",
+        "Circuito corto con obstáculo de final",
+        "Rotación de grupos y punto de espera",
+        "Plano de distribución con colas y recorridos de salida"
+      ],
+      [
+        "Clases con monitor",
+        "Obstáculos ajustables o intercambiables",
+        "Rutina del monitor y progresión",
+        "Cómo se cambian los obstáculos y cómo se vuelven a revisar"
+      ],
+      [
+        "Ninja con camas elásticas",
+        "Zonas y entradas separadas",
+        "Normas distintas para cada atracción",
+        "Evidencia separada para cada tipo de equipo"
+      ]
+    ],
+    "tableTitle": "Usos y distribuciones de un circuito ninja para niños",
+    "tableNote": "No se indica ninguna altura de obstáculo, longitud de circuito, ratio de personal ni aforo de carácter universal. Confirme el uso previsto de cada obstáculo, el pavimento de protección y los requisitos locales de su proyecto.",
+    "faq": [
+      {
+        "title": "¿Para qué edad es un circuito ninja para niños?",
+        "desc": "Depende de los obstáculos. Los proveedores declaran un rango de edad o de estatura previsto para cada circuito; muchos operadores organizan sesiones o carriles separados para niños más pequeños y más mayores."
+      },
+      {
+        "title": "¿Cuánto espacio necesita un circuito ninja?",
+        "desc": "No hay una cifra única. El espacio depende del número de carriles, de los obstáculos elegidos, de la superficie de caída que los rodea y de la altura del techo. Envíe un plano con medidas para que el proveedor pueda mostrar el circuito a escala."
+      },
+      {
+        "title": "¿Las normas de los parques de camas elásticas cubren un circuito ninja?",
+        "desc": "No automáticamente. ASTM F2970 trata las pistas de camas elásticas. Pregunte al proveedor qué norma o qué evidencia de ensayo se aplica a los obstáculos ninja, a la estructura y a la superficie de caída."
+      },
+      {
+        "title": "¿Qué debo preguntar a un proveedor de circuitos ninja?",
+        "desc": "Pida el rango de usuarios previsto, los planos de la estructura y de las fijaciones, la especificación de la superficie de caída, las instrucciones de instalación, las instrucciones de inspección y mantenimiento y la lista de piezas de desgaste."
+      },
+      {
+        "title": "¿Se pueden cambiar los obstáculos más adelante?",
+        "desc": "Algunos sistemas usan una estructura con obstáculos intercambiables. Pregunte qué posiciones admiten qué obstáculos y qué debe volver a revisarse después de un cambio."
+      }
+    ],
+    "imageAlt": "Concepto 3D ilustrativo de un circuito de obstáculos ninja para niños",
+    "captions": [
+      "Render de configuración de un circuito ninja; no es un proyecto terminado.",
+      "Referencia de estructura de juego cerrada para una zona separada de hermanos pequeños.",
+      "Referencia de camas elásticas para una atracción que se revisa por separado."
+    ],
+    "parents": [
+      {
+        "slug": "products/ninja-course",
+        "label": "Equipos para circuitos ninja"
+      },
+      {
+        "slug": "safe-indoor-play-areas-for-6-year-olds",
+        "label": "Áreas de juego de interior seguras para niños de 6 años"
+      },
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Soluciones Integrales para Centros de Juego Interior"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ASTM F2970: pistas de camas elásticas",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f2970-22.html",
+        "note": "Página pública sobre el alcance de una práctica normalizada estadounidense para pistas de camas elásticas. Se cita para mostrar su alcance; por sí sola no cubre todos los obstáculos ninja."
+      },
+      {
+        "label": "ASTM F1918: equipos de juego blando cerrado",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Página pública sobre el alcance de una norma estadounidense para equipos de juego blando cerrado. Un circuito ninja junto a una estructura cerrada es un tipo de equipo distinto; pregunte qué evidencia se aplica a cada uno."
+      },
+      {
+        "label": "ASTM F1292: atenuación de impactos de los materiales de pavimento",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1292-22.html",
+        "note": "Página pública sobre el alcance de una especificación de ensayo estadounidense para pavimentos dentro de la zona de uso de los equipos de parques infantiles. Se cita como referencia por la que puede preguntar un comprador, no como prueba del ensayo de un producto."
+      }
+    ],
+    "checklistTitle": "Datos del circuito ninja antes del presupuesto",
+    "checklist": [
+      "Uso: juego libre, fiestas, clases o una combinación.",
+      "Rango de edad y si los adultos usarán el circuito.",
+      "Plano con medidas, altura del techo y pilares.",
+      "Atracciones contiguas y dónde se sitúan las colas y los espectadores."
+    ],
+    "ui": {
+      "home": "Inicio",
+      "products": "Productos",
+      "design": "Solicitar una consulta de diseño 3D",
+      "whatsapp": "Escribir por WhatsApp",
+      "compare": "Comparar opciones",
+      "gallery": "Referencias de diseño",
+      "relatedTitle": "Guías de planificación relacionadas",
+      "faqTitle": "Preguntas de compradores",
+      "sourcesTitle": "Fuentes y alcance",
+      "sourcesIntro": "Las fuentes enlazadas explican su propio alcance en cuanto a equipos o jurisdicción. No son certificados de producto. Las recomendaciones de compra y de operación que siguen son orientaciones de planificación; solicite una revisión específica para su proyecto.",
+      "updated": "Actualizado el 2 de enero de 2027",
+      "author": "NinescapeLand · Planificación de juego comercial",
+      "imageNote": "Los renders conceptuales 3D existentes ilustran formatos de equipos, no proyectos terminados, distribuciones aprobadas por edad ni diseños certificados.",
+      "inquiryIntro": "Envíe los planos del local, el país, los usuarios previstos y el alcance que desea cotizar para una consulta específica sobre su proyecto."
+    }
+  },
+  "turnkey-indoor-playground-installation-services": {
+    "slug": "turnkey-indoor-playground-installation-services",
+    "title": "Servicios de instalación llave en mano de parques infantiles de interior",
+    "metaTitle": "Instalación llave en mano de parque infantil",
+    "metaDescription": "Vea qué cubre la instalación llave en mano de un parque infantil de interior: local, entrega, montaje, inspección y traspaso, y quién responde en cada paso.",
+    "publishedDate": "2026-10-08",
+    "kicker": "Preparación del local · Montaje · Inspección · Traspaso",
+    "intro": "«Llave en mano» se usa con poca precisión. Para un proveedor significa equipos más un manual de instalación; para otro, un equipo de montaje en el local hasta el traspaso. La diferencia se nota cuando llegan los contenedores. Esta guía expone los pasos de la instalación de un parque infantil de interior y una forma de dejar por escrito quién hace cada uno antes de firmar el contrato.",
+    "answerQuestion": "¿Qué incluye la instalación llave en mano de un parque infantil de interior?",
+    "answer": "Un alcance llave en mano cubre normalmente los planos de diseño, la fabricación, el embalaje, las condiciones de entrega, el montaje o la supervisión in situ, la inspección y un expediente de traspaso. La obra del edificio, como el suelo, el suministro eléctrico, los sistemas contra incendios y los permisos, suele quedar a cargo del comprador y de contratistas locales. Como el término no tiene una definición fija, pida una tabla de responsabilidades que nombre al proveedor, al comprador o a un contratista local en cada paso.",
+    "frameworkTitle": "Cinco pasos del local vacío al traspaso",
+    "framework": [
+      {
+        "title": "Confirme el local antes de la producción",
+        "desc": "Envíe planos con medidas, altura del techo, pilares, rociadores, conductos y tamaño de las puertas. Los cambios son baratos en un plano y caros después de la fabricación. Acuerde quién responde si el local difiere del plano."
+      },
+      {
+        "title": "Prepare el edificio",
+        "desc": "El suelo, la electricidad, la iluminación, la ventilación y los sistemas contra incendios son obra del edificio. Pida pronto al proveedor los requisitos de suelo y de fijación para que el contratista local pueda terminar antes de la entrega."
+      },
+      {
+        "title": "Acuerde las condiciones de entrega y la descarga",
+        "desc": "La regla Incoterms del contrato establece quién gestiona el flete, el seguro y el despacho de importación. Prevea los equipos de descarga, una zona de almacenamiento seca y el recorrido hasta el interior del local."
+      },
+      {
+        "title": "Elija el modelo de instalación",
+        "desc": "Las opciones incluyen un equipo de montaje del proveedor, un supervisor del proveedor que dirige a trabajadores locales o el equipo del comprador siguiendo el manual con asistencia remota. Cada una tiene un coste, una necesidad de visados y una responsabilidad sobre la ejecución diferentes."
+      },
+      {
+        "title": "Inspeccione, forme y entregue",
+        "desc": "Recorra el equipo terminado comparándolo con los planos, registre los defectos y cómo se resolverán, y forme al personal en las comprobaciones diarias. Guarde el manual, los planos y los informes de ensayo en un único expediente de traspaso."
+      }
+    ],
+    "equipmentTitle": "Qué esperar en el expediente de traspaso",
+    "equipment": [
+      {
+        "title": "Planos de instalación",
+        "desc": "Planos de distribución, de estructura y de fijaciones que coinciden con lo construido, para que las futuras inspecciones y reparaciones tengan una referencia."
+      },
+      {
+        "title": "Manual de instalación y mantenimiento",
+        "desc": "Pasos de montaje, intervalos de inspección e instrucciones de limpieza de los equipos suministrados."
+      },
+      {
+        "title": "Documentos de los equipos",
+        "desc": "Los certificados o informes de ensayo ofrecidos para los productos y materiales, cada uno con su alcance declarado. No son una aprobación del edificio."
+      },
+      {
+        "title": "Repuestos y lista de defectos",
+        "desc": "Una lista de los repuestos suministrados, los defectos pendientes con fecha de resolución y las condiciones de garantía por escrito."
+      }
+    ],
+    "columns": [
+      "Paso",
+      "Proveedor",
+      "Comprador",
+      "Contratista o autoridad local"
+    ],
+    "rows": [
+      [
+        "Diseño y planos",
+        "Planos de distribución y de fijaciones",
+        "Datos medidos del local y aprobación de los planos",
+        "Revisión de edificación y de incendios donde se exija"
+      ],
+      [
+        "Preparación del local",
+        "Requisitos de suelo y de fijación",
+        "Acceso al local y calendario",
+        "Suelo, electricidad, iluminación, sistemas contra incendios"
+      ],
+      [
+        "Entrega",
+        "Embalaje y envío según la condición acordada",
+        "Despacho de importación cuando la condición lo exija",
+        "Equipos y mano de obra de descarga"
+      ],
+      [
+        "Montaje y traspaso",
+        "Equipo de montaje, supervisor o asistencia remota, según lo presupuestado",
+        "Normas de seguridad del local y personal para la formación",
+        "Inspección o conformidad del permiso donde se exija"
+      ]
+    ],
+    "tableTitle": "Quién hace qué en una instalación llave en mano",
+    "tableNote": "Un reparto habitual para debatir, no un contrato. No se indica ningún plazo de instalación, tamaño del equipo de montaje ni altura libre; dependen de los equipos, del local y del modelo de instalación presupuestado para el proyecto.",
+    "faq": [
+      {
+        "title": "¿Cuánto se tarda en instalar un parque infantil de interior?",
+        "desc": "Depende del tamaño y del tipo de equipo, del equipo de montaje y de lo preparado que esté el local. Pida al proveedor un calendario para su distribución y qué supone sobre la preparación del local."
+      },
+      {
+        "title": "¿El llave en mano incluye el suelo, la electricidad y los permisos?",
+        "desc": "Normalmente no. Son obras del edificio y aprobaciones que se gestionan a nivel local. Consulte la tabla de responsabilidades del presupuesto en lugar de fiarse de la expresión «llave en mano»."
+      },
+      {
+        "title": "¿Puede un equipo local instalar los equipos?",
+        "desc": "A menudo sí, con el manual y un supervisor del proveedor o asistencia remota. Acuerde por escrito quién responde de la ejecución y cómo se resuelven los defectos detectados en la inspección."
+      },
+      {
+        "title": "¿Quién inspecciona los equipos antes de la apertura?",
+        "desc": "El proveedor y el comprador deben inspeccionar comparando con los planos en el momento del traspaso. Algunas jurisdicciones exigen además una inspección de una autoridad o de un organismo independiente; consúltelo a nivel local."
+      },
+      {
+        "title": "¿Qué necesita el proveedor para presupuestar la instalación?",
+        "desc": "Planos con medidas, fotos del local, el país y la ciudad, la fecha de apertura prevista, el acceso y el horario de trabajo, y si hay mano de obra local disponible."
+      }
+    ],
+    "imageAlt": "Estructura 3D ilustrativa de un parque infantil de interior para comentar el alcance de la instalación",
+    "captions": [
+      "Referencia de estructura cerrada; el alcance de la instalación se presupuesta por proyecto.",
+      "Referencia de juego blando; la preparación del suelo es obra del edificio que se termina antes del montaje.",
+      "Visualización conceptual, no el registro de una instalación terminada."
+    ],
+    "parents": [
+      {
+        "slug": "complete-indoor-play-center-solutions",
+        "label": "Soluciones Integrales para Centros de Juego Interior"
+      },
+      {
+        "slug": "products/indoor-playground",
+        "label": "Equipos para parques infantiles de interior"
+      },
+      {
+        "slug": "soft-play-equipment-supplier-cost-breakdown",
+        "label": "Desglose de costes de un proveedor de equipos de juego blando"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incoterms 2020",
+        "publisher": "International Chamber of Commerce",
+        "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+        "note": "Las reglas de la ICC que reparten las tareas de entrega, los costes y el riesgo entre vendedor y comprador. Rige la regla indicada en el contrato; esta página no recomienda ninguna."
+      },
+      {
+        "label": "International Building Code 2021, capítulo 4 (sección 424)",
+        "publisher": "International Code Council",
+        "url": "https://codes.iccsafe.org/content/IBC2021P2/chapter-4-special-detailed-requirements-based-on-occupancy-and-use",
+        "note": "Texto del código modelo sobre estructuras de juego infantil dentro de edificios. Solo se aplica donde se haya adoptado y en la forma en que se haya adoptado; la autoridad local decide qué aprobaciones necesita un proyecto."
+      },
+      {
+        "label": "ASTM F1918: equipos de juego blando cerrado",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Página pública sobre el alcance de una norma estadounidense para equipos de juego blando cerrado, que incluye cuestiones de instalación, inspección y mantenimiento. Se cita como referencia, no como evidencia del ensayo de un producto."
+      }
+    ],
+    "checklistTitle": "Datos de la instalación antes del contrato",
+    "checklist": [
+      "Planos con medidas, fotos del local y recorrido de acceso.",
+      "Condición de entrega y quién despacha la importación.",
+      "Modelo de instalación: equipo de montaje, supervisor o equipo local.",
+      "Quién inspecciona, qué contiene el expediente de traspaso y cómo se resuelven los defectos."
+    ],
+    "ui": {
+      "home": "Inicio",
+      "products": "Productos",
+      "design": "Solicitar una consulta de diseño 3D",
+      "whatsapp": "Escribir por WhatsApp",
+      "compare": "Comparar opciones",
+      "gallery": "Referencias de diseño",
+      "relatedTitle": "Guías de planificación relacionadas",
+      "faqTitle": "Preguntas de compradores",
+      "sourcesTitle": "Fuentes y alcance",
+      "sourcesIntro": "Las fuentes enlazadas explican su propio alcance en cuanto a equipos o jurisdicción. No son certificados de producto. Las recomendaciones de compra y de operación que siguen son orientaciones de planificación; solicite una revisión específica para su proyecto.",
+      "updated": "Actualizado el 2 de enero de 2027",
+      "author": "NinescapeLand · Planificación de juego comercial",
+      "imageNote": "Los renders conceptuales 3D existentes ilustran formatos de equipos, no proyectos terminados, distribuciones aprobadas por edad ni diseños certificados.",
+      "inquiryIntro": "Envíe los planos del local, el país, los usuarios previstos y el alcance que desea cotizar para una consulta específica sobre su proyecto."
+    }
+  },
+  "soft-play-equipment-supplier-cost-breakdown": {
+    "slug": "soft-play-equipment-supplier-cost-breakdown",
+    "title": "Desglose de costes de un proveedor de equipos de juego blando",
+    "metaTitle": "Coste de parque infantil interior: partidas",
+    "metaDescription": "Lea partida a partida el presupuesto de un parque infantil de interior o de juego blando: estructura, piezas blandas, flete, instalación y costes no incluidos.",
+    "publishedDate": "2026-09-23",
+    "kicker": "Partidas del presupuesto · Comparación homogénea · Costes fuera del presupuesto",
+    "intro": "Dos presupuestos para la misma sala pueden diferir mucho y ser ambos honestos, porque no cubren lo mismo. Uno incluye el flete y la instalación; otro termina en la puerta de la fábrica. Esta guía enumera las partidas que debe mostrar un presupuesto de equipos de parque infantil de interior o de juego blando, qué hace variar cada una y los costes que quedan fuera del presupuesto de cualquier proveedor.",
+    "answerQuestion": "¿Qué incluye el coste de los equipos de un parque infantil de interior?",
+    "answer": "Un presupuesto de equipos cubre normalmente la estructura de juego, las piezas blandas como acolchados y redes, los toboganes y las atracciones, el pavimento, el embalaje y, cuando se indica, el flete y la instalación. No cubre el alquiler, la obra del edificio, los permisos, los aranceles e impuestos de importación, el personal ni los seguros. Para comparar proveedores, pida a cada uno el mismo alcance, un precio desglosado y la especificación que respalda cada partida. Esta página no da cifras de precios, porque el coste depende de la distribución, de la especificación y de las condiciones de entrega.",
+    "frameworkTitle": "Haga comparables dos presupuestos",
+    "framework": [
+      {
+        "title": "Envíe a todos los proveedores los mismos datos",
+        "desc": "Use un único plano con medidas, los mismos grupos de edad y la misma lista de zonas. Los presupuestos basados en supuestos distintos no se pueden comparar."
+      },
+      {
+        "title": "Pida un precio desglosado",
+        "desc": "Solicite cantidad, especificación y precio de cada partida en lugar de un único total. Un precio global oculta lo que falta."
+      },
+      {
+        "title": "Compare la especificación, no la imagen",
+        "desc": "Pida el tamaño y el recubrimiento del tubo de la estructura, el tipo de espuma y el material de la funda, el tipo de red y los informes ofrecidos para los materiales. Dos estructuras que parecen iguales en un render pueden estar construidas de forma distinta."
+      },
+      {
+        "title": "Compruebe la condición de entrega",
+        "desc": "La regla Incoterms determina si el flete, el seguro, el despacho de importación y los aranceles están dentro del precio. Un precio más bajo con una condición distinta no es un coste más bajo."
+      },
+      {
+        "title": "Sume lo que el presupuesto deja fuera",
+        "desc": "Incluya en su propio presupuesto la obra del edificio, las aprobaciones, los impuestos de importación, la mano de obra local, los repuestos y las existencias de apertura, para que el total del proveedor no se confunda con el coste del proyecto."
+      }
+    ],
+    "equipmentTitle": "Partidas que debe mostrar un presupuesto completo",
+    "equipment": [
+      {
+        "title": "Estructura y plataformas",
+        "desc": "Bastidor, plataformas y fijaciones. Dependen de la superficie, del número de niveles y de la especificación del tubo y del recubrimiento."
+      },
+      {
+        "title": "Piezas blandas y redes",
+        "desc": "Acolchados, fundas, colchonetas y redes de seguridad. Dependen de la espuma y del material de la funda y de qué parte del bastidor va forrada."
+      },
+      {
+        "title": "Toboganes y atracciones",
+        "desc": "Toboganes, piscinas de bolas, elementos interactivos, camas elásticas u obstáculos ninja, cada uno con su precio en una partida propia."
+      },
+      {
+        "title": "Pavimento, flete e instalación",
+        "desc": "Colchonetas de suelo, embalaje, envío según la condición indicada y modelo de instalación. A menudo es la mayor diferencia entre dos presupuestos."
+      }
+    ],
+    "columns": [
+      "Partida del presupuesto",
+      "Qué hace variar el precio",
+      "Pida",
+      "Suele faltar"
+    ],
+    "rows": [
+      [
+        "Estructura",
+        "Superficie, niveles, tamaño del tubo y recubrimiento",
+        "Plano del bastidor y especificación de materiales",
+        "Fijaciones y anclajes"
+      ],
+      [
+        "Piezas blandas",
+        "Tipo de espuma, material de la funda, superficie forrada",
+        "Descripción de los materiales e informes ofrecidos",
+        "Fundas y redes de repuesto"
+      ],
+      [
+        "Atracciones",
+        "Tipo, cantidad y personalización",
+        "Una partida separada para cada atracción",
+        "Paneles temáticos y señalización"
+      ],
+      [
+        "Flete e instalación",
+        "Condición de entrega, volumen, modelo de instalación",
+        "Regla Incoterms indicada y alcance de la mano de obra",
+        "Aranceles de importación, descarga, mano de obra local"
+      ]
+    ],
+    "tableTitle": "Partidas del presupuesto de un parque infantil de interior y qué las determina",
+    "tableNote": "No se indican precios, precio por metro cuadrado ni cifras de retorno de la inversión. Los aranceles, los impuestos y los costes locales dependen del país y del proyecto; consulte a un agente de aduanas o a un asesor local.",
+    "faq": [
+      {
+        "title": "¿Cuánto cuestan los equipos de un parque infantil de interior?",
+        "desc": "Depende de la superficie, del número de niveles, de las atracciones elegidas, de la especificación de materiales y de las condiciones de entrega. Envíe un plano con medidas y los grupos de edad para recibir un presupuesto desglosado en lugar de fiarse de una cifra general."
+      },
+      {
+        "title": "¿Por qué difieren tanto dos presupuestos para la misma sala?",
+        "desc": "Normalmente por el alcance y la especificación: uno incluye el pavimento, el flete o la instalación y el otro no, o difieren los materiales del bastidor, de la espuma y de la funda. Compare partida a partida."
+      },
+      {
+        "title": "¿El flete está incluido en el precio de los equipos?",
+        "desc": "Solo si el presupuesto lo dice. Compruebe la regla Incoterms indicada en el presupuesto; establece quién paga el flete, el seguro y el despacho de importación."
+      },
+      {
+        "title": "¿Qué costes no figuran en el presupuesto de un proveedor?",
+        "desc": "El alquiler, la obra del edificio, los permisos, los aranceles e impuestos de importación, la mano de obra local, el personal, los seguros y las existencias de apertura. Presupuéstelos por separado."
+      },
+      {
+        "title": "¿Qué necesita un proveedor para un presupuesto preciso?",
+        "desc": "Un plano con medidas, altura del techo y pilares, los grupos de edad, las zonas que desea, el país y el puerto de destino y el modelo de instalación que prefiere."
+      }
+    ],
+    "imageAlt": "Estructura 3D ilustrativa de juego blando para explicar las partidas de un presupuesto",
+    "captions": [
+      "Referencia de formato de juego blando; el precio depende de la especificación presupuestada.",
+      "Referencia de estructura cerrada; los niveles y las atracciones son partidas separadas del presupuesto.",
+      "Visualización conceptual, no un proyecto con precio."
+    ],
+    "parents": [
+      {
+        "slug": "products/soft-play",
+        "label": "Equipos de juego blando"
+      },
+      {
+        "slug": "soft-play-foam-and-material-specifications",
+        "label": "Especificaciones de Espuma y Materiales para Juegos Blandos"
+      },
+      {
+        "slug": "turnkey-indoor-playground-installation-services",
+        "label": "Servicios de instalación llave en mano de parques infantiles de interior"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Incoterms 2020",
+        "publisher": "International Chamber of Commerce",
+        "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/",
+        "note": "Las reglas de la ICC que reparten las tareas de entrega, los costes y el riesgo entre vendedor y comprador. La regla indicada en el presupuesto determina qué incluye el precio."
+      },
+      {
+        "label": "Conozca sus Incoterms (Know Your Incoterms)",
+        "publisher": "U.S. International Trade Administration",
+        "url": "https://www.trade.gov/know-your-incoterms",
+        "note": "Un resumen del Gobierno de EE. UU. sobre las reglas Incoterms para exportadores e importadores. Orientación general, no asesoramiento sobre un envío concreto."
+      },
+      {
+        "label": "ASTM F1918: equipos de juego blando cerrado",
+        "publisher": "ASTM International",
+        "url": "https://store.astm.org/f1918-21.html",
+        "note": "Página pública sobre el alcance de una norma estadounidense para equipos de juego blando cerrado. Se cita para mostrar una norma que un comprador puede mencionar en una especificación; no es evidencia del ensayo de un producto."
+      }
+    ],
+    "checklistTitle": "Datos para comparar presupuestos",
+    "checklist": [
+      "Un único plano con medidas y una lista de zonas enviados a todos los proveedores.",
+      "Precio desglosado con la especificación de cada partida.",
+      "Condición de entrega, destino y modelo de instalación.",
+      "Su propia lista de costes fuera del presupuesto del proveedor."
+    ],
+    "ui": {
+      "home": "Inicio",
+      "products": "Productos",
+      "design": "Solicitar una consulta de diseño 3D",
+      "whatsapp": "Escribir por WhatsApp",
+      "compare": "Comparar opciones",
+      "gallery": "Referencias de diseño",
+      "relatedTitle": "Guías de planificación relacionadas",
+      "faqTitle": "Preguntas de compradores",
+      "sourcesTitle": "Fuentes y alcance",
+      "sourcesIntro": "Las fuentes enlazadas explican su propio alcance en cuanto a equipos o jurisdicción. No son certificados de producto. Las recomendaciones de compra y de operación que siguen son orientaciones de planificación; solicite una revisión específica para su proyecto.",
+      "updated": "Actualizado el 2 de enero de 2027",
+      "author": "NinescapeLand · Planificación de juego comercial",
+      "imageNote": "Los renders conceptuales 3D existentes ilustran formatos de equipos, no proyectos terminados, distribuciones aprobadas por edad ni diseños certificados.",
+      "inquiryIntro": "Envíe los planos del local, el país, los usuarios previstos y el alcance que desea cotizar para una consulta específica sobre su proyecto."
+    }
+  }
+}
