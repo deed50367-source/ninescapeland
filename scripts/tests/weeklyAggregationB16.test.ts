@@ -20,7 +20,7 @@ describe("November 18 approved existing-topic refresh", () => {
       const content = b16Content(lang === "en" ? "/" : `/${lang}/`);
       for (const slug of b16Slugs) {
         expect(content[slug].publishedDate).toBe(originalDates[slug]);
-        expect(getContentDate(`/${lang}/${slug}`)).toBe(["indoor-playground-maintenance-and-cleaning-guide", "soft-play-foam-and-material-specifications"].includes(slug) ? "2026-12-15" : "2026-11-18");
+        expect(getContentDate(`/${lang}/${slug}`)).toBe(["indoor-playground-maintenance-and-cleaning-guide", "soft-play-foam-and-material-specifications"].includes(slug) ? "2026-12-15" : ["daycare-indoor-playground-equipment", "church-indoor-playground-equipment"].includes(slug) ? "2027-01-02" : "2026-11-18");
       }
     }
   });
